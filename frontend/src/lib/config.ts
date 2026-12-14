@@ -1,0 +1,11 @@
+import { env } from '$env/dynamic/public';
+
+const trim = (v: string | undefined, fallback: string) => (v || fallback).replace(/\/+$/, '');
+
+/** The Django API. */
+export const API_BASE_URL = trim(env.PUBLIC_API_BASE_URL, 'http://localhost:8000');
+/** Open Word Bible owns sign-in (docs/accounts.md). */
+export const OWB_SITE_URL = trim(env.PUBLIC_OWB_SITE_URL, 'https://openwordbible.org');
+export const OWB_API_URL = trim(env.PUBLIC_OWB_API_URL, 'https://api.openwordbible.org');
+/** Books and sermons live on Ochorus. */
+export const OCHORUS_URL = trim(env.PUBLIC_OCHORUS_URL, 'https://ochorus.com');

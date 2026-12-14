@@ -1,0 +1,49 @@
+# Evangelia: conventions for Claude
+
+Evangelia (evangelia.life) is a free, multilingual site, later also phone apps,
+for learning to understand, defend and share the Christian faith: courses,
+articles, guides and true stories. README.md describes the layout; the product
+plan is James's "Evangelia product plan" doc.
+
+## Architecture
+
+- Same shape as Ochorus (github.com/jdegreef/ochorus): a **SvelteKit
+  static-adapter site** with prerendered public pages, talking to a standalone
+  **Django REST API**. SvelteKit is not the server: no `+page.server.ts`, no
+  form actions. Page data comes from the API through `$lib/api.ts`.
+- **Database: Render Postgres**, as Open Word Bible. No Supabase.
+- **Sign-in belongs to Open Word Bible** (docs/accounts.md), as for Logia.
+  Never build a separate sign-in or store passwords here.
+- **Cloudflare** sits in front of the site and the API (docs/deploy.md).
+- Phone apps (Phase 3) will be the same site wrapped by Capacitor, as Ochorus.
+
+## Content model
+
+- Articles, guides and stories are **one row per language sharing a slug**,
+  unique by `(slug, language)`. There is **no English fallback**: a language
+  shows only what exists in it. Topics are one row plus `TopicTranslation`.
+- **Books and sermons are not kept here.** They live on Ochorus; a piece
+  recommends them by Ochorus slug (`ochorus_links`).
+- A **story** must be true and must say where it comes from (`source`).
+  Never invent a story, a person, a quotation or a miracle. Claude may draft
+  wording only from a source James or an editor supplies.
+
+## Scripture
+
+- The text is the **Open Word Bible, Balanced** (CC0), bundled under
+  `backend/scripture/data/` by `backend/scripts/build_owb_bible.py`. It is
+  imported, never edited: a wording problem belongs in the open-word-bible
+  repository.
+- References are written `JHN.3.16`, `JHN.3.16-18` or `JHN.3` (USFM codes).
+- Do not add ESV text: its licence forbids AI use of the text.
+
+## Languages
+
+- English and Spanish at launch. Every interface word goes in
+  `frontend/messages/<locale>.json` (Paraglide); add a locale to
+  `project.inlang/settings.json` and `CONTENT_LANGUAGES` in settings together.
+
+## Checks
+
+Run the backend tests, ruff, `npm run check`, `npm test` and `npm run build`
+before a PR (README.md, "Checks"). CI runs the same.

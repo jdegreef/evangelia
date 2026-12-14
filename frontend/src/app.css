@@ -1,0 +1,51 @@
+@import 'tailwindcss';
+
+@theme {
+	--font-serif: 'Iowan Old Style', 'Palatino Linotype', Palatino, Georgia, serif;
+	--color-ink: #1f2430;
+	--color-accent: #9a3b26;
+	--color-paper: #fbf8f3;
+}
+
+body {
+	background: var(--color-paper);
+	color: var(--color-ink);
+}
+
+.prose-body p,
+.prose-body ul,
+.prose-body ol,
+.prose-body blockquote {
+	margin: 0 0 1rem;
+	line-height: 1.7;
+}
+.prose-body h2 {
+	font-size: 1.4rem;
+	font-weight: 600;
+	margin: 2rem 0 0.75rem;
+}
+.prose-body ul {
+	list-style: disc;
+	padding-left: 1.5rem;
+}
+.prose-body ol {
+	list-style: decimal;
+	padding-left: 1.5rem;
+}
+.prose-body blockquote {
+	border-left: 3px solid var(--color-accent);
+	padding-left: 1rem;
+	font-style: italic;
+}
+.prose-body a {
+	color: var(--color-accent);
+	text-decoration: underline;
+}
+
+@media print {
+	header,
+	footer,
+	.no-print {
+		display: none !important;
+	}
+}
