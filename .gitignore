@@ -1,0 +1,12 @@
+.DS_Store
+.env
+__pycache__/
+*.pyc
+.venv/
+db.sqlite3
+staticfiles/
+node_modules/
+.svelte-kit/
+build/
+frontend/src/lib/paraglide/
+frontend/project.inlang/cache/
