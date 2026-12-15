@@ -5,7 +5,7 @@
  *
  * Puts the Question of the week (data-widget="question") or the Testimony of
  * the week (data-widget="testimony") where the tag is, as a lazy iframe.
- * data-lang: en or es (default en). The widget sizes itself to its card.
+ * data-lang: en, es or pt (default en). The widget sizes itself to its card.
  * No cookies and nothing personal; links open evangelia.life in a new tab.
  * Source: frontend/src/lib/embed.ts.
  */
@@ -13,7 +13,7 @@
 	'use strict';
 	var HEIGHT_MESSAGE = 'evangelia:embed-height'; // = EMBED_HEIGHT_MESSAGE in $lib/embed
 	var WIDGETS = { question: 'Question of the week from Evangelia', testimony: 'Testimony of the week from Evangelia' };
-	var LANGS = { en: 1, es: 1 };
+	var LANGS = { en: 1, es: 1, pt: 1 };
 	var frames = window.__evangeliaFrames || (window.__evangeliaFrames = []);
 
 	function originOf(src) {

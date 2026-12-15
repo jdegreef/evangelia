@@ -1,0 +1,31 @@
+title = "Agustín: una voz en un jardín de Milán"
+summary = "Un brillante maestro de retórica que lo había probado todo encontró la paz con Dios en un jardín de Milán en el año 386, después de leer una sola frase de Pablo."
+category = "conversion"
+background = "other_faith"
+person_name = "Augustine of Hippo"
+country = "IT"
+place = "Milán"
+year = 386
+key_verse = "ROM.13.13-14"
+verification = "published"
+verification_note = "El relato del propio Agustín, en el libro 8 de sus Confesiones (hacia el año 400)."
+source = "Agustín de Hipona, Confesiones, libro 8 (escrito hacia 397–400; dominio público). Resumido con palabras de Evangelia."
+source_url = "https://ccel.org/ccel/augustine/confessions"
+editor_notes = "Claude's summary of Confessions Book 8; check against the text before publishing. Public domain."
+before = '''
+Agustín creció en el norte de África en el siglo IV. Su madre, Mónica, era cristiana y oró por él durante años; su padre no lo era. Era talentoso, ambicioso e inquieto. De joven vivió con una mujer con la que no se casó y tuvo un hijo, y durante nueve años siguió a los maniqueos, una religión que prometía un conocimiento secreto.
+
+Llegó a ser un célebre maestro de retórica, primero en Cartago, luego en Roma y después en Milán, donde estaba la corte del emperador. Había llegado a admirar la fe cristiana por la predicación de Ambrosio, el obispo de Milán, y ya no dudaba de que fuera verdad. Pero no se decidía a dejar la vida que llevaba. Según cuenta él mismo, pedía a Dios pureza, "pero todavía no".
+'''
+turning_point = '''
+En el verano de 386, un visitante les habló a Agustín y a su amigo Alipio de otros que lo habían dejado todo para seguir a Cristo. Agustín se sintió abrumado por la vergüenza de su propia demora. Salió al jardín de la casa donde se alojaban, se tiró al suelo bajo una higuera y lloró.
+
+Entonces oyó la voz de un niño desde una casa vecina que repetía una y otra vez: "Toma y lee". No recordaba ningún juego infantil con esas palabras. Lo entendió como una orden de Dios, volvió a donde había dejado un libro con las cartas de Pablo y leyó el primer pasaje en que se posaron sus ojos: Romanos 13:13-14, que manda dejar las borracheras y la inmoralidad sexual y revestirse del Señor Jesucristo.
+
+Escribió que no quiso leer más, ni le hacía falta: al terminar la frase, fue como si una luz le inundara el corazón y se disiparan todas las sombras de la duda.
+'''
+after = '''
+Agustín se lo contó a Alipio, que también se volvió a Cristo aquel día, y juntos fueron a decírselo a Mónica, que se llenó de alegría. Agustín dejó su cargo y en la Pascua de 387 fue bautizado por Ambrosio en Milán, junto con su hijo Adeodato y Alipio.
+
+Volvió a África, fue sacerdote y luego obispo de Hipona, y sirvió allí más de treinta años. Sus Confesiones, escritas como una larga oración a Dios, han ayudado a lectores durante dieciséis siglos a ver su propia inquietud en la de él. Comienzan con la línea que resume su historia: nuestro corazón está inquieto hasta que descansa en Dios.
+'''

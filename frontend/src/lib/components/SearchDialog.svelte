@@ -252,7 +252,7 @@
 				</div>
 			{/if}
 			{#if askOn && searchUi.query.trim().length >= 3 && (results || failed)}
-				<a class="search-ask" href={localizeHref('/ask/')} onclick={askInstead}>{m.ask_in_search({ query: searchUi.query.trim() })}</a>
+				<a class="search-ask" href={localizeHref('/ask/')} onclick={askInstead}>{m.assistant_in_search({ query: searchUi.query.trim() })}</a>
 			{/if}
 		</div>
 

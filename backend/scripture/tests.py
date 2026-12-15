@@ -1,3 +1,4 @@
+from django.conf import settings
 from django.test import SimpleTestCase
 from rest_framework.test import APIClient
 
@@ -5,9 +6,10 @@ from . import bible
 
 
 class BibleTests(SimpleTestCase):
-    def test_both_bundled_languages_load(self):
-        self.assertEqual(bible.languages(), ["en", "es"])
-        for language in ("en", "es"):
+    def test_every_content_language_has_its_bible(self):
+        self.assertEqual(bible.languages(), ["en", "es", "pt"])
+        self.assertEqual(sorted(settings.CONTENT_LANGUAGES), bible.languages())
+        for language in ("en", "es", "pt"):
             meta = bible.edition(language)["meta"]
             self.assertEqual(
                 meta["licence"], "CC0 1.0 Universal (public domain dedication)"
@@ -17,6 +19,10 @@ class BibleTests(SimpleTestCase):
         data = bible.passage("JHN.3.16-17")
         self.assertEqual([v["verse"] for v in data["verses"]], [16, 17])
         self.assertIn("world", data["verses"][0]["text"])
+
+    def test_portuguese(self):
+        data = bible.passage("JHN.3.16", "pt")
+        self.assertIn("mundo", data["verses"][0]["text"])
 
     def test_a_whole_chapter_stops_at_its_end(self):
         data = bible.passage("PSA.23")

@@ -23,6 +23,7 @@
 			questions: data.questions.filter((q) => q.category === category)
 		})).filter((g) => g.questions.length)
 	);
+	const fromReaders = $derived(data.questions.filter((q) => q.from_reader));
 	// The ways in beyond single questions; a section shows once it has a page.
 	const paths = $derived(
 		(['path', 'compare', 'evidence'] as StudySection[])
@@ -62,6 +63,22 @@
 	</section>
 {/if}
 
+{#if fromReaders.length}
+	<section class="block" aria-labelledby="readers-asked">
+		<div class="block-head"><h2 id="readers-asked">{m.ask_readers_asked()}</h2></div>
+		<ul class="cards">
+			{#each fromReaders as q (q.slug)}
+				<li>
+					<a class="card" href={localizeHref(`/questions/${q.slug}/`)}>
+						<span class="card-title">{q.title}</span>
+						{#if q.summary}<span class="card-summary">{q.summary}</span>{/if}
+					</a>
+				</li>
+			{/each}
+		</ul>
+	</section>
+{/if}
+
 {#each groups as group (group.category)}
 	<section class="block" aria-labelledby="cat-{group.category}">
 		<div class="block-head"><h2 id="cat-{group.category}">{group.label()}</h2></div>
@@ -78,16 +95,12 @@
 	</section>
 {/each}
 
-{#if askOn}
-	<section class="panel ask-cta" aria-labelledby="ask-cta">
-		<h2 id="ask-cta" class="font-display text-h3">{m.ask_cta_title()}</h2>
-		<p class="mt-1">{m.ask_cta_text()}</p>
-		<div class="mt-3"><a class="button" href={localizeHref('/ask/')}>{m.ask_title()}</a></div>
-	</section>
-{/if}
-
-<style>
-	.ask-cta {
-		margin-top: 3rem;
-	}
-</style>
+<aside class="panel no-print mt-12 text-center">
+	<h2 class="text-h2">{m.ask_cta_title()}</h2>
+	<p class="mx-auto mt-2 max-w-xl text-muted">{m.ask_cta_body()}</p>
+	<div class="mt-5 flex flex-wrap justify-center gap-2">
+		<a class="button" href={localizeHref('/questions/ask/')}>{m.ask_title()}</a>
+		{#if askOn}<a class="button ghost" href={localizeHref('/ask/')}>{m.assistant_title()}</a>{/if}
+	</div>
+	{#if askOn}<p class="mx-auto mt-3 max-w-xl text-small text-muted">{m.assistant_cta_text()}</p>{/if}
+</aside>

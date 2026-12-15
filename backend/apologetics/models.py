@@ -22,6 +22,7 @@ import hashlib
 import json
 
 from django.conf import settings
+from django.core.exceptions import ValidationError
 from django.db import models
 
 
@@ -107,8 +108,25 @@ class Question(Piece):
     short_answer = models.TextField(
         help_text="Markdown, about 150 words: the answer in a minute."
     )
+    from_reader = models.BooleanField(
+        default=False,
+        help_text='A reader asked it ("Ask a question"). The page says so and the '
+        "hub lists it under Readers asked.",
+    )
+    video_url = models.URLField(
+        blank=True,
+        help_text="Optional short video (YouTube or Vimeo link), shown above the "
+        "short answer. Set here in the admin; the library files never change it.",
+    )
 
+    # from_reader is set in the admin, not by the library loader.
     LOADED_FIELDS = [*Piece.LOADED_FIELDS, "category", "short_answer"]
+    # Paths the site uses under /questions/, so no question may take them.
+    RESERVED_SLUGS = {"ask"}
+
+    def clean(self):
+        if self.slug in self.RESERVED_SLUGS:
+            raise ValidationError({"slug": "This slug is reserved by the site."})
 
     class Meta(Piece.Meta):
         constraints = [
@@ -150,3 +168,59 @@ class Term(Piece):
                 fields=["slug", "language"], name="term_slug_language"
             )
         ]
+
+
+class ReaderQuestion(models.Model):
+    """A question a reader sent from "Ask a question" (/questions/ask/).
+
+    Private: editors read every one, and the best become published Questions,
+    so the hub answers what people really ask. An editor starts a draft answer
+    from the admin, publishes it, then can email the reader the link.
+    """
+
+    class Status(models.TextChoices):
+        NEW = "new", "New"
+        ANSWERING = "answering", "Being answered"
+        ANSWERED = "answered", "Answered"
+        COVERED = "covered", "Already answered elsewhere"
+        DECLINED = "declined", "Not for the hub"
+
+    question = models.TextField(max_length=2000)
+    context = models.TextField(
+        max_length=2000,
+        blank=True,
+        help_text="What the reader added about why they ask.",
+    )
+    name = models.CharField(max_length=120, blank=True)
+    email = models.EmailField(blank=True, help_text="Only to tell them the answer.")
+    language = models.CharField(max_length=8, choices=language_choices, default="en")
+    may_publish = models.BooleanField(
+        default=True,
+        help_text="The reader agreed to the question (never their name) being "
+        "published with an answer.",
+    )
+    status = models.CharField(max_length=12, choices=Status.choices, default=Status.NEW)
+    answer_slug = models.SlugField(
+        max_length=120,
+        blank=True,
+        help_text="The Question that answers it (same language).",
+    )
+    notified_at = models.DateTimeField(
+        null=True, blank=True, help_text="When the reader was emailed the answer."
+    )
+    editor_notes = models.TextField(blank=True)
+    created_at = models.DateTimeField(auto_now_add=True)
+
+    class Meta:
+        ordering = ["-created_at"]
+
+    def __str__(self):
+        return self.question[:80]
+
+    def answer(self):
+        """The published Question that answers this, if there is one."""
+        if not self.answer_slug:
+            return None
+        return Question.objects.filter(
+            slug=self.answer_slug, language=self.language, status=Status.PUBLISHED
+        ).first()

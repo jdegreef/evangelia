@@ -187,6 +187,25 @@ class TestimonyApiTests(TestCase):
         self.client.post(url, {**story, "consent_publish": True, "website": "spam"})
         self.assertEqual(TestimonySubmission.objects.count(), 1)
 
+    def test_submission_in_three_parts_or_a_call(self):
+        url = "/api/content/testimonies/submit/"
+        base = {"name": "Ana", "language": "es", "consent_publish": True}
+        self.assertEqual(self.client.post(url, base).status_code, 400)
+        three = {
+            **base,
+            "before": "Lost.",
+            "turning_point": "Met Christ.",
+            "after": "Free.",
+        }
+        self.assertEqual(self.client.post(url, three).status_code, 201)
+        call = {**base, "prefers_call": True}
+        self.assertEqual(self.client.post(url, call).status_code, 400)
+        call["phone"] = "+506 8888 0000"
+        call["consent_contact"] = True
+        self.assertEqual(self.client.post(url, call).status_code, 201)
+        sub = TestimonySubmission.objects.get(turning_point="Met Christ.")
+        self.assertEqual(sub.after, "Free.")
+
     def test_publishing_needs_source_consent_and_a_valid_verse(self):
         story = Story(
             slug="d", title="D", category="prayer", body="x", status="published"
@@ -204,3 +223,37 @@ class TestimonyApiTests(TestCase):
         story.slug = "share"
         with self.assertRaises(ValidationError):
             story.full_clean()
+
+
+class TestimonyDraftTests(TestCase):
+    def test_loads_every_bundled_draft_once_and_never_publishes(self):
+        from io import StringIO
+
+        from django.core.management import call_command
+
+        call_command("load_testimony_drafts", stdout=StringIO())
+        drafts = Story.objects.all()
+        self.assertEqual(drafts.count(), 20)
+        self.assertFalse(drafts.exclude(status="draft").exists())
+        self.assertFalse(drafts.filter(source="").exists())
+        en = set(drafts.filter(language="en").values_list("slug", flat=True))
+        es = set(drafts.filter(language="es").values_list("slug", flat=True))
+        self.assertEqual(en, es)
+
+        row = drafts.get(slug="spurgeon-look-and-live", language="es")
+        row.title = "Edited"
+        row.save()
+        call_command("load_testimony_drafts", stdout=StringIO())
+        self.assertEqual(Story.objects.count(), 20)
+        row.refresh_from_db()
+        self.assertEqual(row.title, "Edited")
+
+    def test_drafts_can_be_published_as_published_records(self):
+        from io import StringIO
+
+        from django.core.management import call_command
+
+        call_command("load_testimony_drafts", stdout=StringIO())
+        for story in Story.objects.all():
+            story.status = "published"
+            story.full_clean()  # source given, verification "published": no consent needed

@@ -139,7 +139,7 @@ export async function listSitemapPages(fetch: Fetch) {
  * POST JSON to the API from the browser. Resolves to the HTTP status and the
  * `code` the API answered with, or `network` if it could not be reached.
  */
-export async function postJson(path: string, body: Record<string, string>): Promise<{ status: number; code: string }> {
+export async function postJson(path: string, body: Record<string, string | boolean>): Promise<{ status: number; code: string }> {
 	try {
 		const response = await fetch(`${API_BASE_URL}/api/${path}`, {
 			method: 'POST',

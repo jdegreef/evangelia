@@ -12,11 +12,13 @@
 	import { m } from '$lib/paraglide/messages';
 	import { getLocale, localizeHref } from '$lib/paraglide/runtime';
 	import { faqLd, plainText } from '$lib/seo';
+	import { videoEmbedUrl } from '$lib/learnHelpers';
 
 	let { data } = $props();
 	const q = $derived(data.question);
 	const minutes = $derived(readingMinutes(q.short_answer, q.body ?? ''));
 	const category = $derived(CATEGORIES.find(([c]) => c === q.category)?.[1]);
+	const video = $derived(q.video_url ? videoEmbedUrl(q.video_url) : null);
 </script>
 
 <Seo
@@ -34,8 +36,23 @@
 			<a href={localizeHref('/questions/')}>{m.questions_title()}</a>{#if category}&ensp;·&ensp;{category()}{/if}
 		</p>
 		<h1>{q.title}</h1>
-		<p class="reading-meta">{m.reading_time({ minutes })}</p>
+		<p class="reading-meta">
+			{#if q.from_reader}{m.ask_a_reader_asked()}&ensp;·&ensp;{/if}{m.reading_time({ minutes })}
+		</p>
 	</header>
+
+	{#if video}
+		<div class="mb-8 aspect-video overflow-hidden rounded-[12px] bg-surface-2">
+			<iframe
+				class="h-full w-full"
+				src={video}
+				title={q.title}
+				loading="lazy"
+				allow="encrypted-media; picture-in-picture; fullscreen"
+				referrerpolicy="strict-origin-when-cross-origin"
+			></iframe>
+		</div>
+	{/if}
 
 	<section class="panel" aria-labelledby="short-answer">
 		<h2 id="short-answer" class="panel-label">{m.short_answer()}</h2>
@@ -51,5 +68,8 @@
 
 	<aside class="reading-aside"><Passages passages={data.passages} /></aside>
 	<RelatedQuestions questions={q.related} />
+	<p class="no-print mt-10 text-center text-muted">
+		{m.ask_still()} <a href={localizeHref('/questions/ask/')}>{m.ask_title()}</a>
+	</p>
 	<ShareBar url={SITE_URL + page.url.pathname} title={q.title} heading={m.share_page_heading()} message={m.share_page_message()} />
 </article>

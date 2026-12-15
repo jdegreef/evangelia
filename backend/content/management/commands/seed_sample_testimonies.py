@@ -19,8 +19,13 @@ from content.models import (
 PART = {
     "en": "Placeholder text to show the layout. This is not a real testimony.",
     "es": "Texto de ejemplo para mostrar el diseño. No es un testimonio real.",
+    "pt": "Texto de exemplo para mostrar o layout. Este não é um testemunho real.",
 }
-SOURCE = {"en": "Sample data for development", "es": "Datos de ejemplo"}
+SOURCE = {
+    "en": "Sample data for development",
+    "es": "Datos de ejemplo",
+    "pt": "Dados de exemplo",
+}
 SAMPLES = [
     # slug, category, background, country, year, video, verification
     ("sample-conversion", "conversion", "atheist", "CR", 1998, "", "church"),
@@ -38,7 +43,11 @@ SAMPLES = [
         "church",
     ),
 ]
-TITLE = {"en": "Sample testimony: {}", "es": "Testimonio de ejemplo: {}"}
+TITLE = {
+    "en": "Sample testimony: {}",
+    "es": "Testimonio de ejemplo: {}",
+    "pt": "Testemunho de exemplo: {}",
+}
 
 
 class Command(BaseCommand):

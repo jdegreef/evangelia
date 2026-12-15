@@ -1,0 +1,304 @@
+kind = "course"
+slug = "the-resurrection"
+language = "es"
+title = "La resurrección de Jesús"
+summary = "Seis lecciones sobre el hecho en el que todo descansa: por qué importa, la muerte, la tumba vacía, las apariciones, los discípulos transformados y lo que significa para ti."
+level = "beginner"
+passages = ["1CO.15.3-8", "1CO.15.12-20"]
+body = """
+El cristianismo se sostiene o cae con una afirmación: que Jesús de Nazaret, crucificado bajo Poncio Pilato, resucitó corporalmente de entre los muertos. Pablo dijo que, si eso no ocurrió, la fe cristiana está vacía.
+
+Este curso examina esa afirmación con cuidado. En seis lecciones verás por qué la resurrección importa tanto, y luego sopesarás la evidencia: la muerte y sepultura de Jesús, la tumba vacía, las apariciones y la transformación de Sus seguidores. Verás las principales explicaciones alternativas y, por último, lo que la resurrección significa para tu vida.
+
+Cada lección dura unos quince minutos. Lee los pasajes, trabaja la lección y responde unas preguntas. Inicia sesión con tu cuenta de Open Word Bible para guardar tu progreso y recibir un certificado al terminar.
+
+Tanto si eres creyente y quieres estar listo para dar razón de tu esperanza, como si no estás seguro, eres bienvenido. Sigue la evidencia hasta donde lleve.
+"""
+
+[[lessons]]
+slug = "why-it-matters"
+title = "Por qué importa tanto"
+summary = "Pablo apostó toda la fe cristiana a un solo hecho."
+minutes = 12
+passages = ["1CO.15.12-20"]
+body = """
+## Todo depende de ello
+
+La mayoría de las religiones podrían sobrevivir aunque la vida de su fundador resultara ser en parte leyenda, porque se basan en enseñanzas. El cristianismo es distinto. Se basa en un hecho.
+
+Pablo lo dijo sin rodeos: «si Cristo no ha sido resucitado, lo que predicamos no tiene contenido, y la fe de ustedes tampoco» ([1 Corintios 15:14](owb:1CO.15.14)). Y otra vez: «si Cristo no ha sido resucitado, la fe de ustedes no sirve de nada, y todavía están en sus pecados» ([1 Corintios 15:17](owb:1CO.15.17-20)).
+
+Es algo notable de escribir. Pablo invita a comprobarlo. Si la resurrección es falsa, dice, abandonen la fe.
+
+## Lo que muestra la resurrección
+
+Si Jesús resucitó, todo cambia:
+
+- **Confirma quién es Jesús.** Afirmó tener autoridad para perdonar pecados y habló de Sí mismo como el Hijo del Padre. La resurrección es la vindicación de Dios de esas afirmaciones.
+- **Muestra que Su muerte logró algo.** Un Mesías muerto habría sido un Mesías fracasado. Uno resucitado ha vencido al pecado y a la muerte.
+- **Da una esperanza real.** «Cristo ha sido resucitado de entre los muertos: Él es las primicias de los que han muerto» ([1 Corintios 15:20](owb:1CO.15.17-20)). Su resurrección es la primera gavilla de una cosecha que incluye a todos los que Le pertenecen.
+
+## Una pregunta histórica
+
+Como la resurrección se presenta como un hecho histórico, podemos hacer preguntas históricas sobre ella. ¿Qué dicen las fuentes? ¿Qué hechos aceptan la mayoría de los historiadores, cristianos o no? ¿Qué explicación encaja mejor con esos hechos?
+
+Eso es lo que hará el resto de este curso. No tienes que apagar la mente para creer. Se te invita a pensar.
+
+**Esta semana:** lee 1 Corintios 15 de una sola vez. Fíjate cuántas veces dice Pablo «resucitado».
+"""
+
+[[lessons.questions]]
+prompt = "Según Pablo en 1 Corintios 15, ¿qué pasa si Cristo no ha resucitado?"
+choices = ["Los cristianos deberían simplemente seguir Sus enseñanzas", "La fe cristiana está vacía y no sirve de nada", "No cambia nada importante"]
+answer = 1
+explanation = "Pablo lo apuesta todo a la resurrección: sin ella, la fe está vacía y seguimos en nuestros pecados."
+
+[[lessons.questions]]
+prompt = "¿Cómo llama Pablo al Cristo resucitado en 1 Corintios 15:20?"
+choices = ["Las primicias de los que han muerto", "Un espíritu que se apareció", "Un gran maestro"]
+answer = 0
+explanation = "Las primicias eran la primera parte de la cosecha, una promesa de lo que vendría. La resurrección de Jesús promete la nuestra."
+
+[[lessons.questions]]
+prompt = "¿Por qué podemos hacer preguntas históricas sobre la resurrección?"
+choices = ["Porque es solo un símbolo", "Porque se presenta como un hecho real de la historia", "Porque la Biblia evita los detalles"]
+answer = 1
+explanation = "El cristianismo afirma que algo ocurrió en un lugar y un tiempo reales, así que la evidencia puede examinarse."
+
+[[lessons]]
+slug = "he-really-died"
+title = "Murió de verdad"
+summary = "La crucifixión romana, la lanza y la sepultura."
+minutes = 14
+passages = ["JHN.19.28-42", "MRK.15.42-47"]
+body = """
+## Una ejecución pública
+
+Antes de una resurrección tiene que haber una muerte. Que Jesús fue crucificado es uno de los hechos mejor establecidos de la historia antigua. Los cuatro Evangelios lo cuentan, Pablo lo menciona constantemente, y escritores no cristianos como el historiador romano Tácito mencionan que Cristo sufrió la pena capital bajo Poncio Pilato.
+
+Los soldados romanos eran verdugos profesionales. La crucifixión estaba pensada para matar lenta y públicamente, y la vida de los propios soldados podía depender de asegurarse de que los condenados morían.
+
+## La lanza
+
+Juan cuenta que los soldados quebraron las piernas de los dos hombres crucificados con Jesús, para apresurar su muerte, pero encontraron a Jesús ya muerto. «Sin embargo, uno de los soldados Le clavó una lanza en el costado, y de inmediato brotaron sangre y agua». Juan añade que él mismo lo vio: «El que vio esto ha dado testimonio de ello, y su testimonio es verdadero» ([Juan 19:34-35](owb:JHN.19.34-35)).
+
+## Confirmado y sepultado
+
+Marcos nos dice que cuando José de Arimatea, miembro del consejo, pidió el cuerpo, «Pilato se sorprendió de que ya estuviera muerto. Llamó al centurión y le preguntó si hacía tiempo que había muerto. Cuando el centurión se lo confirmó, Pilato le dio el cuerpo a José» ([Marcos 15:44-45](owb:MRK.15.44-45)). El cuerpo fue envuelto en lino y puesto en una tumba excavada en la roca, y se hizo rodar una piedra ante la entrada.
+
+## La idea del «desmayo»
+
+Algunos han sugerido que Jesús solo se desmayó en la cruz y revivió en la tumba. Casi ningún historiador lo acepta hoy. Un hombre azotado, crucificado y atravesado, y luego dejado en una tumba fría sin cuidados, no habría apartado una piedra pesada ni se habría presentado a Sus seguidores como el vencedor de la muerte. A lo sumo, habría inspirado lástima, no adoración. (Ver [¿Murió Jesús realmente en la cruz?](/questions/did-jesus-really-die/)).
+
+**Esta semana:** lee despacio Juan 19:28-42. Anota cada detalle que muestra que Jesús murió y fue sepultado de verdad.
+"""
+
+[[lessons.questions]]
+prompt = "¿Qué historiador romano no cristiano menciona la ejecución de Cristo bajo Poncio Pilato?"
+choices = ["Tácito", "Homero", "Platón"]
+answer = 0
+explanation = "Tácito, a comienzos del siglo segundo, menciona la ejecución de Cristo bajo Pilato."
+
+[[lessons.questions]]
+prompt = "¿Qué hizo Pilato cuando José pidió el cuerpo?"
+choices = ["Se negó", "Comprobó con el centurión que Jesús había muerto", "Envió a su propio médico"]
+answer = 1
+explanation = "Pilato se sorprendió y confirmó la muerte con el centurión antes de entregar el cuerpo (Marcos 15:44-45)."
+
+[[lessons.questions]]
+prompt = "¿Por qué los historiadores rechazan la idea de que Jesús solo se desmayó?"
+choices = ["Porque los Evangelios nunca mencionan la cruz", "Porque un hombre medio muerto no habría convencido a nadie de que había vencido a la muerte", "Porque las tumbas no tenían puerta"]
+answer = 1
+explanation = "Un sobreviviente gravemente herido habría inspirado lástima, no la convicción de que había resucitado con poder."
+
+[[lessons]]
+slug = "the-empty-tomb"
+title = "La tumba vacía"
+summary = "Por qué la tumba se encontró vacía, y por qué hasta los opositores de Jesús lo admitieron."
+minutes = 15
+passages = ["MRK.16.1-8", "MAT.28.11-15"]
+body = """
+## Mujeres al amanecer
+
+Temprano el domingo después de la crucifixión, unas mujeres que habían seguido a Jesús fueron a la tumba para terminar de ungir Su cuerpo. Encontraron la piedra corrida. Un joven vestido de blanco les dijo: «No se asusten. Buscan a Jesús de Nazaret, el que fue crucificado. Ha sido resucitado; no está aquí. Miren, este es el lugar donde Lo pusieron» ([Marcos 16:6](owb:MRK.16.6)).
+
+## Razones para tomarlo en serio
+
+Muchos historiadores, incluidos algunos que no son cristianos, aceptan que la tumba se encontró vacía. Estas son algunas razones:
+
+- **Se proclamó en Jerusalén.** Los primeros cristianos predicaron la resurrección en la misma ciudad donde Jesús fue sepultado. Si el cuerpo hubiera seguido en la tumba, habría sido fácil mostrarlo.
+- **Las primeras testigos fueron mujeres.** En aquella cultura, el testimonio de las mujeres solía tener menos peso. Si la historia se hubiera inventado, es poco probable que los inventores hubieran puesto a mujeres como primeras testigos. Los Evangelios lo incluyen porque así ocurrió. Incluso a los apóstoles, al principio, el relato de las mujeres «les pareció un disparate» ([Lucas 24:11](owb:LUK.24.11)).
+- **Los opositores lo admitieron.** Mateo cuenta que las autoridades pagaron a los guardias para que dijeran: «Sus discípulos vinieron de noche mientras dormíamos y Lo robaron» ([Mateo 28:13](owb:MAT.28.12-15)). Esa explicación solo tiene sentido si la tumba estaba realmente vacía.
+
+## No es prueba por sí sola
+
+Una tumba vacía, por sí sola, no prueba una resurrección. Los discípulos no creyeron solo porque la tumba estuviera vacía. Creyeron porque se encontraron con Jesús resucitado, que es el tema de la próxima lección. Pero la tumba vacía es un hecho firme que cualquier explicación tiene que tener en cuenta. (Ver [¿Estaba vacía la tumba porque robaron el cuerpo?](/questions/empty-tomb/)).
+
+**Esta semana:** lee Marcos 16:1-8 y Mateo 28:11-15. ¿Qué explicaciones de la tumba vacía encuentras ahí?
+"""
+
+[[lessons.questions]]
+prompt = "¿Quiénes fueron las primeras en encontrar la tumba vacía?"
+choices = ["Los jefes de los sacerdotes", "Unas mujeres que habían seguido a Jesús", "Funcionarios romanos"]
+answer = 1
+explanation = "Los cuatro Evangelios nombran a mujeres como primeras testigos, un detalle poco probable de inventar en aquella cultura."
+
+[[lessons.questions]]
+prompt = "¿Qué versión contaron las autoridades, según Mateo 28?"
+choices = ["Que Jesús nunca murió", "Que los discípulos robaron el cuerpo mientras los guardias dormían", "Que ellos habían trasladado el cuerpo"]
+answer = 1
+explanation = "Su versión da por hecho que la tumba estaba vacía; solo discutían el porqué."
+
+[[lessons.questions]]
+prompt = "¿Por qué es significativo que la resurrección se predicara primero en Jerusalén?"
+choices = ["Porque allí nadie había oído de Jesús", "Porque la tumba estaba cerca y la afirmación podía comprobarse fácilmente", "Porque en Jerusalén no había tumbas"]
+answer = 1
+explanation = "Predicarlo cerca de la tumba invitaba a comprobarlo; mostrar el cuerpo habría acabado con el movimiento."
+
+[[lessons]]
+slug = "he-appeared"
+title = "Se apareció a muchos"
+summary = "Una lista muy temprana de testigos, y apariciones a grupos, escépticos y enemigos."
+minutes = 15
+passages = ["1CO.15.1-11", "LUK.24.36-49", "JHN.20.24-29"]
+body = """
+## Un credo muy temprano
+
+En 1 Corintios 15, Pablo transmite un resumen de la fe que dice haber «recibido»: «que Cristo murió por nuestros pecados, de acuerdo con las Escrituras; que fue sepultado; que ha sido resucitado al tercer día, de acuerdo con las Escrituras; y que se apareció a Cefas, y después a los Doce. Luego se apareció a más de 500 hermanos en una sola ocasión. La mayoría de ellos vive todavía, pero algunos ya han muerto. Luego se apareció a Santiago, y después a todos los apóstoles. Por último... se me apareció también a mí» ([1 Corintios 15:3-8](owb:1CO.15.3-8)).
+
+La mayoría de los estudiosos, incluidos los escépticos, fechan este credo a pocos años de la muerte de Jesús. Es algo extraordinariamente temprano para una fuente antigua. No es una leyenda que creció durante siglos.
+
+Fíjate también en el comentario de Pablo de que la mayoría de los quinientos vivían todavía. En efecto, está diciendo: vayan y pregúntenles.
+
+## Distintas personas, distintos lugares
+
+Las apariciones no fueron a una sola persona en un sueño. Fueron a individuos y grupos, dentro y fuera de casa, a lo largo de varias semanas. Jesús comió con Sus discípulos y los invitó a tocarlo: «Miren Mis manos y Mis pies, y vean que de verdad soy yo. Pálpenme y compruébenlo. Los espíritus no tienen carne ni huesos, y pueden ver que yo sí los tengo» ([Lucas 24:39](owb:LUK.24.39)).
+
+## Escépticos y enemigos
+
+Algunos testigos no eran creyentes entusiastas. Tomás se negó a creer sin evidencia; cuando vio a Jesús dijo: «¡Señor mío y Dios mío!» ([Juan 20:28](owb:JHN.20.27-29)). Santiago, el hermano de Jesús, no creía en Él durante Su ministerio, pero llegó a ser un líder de la iglesia de Jerusalén. Pablo perseguía a los cristianos hasta que se encontró con Jesús resucitado.
+
+## ¿Alucinaciones?
+
+Algunos sugieren que los discípulos tuvieron alucinaciones. Pero las alucinaciones son experiencias privadas; los grupos no comparten la misma. No explicarían la tumba vacía, ni convencerían a un escéptico como Santiago o a un enemigo como Pablo. (Ver [¿Pudieron alucinar los discípulos?](/questions/hallucinations/)).
+
+**Esta semana:** lee 1 Corintios 15:1-11. Haz una lista de todos los que, según Pablo, vieron a Jesús resucitado.
+"""
+
+[[lessons.questions]]
+prompt = "¿Aproximadamente cuándo fechan la mayoría de los estudiosos el credo de 1 Corintios 15:3-8?"
+choices = ["A pocos años de la muerte de Jesús", "Unos 300 años después", "En la Edad Media"]
+answer = 0
+explanation = "Incluso muchos estudiosos escépticos fechan este credo a pocos años de la crucifixión."
+
+[[lessons.questions]]
+prompt = "¿Cuántas personas dice Pablo que vieron a Jesús resucitado en una sola ocasión?"
+choices = ["Doce", "Más de 500", "Tres"]
+answer = 1
+explanation = "Pablo añade que la mayoría vivían todavía, invitando a sus lectores a comprobarlo."
+
+[[lessons.questions]]
+prompt = "¿Cuál de estos testigos había perseguido a los cristianos?"
+choices = ["Pedro", "Pablo", "María Magdalena"]
+answer = 1
+explanation = "Pablo era enemigo de la iglesia hasta que Jesús resucitado se le apareció."
+
+[[lessons]]
+slug = "changed-lives"
+title = "Gente asustada que se volvió valiente"
+summary = "Qué convirtió a discípulos temerosos en testigos intrépidos y dio origen a la iglesia."
+minutes = 13
+passages = ["ACT.2.22-36", "ACT.4.1-22"]
+body = """
+## De esconderse a predicar
+
+Cuando arrestaron a Jesús, Sus discípulos huyeron. Pedro negó conocerlo tres veces. Después de la crucifixión se reunían con las puertas cerradas, con miedo. Sin embargo, en pocas semanas esas mismas personas predicaban abiertamente en Jerusalén: «Es a este Jesús a quien Dios resucitó, y todos nosotros somos testigos de ello» ([Hechos 2:32](owb:ACT.2.32)).
+
+Algo los cambió. Ellos dijeron que fue encontrarse con Jesús resucitado.
+
+## Dispuestos a sufrir
+
+Las autoridades arrestaron a Pedro y a Juan y les ordenaron dejar de hablar de Jesús. Ellos respondieron: «Por nuestra parte, no podemos callar lo que hemos visto y oído» ([Hechos 4:20](owb:ACT.4.20)). Muchos de los apóstoles sufrieron después cárcel, azotes y, según la tradición antigua, la muerte por su testimonio.
+
+La gente a veces muere por cosas que cree verdaderas, aunque esté equivocada. Pero los apóstoles estaban en posición de saber si de verdad habían visto vivo a Jesús. La gente no suele sufrir y morir por lo que sabe que es mentira. (Ver [¿Morirían los apóstoles por una mentira?](/questions/apostles-martyrs/)).
+
+## Un movimiento nuevo
+
+La resurrección también explica otros hechos llamativos:
+
+- **La adoración en domingo.** Los creyentes judíos empezaron a reunirse el primer día de la semana, el día de la resurrección, además del sábado.
+- **Un Mesías crucificado.** Un Mesías muerto en una cruz era una contradicción para la mayoría de los judíos de la época. Solo la resurrección pudo hacer que los primeros creyentes proclamaran Señor a un crucificado.
+- **Un crecimiento rápido.** La iglesia se extendió por el mundo romano en una generación, sin poder, riqueza ni ejército.
+
+## La mejor explicación
+
+Cuando juntamos los hechos, la muerte, la tumba vacía, las apariciones y la transformación de los discípulos, la explicación que dieron los propios discípulos es la que mejor encaja: Dios resucitó a Jesús de entre los muertos. Otras explicaciones no logran dar cuenta de todos los hechos a la vez.
+
+**Esta semana:** lee Hechos 4:1-22. ¿Qué dio valor a Pedro y a Juan?
+"""
+
+[[lessons.questions]]
+prompt = "¿Qué dijeron Pedro y Juan cuando les ordenaron dejar de hablar de Jesús?"
+choices = ["Nos callaremos", "No podemos callar lo que hemos visto y oído", "Se lo preguntaremos a los romanos"]
+answer = 1
+explanation = "Su valentía venía de lo que habían visto y oído (Hechos 4:20)."
+
+[[lessons.questions]]
+prompt = "¿Por qué es significativa la disposición de los apóstoles a sufrir?"
+choices = ["Estaban en posición de saber si habían visto vivo a Jesús", "Querían hacerse ricos", "No tenían nada más que hacer"]
+answer = 0
+explanation = "La gente puede morir por creencias equivocadas, pero rara vez por algo que sabe que inventó."
+
+[[lessons.questions]]
+prompt = "¿Qué cambio de práctica apunta a la resurrección?"
+choices = ["La adoración el primer día de la semana", "Construir un templo nuevo", "Dejar de orar"]
+answer = 0
+explanation = "El primer día de la semana, el domingo, llegó a ser el día de adoración cristiana porque Jesús resucitó ese día."
+
+[[lessons]]
+slug = "what-it-means"
+title = "Lo que significa para ti"
+summary = "Un nuevo nacimiento, una esperanza viva y una invitación a creer."
+minutes = 12
+passages = ["JHN.11.17-27", "1PE.1.3-9", "JHN.20.24-31"]
+body = """
+## Una esperanza viva
+
+Si Jesús ha resucitado, no es solo historia interesante. Cambia cómo vivimos y cómo enfrentamos la muerte. Pedro escribió: «Por Su gran misericordia nos ha dado un nuevo nacimiento. Por medio de la resurrección de Jesucristo de entre los muertos, nos ha traído a una esperanza que está viva» ([1 Pedro 1:3](owb:1PE.1.3)).
+
+## La muerte no es el final
+
+Junto a la tumba de Su amigo Lázaro, Jesús dijo: «Yo soy la resurrección y la vida. Los que creen en Mí, aunque mueran, vivirán, y todos los que viven y creen en Mí nunca morirán. ¿Crees esto?» ([Juan 11:25-26](owb:JHN.11.25-26)). Porque Él resucitó, quienes Le pertenecen también resucitarán. (Ver [¿Hay vida después de la muerte?](/questions/life-after-death/)).
+
+## Jesús es Señor
+
+La resurrección significa que las afirmaciones de Jesús son verdaderas. No es solo un maestro sabio; es Señor. Eso pide una respuesta. Tomás, el que dudaba, respondió cayendo a los pies de Jesús: «¡Señor mío y Dios mío!». Jesús le contestó: «¿Has creído porque Me has visto? Dichosos los que han creído sin haber visto» ([Juan 20:28-29](owb:JHN.20.27-29)).
+
+No podemos ver a Jesús como Tomás. Pero tenemos el testimonio de quienes Lo vieron, escrito «para que crean».
+
+## Tu respuesta
+
+Si has seguido este curso explorando, has examinado la evidencia. El siguiente paso no es solo estar de acuerdo con una conclusión, sino confiar en el Jesús vivo. Puedes hablar con Él ahora. (Ver [¿Cómo llego a ser cristiano?](/questions/become-a-christian/)).
+
+Si ya sigues a Jesús, deja que la resurrección te dé valor. Tu fe no está vacía. Tu trabajo para Él no es en vano. Y prepárate para compartir con otros la razón de tu esperanza, con mansedumbre y respeto.
+
+**Esta semana:** cuéntale a una persona lo que has aprendido en este curso y por qué te importa.
+"""
+
+[[lessons.questions]]
+prompt = "Según 1 Pedro 1:3, ¿a qué nos ha traído la resurrección?"
+choices = ["A una esperanza que está viva", "A un conjunto de reglas", "A una nueva religión de obras"]
+answer = 0
+explanation = "Pedro habla de un nuevo nacimiento y una esperanza viva por la resurrección de Jesús."
+
+[[lessons.questions]]
+prompt = "¿Qué le dijo Jesús a Marta antes de resucitar a Lázaro?"
+choices = ["Yo soy la resurrección y la vida", "Soy un profeta", "La muerte es el final"]
+answer = 0
+explanation = "Jesús prometió que quienes creen en Él vivirán, aunque mueran (Juan 11:25-26)."
+
+[[lessons.questions]]
+prompt = "¿Qué dijo Tomás al ver a Jesús resucitado?"
+choices = ["Sigo dudando", "¡Señor mío y Dios mío!", "Muéstrame más señales"]
+answer = 1
+explanation = "Tomás pasó de la duda a la adoración, reconociendo a Jesús como Señor y Dios."

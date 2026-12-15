@@ -22,7 +22,7 @@
 	let turns = $state<Turn[]>([]);
 	let input = $state<HTMLTextAreaElement>();
 	const busy = $derived(turns.length > 0 && turns[0].result === null);
-	const examples = [m.ask_example_1, m.ask_example_2, m.ask_example_3];
+	const examples = [m.assistant_example_1, m.assistant_example_2, m.assistant_example_3];
 
 	onMount(async () => {
 		enabled = await askEnabled();
@@ -53,81 +53,82 @@
 	}
 
 	function problem(result: AskError): string {
-		if (result === 'daily' || result === 'monthly') return m.ask_limit();
-		if (result === 'busy') return m.ask_busy();
-		if (result === 'bad') return m.ask_too_short();
-		if (result === 'off') return m.ask_off();
-		return m.ask_error();
+		if (result === 'daily' || result === 'monthly') return m.assistant_limit();
+		if (result === 'busy') return m.assistant_busy();
+		if (result === 'bad') return m.assistant_too_short();
+		if (result === 'off') return m.assistant_off();
+		return m.assistant_error();
 	}
 
 	const html = (answer: AskAnswer) => renderAnswer(answer.answer, getLocale(), (href) => localizeHref(href));
 </script>
 
-<Seo title={m.ask_title()} description={m.ask_intro()} noindex />
-<PageHead title={m.ask_title()} dek={m.ask_intro()} />
+<Seo title={m.assistant_title()} description={m.assistant_intro()} noindex />
+<PageHead title={m.assistant_title()} dek={m.assistant_intro()} />
 
 {#if enabled === false && turns.length === 0}
 	<div class="panel ask-panel">
-		<p>{m.ask_off()}</p>
+		<p>{m.assistant_off()}</p>
 		<div class="ask-links">
-			<button type="button" class="button" onclick={() => openSearch()}>{m.ask_search()}</button>
-			<a class="button ghost" href={localizeHref('/questions/')}>{m.ask_browse_questions()}</a>
+			<button type="button" class="button" onclick={() => openSearch()}>{m.assistant_search()}</button>
+			<a class="button ghost" href={localizeHref('/questions/')}>{m.assistant_browse_questions()}</a>
 		</div>
 	</div>
 {:else if enabled}
 	<form class="panel ask-panel" {onsubmit}>
-		<label class="ask-label" for="ask-q">{m.ask_label()}</label>
+		<label class="ask-label" for="ask-q">{m.assistant_label()}</label>
 		<textarea
 			id="ask-q"
 			class="field"
 			rows="3"
 			maxlength="500"
-			placeholder={m.ask_placeholder()}
+			placeholder={m.assistant_placeholder()}
 			bind:this={input}
 			bind:value={question}
 			{onkeydown}
 		></textarea>
 		<div class="ask-actions">
-			<button type="submit" class="button" disabled={busy || question.trim().length < 3}>{m.ask_button()}</button>
+			<button type="submit" class="button" disabled={busy || question.trim().length < 3}>{m.assistant_button()}</button>
 		</div>
 		{#if turns.length === 0}
-			<p class="ask-examples-label">{m.ask_examples()}</p>
+			<p class="ask-examples-label">{m.assistant_examples()}</p>
 			<ul class="ask-examples">
 				{#each examples as example (example)}
 					<li><button type="button" class="pill" onclick={() => submit(example())}>{example()}</button></li>
 				{/each}
 			</ul>
 		{/if}
-		<p class="ask-note">{m.ask_note()}</p>
+		<p class="ask-note">{m.assistant_note()}</p>
 	</form>
 
 	{#each turns as turn, i (turns.length - i)}
 		<article class="card ask-turn" aria-busy={turn.result === null}>
 			<h2 class="ask-question">{turn.question}</h2>
 			{#if turn.result === null}
-				<p class="ask-thinking" role="status">{m.ask_thinking()}</p>
+				<p class="ask-thinking" role="status">{m.assistant_thinking()}</p>
 			{:else if typeof turn.result === 'string'}
 				<p role="alert">{problem(turn.result)}</p>
 			{:else if turn.result.outcome === 'no_sources'}
-				<p>{m.ask_no_sources()}</p>
+				<p>{m.assistant_no_sources()}</p>
 				<div class="ask-links">
-					<a class="button ghost" href={localizeHref('/questions/')}>{m.ask_browse_questions()}</a>
-					<button type="button" class="button ghost" onclick={() => openSearch(turn.question)}>{m.ask_search()}</button>
+					<a class="button" href={localizeHref('/questions/ask/')}>{m.assistant_suggest()}</a>
+					<a class="button ghost" href={localizeHref('/questions/')}>{m.assistant_browse_questions()}</a>
+					<button type="button" class="button ghost" onclick={() => openSearch(turn.question)}>{m.assistant_search()}</button>
 				</div>
 			{:else if turn.result.outcome === 'declined'}
-				<p>{m.ask_declined()}</p>
+				<p>{m.assistant_declined()}</p>
 			{:else}
 				<div class="reading ask-answer">
 					<!-- eslint-disable-next-line svelte/no-at-html-tags -- escaped and link-checked by the API and renderAnswer -->
 					{@html html(turn.result)}
 				</div>
 				{#if turn.result.sources.length}
-					<h3 class="ask-sources-head">{m.ask_sources()}</h3>
+					<h3 class="ask-sources-head">{m.assistant_sources()}</h3>
 					<ol class="ask-sources">
 						{#each turn.result.sources as source (source.n)}
 							<li value={source.n}>
 								<a href={sourceHref(source, getLocale(), (href) => localizeHref(href))}>{source.ref ? formatRef(source.ref, getLocale()) : source.title}</a>
-								{#if source.ref}<span class="ask-kind">{m.ask_scripture()}</span>{/if}
+								{#if source.ref}<span class="ask-kind">{m.assistant_scripture()}</span>{/if}
 							</li>
 						{/each}
 					</ol>
@@ -135,7 +136,7 @@
 			{/if}
 		</article>
 		{#if i === 0 && turn.result !== null}
-			<p class="ask-again"><button type="button" class="button ghost" onclick={() => input?.focus()}>{m.ask_again()}</button></p>
+			<p class="ask-again"><button type="button" class="button ghost" onclick={() => input?.focus()}>{m.assistant_again()}</button></p>
 		{/if}
 	{/each}
 {/if}
