@@ -1,5 +1,6 @@
 <script lang="ts">
 	import EntryList from '$lib/components/EntryList.svelte';
+	import PageHead from '$lib/components/PageHead.svelte';
 	import { m } from '$lib/paraglide/messages';
 
 	let { data } = $props();
@@ -15,15 +16,11 @@
 </script>
 
 <svelte:head><title>{m.stories_title()} · {m.site_name()}</title></svelte:head>
-<h1 class="font-serif text-4xl font-semibold">{m.stories_title()}</h1>
-<p class="mt-2 mb-6 text-ink/70">{m.stories_intro()}</p>
+<PageHead title={m.stories_title()} dek={m.stories_intro()} />
 <div class="mb-8 flex flex-wrap gap-2">
 	{#each themes as [value, label] (value)}
-		<button
-			class="rounded-full border border-ink/20 px-3 py-1 text-sm"
-			class:bg-ink={theme === value}
-			class:text-white={theme === value}
-			onclick={() => (theme = theme === value ? null : value)}>{label()}</button
+		<button class="pill" aria-pressed={theme === value} onclick={() => (theme = theme === value ? null : value)}
+			>{label()}</button
 		>
 	{/each}
 </div>
