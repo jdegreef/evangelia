@@ -1,8 +1,4 @@
 # Translations still to write. See editorial/translations.py.
-pt apologetics/library/pt/compare/buddhism.md
-pt apologetics/library/pt/compare/hinduism.md
-pt apologetics/library/pt/compare/judaism.md
-pt apologetics/library/pt/compare/sikhism.md
 pt apologetics/library/pt/questions/age-of-the-earth.md
 pt apologetics/library/pt/questions/aliens.md
 pt apologetics/library/pt/questions/animal-suffering.md
