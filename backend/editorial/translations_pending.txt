@@ -6,7 +6,6 @@ pt apologetics/library/pt/questions/apocrypha.md
 pt apologetics/library/pt/questions/are-the-gospels-reliable.md
 pt apologetics/library/pt/questions/bible-translations.md
 pt apologetics/library/pt/questions/born-a-christian.md
-pt apologetics/library/pt/questions/can-god-do-anything.md
 pt apologetics/library/pt/questions/can-science-explain-everything.md
 pt apologetics/library/pt/questions/children-who-die.md
 pt apologetics/library/pt/questions/church-and-science.md
@@ -20,7 +19,6 @@ pt apologetics/library/pt/questions/fairies-and-gods.md
 pt apologetics/library/pt/questions/fine-tuning.md
 pt apologetics/library/pt/questions/four-gospels.md
 pt apologetics/library/pt/questions/free-will.md
-pt apologetics/library/pt/questions/god-and-man.md
 pt apologetics/library/pt/questions/god-of-the-gaps.md
 pt apologetics/library/pt/questions/good-from-suffering.md
 pt apologetics/library/pt/questions/good-teacher.md
@@ -28,7 +26,6 @@ pt apologetics/library/pt/questions/how-to-read-the-bible.md
 pt apologetics/library/pt/questions/inspiration.md
 pt apologetics/library/pt/questions/interpretation.md
 pt apologetics/library/pt/questions/is-evangelism-arrogant.md
-pt apologetics/library/pt/questions/is-hell-fair.md
 pt apologetics/library/pt/questions/is-suffering-punishment.md
 pt apologetics/library/pt/questions/jesus-in-the-old-testament.md
 pt apologetics/library/pt/questions/karma-and-grace.md
@@ -47,12 +44,9 @@ pt apologetics/library/pt/questions/spiritual-not-religious.md
 pt apologetics/library/pt/questions/virgin-birth.md
 pt apologetics/library/pt/questions/western-religion.md
 pt apologetics/library/pt/questions/what-caused-the-universe.md
-pt apologetics/library/pt/questions/what-is-god-like.md
 pt apologetics/library/pt/questions/where-is-god-in-suffering.md
 pt apologetics/library/pt/questions/who-wrote-the-gospels.md
 pt apologetics/library/pt/questions/why-is-god-hidden.md
-pt apologetics/library/pt/questions/why-pray.md
 pt apologetics/library/pt/questions/why-worship.md
 pt apologetics/library/pt/questions/wishful-thinking.md
 pt apologetics/library/pt/questions/women.md
-pt apologetics/library/pt/questions/wrath.md
