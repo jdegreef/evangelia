@@ -10,20 +10,17 @@
 </script>
 
 {#if passages.length}
-	<section class="mt-10 rounded-lg bg-white p-6">
-		<h2 class="mb-4 text-lg font-semibold">{heading}</h2>
+	<section class="panel mt-10">
+		<h2 class="panel-label">{heading}</h2>
 		{#each passages as passage (passage.ref)}
-			<blockquote class="mb-6 font-serif">
-				{#each passage.verses as v (v.verse)}<sup class="text-ink/50">{v.verse}</sup>&nbsp;{v.text}
-				{/each}
-				<cite class="mt-1 block text-sm not-italic text-ink/60">
+			<blockquote class="passage">
+				{#each passage.verses as v (v.verse)}<sup>{v.verse}</sup>{v.text}{' '}{/each}
+				<cite>
 					{formatRef(passage.ref, getLocale())} ·
-					<a class="underline" href={owbReadUrl(passage.ref, getLocale(), OWB_SITE_URL)} rel="noopener"
-						>{m.plan_read_owb()}</a
-					>
+					<a href={owbReadUrl(passage.ref, getLocale(), OWB_SITE_URL)} rel="noopener">{m.plan_read_owb()}</a>
 				</cite>
 			</blockquote>
 		{/each}
-		<p class="text-xs text-ink/50">{m.scripture_credit()}</p>
+		<p class="text-small text-muted">{m.scripture_credit()}</p>
 	</section>
 {/if}

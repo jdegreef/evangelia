@@ -49,7 +49,7 @@
 	}
 </script>
 
-<section class="no-print mt-12 rounded-lg border border-ink/10 bg-white p-6">
+<section class="no-print mt-12 panel">
 	{#if questions.length}
 		<h2 class="mb-4 text-xl font-semibold">{m.lesson_quiz()}</h2>
 		<ol class="space-y-6">
@@ -78,7 +78,7 @@
 						{/each}
 						{#if result?.results[i]}
 							{@const verdict = result.results[i]}
-							<p class="mt-1 text-sm" class:text-green-800={verdict.correct} class:text-red-800={!verdict.correct}>
+							<p class="mt-1 text-small" class:text-green-800={verdict.correct} class:text-red-800={!verdict.correct}>
 								<strong>{verdict.correct ? m.lesson_correct() : m.lesson_incorrect()}.</strong>
 								{verdict.explanation}
 							</p>
@@ -91,8 +91,8 @@
 
 	<div class="mt-6">
 		{#if !auth.token}
-			<p class="mb-3 text-ink/80">{m.lesson_sign_in_to_check()}</p>
-			<a class="inline-block rounded-lg bg-accent px-5 py-2 text-white" href={signInUrl(page.url.pathname)}
+			<p class="mb-3 text-text">{m.lesson_sign_in_to_check()}</p>
+			<a class="inline-block button" href={signInUrl(page.url.pathname)}
 				>{m.nav_sign_in()}</a
 			>
 		{:else if result}
@@ -102,20 +102,20 @@
 				</p>
 			{:else}
 				<p class="font-semibold text-red-800">{m.lesson_failed({ score: result.score ?? 0, mark: result.pass_mark })}</p>
-				<button class="mt-3 rounded-lg border border-accent px-4 py-2 text-accent" onclick={retry}
+				<button class="mt-3 button ghost" onclick={retry}
 					>{m.lesson_try_again()}</button
 				>
 			{/if}
 		{:else if questions.length}
 			<button
-				class="rounded-lg bg-accent px-5 py-2 text-white disabled:opacity-50"
+				class="button disabled:opacity-50"
 				disabled={!ready || busy}
 				onclick={submit}>{m.lesson_check()}</button
 			>
 		{:else if done}
 			<p class="font-semibold text-green-800">{m.lesson_finished_marked()}</p>
 		{:else}
-			<button class="rounded-lg bg-accent px-5 py-2 text-white disabled:opacity-50" disabled={busy} onclick={submit}
+			<button class="button disabled:opacity-50" disabled={busy} onclick={submit}
 				>{m.lesson_mark_done()}</button
 			>
 		{/if}

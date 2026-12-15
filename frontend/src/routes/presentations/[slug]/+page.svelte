@@ -3,7 +3,7 @@
 	import { pptxUrl } from '$lib/learn';
 	import { slideForKey } from '$lib/learnHelpers';
 	import { m } from '$lib/paraglide/messages';
-	import { getLocale } from '$lib/paraglide/runtime';
+	import { getLocale, localizeHref } from '$lib/paraglide/runtime';
 
 	let { data } = $props();
 	const deck = $derived(data.presentation);
@@ -31,6 +31,9 @@
 	<title>{deck.title} · {m.site_name()}</title>
 	{#if deck.summary}<meta name="description" content={deck.summary} />{/if}
 	<style>
+	.slide-body {
+		font-size: clamp(1.2rem, 2.2vw, 1.75rem);
+	}
 		@media print {
 			@page {
 				size: landscape;
@@ -43,17 +46,20 @@
 <svelte:window {onkeydown} />
 
 <div class="no-print">
-	<h1 class="font-serif text-4xl font-semibold">{deck.title}</h1>
-	{#if deck.summary}<p class="mt-2 max-w-3xl text-lg text-ink/80">{deck.summary}</p>{/if}
-	<div class="mt-4 flex flex-wrap gap-3 text-sm">
-		<a class="rounded-lg bg-accent px-4 py-2 text-white" href={pptxUrl(deck.slug, getLocale())} download
+	<header class="page-head">
+		<p class="eyebrow"><a href={localizeHref('/presentations/')}>{m.presentations_title()}</a></p>
+		<h1>{deck.title}</h1>
+		{#if deck.summary}<p class="dek">{deck.summary}</p>{/if}
+	</header>
+	<div class="actions">
+		<a class="button" href={pptxUrl(deck.slug, getLocale())} download
 			>{m.presentation_download()}</a
 		>
-		<button class="rounded-lg border border-accent px-4 py-2 text-accent" onclick={() => stage?.requestFullscreen?.()}
+		<button class="button ghost" onclick={() => stage?.requestFullscreen?.()}
 			>{m.presentation_present()}</button
 		>
-		<button class="rounded-lg border border-ink/20 px-4 py-2" onclick={() => window.print()}>{m.presentation_print()}</button>
-		<button class="rounded-lg border border-ink/20 px-4 py-2" onclick={() => (showNotes = !showNotes)}
+		<button class="button ghost" onclick={() => window.print()}>{m.presentation_print()}</button>
+		<button class="button ghost" onclick={() => (showNotes = !showNotes)}
 			>{showNotes ? m.presentation_notes_hide() : m.presentation_notes_show()}</button
 		>
 	</div>
@@ -61,28 +67,28 @@
 	{#if slide}
 		<section
 			bind:this={stage}
-			class="slide-stage mt-6 flex aspect-video flex-col justify-center rounded-lg bg-white p-8 shadow-sm sm:p-14"
+			class="slide-stage panel mt-6 flex aspect-video flex-col justify-center p-8 sm:p-14"
 			aria-roledescription="slide"
 			aria-label={m.presentation_slide_of({ number: index + 1, count: slides.length })}
 		>
-			<h2 class="font-serif text-3xl font-semibold text-accent sm:text-5xl">{slide.title}</h2>
-			<div class="slide-body prose-body mt-6 text-xl sm:text-2xl">{@html md(slide.body)}</div>
+			<h2 class="text-3xl text-accent sm:text-5xl">{slide.title}</h2>
+			<div class="slide-body reading mt-6 max-w-none text-xl sm:text-2xl">{@html md(slide.body)}</div>
 		</section>
 		<div class="mt-4 flex items-center justify-between">
-			<button class="rounded-lg border border-ink/20 px-4 py-2 disabled:opacity-40" disabled={index === 0} onclick={() => index--}
+			<button class="button ghost disabled:opacity-40" disabled={index === 0} onclick={() => index--}
 				>← {m.presentation_previous()}</button
 			>
-			<span class="text-sm text-ink/60">{m.presentation_slide_of({ number: index + 1, count: slides.length })}</span>
+			<span class="text-small text-muted">{m.presentation_slide_of({ number: index + 1, count: slides.length })}</span>
 			<button
-				class="rounded-lg border border-ink/20 px-4 py-2 disabled:opacity-40"
+				class="button ghost disabled:opacity-40"
 				disabled={index === slides.length - 1}
 				onclick={() => index++}>{m.presentation_next()} →</button
 			>
 		</div>
 		{#if showNotes && slide.notes}
-			<aside class="mt-4 rounded-lg bg-ink/5 p-4">
-				<h3 class="mb-1 text-sm font-semibold">{m.presentation_notes()}</h3>
-				<div class="prose-body">{@html md(slide.notes)}</div>
+			<aside class="mt-4 panel bg-surface-2">
+				<h3 class="mb-1 text-small font-semibold">{m.presentation_notes()}</h3>
+				<div class="reading">{@html md(slide.notes)}</div>
 			</aside>
 		{/if}
 	{/if}
@@ -92,8 +98,8 @@
 <div class="print-only">
 	{#each slides as s, i (i)}
 		<section class="print-slide">
-			<h2 class="font-serif text-4xl font-semibold text-accent">{s.title}</h2>
-			<div class="prose-body mt-6 text-2xl">{@html md(s.body)}</div>
+			<h2 class="text-4xl text-accent">{s.title}</h2>
+			<div class="reading mt-6 max-w-none text-2xl">{@html md(s.body)}</div>
 		</section>
 	{/each}
 </div>

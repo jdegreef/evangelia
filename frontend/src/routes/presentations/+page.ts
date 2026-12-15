@@ -1,3 +1,5 @@
-import { listPresentations } from '$lib/learn';
+import { listPresentations } from "$lib/learn";
 
-export const load = async ({ fetch }) => ({ presentations: await listPresentations(fetch) });
+export const load = async ({ fetch }) => ({
+  presentations: await listPresentations(fetch),
+});

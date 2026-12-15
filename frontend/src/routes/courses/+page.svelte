@@ -1,5 +1,6 @@
 <script lang="ts">
 	import { auth } from '$lib/auth.svelte';
+	import PageHead from '$lib/components/PageHead.svelte';
 	import { myLearning } from '$lib/learn';
 	import { m } from '$lib/paraglide/messages';
 	import { localizeHref } from '$lib/paraglide/runtime';
@@ -24,38 +25,36 @@
 	<meta name="description" content={m.courses_intro()} />
 </svelte:head>
 
-<h1 class="font-serif text-4xl font-semibold">{m.courses_title()}</h1>
-<p class="mt-2 mb-8 max-w-2xl text-ink/70">{m.courses_intro()}</p>
+<PageHead title={m.courses_title()} dek={m.courses_intro()} />
 
 {#if data.courses.length === 0}
-	<p class="text-ink/70 italic">{m.empty_list()}</p>
+	<p class="empty">{m.empty_list()}</p>
 {:else}
-	<ul class="grid gap-4 sm:grid-cols-2">
+	<ul class="cards">
 		{#each data.courses as course (course.slug)}
 			{@const mineHere = progress(course.slug)}
-			<li class="rounded-lg border border-ink/10 bg-white p-5">
-				<a href={localizeHref(`/courses/${course.slug}/`)} class="block">
-					<p class="text-sm text-ink/60">
-						{levels[course.level]?.() ?? course.level} · {m.course_lessons({ count: course.lessons })} ·
-						{m.course_minutes({ minutes: course.minutes })}
-					</p>
-					<h2 class="mt-1 font-serif text-2xl font-semibold">{course.title}</h2>
-					{#if course.summary}<p class="mt-2 text-ink/80">{course.summary}</p>{/if}
+			<li>
+				<a href={localizeHref(`/courses/${course.slug}/`)} class="card">
+					<span class="card-kind">{levels[course.level]?.() ?? course.level}</span>
+					<span class="card-title">{course.title}</span>
+					{#if course.summary}<span class="card-summary">{course.summary}</span>{/if}
 					{#if mineHere}
-						<p class="mt-3 text-sm font-medium text-accent">
+						<span class="text-small font-semibold text-accent">
 							{mineHere.certificate
 								? m.course_certificate_ready()
 								: m.course_progress({ done: mineHere.completed, total: mineHere.lessons })}
-						</p>
+						</span>
 					{/if}
-					<span class="mt-3 inline-block text-accent">{mineHere ? m.course_continue() : m.course_start()} →</span>
+					<span class="card-meta"
+						>{m.course_lessons({ count: course.lessons })} · {m.course_minutes({ minutes: course.minutes })}</span
+					>
 				</a>
 			</li>
 		{/each}
 	</ul>
 {/if}
 
-<p class="mt-12 text-ink/70">
-	<a class="text-accent underline" href={localizeHref('/plans/')}>{m.plans_title()}</a> ·
-	<a class="text-accent underline" href={localizeHref('/presentations/')}>{m.presentations_title()}</a>
+<p class="mt-12 flex flex-wrap gap-2">
+	<a class="pill" href={localizeHref('/plans/')}>{m.plans_title()}</a>
+	<a class="pill" href={localizeHref('/presentations/')}>{m.presentations_title()}</a>
 </p>

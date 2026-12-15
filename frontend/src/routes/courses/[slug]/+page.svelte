@@ -27,53 +27,52 @@
 </svelte:head>
 
 <article class="mx-auto max-w-2xl">
-	<p class="text-sm text-ink/60">
-		<a class="underline" href={localizeHref('/courses/')}>{m.courses_title()}</a> ·
-		{m.course_lessons({ count: course.lessons.length })} · {m.course_minutes({ minutes })}
-	</p>
-	<h1 class="mt-2 font-serif text-4xl font-semibold">{course.title}</h1>
-	{#if course.summary}<p class="mt-4 text-lg text-ink/80">{course.summary}</p>{/if}
+	<header class="page-head">
+		<p class="eyebrow"><a href={localizeHref('/courses/')}>{m.courses_title()}</a></p>
+		<h1>{course.title}</h1>
+		{#if course.summary}<p class="dek">{course.summary}</p>{/if}
+		<p class="mt-4 text-small text-muted">
+			{m.course_lessons({ count: course.lessons.length })} · {m.course_minutes({ minutes })}
+		</p>
+	</header>
 
-	<div class="no-print mt-6 rounded-lg bg-white p-5">
+	<div class="no-print panel">
 		{#if progress?.certificate}
 			<p class="font-semibold">{m.course_certificate_ready()}</p>
 			<a
-				class="mt-2 inline-block text-accent underline"
+				class="mt-2 inline-block font-semibold"
 				href={localizeHref(`/certificate/?code=${progress.certificate.code}`)}>{m.certificate_view()} →</a
 			>
 		{:else if progress}
 			<p>{m.course_progress({ done: progress.completed.length, total: course.lessons.length })}</p>
 		{:else if !auth.token}
-			<p class="text-ink/80">{m.course_sign_in_prompt()}</p>
-			<a class="mt-2 inline-block text-accent underline" href={signInUrl(page.url.pathname)}>{m.nav_sign_in()}</a>
+			<p class="text-text">{m.course_sign_in_prompt()}</p>
+			<a class="mt-2 inline-block font-semibold" href={signInUrl(page.url.pathname)}>{m.nav_sign_in()}</a>
 		{/if}
 		{#if nextLesson}
 			<a
-				class="mt-4 inline-block rounded-lg bg-accent px-5 py-2 text-white"
+				class="button mt-4"
 				href={localizeHref(`/courses/${course.slug}/${nextLesson.slug}/`)}
 				>{progress?.completed.length ? m.course_continue() : m.course_start()} →</a
 			>
 		{/if}
 	</div>
 
-	<div class="prose-body mt-8 font-serif text-lg">{@html html}</div>
+	<div class="reading mt-8">{@html html}</div>
 
-	<h2 class="mt-10 mb-4 text-2xl font-semibold">{m.course_lessons_heading()}</h2>
-	<ol class="space-y-3">
+	<h2 class="mt-12 mb-4 text-2xl">{m.course_lessons_heading()}</h2>
+	<ol class="grid gap-3">
 		{#each course.lessons as lesson, i (lesson.slug)}
-			<li class="rounded-lg border border-ink/10 bg-white p-4">
-				<a href={localizeHref(`/courses/${course.slug}/${lesson.slug}/`)} class="flex items-start gap-4">
-					<span
-						class="flex h-8 w-8 shrink-0 items-center justify-center rounded-full text-sm font-semibold {done(lesson.slug)
-							? 'bg-accent text-white'
-							: 'bg-ink/10'}"
-						aria-label={done(lesson.slug) ? m.lesson_done() : undefined}>{done(lesson.slug) ? '✓' : i + 1}</span
-					>
-					<span>
-						<span class="block font-semibold">{lesson.title}</span>
-						{#if lesson.summary}<span class="block text-ink/70">{lesson.summary}</span>{/if}
-						<span class="text-sm text-ink/50">{m.minutes_short({ minutes: lesson.minutes })}</span>
+			<li>
+				<a href={localizeHref(`/courses/${course.slug}/${lesson.slug}/`)} class="card">
+					<span class="card-kind">
+						{m.lesson_of({ number: i + 1, count: course.lessons.length })} · {m.minutes_short({
+							minutes: lesson.minutes
+						})}
+						{#if done(lesson.slug)}<span class="text-accent"> · ✓ {m.lesson_done()}</span>{/if}
 					</span>
+					<span class="card-title">{lesson.title}</span>
+					{#if lesson.summary}<span class="card-summary">{lesson.summary}</span>{/if}
 				</a>
 			</li>
 		{/each}

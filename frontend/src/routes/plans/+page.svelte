@@ -1,4 +1,5 @@
 <script lang="ts">
+	import PageHead from '$lib/components/PageHead.svelte';
 	import { m } from '$lib/paraglide/messages';
 	import { localizeHref } from '$lib/paraglide/runtime';
 
@@ -16,22 +17,19 @@
 	<meta name="description" content={m.plans_intro()} />
 </svelte:head>
 
-<h1 class="font-serif text-4xl font-semibold">{m.plans_title()}</h1>
-<p class="mt-2 mb-8 max-w-2xl text-ink/70">{m.plans_intro()}</p>
+<PageHead title={m.plans_title()} dek={m.plans_intro()} />
 
 {#if data.plans.length === 0}
-	<p class="text-ink/70 italic">{m.empty_list()}</p>
+	<p class="empty">{m.empty_list()}</p>
 {:else}
-	<ul class="grid gap-4 sm:grid-cols-2">
+	<ul class="cards">
 		{#each data.plans as plan (plan.slug)}
-			<li class="rounded-lg border border-ink/10 bg-white p-5">
-				<a href={localizeHref(`/plans/${plan.slug}/`)} class="block">
-					<p class="text-sm text-ink/60">
-						{audiences[plan.audience]?.() ?? ''} · {m.plan_days({ count: plan.days })}
-					</p>
-					<h2 class="mt-1 font-serif text-2xl font-semibold">{plan.title}</h2>
-					{#if plan.summary}<p class="mt-2 text-ink/80">{plan.summary}</p>{/if}
-					<span class="mt-3 inline-block text-accent">{m.read_more()} →</span>
+			<li>
+				<a href={localizeHref(`/plans/${plan.slug}/`)} class="card">
+					<span class="card-kind">{audiences[plan.audience]?.() ?? ''}</span>
+					<span class="card-title">{plan.title}</span>
+					{#if plan.summary}<span class="card-summary">{plan.summary}</span>{/if}
+					<span class="card-meta">{m.plan_days({ count: plan.days })}</span>
 				</a>
 			</li>
 		{/each}

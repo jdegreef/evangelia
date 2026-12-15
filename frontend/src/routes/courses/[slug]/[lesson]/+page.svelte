@@ -34,16 +34,18 @@
 </svelte:head>
 
 <article class="mx-auto max-w-2xl">
-	<p class="text-sm text-ink/60">
-		<a class="underline" href={localizeHref(`/courses/${course}/`)}>{lesson.course.title}</a> ·
-		{m.lesson_of({ number: lesson.number, count: lesson.count })} · {m.minutes_short({ minutes: lesson.minutes })}
-		{#if done}· <span class="font-semibold text-accent">✓ {m.lesson_done()}</span>{/if}
-	</p>
-	<h1 class="mt-2 font-serif text-4xl font-semibold">{lesson.title}</h1>
-	{#if lesson.summary}<p class="mt-4 text-lg text-ink/80">{lesson.summary}</p>{/if}
+	<header class="page-head">
+		<p class="eyebrow"><a href={localizeHref(`/courses/${course}/`)}>{lesson.course.title}</a></p>
+		<h1>{lesson.title}</h1>
+		{#if lesson.summary}<p class="dek">{lesson.summary}</p>{/if}
+		<p class="mt-4 text-small text-muted">
+			{m.lesson_of({ number: lesson.number, count: lesson.count })} · {m.minutes_short({ minutes: lesson.minutes })}
+			{#if done}· <span class="font-semibold text-accent">✓ {m.lesson_done()}</span>{/if}
+		</p>
+	</header>
 
 	{#if embed}
-		<div class="mt-8 aspect-video overflow-hidden rounded-lg bg-ink/5">
+		<div class="mb-8 aspect-video overflow-hidden rounded-[12px] bg-surface-2">
 			<iframe
 				class="h-full w-full"
 				src={embed}
@@ -57,35 +59,35 @@
 		<p class="mt-6"><a class="text-accent underline" href={lesson.video_url} rel="noopener">{lesson.video_url}</a></p>
 	{/if}
 
-	<div class="prose-body mt-8 font-serif text-lg">{@html html}</div>
+	<div class="reading">{@html html}</div>
 
 	<Passages passages={data.passages} heading={m.lesson_read_first()} />
 
 	<Quiz {course} lesson={lesson.slug} questions={lesson.questions} {done} {onresult} />
 
 	{#if progress?.certificate}
-		<div class="no-print mt-6 rounded-lg bg-accent/10 p-5">
+		<div class="no-print mt-6 panel bg-accent-soft">
 			<p class="font-semibold">{m.lesson_course_done()}</p>
-			<a class="mt-2 inline-block text-accent underline" href={localizeHref(`/certificate/?code=${progress.certificate.code}`)}
+			<a class="mt-2 inline-block font-semibold" href={localizeHref(`/certificate/?code=${progress.certificate.code}`)}
 				>{m.certificate_view()} →</a
 			>
 		</div>
 	{/if}
 
-	<nav class="no-print mt-10 flex flex-wrap justify-between gap-4 border-t border-ink/10 pt-6">
+	<nav class="no-print mt-10 flex flex-wrap justify-between gap-4 border-t border-line pt-6">
 		{#if lesson.previous}
-			<a class="text-accent" href={localizeHref(`/courses/${course}/${lesson.previous.slug}/`)}
+			<a class="font-semibold" href={localizeHref(`/courses/${course}/${lesson.previous.slug}/`)}
 				>← {m.lesson_previous()}: {lesson.previous.title}</a
 			>
 		{:else}
-			<a class="text-accent" href={localizeHref(`/courses/${course}/`)}>← {m.lesson_back()}</a>
+			<a class="font-semibold" href={localizeHref(`/courses/${course}/`)}>← {m.lesson_back()}</a>
 		{/if}
 		{#if lesson.next}
-			<a class="text-accent" href={localizeHref(`/courses/${course}/${lesson.next.slug}/`)}
+			<a class="font-semibold" href={localizeHref(`/courses/${course}/${lesson.next.slug}/`)}
 				>{m.lesson_next()}: {lesson.next.title} →</a
 			>
 		{:else}
-			<a class="text-accent" href={localizeHref(`/courses/${course}/`)}>{m.lesson_back()} →</a>
+			<a class="font-semibold" href={localizeHref(`/courses/${course}/`)}>{m.lesson_back()} →</a>
 		{/if}
 	</nav>
 </article>
