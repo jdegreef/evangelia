@@ -50,6 +50,7 @@ INSTALLED_APPS = [
     "accounts",
     "content",
     "scripture",
+    "share",
 ]
 
 MIDDLEWARE = [
