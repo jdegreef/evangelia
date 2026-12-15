@@ -14,8 +14,12 @@ first (`backend/scripture/lookup.py`).
 the sitemap, by registering itself in its app's `AppConfig.ready()`; see the
 docstring in `search/registry.py` and `content/apps.py` for examples.
 
-The site's `/search/` page is prerendered empty and calls the API in the
-browser.
+On the site, search is a pop-up box (`$lib/components/SearchDialog.svelte`),
+opened from the header's search button, Ctrl-K or ⌘-K, or `/`. Results come as
+you type, grouped by kind, with Bible verses linking to Open Word Bible; the
+arrow keys move through them and Enter opens one. On a phone it fills the
+screen. `/search/?q=…` still works (the home page's search box for search
+engines points there): it opens the pop-up with the query.
 
 ## For search engines and social cards
 
