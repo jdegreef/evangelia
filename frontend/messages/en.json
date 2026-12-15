@@ -37,7 +37,7 @@
 	"not_found": "We couldn't find that page.",
 	"nav_search": "Search",
 	"search_title": "Search",
-	"search_intro": "Search every question, testimony, article and guide, and the Bible.",
+	"search_intro": "Search questions, testimonies, courses, articles, guides and the Bible.",
 	"search_placeholder": "Try “resurrection”, “John 3:16” or “love your enemies”",
 	"search_button": "Search",
 	"search_loading": "Searching…",
@@ -283,5 +283,11 @@
 	"previous": "Previous",
 	"next": "Next",
 	"kind_topics": "Topic",
-	"kind_studies": "In depth"
+	"kind_studies": "In depth",
+	"kind_lessons": "Lesson",
+	"search_close": "Close search",
+	"search_count": "{count} results",
+	"search_keys_move": "to move",
+	"search_keys_open": "to open",
+	"search_keys_close": "to close"
 }
