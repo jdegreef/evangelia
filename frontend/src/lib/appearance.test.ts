@@ -1,6 +1,5 @@
 import { describe, expect, it } from 'vitest';
 import { readFileSync } from 'node:fs';
-import { runInNewContext } from 'node:vm';
 import {
 	attributes,
 	CHROME,
@@ -80,15 +79,15 @@ function boot(stored: string | null, deviceDark: boolean) {
 			setAttribute: (n: string, v: string) => (m[n] = v)
 		};
 	});
-	runInNewContext(script, {
+	const env = {
 		localStorage: { getItem: (k: string) => (k === STORAGE_KEY ? stored : null) },
 		window: { matchMedia: () => ({ matches: deviceDark }) },
 		document: {
 			documentElement: { setAttribute: (n: string, v: string) => (attrs[n] = v) },
 			querySelectorAll: () => metas
-		},
-		JSON
-	});
+		}
+	};
+	new Function('localStorage', 'window', 'document', script)(env.localStorage, env.window, env.document);
 	return { attrs, chrome: metas[0].m.media === null ? metas[0].m.content : null };
 }
 
