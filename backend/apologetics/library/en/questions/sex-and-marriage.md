@@ -1,6 +1,6 @@
 ---
 title: Why does Christianity have rules about sex?
-summary: The Bible is not anti-sex: it celebrates sex as God's good gift. It places sex within the lifelong covenant of marriage between a man and a woman, because sex unites two people at the deepest level. God's design protects us and points to his faithful love. Jesus offers forgiveness and a fresh start to everyone.
+summary: The Bible is not anti-sex: it celebrates sex as God's good gift. It places sex within the lifelong covenant of marriage between a man and a woman, because sex unites two people at the deepest level. God's design protects us and points to his faithful love.
 category: life
 order: 140
 passages: GEN.2.24, MAT.19.4-6, HEB.13.4, 1CO.6.18-20, EPH.5.25, JHN.8.10-11

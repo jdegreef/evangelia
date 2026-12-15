@@ -1,6 +1,6 @@
 ---
 title: ¿Por qué ir a la iglesia?
-summary: La iglesia no es un edificio ni un evento, sino la familia de Dios: las personas que siguen a Jesús. Los cristianos se reúnen para adorar a Dios, escuchar Su palabra, compartir la Cena del Señor, orar y cuidarse unos a otros. No se puede crecer bien solo, y la iglesia, con todos sus defectos, es donde Dios quiere que crezcamos.
+summary: La iglesia no es un edificio ni un evento, sino la familia de Dios: las personas que siguen a Jesús. Los cristianos se reúnen para adorar a Dios, escuchar Su palabra, compartir la Cena del Señor, orar y cuidarse unos a otros.
 category: life
 order: 150
 passages: ACT.2.42, HEB.10.24-25, 1CO.12.27, EPH.2.19, 1PE.2.5

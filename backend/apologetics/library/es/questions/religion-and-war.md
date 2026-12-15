@@ -1,6 +1,6 @@
 ---
 title: ¿No ha causado la religión la mayoría de las guerras?
-summary: Los historiadores encuentran que solo una pequeña parte de las guerras fueron sobre todo religiosas. Los regímenes más mortíferos del siglo XX fueron abiertamente ateos. Cuando cristianos han hecho guerras injustas, han ido contra la enseñanza de Jesús, que llamó a Sus seguidores a amar a los enemigos.
+summary: Los historiadores encuentran que solo una pequeña parte de las guerras fueron sobre todo religiosas. Los regímenes más mortíferos del siglo XX fueron abiertamente ateos.
 category: religions
 order: 70
 passages: MAT.5.9, MAT.5.44, MAT.26.52, JHN.18.36, JAS.4.1

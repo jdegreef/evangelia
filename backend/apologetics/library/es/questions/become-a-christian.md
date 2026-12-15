@@ -1,6 +1,6 @@
 ---
 title: ¿Cómo llego a ser cristiano?
-summary: Uno no llega a ser cristiano ganándoselo, sino recibiéndolo. Apártate de tu pecado y vuélvete a Dios, confía en que Jesús murió y resucitó por ti, y síguelo como Señor. Puedes hablar con Dios de esto ahora mismo, con tus propias palabras. Luego da tus primeros pasos: el bautismo, una familia de iglesia y la Biblia.
+summary: Uno no llega a ser cristiano ganándoselo, sino recibiéndolo. Apártate de tu pecado y vuélvete a Dios, confía en que Jesús murió y resucitó por ti, y síguelo como Señor. Puedes hablar con Dios de esto ahora mismo, con tus propias palabras.
 category: life
 order: 80
 passages: JHN.1.12, ROM.10.9-10, MRK.1.15, LUK.18.13-14, ACT.2.38, 2CO.5.17

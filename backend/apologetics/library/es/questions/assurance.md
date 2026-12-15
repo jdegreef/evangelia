@@ -1,6 +1,6 @@
 ---
 title: ¿Cómo puedo estar seguro de que Dios me ha aceptado?
-summary: La seguridad no depende de lo fuertes que sean tus sentimientos o tu fe, sino de lo que Jesús ha hecho y de lo que Dios ha prometido. La Biblia se escribió para que los creyentes «sepan» que tienen vida eterna. Los deseos cambiados y el testimonio del Espíritu lo confirman, pero el fundamento es Cristo.
+summary: La seguridad no depende de lo fuertes que sean tus sentimientos o tu fe, sino de lo que Jesús ha hecho y de lo que Dios ha prometido. La Biblia se escribió para que los creyentes «sepan» que tienen vida eterna.
 category: life
 order: 90
 passages: 1JN.5.11-13, JHN.10.27-29, JHN.5.24, ROM.8.38-39, PHP.1.6

@@ -1,6 +1,6 @@
 ---
 title: What is baptism, and why does it matter?
-summary: Baptism is the washing with water, in the name of the Father, Son and Holy Spirit, that Jesus commanded for his followers. It pictures being united with Christ in his death and resurrection, and it marks a person's entry into God's family. Christians differ on some details, but all agree it matters because Jesus commanded it.
+summary: Baptism is the washing with water, in the name of the Father, Son and Holy Spirit, that Jesus commanded for his followers. It pictures being united with Christ in his death and resurrection, and it marks a person's entry into God's family.
 category: life
 order: 170
 passages: MAT.28.19, ROM.6.3-4, ACT.2.38, ACT.8.36-38, GAL.3.27

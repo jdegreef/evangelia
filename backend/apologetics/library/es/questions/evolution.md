@@ -1,6 +1,6 @@
 ---
 title: ¿Puede un cristiano aceptar la evolución?
-summary: Los cristianos sostienen distintas posturas. Muchos aceptan la evolución como la forma en que Dios hizo surgir la vida; otros la cuestionan por razones científicas o bíblicas. Todos coinciden en que Dios es el Creador, en que el ser humano lleva Su imagen y en que la evolución, si es cierta, no elimina a Dios.
+summary: Los cristianos sostienen distintas posturas. Muchos aceptan la evolución como la forma en que Dios hizo surgir la vida; otros la cuestionan por razones científicas o bíblicas.
 category: science
 order: 60
 passages: GEN.1.27, GEN.1.31, GEN.2.7, PSA.104.24

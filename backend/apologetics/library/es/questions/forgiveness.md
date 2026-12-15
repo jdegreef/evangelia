@@ -1,6 +1,6 @@
 ---
 title: ¿Cómo puedo perdonar y ser perdonado?
-summary: Dios ofrece perdón completo a todo el que viene a Él por medio de Jesús. Quienes saben que han sido perdonados están llamados a perdonar. Perdonar no es fingir que el mal no ocurrió ni excusarlo; es renunciar a la venganza y dejar la justicia en manos de Dios. A menudo es un proceso, y Dios nos ayuda.
+summary: Dios ofrece perdón completo a todo el que viene a Él por medio de Jesús. Quienes saben que han sido perdonados están llamados a perdonar. Perdonar no es fingir que el mal no ocurrió ni excusarlo; es renunciar a la venganza y dejar la justicia en manos de Dios.
 category: life
 order: 100
 passages: 1JN.1.8-9, EPH.4.32, MAT.6.14-15, MAT.18.21-22, LUK.23.34, ROM.12.19

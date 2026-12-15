@@ -1,6 +1,6 @@
 ---
 title: ¿No es una falta de respeto intentar convertir a otros?
-summary: Compartir lo que crees que es verdadero y da vida no es falta de respeto; guardarse una buena noticia sería más extraño. Lo que importa es cómo se hace. Los cristianos están llamados a compartir con mansedumbre y respeto, nunca con presión ni manipulación, y a dejar a las personas libres para decidir.
+summary: Compartir lo que crees que es verdadero y da vida no es falta de respeto; guardarse una buena noticia sería más extraño. Lo que importa es cómo se hace.
 category: life
 order: 180
 passages: 1PE.3.15-16, COL.4.5-6, 2CO.5.20, ACT.4.20, 2CO.4.5

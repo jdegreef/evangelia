@@ -1,6 +1,6 @@
 ---
 title: ¿Adoran todas las religiones al mismo Dios?
-summary: Las religiones describen a Dios de maneras muy distintas y a menudo contradictorias, así que no todas pueden describirlo con exactitud. Judíos, cristianos y musulmanes creen en un solo Creador, pero difieren profundamente sobre quién es. Los cristianos creen que Dios se da a conocer plenamente solo en Jesús.
+summary: Las religiones describen a Dios de maneras muy distintas y a menudo contradictorias, así que no todas pueden describirlo con exactitud. Judíos, cristianos y musulmanes creen en un solo Creador, pero difieren profundamente sobre quién es.
 category: religions
 order: 110
 passages: JHN.14.6, JHN.5.23, 1JN.2.23, ACT.17.23

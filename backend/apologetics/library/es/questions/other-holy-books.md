@@ -1,6 +1,6 @@
 ---
 title: ¿Y el Corán y otros libros sagrados?
-summary: Muchas religiones tienen libros sagrados, y los cristianos pueden leerlos con respeto. Pero hacen afirmaciones que contradicen la Biblia, sobre todo acerca de Jesús. El Nuevo Testamento se escribió en vida de quienes conocieron a Jesús; libros posteriores que lo contradicen no pueden pesar más que esa evidencia.
+summary: Muchas religiones tienen libros sagrados, y los cristianos pueden leerlos con respeto. Pero hacen afirmaciones que contradicen la Biblia, sobre todo acerca de Jesús.
 category: religions
 order: 120
 passages: HEB.1.1-2, GAL.1.8, JUD.1.3, 2TI.3.16

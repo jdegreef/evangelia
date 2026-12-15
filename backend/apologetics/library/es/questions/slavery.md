@@ -1,6 +1,6 @@
 ---
 title: ¿Apoya la Biblia la esclavitud?
-summary: La Biblia reguló una forma de servidumbre que ya existía, condenó el secuestro y el tráfico de esclavos, y sembró verdades, que todas las personas llevan la imagen de Dios y son uno en Cristo, que los cristianos usaron después para acabar con la esclavitud. Nunca respalda la esclavitud racial de la época moderna.
+summary: La Biblia reguló una forma de servidumbre que ya existía, condenó el secuestro y el tráfico de esclavos, y sembró verdades, que todas las personas llevan la imagen de Dios y son uno en Cristo, que los cristianos usaron después para acabar con la esclavitud.
 category: bible
 order: 120
 passages: GEN.1.27, EXO.21.16, 1TI.1.10, GAL.3.28, PHM.1.15-16, EPH.6.9, DEU.23.15-16, 1CO.7.21

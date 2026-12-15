@@ -1,6 +1,6 @@
 ---
 title: ¿Por qué tiene el cristianismo reglas sobre el sexo?
-summary: La Biblia no está en contra del sexo: lo celebra como un buen regalo de Dios. Lo sitúa dentro del pacto de por vida del matrimonio entre un hombre y una mujer, porque el sexo une a dos personas en lo más profundo. El diseño de Dios nos protege y apunta a Su amor fiel. Jesús ofrece perdón y un nuevo comienzo a todos.
+summary: La Biblia no está en contra del sexo: lo celebra como un buen regalo de Dios. Lo sitúa dentro del pacto de por vida del matrimonio entre un hombre y una mujer, porque el sexo une a dos personas en lo más profundo. El diseño de Dios nos protege y apunta a Su amor fiel.
 category: life
 order: 140
 passages: GEN.2.24, MAT.19.4-6, HEB.13.4, 1CO.6.18-20, EPH.5.25, JHN.8.10-11

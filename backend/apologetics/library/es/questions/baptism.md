@@ -1,6 +1,6 @@
 ---
 title: ¿Qué es el bautismo y por qué importa?
-summary: El bautismo es el lavamiento con agua, en el nombre del Padre, del Hijo y del Espíritu Santo, que Jesús mandó para Sus seguidores. Representa la unión con Cristo en Su muerte y resurrección, y marca la entrada de una persona en la familia de Dios. Los cristianos difieren en algunos detalles, pero todos coinciden en que importa porque Jesús lo mandó.
+summary: El bautismo es el lavamiento con agua, en el nombre del Padre, del Hijo y del Espíritu Santo, que Jesús mandó para Sus seguidores. Representa la unión con Cristo en Su muerte y resurrección, y marca la entrada de una persona en la familia de Dios.
 category: life
 order: 170
 passages: MAT.28.19, ROM.6.3-4, ACT.2.38, ACT.8.36-38, GAL.3.27

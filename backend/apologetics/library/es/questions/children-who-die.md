@@ -1,6 +1,6 @@
 ---
 title: ¿Qué pasa con los bebés y los niños pequeños que mueren?
-summary: La Biblia no lo responde directamente, pero da razones sólidas para la esperanza. Dios es perfectamente justo y misericordioso, Jesús acogió a los niños, y el rey David esperaba volver a ver a su hijo pequeño. Muchos cristianos de distintas tradiciones creen que estos pequeños están a salvo con Dios.
+summary: La Biblia no lo responde directamente, pero da razones sólidas para la esperanza. Dios es perfectamente justo y misericordioso, Jesús acogió a los niños, y el rey David esperaba volver a ver a su hijo pequeño.
 category: suffering
 order: 110
 passages: 2SA.12.23, MRK.10.14, GEN.18.25, PSA.103.13-14

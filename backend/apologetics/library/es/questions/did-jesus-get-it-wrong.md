@@ -1,6 +1,6 @@
 ---
 title: ¿Se equivocó Jesús sobre el fin del mundo?
-summary: Jesús dijo que algunos de los que estaban con Él verían el reino llegar con poder, y que «esta generación» vería «todas estas cosas». Leídas en su contexto, esas palabras se cumplieron: en la transfiguración, la resurrección y la caída de Jerusalén en el año 70. Jesús dijo que nadie sabe el día de Su regreso.
+summary: Jesús dijo que algunos de los que estaban con Él verían el reino llegar con poder, y que «esta generación» vería «todas estas cosas». Leídas en su contexto, esas palabras se cumplieron: en la transfiguración, la resurrección y la caída de Jerusalén en el año 70.
 category: jesus
 order: 140
 passages: MRK.9.1-2, MRK.13.1-2, MAT.25.19, MRK.13.30, MRK.13.32, 2PE.3.8-9

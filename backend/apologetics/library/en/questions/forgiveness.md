@@ -1,6 +1,6 @@
 ---
 title: How can I forgive, and be forgiven?
-summary: God offers complete forgiveness to everyone who comes to him through Jesus. Those who know they are forgiven are called to forgive others. Forgiving is not pretending the wrong did not happen or excusing it; it is letting go of revenge and leaving justice with God. It is often a process, and God helps us do it.
+summary: God offers complete forgiveness to everyone who comes to him through Jesus. Those who know they are forgiven are called to forgive others. Forgiving is not pretending the wrong did not happen or excusing it; it is letting go of revenge and leaving justice with God.
 category: life
 order: 100
 passages: 1JN.1.8-9, EPH.4.32, MAT.6.14-15, MAT.18.21-22, LUK.23.34, ROM.12.19
