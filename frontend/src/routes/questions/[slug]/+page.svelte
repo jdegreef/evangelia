@@ -36,7 +36,9 @@
 			<a href={localizeHref('/questions/')}>{m.questions_title()}</a>{#if category}&ensp;·&ensp;{category()}{/if}
 		</p>
 		<h1>{q.title}</h1>
-		<p class="reading-meta">{m.reading_time({ minutes })}</p>
+		<p class="reading-meta">
+			{#if q.from_reader}{m.ask_a_reader_asked()}&ensp;·&ensp;{/if}{m.reading_time({ minutes })}
+		</p>
 	</header>
 
 	{#if video}
@@ -66,5 +68,8 @@
 
 	<aside class="reading-aside"><Passages passages={data.passages} /></aside>
 	<RelatedQuestions questions={q.related} />
+	<p class="no-print mt-10 text-center text-muted">
+		{m.ask_still()} <a href={localizeHref('/questions/ask/')}>{m.ask_title()}</a>
+	</p>
 	<ShareBar url={SITE_URL + page.url.pathname} title={q.title} heading={m.share_page_heading()} message={m.share_page_message()} />
 </article>

@@ -16,7 +16,7 @@ and its accounts), [Logia](https://logia.faith) and Ochorus (its stack).
 | `backend/` | Django + DRF API on Render Postgres. Apps: `content` (topics, articles, guides, testimonies), `search` (site search and sitemap), `newsletter` (the weekly email), `share` (gospel presentations, conversation guides and next steps for new believers, seeded from `share/seed/`), `learn` (courses, reading plans, presentations, progress, certificates), `editorial` (publishing, translations, admin sign-in), `scripture` (the bundled Open Word Bible), `accounts` (sign-in through Open Word Bible), `common` (health, deploy) |
 | `frontend/` | SvelteKit static site, prerendered for search; Paraglide interface text in `messages/<locale>.json` |
 | `render.yaml` | Render blueprint: database, API, site |
-| `docs/` | `deploy.md` (Render + Cloudflare), `accounts.md` (sign-in), `testimonies.md` (editors' guide to testimonies), `share-your-faith-course.md` (the first course's lessons), `seo.md` (search, sitemap, social cards), `email.md` (weekly email), `analytics.md`, `learning.md` (courses, plans, presentations, editorial workflow) |
+| `docs/` | `deploy.md` (Render + Cloudflare), `accounts.md` (sign-in), `testimonies.md` (editors' guide to testimonies), `testimony-outreach.md` and `.es.md` (the kit for gathering testimonies: messages, interviews, consent), `reader-questions.md` ("Ask a question" and its queue), `share-your-faith-course.md` (the first course's lessons), `seo.md` (search, sitemap, social cards), `email.md` (weekly email), `analytics.md`, `learning.md` (courses, plans, presentations, editorial workflow) |
 
 ## Local development
 
@@ -41,7 +41,7 @@ guide, testimony, course, plan or presentation is one row per language with the
 same slug. In production the admin is reached through Open Word Bible sign-in at
 /editor/ (docs/learning.md). For placeholder
 testimonies to look at locally, run `uv run python manage.py seed_sample_testimonies`
-(development only; they are marked SAMPLE).
+(development only; they are marked SAMPLE). Real published testimonies, summarised from their sources, load as drafts for review with `load_testimony_drafts` (also run on deploy).
 
 ## Checks
 
@@ -59,7 +59,8 @@ All reads take `?language=en|es|pt`.
 - Testimonies filter by `?category=`, `?background=`, `?country=`, `?decade=1990`, `?media=video|audio|written`; a testimony brings `related`, `related_articles`, `related_guides`
 - `GET /api/content/testimonies/featured/`, `/api/content/testimony-collections/`, `.../<slug>/`
 - `GET`/`POST /api/content/testimonies/<slug>/responses/` (`{"response": "prayed" | "encouraged"}`)
-- `POST /api/content/testimonies/submit/` ("Share your story"; private, for editors)
+- `POST /api/content/testimonies/submit/` ("Share your story", in three parts or as a request for a call; private, for editors)
+- `POST /api/apologetics/ask/` ("Ask a question"; private, for editors, who answer in the Questions hub)
 - `GET /api/share/` (`?kind=presentation|conversation|next_steps`), `/api/share/<slug>/` (sections with their verses in the asked language)
 - `GET /api/scripture/passage/?ref=JHN.3.16-18`
 - `GET /api/learn/courses/`, `.../<slug>/`, `.../<slug>/lessons/<lesson>/`

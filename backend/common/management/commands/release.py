@@ -21,4 +21,6 @@ class Command(BaseCommand):
         call_command("load_learning_seed", publish=True)
         # Creates or updates the apologetics library; keeps rows edited in the admin.
         call_command("load_apologetics")
+        # Testimony drafts for editors to check and publish; never publishes.
+        call_command("load_testimony_drafts")
         ensure_groups()

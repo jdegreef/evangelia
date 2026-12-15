@@ -154,6 +154,7 @@ REST_FRAMEWORK = {
         "testimony_submissions": "5/hour",
         "testimony_responses": "60/hour",
         "feedback": "10/hour",
+        "reader_questions": "5/hour",
         "lesson_checks": "120/hour",
         "prayer_requests": "5/hour",
         "prayed": "120/hour",

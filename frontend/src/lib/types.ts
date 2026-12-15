@@ -120,6 +120,8 @@ export interface QuestionSummary {
   summary: string;
   order: number;
   category: QuestionCategory;
+  /** A reader asked it through "Ask a question". */
+  from_reader?: boolean;
 }
 
 export interface Question extends QuestionSummary {
