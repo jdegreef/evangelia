@@ -13,8 +13,8 @@
 	onMount(restore);
 
 	const nav = [
+		['/testimonies/', m.nav_testimonies],
 		['/questions/', m.nav_questions],
-		['/stories/', m.nav_stories],
 		['/articles/', m.nav_articles],
 		['/guides/', m.nav_guides],
 		['/library/', m.nav_library],
