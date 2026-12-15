@@ -11,7 +11,7 @@ const config = {
 		paths: { relative: false },
 		prerender: {
 			// Each language's home page, from which the crawl finds the rest.
-			entries: ['*', '/es/'],
+			entries: ['*', '/es/', '/gift/', '/es/gift/'],
 			handleMissingId: 'warn',
 			// A broken link in an editor's Markdown (a page not written yet, or
 			// one from a section still to ship) warns rather than failing the

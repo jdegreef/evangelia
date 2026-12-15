@@ -1,10 +1,16 @@
 <script lang="ts">
+	import SendToFriend from '$lib/components/SendToFriend.svelte';
 	import { m } from '$lib/paraglide/messages';
 	import { shareLinks } from '$lib/testimonies';
 
-	let { url, title }: { url: string; title: string } = $props();
+	let {
+		url,
+		title,
+		heading = m.share_heading(),
+		message = m.share_message()
+	}: { url: string; title: string; heading?: string; message?: string } = $props();
 	let copied = $state(false);
-	const text = $derived(`${m.share_message()} ${title}`);
+	const text = $derived(`${message} ${title}`);
 	const canShare = typeof navigator !== 'undefined' && 'share' in navigator;
 
 	async function copy() {
@@ -15,7 +21,7 @@
 </script>
 
 <section class="no-print mt-10">
-	<h2 class="panel-label">{m.share_heading()}</h2>
+	<h2 class="panel-label">{heading}</h2>
 	<div class="flex flex-wrap gap-2">
 		{#each shareLinks(url, text) as [name, href] (name)}
 			<a class="pill" {href} target="_blank" rel="noopener">{name}</a>
@@ -30,4 +36,5 @@
 			>
 		{/if}
 	</div>
+	<SendToFriend {title} />
 </section>
