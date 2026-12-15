@@ -107,6 +107,11 @@ class Question(Piece):
     short_answer = models.TextField(
         help_text="Markdown, about 150 words: the answer in a minute."
     )
+    video_url = models.URLField(
+        blank=True,
+        help_text="Optional short video (YouTube or Vimeo link), shown above the "
+        "short answer. Set here in the admin; the library files never change it.",
+    )
 
     LOADED_FIELDS = [*Piece.LOADED_FIELDS, "category", "short_answer"]
 

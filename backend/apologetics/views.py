@@ -58,7 +58,12 @@ def question_list(request):
 @api_view(["GET"])
 def question_detail(request, slug):
     return Response(
-        _detail(Question, request, slug, [*DETAIL, "category", "short_answer"])
+        _detail(
+            Question,
+            request,
+            slug,
+            [*DETAIL, "category", "short_answer", "video_url"],
+        )
     )
 
 

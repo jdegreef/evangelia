@@ -204,6 +204,15 @@ class ApiTests(TestCase):
         self.assertEqual(data["short_answer"], "Yes.")
         self.assertEqual(data["languages"], ["en", "es"])
         self.assertEqual([r["slug"] for r in data["related"]], ["did-jesus-exist"])
+        self.assertEqual(data["video_url"], "")
+
+    def test_loading_keeps_a_video_set_in_the_admin(self):
+        url = "https://www.youtube.com/watch?v=abcdefghijk"
+        call_command("load_apologetics", stdout=StringIO())
+        Question.objects.filter(language="en").update(video_url=url)
+        call_command("load_apologetics", "--force", stdout=StringIO())
+        q = Question.objects.get(slug="did-jesus-rise", language="en")
+        self.assertEqual(q.video_url, url)
 
     def test_no_english_fallback_and_no_drafts(self):
         self.assertEqual(
