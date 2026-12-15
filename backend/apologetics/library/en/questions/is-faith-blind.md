@@ -8,7 +8,7 @@ related: does-god-exist, did-jesus-rise, doubt
 ---
 Faith in the Bible is **trust**, and trust is only as good as the one you trust. We all exercise faith: in a doctor, a bridge, a friend. Good faith rests on good reasons.
 
-Christianity has always invited people to check its claims. Luke tells his reader he "traced the course of all things accurately from the first" so that he might "know the certainty" of what he had been taught ([Luke 1:3-4](owb:LUK.1.3-4)). Paul says that if Jesus did not rise, "your faith is worthless" ([1 Corinthians 15:17](owb:1CO.15.17)). He staked everything on a public, historical event that could be investigated.
+Christianity has always invited people to check its claims. Luke tells his reader he "followed the whole course of things closely from the start" so that he could "be sure of the things" he had been taught ([Luke 1:3-4](owb:LUK.1.3-4)). Paul says that if Jesus did not rise, "your faith is worthless" ([1 Corinthians 15:17](owb:1CO.15.17)). He staked everything on a public, historical event that could be investigated.
 
 So faith is not believing what you know is not true. It is trusting God because of what he has shown: in creation, in conscience, and above all in Jesus. Christians are told to always be ready to "make your defense to anyone who asks you for the reason behind the hope you hold" ([1 Peter 3:15](owb:1PE.3.15)).
 

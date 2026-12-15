@@ -64,6 +64,23 @@ class LibraryTests(TestCase):
             for slug in item.fields.get("related", []):
                 self.assertIn(slug, questions, f"{item.slug} relates to {slug}")
 
+    def test_bundled_text_fits_its_fields(self):
+        # SQLite ignores max_length but Postgres does not.
+        limits = {
+            f.name: f.max_length
+            for model in (Question, Study, Term)
+            for f in model._meta.fields
+            if getattr(f, "max_length", None)
+        }
+        for item in library.read():
+            for name, value in item.fields.items():
+                if isinstance(value, str) and name in limits:
+                    self.assertLessEqual(
+                        len(value),
+                        limits[name],
+                        f"{item.language}/{item.slug}: {name} is too long",
+                    )
+
     def test_links_inside_the_library_lead_somewhere(self):
         items = library.read()
         pages = {f"/questions/{i.slug}/" for i in items if i.model == "question"}
@@ -72,7 +89,7 @@ class LibraryTests(TestCase):
             if i.model == "study":
                 prefix = sections.get(i.fields["section"], "/evidence/")
                 pages |= {f"{prefix}{i.slug}/", prefix}
-        pages |= {"/questions/", "/testimonies/", "/glossary/"}
+        pages |= {"/questions/", "/testimonies/", "/glossary/", "/plans/", "/courses/"}
         for item in items:
             text = item.fields.get("body", "") + item.fields.get("short_answer", "")
             for href in re.findall(r"\]\((/[^)]*)\)", text):
