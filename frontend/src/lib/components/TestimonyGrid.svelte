@@ -1,4 +1,5 @@
 <script lang="ts">
+	import Empty from '$lib/components/Empty.svelte';
 	import { m } from '$lib/paraglide/messages';
 	import type { TestimonySummary } from '$lib/types';
 	import TestimonyCard from './TestimonyCard.svelte';
@@ -7,7 +8,7 @@
 </script>
 
 {#if testimonies.length === 0}
-	<p class="empty">{m.empty_list()}</p>
+	<Empty />
 {:else}
 	<ul class="cards">
 		{#each testimonies as t (t.slug)}<li><TestimonyCard testimony={t} /></li>{/each}

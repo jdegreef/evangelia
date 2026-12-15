@@ -1,5 +1,6 @@
 <script lang="ts">
 	import Seo from '$lib/components/Seo.svelte';
+	import Cover from '$lib/components/art/Cover.svelte';
 	import { marked } from 'marked';
 	import { page } from '$app/state';
 	import { auth, signInUrl } from '$lib/auth.svelte';
@@ -25,14 +26,17 @@
 <Seo title={course.title} description={course.summary} type="article" />
 
 <article class="mx-auto max-w-2xl">
-	<header class="page-head">
-		<p class="eyebrow"><a href={localizeHref('/courses/')}>{m.courses_title()}</a></p>
-		<h1>{course.title}</h1>
-		{#if course.summary}<p class="dek">{course.summary}</p>{/if}
-		<p class="mt-4 text-small text-muted">
-			{m.course_lessons({ count: course.lessons.length })} · {m.course_minutes({ minutes })}
-		</p>
-	</header>
+	<div class="course-head">
+		<Cover slug={course.slug} title={course.title} label={m.nav_courses()} size="lg" />
+		<header class="page-head">
+			<p class="eyebrow"><a href={localizeHref('/courses/')}>{m.courses_title()}</a></p>
+			<h1>{course.title}</h1>
+			{#if course.summary}<p class="dek">{course.summary}</p>{/if}
+			<p class="mt-4 text-small text-muted">
+				{m.course_lessons({ count: course.lessons.length })} · {m.course_minutes({ minutes })}
+			</p>
+		</header>
+	</div>
 
 	<div class="no-print panel">
 		{#if progress?.certificate}

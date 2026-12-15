@@ -186,7 +186,7 @@ header.site nav.primary {
 .nav-list {
 	display: flex;
 	align-items: center;
-	gap: 4px;
+	gap: 2px;
 	list-style: none;
 	margin: 0;
 	padding: 0;
@@ -194,10 +194,10 @@ header.site nav.primary {
 .nav-link {
 	display: inline-flex;
 	align-items: center;
-	padding: 6px 13px;
+	padding: 6px 11px;
 	border-radius: 999px;
 	color: var(--muted);
-	font-size: 15.5px;
+	font-size: 15px;
 	line-height: 24px;
 	text-decoration: none;
 	white-space: nowrap;
@@ -254,7 +254,10 @@ header.site .tools {
 	display: none;
 	padding: 0;
 }
-@media (max-width: 1023.98px) {
+/* Ten sections need the width of a large screen. Below 1240px they fold into
+   the menu; above it the layout folds them too whenever they do not fit (a
+   longer language, a larger text setting), by setting .compact on the header. */
+@media (max-width: 1239.98px) {
 	.menu-btn {
 		display: inline-grid;
 	}
@@ -278,6 +281,53 @@ header.site .tools {
 	.nav-link {
 		padding: 10px 14px;
 		font-size: 16.5px;
+	}
+}
+header.site.compact .menu-btn {
+	display: inline-grid;
+}
+header.site.compact nav.primary {
+	display: none;
+	position: absolute;
+	inset-inline: 0;
+	top: var(--header-h);
+	padding: 12px 20px 16px;
+	background: var(--surface);
+	border-bottom: 1px solid var(--line);
+	box-shadow: var(--shadow-pop);
+}
+header.site.compact nav.primary.open {
+	display: block;
+}
+header.site.compact .nav-list {
+	flex-direction: column;
+	align-items: stretch;
+}
+header.site.compact .nav-link {
+	padding: 10px 14px;
+	font-size: 16.5px;
+}
+
+/* On a phone the sign-in button moves into the menu, so the bar keeps room. */
+.menu-only {
+	display: none;
+}
+button.nav-link {
+	border: 0;
+	background: none;
+	font-family: inherit;
+	text-align: start;
+	cursor: pointer;
+}
+@media (max-width: 559.98px) {
+	header.site .tools .signin {
+		display: none;
+	}
+	header.site .menu-only {
+		display: block;
+	}
+	header.site .tools {
+		gap: 6px;
 	}
 }
 
@@ -472,7 +522,8 @@ footer.site [aria-current] {
 	margin: 0 auto 30px;
 	max-width: 60ch;
 }
-.hero .actions {
+.hero .actions,
+.hero-full .actions {
 	justify-content: center;
 }
 .hero-try {
@@ -774,6 +825,632 @@ footer.site [aria-current] {
 .signup-panel {
 	max-width: 42rem;
 	margin-top: 8px;
+}
+
+/* ------------------------------------------------------------------ */
+/* Art, ornament and motion. Everything below draws with the tokens above,
+   so it turns to lamplight with the page. */
+
+/* Illustration tokens: the home landscape and the cover cloths. */
+:root {
+	--art-sky: color-mix(in srgb, var(--gold) 20%, var(--bg));
+	--art-glow: color-mix(in srgb, var(--gold) 55%, var(--bg));
+	--art-sun: color-mix(in srgb, var(--gold) 38%, var(--surface));
+	--art-far: color-mix(in srgb, var(--accent) 16%, var(--art-sky));
+	--art-mid: color-mix(in srgb, var(--accent) 30%, var(--surface-2));
+	--art-near: var(--bg);
+	--art-road: color-mix(in srgb, var(--gold) 26%, var(--bg));
+	--art-line: color-mix(in srgb, var(--accent) 55%, var(--text));
+	/* Cover cloths: the family palette's deep tones (Ochorus --hue-*), with
+	   cream ink and gold stamping. Books look the same by day and night. */
+	--cover-0: #6e2420; /* oxblood */
+	--cover-1: #1f3347; /* ink blue */
+	--cover-2: #3d4a2a; /* olive */
+	--cover-3: #4a2740; /* plum */
+	--cover-4: #5a3d22; /* umber */
+	--cover-5: #1f4441; /* deep teal */
+	--cover-ink: #f5ecdc;
+	--cover-stamp: #d9ad5b;
+	/* Paper grain: a faint fibre noise for the footer and hero grounds. */
+	--paper-grain: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .35 0 0 0 0 .27 0 0 0 0 .16 0 0 0 .09 0'/%3E%3C/filter%3E%3Crect width='160' height='160' filter='url(%23n)'/%3E%3C/svg%3E");
+}
+@media (prefers-color-scheme: dark) {
+	:root {
+		--art-sky: color-mix(in srgb, var(--accent) 16%, var(--bg));
+		--art-glow: color-mix(in srgb, var(--gold) 45%, var(--bg));
+		--art-sun: color-mix(in srgb, var(--gold) 70%, var(--bg));
+		--art-far: color-mix(in srgb, var(--accent) 22%, var(--surface-2));
+		--art-mid: color-mix(in srgb, var(--accent) 10%, var(--surface));
+		--art-road: color-mix(in srgb, var(--gold) 22%, var(--surface));
+		--art-line: color-mix(in srgb, var(--gold) 60%, var(--bg));
+		--paper-grain: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 1 0 0 0 0 .9 0 0 0 0 .75 0 0 0 .05 0'/%3E%3C/filter%3E%3Crect width='160' height='160' filter='url(%23n)'/%3E%3C/svg%3E");
+	}
+}
+
+/* The home hero: full width, a dawn sky behind the words and the landscape
+   under them. */
+.hero-full {
+	position: relative;
+	/* --page-w is the viewport less any scrollbar (set by the layout). */
+	margin-inline: calc(50% - var(--page-w, 100vw) / 2);
+	padding: 84px 20px 0;
+	text-align: center;
+	isolation: isolate;
+	background:
+		radial-gradient(ellipse 46% 52% at 50% 92%, var(--art-glow), transparent 72%),
+		linear-gradient(180deg, var(--bg) 0%, var(--art-sky) 78%);
+}
+.hero-full::after {
+	content: '';
+	position: absolute;
+	inset: 0;
+	z-index: -1;
+	background-image: var(--paper-grain);
+	pointer-events: none;
+}
+.hero-full .hero-inner {
+	max-width: 880px;
+	margin: 0 auto;
+}
+.hero-full .eyebrow {
+	color: var(--gold);
+	letter-spacing: 0.16em;
+	font-size: 12px;
+	margin-bottom: 20px;
+}
+.hero-full h1 {
+	font-size: clamp(38px, 6.4vw, 68px);
+	font-weight: 600;
+	line-height: 1.04;
+	letter-spacing: -0.025em;
+	margin: 0 auto 22px;
+	max-width: 16ch;
+}
+.hero-full h1 em {
+	display: block;
+	font-style: italic;
+	font-weight: 400;
+	color: var(--accent);
+}
+.hero-art {
+	display: block;
+	/* Edge to edge, past the hero's side padding. */
+	width: calc(100% + 40px);
+	margin-inline: -20px;
+	height: clamp(170px, 26vw, 400px);
+	margin-top: -12px;
+}
+.hero-art .sun-glow {
+	stop-color: var(--art-glow);
+}
+.hero-art .sun {
+	fill: var(--art-sun);
+}
+.hero-art .rays path {
+	stroke: var(--gold);
+	stroke-opacity: 0.16;
+	stroke-width: 1.4;
+}
+.hero-art .hill-far {
+	fill: var(--art-far);
+}
+.hero-art .hill-mid {
+	fill: var(--art-mid);
+}
+.hero-art .hill-near {
+	fill: var(--art-near);
+}
+.hero-art .road {
+	fill: var(--art-road);
+}
+.hero-art .cross,
+.hero-art .birds path {
+	fill: none;
+	stroke: var(--art-line);
+	stroke-width: 2.2;
+	stroke-linecap: round;
+}
+.hero-art .birds path {
+	stroke-width: 1.6;
+}
+@media (max-width: 639.98px) {
+	.hero-full {
+		padding-top: 56px;
+	}
+	.hero-full .hero-sub {
+		font-size: 17px;
+	}
+	.hero-art {
+		height: 150px;
+	}
+}
+
+/* Section tiles: an icon badge, a title and a line. */
+.tiles {
+	list-style: none;
+	padding: 0;
+	margin: 0;
+	display: grid;
+	gap: 16px;
+	grid-template-columns: repeat(auto-fit, minmax(min(100%, 240px), 1fr));
+}
+.tile {
+	display: flex;
+	flex-direction: column;
+	gap: 10px;
+	height: 100%;
+	box-sizing: border-box;
+	padding: 24px 22px 22px;
+	background: var(--surface);
+	border: 1px solid var(--line);
+	border-radius: var(--radius-card);
+	box-shadow: var(--shadow-card);
+	color: var(--text);
+	text-decoration: none;
+	transition:
+		border-color var(--fast) ease,
+		transform 220ms ease,
+		box-shadow 220ms ease;
+}
+.tile:hover {
+	border-color: var(--accent);
+	transform: translateY(-3px);
+	box-shadow: var(--shadow-pop);
+}
+.tile-title {
+	font-family: var(--font-display);
+	font-size: 22px;
+	font-weight: 600;
+	line-height: 1.2;
+}
+.tile-text {
+	color: var(--muted);
+	font-size: 15px;
+	line-height: 1.55;
+}
+.tile-go {
+	margin-top: auto;
+	color: var(--accent);
+	font-weight: 600;
+	font-size: 14.5px;
+}
+.icon-badge,
+.empty-badge {
+	display: inline-grid;
+	place-items: center;
+	width: 48px;
+	height: 48px;
+	border-radius: 999px;
+	color: var(--accent);
+	background: var(--accent-soft);
+	box-shadow: inset 0 0 0 1px var(--accent-soft-border);
+}
+.tile:hover .icon-badge {
+	background: var(--accent);
+	color: var(--accent-contrast);
+}
+
+/* The ornament: hairlines and a gold lozenge, as a printed book's divider. */
+.ornament {
+	display: flex;
+	justify-content: center;
+	color: var(--gold);
+}
+.ornament.start {
+	justify-content: flex-start;
+}
+.ornament .rule {
+	stroke: var(--line-strong);
+	stroke-width: 1;
+}
+.ornament .leaf,
+.ornament .dot {
+	fill: var(--gold);
+}
+
+/* Section and page heads: a short gold hairline under a page's title block. */
+.page-head::after {
+	content: '';
+	display: block;
+	width: 56px;
+	height: 2px;
+	margin-top: 26px;
+	border-radius: 2px;
+	background: linear-gradient(90deg, var(--accent), var(--gold));
+}
+:dir(rtl) .page-head::after {
+	background: linear-gradient(-90deg, var(--accent), var(--gold));
+}
+.block-head h2 {
+	display: flex;
+	align-items: center;
+	gap: 12px;
+}
+.block-head h2::before {
+	content: '';
+	flex: none;
+	width: 8px;
+	height: 8px;
+	transform: rotate(45deg);
+	background: var(--gold);
+}
+
+/* Scripture as art: a key verse set large and centred between fine rules. */
+.verse-art {
+	max-width: 46rem;
+	margin: 72px auto 0;
+	padding: 36px 8px 32px;
+	text-align: center;
+	border-block: 1px solid var(--line-strong);
+}
+.verse-art blockquote {
+	margin: 18px 0 0;
+}
+.verse-art p {
+	margin: 0;
+	font-family: var(--font-serif);
+	font-size: clamp(22px, 3vw, 31px);
+	line-height: 1.45;
+	text-wrap: balance;
+	color: var(--text);
+}
+.verse-art p::before {
+	content: '“';
+	color: var(--gold);
+}
+.verse-art p::after {
+	content: '”';
+	color: var(--gold);
+}
+:lang(es) .verse-art p::before {
+	content: '«';
+}
+:lang(es) .verse-art p::after {
+	content: '»';
+}
+.verse-art figcaption {
+	margin-top: 18px;
+	font-size: 13px;
+	font-weight: 700;
+	text-transform: uppercase;
+	letter-spacing: 0.12em;
+}
+.verse-art figcaption a {
+	color: var(--accent);
+	text-decoration: none;
+}
+.verse-art figcaption a:hover {
+	text-decoration: underline;
+}
+.verse-art.compact {
+	margin: 0 0 40px;
+	padding: 24px 0 22px;
+	max-width: none;
+}
+.verse-art.compact p {
+	font-size: clamp(19px, 2.2vw, 23px);
+}
+
+/* Footer: paper grain under the hairline, the verse between ornaments. */
+footer.site {
+	background-image: var(--paper-grain);
+}
+.foot-verse {
+	margin-bottom: 44px;
+}
+.foot-verse .verse-art {
+	border-color: var(--line);
+}
+
+/* Covers: course and plan covers, as books on a shelf. */
+.shelf {
+	list-style: none;
+	padding: 0;
+	margin: 0;
+	display: grid;
+	gap: 36px 28px;
+	grid-template-columns: repeat(auto-fill, minmax(min(100%, 200px), 1fr));
+}
+.cover-item {
+	display: flex;
+	flex-direction: column;
+	gap: 6px;
+	height: 100%;
+	color: var(--text);
+	text-decoration: none;
+}
+.cover-item .cover {
+	margin-bottom: 10px;
+	transition:
+		transform 220ms ease,
+		box-shadow 220ms ease;
+}
+.cover-item:hover .cover {
+	transform: translateY(-4px) rotate(-0.6deg);
+	box-shadow:
+		inset 6px 0 0 rgb(0 0 0 / 0.18),
+		var(--shadow-pop);
+}
+.cover-item:hover .card-title {
+	color: var(--accent);
+}
+.cover {
+	position: relative;
+	overflow: hidden;
+	aspect-ratio: 3 / 4;
+	border-radius: 4px 10px 10px 4px;
+	color: var(--cover-stamp);
+	background: var(--cover-0);
+	box-shadow:
+		inset 6px 0 0 rgb(0 0 0 / 0.18),
+		inset 7px 0 0 rgb(255 255 255 / 0.08),
+		var(--shadow-card);
+}
+.cover-tone-1 {
+	background: var(--cover-1);
+}
+.cover-tone-2 {
+	background: var(--cover-2);
+}
+.cover-tone-3 {
+	background: var(--cover-3);
+}
+.cover-tone-4 {
+	background: var(--cover-4);
+}
+.cover-tone-5 {
+	background: var(--cover-5);
+}
+.cover::after {
+	content: '';
+	position: absolute;
+	inset: 0;
+	background:
+		linear-gradient(100deg, rgb(255 255 255 / 0.1), transparent 40%),
+		var(--paper-grain);
+	pointer-events: none;
+}
+.cover-pattern {
+	position: absolute;
+	inset: 0;
+	width: 100%;
+	height: 100%;
+	fill: none;
+	stroke: currentColor;
+	stroke-width: 1.6;
+	stroke-linecap: round;
+	opacity: 0.8;
+}
+.cover-pattern .frame {
+	stroke-width: 1;
+	opacity: 0.7;
+}
+.cover-text {
+	position: absolute;
+	inset: 12% 12% auto;
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	gap: 10px;
+	text-align: center;
+	color: var(--cover-ink);
+}
+.cover-label {
+	font-size: 10px;
+	font-weight: 700;
+	letter-spacing: 0.16em;
+	text-transform: uppercase;
+	color: var(--cover-stamp);
+}
+.cover-title {
+	font-family: var(--font-display);
+	font-weight: 600;
+	font-size: 21px;
+	line-height: 1.15;
+	text-wrap: balance;
+}
+.cover-rule {
+	width: 32px;
+	height: 1px;
+	background: var(--cover-stamp);
+}
+@media (max-width: 559.98px) {
+	.shelf {
+		grid-template-columns: repeat(2, minmax(0, 1fr));
+		gap: 28px 16px;
+	}
+	.shelf .cover-title {
+		font-size: 16px;
+	}
+	.shelf .cover-label {
+		font-size: 8.5px;
+	}
+	.shelf .card-summary {
+		display: none;
+	}
+}
+.cover-sm .cover-title {
+	font-size: 16px;
+}
+.cover-lg .cover-title {
+	font-size: 26px;
+}
+.course-head {
+	display: grid;
+	gap: 8px 40px;
+	align-items: end;
+}
+.course-head .cover {
+	width: 180px;
+	margin-top: 48px;
+}
+@media (min-width: 768px) {
+	.course-head {
+		grid-template-columns: 200px minmax(0, 1fr);
+	}
+	.course-head .cover {
+		width: auto;
+		margin-bottom: 32px;
+	}
+}
+
+/* Reading pages: a narrow column with Scripture in the margin on wide
+   screens, a drop cap, the reading time, and a progress hairline. */
+.reading-meta {
+	margin: 14px 0 0;
+	font-size: 14px;
+	color: var(--muted);
+}
+.reading-layout {
+	display: grid;
+	grid-template-columns: minmax(0, 42rem);
+	justify-content: center;
+}
+@media (min-width: 1180px) {
+	.reading-layout {
+		grid-template-columns: minmax(0, 42rem) 18rem;
+		column-gap: 56px;
+	}
+	.reading-layout > * {
+		grid-column: 1;
+	}
+	.reading-layout > .reading-aside {
+		grid-column: 2;
+		grid-row: 2 / span 20;
+		align-self: start;
+		position: sticky;
+		top: calc(var(--header-h) + 24px);
+		max-height: calc(100vh - var(--header-h) - 48px);
+		overflow-y: auto;
+		padding-top: 4px;
+	}
+	.reading-aside .panel {
+		margin-top: 0;
+		padding: 0 0 0 20px;
+		background: none;
+		border: 0;
+		border-inline-start: 2px solid var(--gold);
+		border-radius: 0;
+	}
+	.reading-aside .passage {
+		font-size: 1rem;
+		line-height: 1.6;
+	}
+}
+.dropcap > p:first-of-type::first-letter {
+	float: inline-start;
+	font-family: var(--font-display);
+	font-weight: 600;
+	font-size: 3.6em;
+	line-height: 0.84;
+	margin: 0.08em 0.1em 0 0;
+	color: var(--accent);
+}
+.reading-progress {
+	position: fixed;
+	z-index: 41;
+	top: var(--header-h);
+	inset-inline: 0;
+	height: 2px;
+	pointer-events: none;
+}
+.reading-progress span {
+	display: block;
+	height: 100%;
+	transform-origin: left;
+	background: linear-gradient(90deg, var(--accent), var(--gold));
+}
+:dir(rtl) .reading-progress span {
+	transform-origin: right;
+}
+
+/* Empty lists and loading placeholders. */
+.empty-state {
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	gap: 12px;
+	padding: 40px 24px;
+	text-align: center;
+	color: var(--muted);
+	border: 1px dashed var(--line-strong);
+	border-radius: var(--radius-card);
+	background: color-mix(in srgb, var(--surface) 55%, transparent);
+}
+.empty-state p {
+	margin: 0;
+	max-width: 44ch;
+	font-family: var(--font-serif);
+	font-size: 1.08rem;
+	font-style: italic;
+}
+.skeleton {
+	border-radius: var(--radius-sm);
+	background: linear-gradient(
+		90deg,
+		var(--surface-2) 0%,
+		color-mix(in srgb, var(--surface-2) 40%, var(--surface)) 50%,
+		var(--surface-2) 100%
+	);
+	background-size: 200% 100%;
+	animation: shimmer 1.4s ease-in-out infinite;
+}
+.skeleton-card {
+	display: grid;
+	gap: 10px;
+	padding: 20px 22px;
+	border: 1px solid var(--line);
+	border-radius: var(--radius-card);
+	background: var(--surface);
+}
+.skeleton-line {
+	height: 12px;
+}
+.skeleton-line.wide {
+	height: 18px;
+	width: 70%;
+}
+.skeleton-line.short {
+	width: 40%;
+}
+@keyframes shimmer {
+	from {
+		background-position: 100% 0;
+	}
+	to {
+		background-position: -100% 0;
+	}
+}
+
+/* Gentle motion: a short fade up as things come into view (reveal.ts sets
+   .motion only when the reader has not asked for reduced motion). */
+.motion [data-reveal] {
+	transition:
+		opacity 600ms ease,
+		transform 600ms cubic-bezier(0.2, 0.7, 0.2, 1),
+		border-color var(--fast) ease,
+		box-shadow 220ms ease;
+}
+.motion [data-reveal]:not(.in) {
+	opacity: 0;
+	transform: translateY(14px);
+}
+.motion .cards > li:nth-child(3n + 2) > [data-reveal],
+.motion .tiles > li:nth-child(4n + 2) > [data-reveal],
+.motion .shelf > li:nth-child(4n + 2) > [data-reveal] {
+	transition-delay: 80ms;
+}
+.motion .cards > li:nth-child(3n + 3) > [data-reveal],
+.motion .tiles > li:nth-child(4n + 3) > [data-reveal],
+.motion .shelf > li:nth-child(4n + 3) > [data-reveal] {
+	transition-delay: 160ms;
+}
+.motion .tiles > li:nth-child(4n + 4) > [data-reveal],
+.motion .shelf > li:nth-child(4n + 4) > [data-reveal] {
+	transition-delay: 240ms;
+}
+.motion [data-reveal].in:hover {
+	transition-delay: 0ms;
 }
 
 @media (prefers-reduced-motion: reduce) {

@@ -1,4 +1,5 @@
 <script lang="ts">
+	import Empty from '$lib/components/Empty.svelte';
 	import PageHead from '$lib/components/PageHead.svelte';
 	import Seo from '$lib/components/Seo.svelte';
 	import { CATEGORIES, SECTIONS } from '$lib/components/apologetics/sections';
@@ -27,7 +28,7 @@
 <PageHead title={m.questions_title()} dek={m.questions_intro()} />
 
 {#if data.questions.length === 0}
-	<p class="empty">{m.empty_list()}</p>
+	<Empty />
 {/if}
 
 {#if paths.length}

@@ -1,4 +1,5 @@
 <script lang="ts">
+	import Empty from '$lib/components/Empty.svelte';
 	// Search runs in the browser: the page is prerendered empty and asks the
 	// API for ?q= when it opens, and again on each new search.
 	import { browser } from '$app/environment';
@@ -79,11 +80,19 @@
 
 <div class="search-results" aria-live="polite">
 	{#if loading}
-		<p class="empty">{m.search_loading()}</p>
+		<div class="grid gap-4" role="status" aria-label={m.search_loading()}>
+			{#each [0, 1, 2] as i (i)}
+				<div class="skeleton-card" aria-hidden="true">
+					<span class="skeleton skeleton-line short"></span>
+					<span class="skeleton skeleton-line wide"></span>
+					<span class="skeleton skeleton-line"></span>
+				</div>
+			{/each}
+		</div>
 	{:else if failed}
-		<p class="empty">{m.search_failed()}</p>
+		<Empty text={m.search_failed()} />
 	{:else if empty}
-		<p class="empty">{m.search_none({ query: results?.query ?? '' })}</p>
+		<Empty text={m.search_none({ query: results?.query ?? '' })} />
 	{:else if results}
 		{#if results.scripture.passage}
 			{@const passage = results.scripture.passage}

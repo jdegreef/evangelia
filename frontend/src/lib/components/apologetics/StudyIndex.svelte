@@ -1,4 +1,5 @@
 <script lang="ts">
+	import Empty from '$lib/components/Empty.svelte';
 	import PageHead from '$lib/components/PageHead.svelte';
 	import Seo from '$lib/components/Seo.svelte';
 	import { m } from '$lib/paraglide/messages';
@@ -13,7 +14,7 @@
 <Seo title={info.title()} description={info.intro()} />
 <PageHead eyebrow={m.questions_title()} title={info.title()} dek={info.intro()} />
 {#if studies.length === 0}
-	<p class="empty">{m.empty_list()}</p>
+	<Empty />
 {:else}
 	<ol class="cards">
 		{#each studies as study, i (study.slug)}

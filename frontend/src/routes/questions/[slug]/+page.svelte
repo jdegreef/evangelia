@@ -4,12 +4,15 @@
 	import RelatedQuestions from '$lib/components/apologetics/RelatedQuestions.svelte';
 	import { CATEGORIES } from '$lib/components/apologetics/sections';
 	import Seo from '$lib/components/Seo.svelte';
+	import ReadingProgress from '$lib/components/ReadingProgress.svelte';
+	import { readingMinutes } from '$lib/reading';
 	import { m } from '$lib/paraglide/messages';
 	import { getLocale, localizeHref } from '$lib/paraglide/runtime';
 	import { faqLd, plainText } from '$lib/seo';
 
 	let { data } = $props();
 	const q = $derived(data.question);
+	const minutes = $derived(readingMinutes(q.short_answer, q.body ?? ''));
 	const category = $derived(CATEGORIES.find(([c]) => c === q.category)?.[1]);
 </script>
 
@@ -20,12 +23,15 @@
 	jsonLd={faqLd(q.title, plainText(q.short_answer), getLocale())}
 />
 
-<article class="mx-auto max-w-2xl">
+<ReadingProgress />
+
+<article class="reading-layout">
 	<header class="page-head">
 		<p class="eyebrow">
 			<a href={localizeHref('/questions/')}>{m.questions_title()}</a>{#if category}&ensp;·&ensp;{category()}{/if}
 		</p>
 		<h1>{q.title}</h1>
+		<p class="reading-meta">{m.reading_time({ minutes })}</p>
 	</header>
 
 	<section class="panel" aria-labelledby="short-answer">
@@ -36,10 +42,10 @@
 	{#if q.body}
 		<section class="mt-10" aria-labelledby="long-answer">
 			<h2 id="long-answer" class="font-serif text-2xl font-semibold">{m.long_answer()}</h2>
-			<Prose source={q.body} />
+			<Prose source={q.body} dropcap />
 		</section>
 	{/if}
 
-	<Passages passages={data.passages} />
+	<aside class="reading-aside"><Passages passages={data.passages} /></aside>
 	<RelatedQuestions questions={q.related} />
 </article>
