@@ -4,9 +4,6 @@ pt apologetics/library/pt/questions/born-a-christian.md
 pt apologetics/library/pt/questions/fairies-and-gods.md
 pt apologetics/library/pt/questions/is-evangelism-arrogant.md
 pt apologetics/library/pt/questions/karma-and-grace.md
-pt apologetics/library/pt/questions/other-holy-books.md
 pt apologetics/library/pt/questions/reincarnation.md
-pt apologetics/library/pt/questions/religion-and-war.md
-pt apologetics/library/pt/questions/same-god.md
 pt apologetics/library/pt/questions/spiritual-not-religious.md
 pt apologetics/library/pt/questions/western-religion.md
