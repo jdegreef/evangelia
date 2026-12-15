@@ -5,7 +5,9 @@
 	import { afterNavigate } from '$app/navigation';
 	import Mark from '$lib/components/Mark.svelte';
 	import { auth, restore, signInUrl, signOut } from '$lib/auth.svelte';
-	import { LOGIA_URL, OCHORUS_URL, OWB_SITE_URL } from '$lib/config';
+	import NewsletterSignup from '$lib/components/NewsletterSignup.svelte';
+	import { CF_ANALYTICS_TOKEN, LOGIA_URL, OCHORUS_URL, OWB_SITE_URL, SITE_URL } from '$lib/config';
+	import { alternates, analyticsTag } from '$lib/seo';
 	import { m } from '$lib/paraglide/messages';
 	import { deLocalizeHref, getLocale, localizeHref, locales } from '$lib/paraglide/runtime';
 
@@ -36,7 +38,22 @@
 	let menuOpen = $state(false);
 	afterNavigate(() => (menuOpen = false));
 	const ochorus = $derived(getLocale() === 'en' ? `${OCHORUS_URL}/` : `${OCHORUS_URL}/${getLocale()}/`);
+	const ogLocales: Record<string, string> = { en: 'en_US', es: 'es_LA' };
 </script>
+
+<svelte:head>
+	<link rel="canonical" href={SITE_URL + page.url.pathname} />
+	{#each alternates(SITE_URL, here, languages ?? locales) as link (link.hreflang)}
+		<link rel="alternate" hreflang={link.hreflang} href={link.href} />
+	{/each}
+	<meta property="og:site_name" content={m.site_name()} />
+	<meta property="og:url" content={SITE_URL + page.url.pathname} />
+	<meta property="og:locale" content={ogLocales[getLocale()] ?? getLocale()} />
+	{#if CF_ANALYTICS_TOKEN}
+		<!-- Cloudflare Web Analytics: no cookies, no personal data (docs/analytics.md). -->
+		{@html analyticsTag(CF_ANALYTICS_TOKEN)}
+	{/if}
+</svelte:head>
 
 <header class="site">
 	<div class="wrap bar">
@@ -51,6 +68,16 @@
 			</ul>
 		</nav>
 		<div class="tools">
+			<a
+				class="tool-btn"
+				href={localizeHref('/search/')}
+				aria-label={m.nav_search()}
+				title={m.nav_search()}
+				aria-current={current('/search/')}
+				><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"
+					><circle cx="11" cy="11" r="6.5" /><path d="M16 16l4.5 4.5" /></svg
+				></a
+			>
 			<a
 				class="tool-btn"
 				href={localizeHref(switchTo(other), { locale: other })}
@@ -86,6 +113,7 @@
 
 <footer class="site">
 	<div class="wrap">
+		{#if !here.startsWith('/newsletter/')}<div class="foot-signup"><NewsletterSignup compact /></div>{/if}
 		<div class="foot-grid">
 			<div class="foot-about">
 				<a class="brand" href={localizeHref('/')}><Mark /><span class="brand-name">{m.site_name()}</span></a>
@@ -95,6 +123,8 @@
 				<h2 id="foot-learn">{m.footer_learn()}</h2>
 				<ul>
 					{#each nav as [href, label] (href)}<li><a href={localizeHref(href)}>{label()}</a></li>{/each}
+					<li><a href={localizeHref('/search/')}>{m.nav_search()}</a></li>
+					<li><a href={localizeHref('/newsletter/')}>{m.newsletter_title()}</a></li>
 				</ul>
 			</nav>
 			<nav aria-labelledby="foot-family">

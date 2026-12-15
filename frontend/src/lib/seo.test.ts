@@ -1,0 +1,48 @@
+import { describe, expect, it } from 'vitest';
+import { alternates, jsonLdTag, localePath, sitemapXml } from './seo';
+
+const SITE = 'https://evangelia.life';
+
+describe('localePath', () => {
+	it('leaves English unprefixed and prefixes other languages', () => {
+		expect(localePath('/stories/', 'en')).toBe('/stories/');
+		expect(localePath('/stories/', 'es')).toBe('/es/stories/');
+	});
+});
+
+describe('alternates', () => {
+	it('lists each language and an English x-default', () => {
+		expect(alternates(SITE, '/articles/x/', ['en', 'es'])).toEqual([
+			{ hreflang: 'en', href: 'https://evangelia.life/articles/x/' },
+			{ hreflang: 'es', href: 'https://evangelia.life/es/articles/x/' },
+			{ hreflang: 'x-default', href: 'https://evangelia.life/articles/x/' }
+		]);
+	});
+
+	it('defaults to the only language when there is no English', () => {
+		expect(alternates(SITE, '/stories/y/', ['es']).at(-1)).toEqual({
+			hreflang: 'x-default',
+			href: 'https://evangelia.life/es/stories/y/'
+		});
+	});
+});
+
+describe('sitemapXml', () => {
+	it('writes one url per language with its translations', () => {
+		const xml = sitemapXml(SITE, [{ path: '/articles/x/', languages: { en: '2026-12-01', es: null } }]);
+		expect(xml.match(/<url>/g)).toHaveLength(2);
+		expect(xml).toContain('<loc>https://evangelia.life/es/articles/x/</loc>');
+		expect(xml).toContain('<lastmod>2026-12-01</lastmod>');
+		expect(xml).toContain('hreflang="x-default"');
+	});
+
+	it('escapes XML', () => {
+		expect(sitemapXml(SITE, [{ path: '/a&b/', languages: { en: null } }])).toContain('/a&amp;b/');
+	});
+});
+
+describe('jsonLdTag', () => {
+	it('cannot close its script tag early', () => {
+		expect(jsonLdTag({ x: '</script><b>' })).not.toContain('</script><b>');
+	});
+});

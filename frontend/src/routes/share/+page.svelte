@@ -1,4 +1,5 @@
 <script lang="ts">
+	import Seo from '$lib/components/Seo.svelte';
 	import PageHead from '$lib/components/PageHead.svelte';
 	import { m } from '$lib/paraglide/messages';
 	import { localizeHref } from '$lib/paraglide/runtime';
@@ -14,10 +15,7 @@
 	const ofKind = (kind: ResourceKind) => data.resources.filter((r) => r.kind === kind);
 </script>
 
-<svelte:head>
-	<title>{m.share_title()} · {m.site_name()}</title>
-	<meta name="description" content={m.share_intro()} />
-</svelte:head>
+<Seo title={m.share_title()} description={m.share_intro()} />
 
 <PageHead title={m.share_title()} dek={m.share_intro()} />
 

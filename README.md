@@ -13,10 +13,10 @@ and its accounts), [Logia](https://logia.faith) and Ochorus (its stack).
 
 | Path | Holds |
 |---|---|
-| `backend/` | Django + DRF API on Render Postgres. Apps: `content` (topics, articles, guides, testimonies), `share` (gospel presentations, conversation guides and next steps for new believers, seeded from `share/seed/`), `scripture` (the bundled Open Word Bible), `accounts` (sign-in through Open Word Bible), `common` (health, deploy) |
+| `backend/` | Django + DRF API on Render Postgres. Apps: `content` (topics, articles, guides, testimonies), `search` (site search and sitemap), `newsletter` (the weekly email), `share` (gospel presentations, conversation guides and next steps for new believers, seeded from `share/seed/`), `scripture` (the bundled Open Word Bible), `accounts` (sign-in through Open Word Bible), `common` (health, deploy) |
 | `frontend/` | SvelteKit static site, prerendered for search; Paraglide interface text in `messages/<locale>.json` |
 | `render.yaml` | Render blueprint: database, API, site |
-| `docs/` | `deploy.md` (Render + Cloudflare), `accounts.md` (sign-in), `testimonies.md` (editors' guide to testimonies), `share-your-faith-course.md` (the first course's lessons) |
+| `docs/` | `deploy.md` (Render + Cloudflare), `accounts.md` (sign-in), `testimonies.md` (editors' guide to testimonies), `share-your-faith-course.md` (the first course's lessons), `seo.md` (search, sitemap, social cards), `email.md` (weekly email), `analytics.md` |
 
 ## Local development
 
@@ -60,6 +60,8 @@ All reads take `?language=en|es`.
 - `POST /api/content/testimonies/submit/` ("Share your story"; private, for editors)
 - `GET /api/share/` (`?kind=presentation|conversation|next_steps`), `/api/share/<slug>/` (sections with their verses in the asked language)
 - `GET /api/scripture/passage/?ref=JHN.3.16-18`
+- `GET /api/search/?q=` (every registered content type, plus Scripture), `/api/search/sitemap/`
+- `POST /api/newsletter/{subscribe,confirm,unsubscribe}/`
 - `GET /api/me/` (signed in)
 - `GET /api/health/`
 

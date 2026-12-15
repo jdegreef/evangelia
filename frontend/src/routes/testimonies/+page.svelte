@@ -1,4 +1,5 @@
 <script lang="ts">
+	import Seo from '$lib/components/Seo.svelte';
 	import CategoryTabs from '$lib/components/CategoryTabs.svelte';
 	import PageHead from '$lib/components/PageHead.svelte';
 	import ShareStoryCta from '$lib/components/ShareStoryCta.svelte';
@@ -10,10 +11,7 @@
 	let { data } = $props();
 </script>
 
-<svelte:head>
-	<title>{m.testimonies_title()} · {m.site_name()}</title>
-	<meta name="description" content={m.testimonies_intro()} />
-</svelte:head>
+<Seo title={m.testimonies_title()} description={m.testimonies_intro()} />
 <PageHead title={m.testimonies_title()} dek={m.testimonies_intro()} />
 
 {#if data.featured}

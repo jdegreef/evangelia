@@ -10,6 +10,12 @@ Environment:
   OWB_API_KEY           Evangelia's key for Open Word Bible's API (X-OWB-Key)
   ADMIN_EMAILS          comma-separated Open Word Bible accounts allowed to edit content
   SENTRY_DSN            optional error monitoring
+  SITE_URL              the public site, for links in emails (default https://evangelia.life)
+  API_URL               this API's public URL, for one-click unsubscribe (default https://api.evangelia.life)
+  EMAIL_HOST, EMAIL_PORT, EMAIL_HOST_USER, EMAIL_HOST_PASSWORD
+                        SMTP for the weekly email (docs/email.md); without EMAIL_HOST,
+                        signups are closed (in DEBUG, mail is printed to the console)
+  DEFAULT_FROM_EMAIL    e.g. "Evangelia <hello@evangelia.life>"
 """
 
 import os
@@ -44,12 +50,15 @@ INSTALLED_APPS = [
     "django.contrib.sessions",
     "django.contrib.messages",
     "django.contrib.staticfiles",
+    "django.contrib.postgres",
     "corsheaders",
     "rest_framework",
     "common",
     "accounts",
     "content",
     "scripture",
+    "search",
+    "newsletter",
     "share",
 ]
 
@@ -130,12 +139,41 @@ REST_FRAMEWORK = {
     "DEFAULT_PERMISSION_CLASSES": ["rest_framework.permissions.AllowAny"],
     "DEFAULT_RENDERER_CLASSES": ["rest_framework.renderers.JSONRenderer"],
     "UNAUTHENTICATED_USER": "django.contrib.auth.models.AnonymousUser",
-    # Per reader (by address): testimony submissions and "I prayed" presses.
+    # Per reader (by address): searches, email signups, testimony submissions
+    # and "I prayed" presses.
     "DEFAULT_THROTTLE_RATES": {
+        "search": "60/min",
+        "newsletter": "10/hour",
         "testimony_submissions": "5/hour",
         "testimony_responses": "60/hour",
     },
+    # Render's proxy adds the client's address to X-Forwarded-For.
+    "NUM_PROXIES": 1,
 }
+
+SITE_URL = os.environ.get("SITE_URL", "https://evangelia.life").rstrip("/")
+API_URL = os.environ.get("API_URL", "https://api.evangelia.life").rstrip("/")
+
+# The weekly email (newsletter app, docs/email.md). Any SMTP service works.
+EMAIL_HOST = os.environ.get("EMAIL_HOST", "")
+if EMAIL_HOST:
+    EMAIL_BACKEND = "django.core.mail.backends.smtp.EmailBackend"
+    EMAIL_PORT = int(os.environ.get("EMAIL_PORT", "587"))
+    EMAIL_HOST_USER = os.environ.get("EMAIL_HOST_USER", "")
+    EMAIL_HOST_PASSWORD = os.environ.get("EMAIL_HOST_PASSWORD", "")
+    # As Open Word Bible: port 465 is SSL, any other port STARTTLS.
+    EMAIL_USE_SSL = EMAIL_PORT == 465
+    EMAIL_USE_TLS = not EMAIL_USE_SSL
+    EMAIL_TIMEOUT = 20
+else:
+    EMAIL_BACKEND = "django.core.mail.backends.console.EmailBackend"
+DEFAULT_FROM_EMAIL = os.environ.get(
+    "DEFAULT_FROM_EMAIL", "Evangelia <hello@evangelia.life>"
+)
+# Signups are open once mail can actually be sent.
+NEWSLETTER_OPEN = bool(EMAIL_HOST) or DEBUG
+# The day the weekly email goes out (Monday is 0; Friday is 4).
+NEWSLETTER_WEEKDAY = int(os.environ.get("NEWSLETTER_WEEKDAY", "4"))
 
 # Sign-in belongs to Open Word Bible (accounts/authentication.py).
 OWB_API_URL = os.environ.get("OWB_API_URL", "https://api.openwordbible.org").rstrip("/")

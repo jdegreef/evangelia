@@ -21,6 +21,7 @@ class TopicTranslationInline(admin.TabularInline):
 @admin.register(Topic)
 class TopicAdmin(admin.ModelAdmin):
     list_display = ["slug", "order"]
+    search_fields = ["slug", "translations__name", "translations__question"]
     inlines = [TopicTranslationInline]
 
 

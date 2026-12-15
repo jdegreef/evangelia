@@ -1,4 +1,5 @@
 <script lang="ts">
+	import Seo from '$lib/components/Seo.svelte';
 	import PageHead from '$lib/components/PageHead.svelte';
 	import ShareBar from '$lib/components/ShareBar.svelte';
 	import ShareStoryCta from '$lib/components/ShareStoryCta.svelte';
@@ -12,13 +13,7 @@
 	const url = $derived(`${SITE_URL}${localizeHref(`/testimonies/collections/${c.slug}/`)}`);
 </script>
 
-<svelte:head>
-	<title>{c.title} · {m.site_name()}</title>
-	{#if c.description}<meta name="description" content={c.description} />{/if}
-	<meta property="og:title" content={c.title} />
-	<meta property="og:url" content={url} />
-	{#if c.description}<meta property="og:description" content={c.description} />{/if}
-</svelte:head>
+<Seo title={c.title} description={c.description} />
 <PageHead eyebrow={m.testimonies_title()} title={c.title} dek={c.description} />
 <TestimonyGrid testimonies={c.testimonies ?? []} />
 <ShareBar {url} title={c.title} />

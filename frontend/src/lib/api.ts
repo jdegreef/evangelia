@@ -7,6 +7,8 @@ import type {
 	Kind,
 	Passage,
 	Responses,
+	SearchResponse,
+	SitemapPage,
 	Testimony,
 	TestimonySummary,
 	Topic,
@@ -95,3 +97,30 @@ export const addResponse = (slug: string, response: 'prayed' | 'encouraged') =>
 
 export const submitTestimony = (form: Record<string, string | boolean>) =>
 	apiPost<{ ok: boolean }>('content/testimonies/submit/', form);
+
+/** Site search, run in the browser (GET /api/search/). */
+export const search = (fetch: Fetch, q: string) => apiGet<SearchResponse>(fetch, 'search/', { q });
+
+/** Every published page and the languages it exists in, for sitemap.xml. */
+export async function listSitemapPages(fetch: Fetch) {
+	const data = await apiGet<{ results: SitemapPage[] }>(fetch, 'search/sitemap/');
+	return data?.results ?? [];
+}
+
+/**
+ * POST JSON to the API from the browser. Resolves to the HTTP status and the
+ * `code` the API answered with, or `network` if it could not be reached.
+ */
+export async function postJson(path: string, body: Record<string, string>): Promise<{ status: number; code: string }> {
+	try {
+		const response = await fetch(`${API_BASE_URL}/api/${path}`, {
+			method: 'POST',
+			headers: { 'Content-Type': 'application/json' },
+			body: JSON.stringify(body)
+		});
+		const data = (await response.json().catch(() => ({}))) as { code?: string };
+		return { status: response.status, code: data.code ?? '' };
+	} catch {
+		return { status: 0, code: 'network' };
+	}
+}

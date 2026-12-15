@@ -1,4 +1,5 @@
 <script lang="ts">
+	import Seo from '$lib/components/Seo.svelte';
 	import { marked } from 'marked';
 	import ShareTools from '$lib/components/ShareTools.svelte';
 	import { m } from '$lib/paraglide/messages';
@@ -12,14 +13,7 @@
 	const md = (text: string) => marked.parse(text, { async: false }) as string;
 </script>
 
-<svelte:head>
-	<title>{resource.title} · {m.site_name()}</title>
-	{#if resource.summary}
-		<meta name="description" content={resource.summary} />
-		<meta property="og:title" content={resource.title} />
-		<meta property="og:description" content={resource.summary} />
-	{/if}
-</svelte:head>
+<Seo title={resource.title} description={resource.summary} />
 
 <article class="resource mx-auto max-w-2xl">
 	<header class="page-head">

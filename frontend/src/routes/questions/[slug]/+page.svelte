@@ -1,4 +1,5 @@
 <script lang="ts">
+	import Seo from '$lib/components/Seo.svelte';
 	import EntryList from '$lib/components/EntryList.svelte';
 	import PageHead from '$lib/components/PageHead.svelte';
 	import TestimonyGrid from '$lib/components/TestimonyGrid.svelte';
@@ -14,10 +15,7 @@
 	);
 </script>
 
-<svelte:head>
-	<title>{topic.question || topic.name} · {m.site_name()}</title>
-	{#if topic.summary}<meta name="description" content={topic.summary} />{/if}
-</svelte:head>
+<Seo title={topic.question || topic.name} description={topic.summary} />
 <PageHead eyebrow={m.questions_title()} title={topic.question || topic.name} dek={topic.summary} />
 
 {#each blocks as [kind, title, entries] (kind)}

@@ -1,4 +1,5 @@
 <script lang="ts">
+	import Seo from '$lib/components/Seo.svelte';
 	import PageHead from '$lib/components/PageHead.svelte';
 	import { submitTestimony } from '$lib/api';
 	import { m } from '$lib/paraglide/messages';
@@ -38,10 +39,7 @@
 	const label = 'block text-small font-semibold';
 </script>
 
-<svelte:head>
-	<title>{m.share_story_title()} · {m.site_name()}</title>
-	<meta name="description" content={m.story_cta_body()} />
-</svelte:head>
+<Seo title={m.share_story_title()} description={m.story_cta_body()} />
 
 <div class="mx-auto max-w-2xl">
 	<PageHead title={m.share_story_title()} dek={m.share_story_intro()} />

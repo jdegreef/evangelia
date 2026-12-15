@@ -1,4 +1,6 @@
 <script lang="ts">
+	import Seo from '$lib/components/Seo.svelte';
+	import { articleLd } from '$lib/seo';
 	import { marked } from 'marked';
 	import EntryList from '$lib/components/EntryList.svelte';
 	import ShareBar from '$lib/components/ShareBar.svelte';
@@ -30,18 +32,21 @@
 	const where = $derived(whereWhen(t, getLocale()));
 </script>
 
-<svelte:head>
-	<title>{t.title} · {m.site_name()}</title>
-	{#if t.summary}<meta name="description" content={t.summary} />{/if}
-	<link rel="canonical" href={url} />
-	<meta property="og:type" content="article" />
-	<meta property="og:site_name" content={m.site_name()} />
-	<meta property="og:title" content={t.title} />
-	<meta property="og:url" content={url} />
-	{#if t.summary}<meta property="og:description" content={t.summary} />{/if}
-	{#if image}<meta property="og:image" content={image} />{/if}
-	<meta name="twitter:card" content={image ? 'summary_large_image' : 'summary'} />
-</svelte:head>
+<Seo
+	title={t.title}
+	description={t.summary}
+	type="article"
+	{image}
+	jsonLd={articleLd({
+		url,
+		siteUrl: SITE_URL,
+		title: t.title,
+		summary: t.summary,
+		language: t.language,
+		published: t.published_at,
+		updated: t.updated_at
+	})}
+/>
 
 <article class="mx-auto max-w-2xl">
 	<header class="page-head">
