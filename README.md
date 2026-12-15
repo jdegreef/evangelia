@@ -13,10 +13,10 @@ and its accounts), [Logia](https://logia.faith) and Ochorus (its stack).
 
 | Path | Holds |
 |---|---|
-| `backend/` | Django + DRF API on Render Postgres. Apps: `content` (topics, articles, guides, testimonies), `search` (site search and sitemap), `newsletter` (the weekly email), `share` (gospel presentations, conversation guides and next steps for new believers, seeded from `share/seed/`), `scripture` (the bundled Open Word Bible), `accounts` (sign-in through Open Word Bible), `common` (health, deploy) |
+| `backend/` | Django + DRF API on Render Postgres. Apps: `content` (topics, articles, guides, testimonies), `search` (site search and sitemap), `newsletter` (the weekly email), `share` (gospel presentations, conversation guides and next steps for new believers, seeded from `share/seed/`), `learn` (courses, reading plans, presentations, progress, certificates), `editorial` (publishing, translations, admin sign-in), `scripture` (the bundled Open Word Bible), `accounts` (sign-in through Open Word Bible), `common` (health, deploy) |
 | `frontend/` | SvelteKit static site, prerendered for search; Paraglide interface text in `messages/<locale>.json` |
 | `render.yaml` | Render blueprint: database, API, site |
-| `docs/` | `deploy.md` (Render + Cloudflare), `accounts.md` (sign-in), `testimonies.md` (editors' guide to testimonies), `share-your-faith-course.md` (the first course's lessons), `seo.md` (search, sitemap, social cards), `email.md` (weekly email), `analytics.md` |
+| `docs/` | `deploy.md` (Render + Cloudflare), `accounts.md` (sign-in), `testimonies.md` (editors' guide to testimonies), `share-your-faith-course.md` (the first course's lessons), `seo.md` (search, sitemap, social cards), `email.md` (weekly email), `analytics.md`, `learning.md` (courses, plans, presentations, editorial workflow) |
 
 ## Local development
 
@@ -37,7 +37,9 @@ npm run dev        # http://localhost:5173, Spanish at /es/
 ```
 
 Write content in the Django admin (http://localhost:8000/admin/). Each article,
-guide or testimony is one row per language with the same slug. For placeholder
+guide, testimony, course, plan or presentation is one row per language with the
+same slug. In production the admin is reached through Open Word Bible sign-in at
+/editor/ (docs/learning.md). For placeholder
 testimonies to look at locally, run `uv run python manage.py seed_sample_testimonies`
 (development only; they are marked SAMPLE).
 
@@ -60,6 +62,12 @@ All reads take `?language=en|es`.
 - `POST /api/content/testimonies/submit/` ("Share your story"; private, for editors)
 - `GET /api/share/` (`?kind=presentation|conversation|next_steps`), `/api/share/<slug>/` (sections with their verses in the asked language)
 - `GET /api/scripture/passage/?ref=JHN.3.16-18`
+- `GET /api/learn/courses/`, `.../<slug>/`, `.../<slug>/lessons/<lesson>/`
+- `POST /api/learn/courses/<slug>/lessons/<lesson>/complete/` `{"answers": [..]}` (signed in; grades the quiz)
+- `GET /api/learn/courses/<slug>/progress/`, `/api/learn/me/` (signed in)
+- `GET /api/learn/certificates/<code>/`
+- `GET /api/learn/presentations/`, `.../<slug>/`, `.../<slug>/download.pptx`
+- `GET /api/learn/plans/`, `.../<slug>/`; `GET .../<slug>/progress/`, `POST|DELETE .../<slug>/days/<n>/done/` (signed in)
 - `GET /api/search/?q=` (every registered content type, plus Scripture), `/api/search/sitemap/`
 - `POST /api/newsletter/{subscribe,confirm,unsubscribe}/`
 - `GET /api/me/` (signed in)

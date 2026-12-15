@@ -1,0 +1,456 @@
+kind = "course"
+slug = "sharing-your-faith"
+language = "en"
+title = "Sharing your faith"
+summary = "Eight short lessons on telling others about Jesus: the message, your story, prayer, good questions, hard questions, different people and inviting a response."
+level = "beginner"
+passages = ["MAT.28.18-20", "1PE.3.15-16"]
+body = """
+Most Christians want to tell others about Jesus, and most of us feel we don't know how. This course is for you if you have ever thought, *I wouldn't know what to say.*
+
+In eight lessons you will learn the message of the gospel in plain words, how to tell your own story, how to pray for people by name, how to start a conversation, how to answer hard questions with gentleness, how to speak with family, coworkers and friends of other faiths, and how to invite someone to respond.
+
+Each lesson takes about fifteen minutes. Read the passages, work through the lesson, then answer a few questions. Sign in with your Open Word Bible account to keep your progress and receive a certificate when you finish.
+
+You don't need to be an expert. The first disciples were fishermen. What they had was Jesus, and a story to tell.
+"""
+
+[[lessons]]
+slug = "why-share"
+title = "Why share at all?"
+summary = "Jesus sends his people, and love for others moves us to speak."
+minutes = 12
+passages = ["MAT.28.18-20", "2CO.5.14-20", "ROM.10.13-15"]
+body = """
+## Jesus sends us
+
+After his resurrection, Jesus gathered his disciples and told them that all authority in heaven and on earth had been given to him. On that authority he sent them: go and make disciples of all nations, baptizing them and teaching them to obey everything he had commanded. And he promised to be with them always (Matthew 28:18–20).
+
+That command was not only for the eleven. It runs through every generation of his followers. If you belong to Jesus, you are sent.
+
+## Love moves us
+
+Paul writes, "It is the love of Christ that drives us on" (2 Corinthians 5:14). He had been an enemy of the church, and God reconciled him. Now he calls himself an ambassador: someone who carries a message from a king.
+
+We share the gospel because we have received it. If you had found a cure for a disease that was killing your friends, you would not keep it to yourself.
+
+## Someone has to speak
+
+Paul asks a simple chain of questions in Romans 10: how will people call on someone they have not believed in? How will they believe in someone they have not heard of? How will they hear without someone telling them?
+
+God could have chosen any way to spread the news. He chose people. Someone told you, or wrote what you read. Now it is your turn.
+
+## Not alone, not by our own strength
+
+Sharing your faith is not a sales job, and the results do not depend on you. God opens hearts. Our part is to be faithful: to live, to pray and to speak. The rest of this course will help with each.
+
+**This week:** write down the names of three to five people in your life who do not yet follow Jesus. You will use this list in the lessons ahead.
+"""
+
+[[lessons.questions]]
+prompt = "In Matthew 28, on what basis does Jesus send his disciples?"
+choices = ["Their training and experience", "All authority in heaven and on earth given to him", "The approval of the religious leaders"]
+answer = 1
+explanation = "Jesus begins with his own authority, and ends with a promise to be with them always."
+
+[[lessons.questions]]
+prompt = "What does Paul call himself and other believers in 2 Corinthians 5?"
+choices = ["Judges", "Ambassadors for Christ", "Philosophers"]
+answer = 1
+explanation = "An ambassador carries a message from a king. The message is: be reconciled to God."
+
+[[lessons.questions]]
+prompt = "Who makes someone come to faith?"
+choices = ["God, who opens hearts; we are faithful to speak", "We do, if our arguments are good enough", "Nobody: it is a matter of chance"]
+answer = 0
+explanation = "We plant and water; God gives the growth (1 Corinthians 3:6–7). That frees us from pressure."
+
+[[lessons]]
+slug = "the-message"
+title = "The message in four words"
+summary = "God, sin, Jesus, response: the gospel you can explain on a napkin."
+minutes = 15
+passages = ["1CO.15.1-8", "ROM.3.21-26", "ROM.6.23", "EPH.2.8-10"]
+body = """
+Before you can share the gospel, you need to be able to say what it is. Paul summed it up as "the first and chief thing": Christ died for our sins according to the Scriptures, he was buried, he was raised on the third day, and he appeared to many witnesses (1 Corinthians 15:3–8).
+
+One simple way to remember the whole story is with four words.
+
+## 1. God
+
+God made us and everything that exists. He is good, holy and just, and he made us to know him and live in his love. We belong to him.
+
+## 2. Sin
+
+We have turned away from God. Every one of us has gone our own way. As Paul puts it, "Everyone has sinned, and all come short of God's glory" (Romans 3:23). Sin is not only bad behavior; it is a broken relationship. Its result is death and separation from God (Romans 6:23).
+
+## 3. Jesus
+
+God did not leave us there. He sent his Son. Jesus lived the life we should have lived, died on the cross in our place, bearing our sin, and rose again from the dead. Because of him, God can be both just and the one who forgives (Romans 3:26).
+
+## 4. Response
+
+Salvation is a gift, received by grace through faith, not earned by good works (Ephesians 2:8–9). God calls everyone to turn from sin (repent) and trust in Jesus as Savior and Lord. Whoever does this is forgiven, made new and brought into God's family.
+
+## Practice
+
+Try saying the four points out loud in two minutes, in your own words. Draw them as four simple pictures if it helps: a crown or the sun (God), a gap (sin), a cross bridging the gap (Jesus), and a person crossing (response).
+
+Keep it about Jesus. People can argue about many things; the heart of our message is a person, who died and rose.
+
+When you are ready to walk someone through it, use one of Evangelia's simple presentations: [the Romans Road](/share/romans-road/), [the big story](/share/the-big-story/) or [John 3:16](/share/john-3-16/). Each can be sent as a card on WhatsApp.
+"""
+
+[[lessons.questions]]
+prompt = "According to 1 Corinthians 15, what is \"the first and chief thing\"?"
+choices = ["That Christ died for our sins, was buried, rose on the third day and appeared to witnesses", "That we keep the Sabbath", "That we join a church before believing"]
+answer = 0
+explanation = "Paul's summary centers on the death and resurrection of Jesus."
+
+[[lessons.questions]]
+prompt = "What does Romans 6:23 say is the gift of God?"
+choices = ["Wealth and health", "Eternal life in Christ Jesus our Lord", "A long life on earth"]
+answer = 1
+explanation = "The wages of sin is death, but the gift of God is eternal life in Christ Jesus."
+
+[[lessons.questions]]
+prompt = "How is a person saved, according to Ephesians 2:8–9?"
+choices = ["By doing more good works than bad", "By grace through faith, as God's gift", "By being born into a Christian family"]
+answer = 1
+explanation = "Salvation is not from ourselves or our works, so that no one can boast. Good works follow as the fruit (verse 10)."
+
+[[lessons]]
+slug = "your-story"
+title = "Telling your own story"
+summary = "How to tell what Jesus has done for you in three minutes."
+minutes = 15
+passages = ["ACT.26.1-29", "MRK.5.18-20", "1PE.3.15-16"]
+body = """
+When Jesus healed the man from the region of the Gerasenes, the man begged to go with him. Jesus said no: "Go home to your own people, and let them know all that the Lord has done for you" (Mark 5:19). He didn't need a theology degree. He had a story.
+
+Your story is one of the most natural ways to talk about Jesus. People can argue with an idea; it is harder to argue with what happened to you.
+
+## A simple shape
+
+When Paul stood before King Agrippa (Acts 26), he told his story in three parts. You can use the same shape:
+
+1. **Before:** what your life was like, what you were looking for or relying on.
+2. **How:** how you came to trust Jesus. Who or what God used.
+3. **After:** what is different now. Be honest: not "all my problems vanished," but what Jesus means to you today.
+
+If you came to faith as a child, your "before" might be short. That is fine. Talk instead about a time when your faith became your own, or when Jesus carried you through something hard.
+
+## Some tips
+
+- **Keep it to about three minutes.** You can always say more if they ask.
+- **Make Jesus the hero.** Your story points to him, not to you.
+- **Avoid church words.** Words like "saved," "born again" or "sanctified" may mean nothing to your friend. Say what you mean in everyday words.
+- **Be honest.** Don't exaggerate. A true, ordinary story is better than a dramatic one that isn't quite true.
+- **Finish with a bridge.** For example: "Has anything like that ever happened to you?" or "Where are you with all this?"
+
+## Practice
+
+Write your story in about 300 words, using before, how and after. Then tell it to a Christian friend and ask what was clear and what was confusing.
+
+Peter tells us to be ready to give a reason for the hope that is in us, with gentleness and respect (1 Peter 3:15–16). Your story is part of that reason.
+"""
+
+[[lessons.questions]]
+prompt = "What did Jesus tell the healed man in Mark 5 to do?"
+choices = ["Follow him to the next town", "Go home and tell his friends how much the Lord had done for him", "Keep it a secret from everyone"]
+answer = 1
+explanation = "Jesus sent him home with a story to tell, and the man told it all over the Decapolis."
+
+[[lessons.questions]]
+prompt = "What is a simple three-part shape for your story?"
+choices = ["Before, how, after", "Problem, argument, conclusion", "Past, present, future of the church"]
+answer = 0
+explanation = "Before you trusted Jesus, how you came to trust him, and what is different after."
+
+[[lessons.questions]]
+prompt = "Who should be the hero of your story?"
+choices = ["You", "The person who brought you to church", "Jesus"]
+answer = 2
+explanation = "Your story is a pointer to Jesus."
+
+[[lessons]]
+slug = "prayer-and-the-spirit"
+title = "Prayer and the Holy Spirit"
+summary = "Pray for people by name, and rely on the Spirit who goes ahead of you."
+minutes = 12
+passages = ["COL.4.2-6", "JHN.16.7-11", "ACT.1.8", "1TI.2.1-6"]
+body = """
+## Talk to God about people before you talk to people about God
+
+Paul asked the Colossians to pray that God would open a door for the message, and that he would make it clear (Colossians 4:3–4). Evangelism begins in prayer.
+
+Take the list of names you wrote in lesson 1. Pray for each person, by name, every day this week. Some things to pray:
+
+- That God would draw them to himself (John 6:44).
+- That they would see their need, and see Jesus clearly.
+- That God would give you opportunities, and courage to take them.
+- For their everyday needs: their job, health, family. Then ask them how those things are going.
+
+## The Spirit goes ahead of you
+
+Jesus told his disciples that when the Holy Spirit came, he would convict the world about sin, righteousness and judgment (John 16:8). That is not our job. We cannot make anyone feel their need for God; the Spirit can.
+
+Before he ascended, Jesus promised: "when the Holy Spirit comes upon you, you will receive power, and you will bear witness to me" (Acts 1:8). The same Spirit who raised Jesus lives in every believer. You do not go alone.
+
+## Listening as you go
+
+Ask God through the day to show you who he is already working in. Often it is the friend who asks a question about your weekend, the colleague going through a hard time, or the neighbor who mentions a funeral. Notice them.
+
+## Praying with people
+
+One of the simplest and most powerful things you can do is offer to pray for someone, right then. "I'm sorry you're going through that. Can I pray for you?" Few people say no, and many are moved that someone cared. Keep it short and simple, and follow up later: "How is your mother doing?"
+
+**This week:** pray daily for the names on your list, and offer to pray for one person in person.
+"""
+
+[[lessons.questions]]
+prompt = "What did Paul ask the Colossians to pray for?"
+choices = ["That God would open a door for the message and make it clear", "That he would win every debate", "That persecution would end"]
+answer = 0
+explanation = "Colossians 4:3–4. Paul depended on prayer, not technique."
+
+[[lessons.questions]]
+prompt = "According to John 16, who convicts the world about sin?"
+choices = ["The preacher", "The Holy Spirit", "The government"]
+answer = 1
+explanation = "That work belongs to the Spirit. Our part is to speak and to love."
+
+[[lessons.questions]]
+prompt = "What is a simple way to begin praying with someone?"
+choices = ["Wait until they come to church", "Offer to pray for them right away when they share a need", "Only pray for people in private"]
+answer = 1
+explanation = "A short prayer in the moment shows care, and opens the door to more."
+
+[[lessons]]
+slug = "starting-conversations"
+title = "Starting conversations"
+summary = "Learn from how Jesus spoke with the woman at the well: notice, ask, listen."
+minutes = 15
+passages = ["JHN.4.1-42", "COL.4.5-6"]
+body = """
+Many Christians freeze not at what to say about Jesus, but at how to get there. Jesus' conversation with a Samaritan woman in John 4 is a model.
+
+## Jesus started with something ordinary
+
+He was tired and thirsty, and he asked for a drink (John 4:7). He crossed social lines to do it: Jews avoided Samaritans, and men did not usually speak with women they didn't know in public. He began with the moment they shared.
+
+You can do the same. Ask about someone's day, their work, their family, what they are reading or watching. Be interested in people, not just in getting to "the point."
+
+## He moved from the ordinary to the spiritual
+
+From water, Jesus moved to "living water" (verse 10). He used what was in front of them to point to something deeper. Look for natural bridges:
+
+- After hearing about a hard week: "How do you keep going when things are like that?"
+- When someone mentions a loss: "What do you think happens after we die?"
+- When they ask about your weekend: mention church, and what you heard there.
+
+## He asked questions and listened
+
+Jesus let the woman speak, and answered her objections. Good questions open people up. Some to try:
+
+- "Do you have any spiritual beliefs?"
+- "Who do you think Jesus was?"
+- "If you could ask God one question, what would it be?"
+- "What would have to be true for you to consider following Jesus?"
+
+Then listen. Really listen. You will learn what matters to them, and earn the right to speak.
+
+## He spoke honestly about her life, and about himself
+
+Jesus gently brought up her life (verses 16–18), and then told her plainly who he was: the Messiah (verse 26). In time, conversations need to come to Jesus himself.
+
+## Let your speech be gracious
+
+Paul says to make the most of every opportunity, and to let our conversation always be "gracious and seasoned with salt" (Colossians 4:5–6). Kind, interesting, honest.
+
+**This week:** ask one of the questions above to someone on your list, and listen.
+"""
+
+[[lessons.questions]]
+prompt = "How did Jesus begin his conversation with the Samaritan woman?"
+choices = ["By telling her she was a sinner", "By asking her for a drink", "By quoting the law of Moses"]
+answer = 1
+explanation = "He began with an ordinary, shared moment, and crossed social barriers to do it."
+
+[[lessons.questions]]
+prompt = "What did Jesus use as a bridge to spiritual things?"
+choices = ["Water, which became \"living water\"", "The weather", "A miracle of bread"]
+answer = 0
+explanation = "He moved from the water in the well to the living water he gives."
+
+[[lessons.questions]]
+prompt = "According to Colossians 4:6, what should our conversation be like?"
+choices = ["Clever and winning every argument", "Gracious and seasoned with salt", "Short and to the point"]
+answer = 1
+explanation = "Kind and interesting, so that we know how to answer each person."
+
+[[lessons]]
+slug = "hard-questions"
+title = "Answering hard questions"
+summary = "Gentleness, respect, honesty, and pointing back to Jesus."
+minutes = 15
+passages = ["1PE.3.15-16", "2TI.2.24-26", "ACT.17.16-34", "JUD.1.22"]
+body = """
+Sooner or later, someone will ask a hard question. What about suffering? What about other religions? Isn't the Bible full of errors? How do you know Jesus rose from the dead?
+
+## Be ready, and be gentle
+
+Peter writes: always be prepared to give a reason for the hope that is in you, yet do it with gentleness and respect (1 Peter 3:15–16). Both halves matter. A true answer given with contempt is not a Christian answer.
+
+Paul tells Timothy that the Lord's servant must not be quarrelsome, but kind to everyone, patiently correcting opponents with gentleness (2 Timothy 2:24–25). The goal is not to win an argument but to win a person.
+
+## Ask what is behind the question
+
+Some questions are intellectual; some come from pain. "How can a good God allow suffering?" may mean "Why did my child die?" Ask: "That's a big question. What makes you ask?" Then listen. The answer may shape everything you say.
+
+## It's fine to say "I don't know"
+
+You do not need every answer. Say: "That's a good question. I don't know, but I'd like to find out. Can we talk about it again next week?" Then do your homework. Evangelia's Questions section is a place to start.
+
+## Point back to Jesus
+
+Many questions eventually lead back to one: who is Jesus, and did he rise from the dead? If Jesus rose, he is who he said he was, and that changes how we approach every other question. In Athens, Paul engaged the philosophers on their own terms, but ended with the resurrection (Acts 17:31).
+
+## Three common questions, briefly
+
+- **"Aren't all religions the same?"** They make very different claims about God, sin and salvation. Jesus' claim is unique: that God came to rescue us himself, by grace, not by our effort.
+- **"Why is there suffering?"** The Bible does not hide from it. God entered our suffering in Jesus and promises to end it. The cross shows that he is not distant.
+- **"Can I trust the Bible?"** We have far more early manuscripts of the New Testament than of other ancient works, and its accounts of Jesus were written within living memory of the events.
+
+Be merciful to those who waver (Jude 22). Doubt is not the end of faith; often it is the road to it.
+"""
+
+[[lessons.questions]]
+prompt = "In 1 Peter 3:15–16, how should we give a reason for our hope?"
+choices = ["Loudly and confidently", "With gentleness and respect", "Only if we are pastors"]
+answer = 1
+explanation = "Peter pairs readiness with gentleness and respect."
+
+[[lessons.questions]]
+prompt = "What is a good first response to a hard question?"
+choices = ["Give a long answer immediately", "Ask what is behind the question, and listen", "Change the subject"]
+answer = 1
+explanation = "Many questions carry pain or a personal story. Understanding comes before answering."
+
+[[lessons.questions]]
+prompt = "What should you do if you don't know the answer?"
+choices = ["Make something up", "Admit it, and offer to find out and talk again", "End the friendship"]
+answer = 1
+explanation = "Honesty builds trust, and a follow-up conversation keeps the door open."
+
+[[lessons]]
+slug = "different-people"
+title = "Different people, different conversations"
+summary = "Family, coworkers and friends of other faiths: the same gospel, a different starting point."
+minutes = 15
+passages = ["1CO.9.19-23", "ACT.17.22-31"]
+body = """
+Paul wrote, "To all people I have become all things, so that one way or another I may save some" (1 Corinthians 9:22). He never changed the message. He changed where he started, so that people could hear it.
+
+## Family
+
+Family often see us at our worst, so our lives speak loudest here. Be patient. Apologize when you get things wrong. Serve without an agenda. Look for honest moments rather than forcing a conversation at a holiday meal. Pray for them for the long haul. See the guide [Talking with family](/share/talking-with-family/).
+
+## Coworkers
+
+At work, trust is built slowly through good work, kindness and honesty. Respect your workplace's rules and your colleagues' time. Be open when asked about your weekend or how you cope with stress, and be ready to tell your story briefly. See [Talking with a coworker](/share/talking-with-a-coworker/).
+
+## Friends of other faiths
+
+Start by learning. Ask your friend what they believe and what it means to them, and listen carefully. Show respect for them as a person even where you disagree. Find common ground, and then speak clearly about Jesus: who he is, his death and his resurrection. In Athens, Paul began with an altar "To an unknown god" and ended with the risen Jesus (Acts 17:23, 31). See [Talking with a Muslim friend](/share/talking-with-a-muslim-friend/) for a worked example.
+
+## Friends with no faith
+
+Many people have never thought seriously about God. Questions are your friend here: "What do you think gives life meaning?" "Who do you think Jesus was?" Invite them to read one of the Gospels with you. Evangelia's plan [Meet Jesus: 7 days in John](/plans/meet-jesus/) is a good place to start.
+
+## One message, many doors
+
+Whoever you are speaking with, the heart of the message stays the same: God, sin, Jesus, response. Love the person in front of you, and let the conversation fit them.
+
+**This week:** choose one guide that fits someone on your list, and read it twice.
+"""
+
+[[lessons.questions]]
+prompt = "What did Paul change when he spoke with different people?"
+choices = ["The message itself", "Where he started, so people could hear the same message", "Nothing: he said the same words to everyone"]
+answer = 1
+explanation = "He became all things to all people, but the gospel he preached stayed the same."
+
+[[lessons.questions]]
+prompt = "How did Paul begin speaking to the people of Athens?"
+choices = ["By mocking their idols", "With an altar he had seen, inscribed \"To an unknown god\"", "By quoting the law of Moses"]
+answer = 1
+explanation = "He started from something they knew and ended with Jesus' resurrection (Acts 17:23, 31)."
+
+[[lessons.questions]]
+prompt = "What is a good first step with a friend of another faith?"
+choices = ["Ask what they believe and listen carefully", "Tell them they are wrong", "Avoid the subject completely"]
+answer = 0
+explanation = "Listening shows respect and helps you speak clearly about Jesus later."
+
+[[lessons]]
+slug = "inviting-a-response"
+title = "Inviting a response"
+summary = "How to ask someone if they want to follow Jesus, and what comes next."
+minutes = 15
+passages = ["ROM.10.9-13", "ACT.2.36-42", "MAT.28.19-20", "LUK.15.1-10"]
+body = """
+## Don't be afraid to ask
+
+At some point, the most loving thing you can do is ask: "Is there anything stopping you from trusting Jesus today?" Many people have never been asked.
+
+When Peter preached at Pentecost, the crowd asked, "What are we to do?" He answered clearly: repent and be baptized in the name of Jesus Christ for the forgiveness of sins (Acts 2:37–38).
+
+## What it means to respond
+
+Paul writes that if you declare with your lips that Jesus is Lord and believe in your heart that God raised him from the dead, you will be saved (Romans 10:9). Responding to Jesus means:
+
+- **Admitting** that we have sinned and need forgiveness.
+- **Believing** that Jesus died for our sins and rose again.
+- **Turning** from our own way and trusting Jesus as Lord.
+
+There are no magic words. But it often helps to pray together. You might say: "Would you like to pray now and tell God this? You can use your own words, or I can say a prayer and you can repeat it if it says what you mean."
+
+## If they say "not yet"
+
+That's fine. Thank them for being honest. Ask what is holding them back, keep praying, keep being a friend. Many people take years. Never let your friendship depend on their answer.
+
+## If they say yes
+
+Heaven rejoices (Luke 15:7, 10), and so should you. Then help them take the next steps Jesus gave in Matthew 28: becoming disciples, being baptized, and learning to obey him. In practice:
+
+- **Read the Bible together.** Start with the Gospel of John. Evangelia's reading plans can help.
+- **Introduce them to a church**, and go with them the first time.
+- **Talk about baptism** with a pastor.
+- **Teach them to pray**, simply and honestly.
+- **Help them tell someone else.** New believers are often the best evangelists.
+
+Evangelia's [Next steps](/next-steps/) page and the plan [First steps: 10 days for new believers](/plans/first-steps/) are made for this.
+
+## Keep going
+
+You have finished this course, but this is only the beginning. Keep praying for the names on your list. Keep your story ready. Keep asking good questions. And remember Jesus' promise: "I myself am with you every day, until the close of the age" (Matthew 28:20).
+"""
+
+[[lessons.questions]]
+prompt = "What did Peter tell the crowd to do at Pentecost?"
+choices = ["Repent and be baptized in the name of Jesus Christ", "Go home and think about it for a year", "Offer a sacrifice at the temple"]
+answer = 0
+explanation = "Acts 2:38. The response to the gospel is repentance and faith, shown in baptism."
+
+[[lessons.questions]]
+prompt = "According to Romans 10:9, what must a person believe in their heart?"
+choices = ["That they are a good person", "That God raised Jesus from the dead", "That all religions lead to God"]
+answer = 1
+explanation = "Confessing Jesus as Lord and believing God raised him from the dead."
+
+[[lessons.questions]]
+prompt = "How should you respond if your friend says \"not yet\"?"
+choices = ["Stop being their friend", "Pressure them until they agree", "Thank them, keep praying and keep being a friend"]
+answer = 2
+explanation = "Our friendship is not a strategy. God works in his time."

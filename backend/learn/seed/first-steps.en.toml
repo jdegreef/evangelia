@@ -1,0 +1,71 @@
+kind = "plan"
+slug = "first-steps"
+language = "en"
+title = "First steps: 10 days for new believers"
+summary = "Ten readings for anyone who has just started following Jesus: assurance, prayer, the Bible, church, baptism and sharing your faith."
+audience = "new_believers"
+body = """
+If you have recently put your trust in Jesus, welcome to God's family. This plan walks you through ten foundations of the Christian life, one each day.
+
+Read each passage slowly. Then pray about what you read, in your own words. If you can, read it with another Christian and talk about it together.
+"""
+
+[[days]]
+day = 1
+title = "You are forgiven"
+passages = ["ROM.5.1-11"]
+note = "Through Jesus we have peace with God. This peace does not rest on how you feel today, but on what Christ did when he died for us while we were still sinners."
+
+[[days]]
+day = 2
+title = "You are a new creation"
+passages = ["2CO.5.14-21"]
+note = "Anyone who is in Christ is a new creation. The old has gone. Thank God for the new life he has given you, and for the message of reconciliation he now gives you to share."
+
+[[days]]
+day = 3
+title = "Nothing can separate you"
+passages = ["ROM.8.28-39"]
+note = "Your salvation is held by God, not by your strength. Read verses 38 and 39 again and list the things Paul says cannot separate you from God's love."
+
+[[days]]
+day = 4
+title = "Learning to pray"
+passages = ["MAT.6.5-15"]
+note = "Jesus teaches us to pray to God as our Father, simply and honestly. Pray through the Lord's Prayer slowly today, one line at a time, in your own words."
+
+[[days]]
+day = 5
+title = "God's word"
+passages = ["PSA.119.1-16", "2TI.3.14-17"]
+note = "The Scriptures are God-breathed and useful for teaching and training. Choose a time and place to read the Bible each day. Start with one of the Gospels."
+
+[[days]]
+day = 6
+title = "Life together"
+passages = ["ACT.2.36-47"]
+note = "The first believers met together, learned from the apostles, shared meals and prayed. Following Jesus is not meant to be done alone. Find a church where the Bible is taught, and go this week."
+
+[[days]]
+day = 7
+title = "Baptism"
+passages = ["ROM.6.1-11", "ACT.8.26-40"]
+note = "Baptism is a picture of dying and rising with Christ, and a public sign of belonging to him. If you have not been baptized as a believer, talk with a pastor about it."
+
+[[days]]
+day = 8
+title = "When you fall"
+passages = ["1JN.1.5-10", "1JN.2.1-2"]
+note = "Christians still sin. When you do, don't hide: confess it to God, who is faithful to forgive. Jesus himself speaks to the Father on our behalf."
+
+[[days]]
+day = 9
+title = "The Holy Spirit"
+passages = ["GAL.5.13-26"]
+note = "God's Spirit lives in every believer, and grows his fruit in us: love, joy, peace and more. Which of these fruits would you like to see grow in your life? Ask God for it."
+
+[[days]]
+day = 10
+title = "Tell someone"
+passages = ["MRK.5.1-20"]
+note = "Jesus sent the healed man home to tell his own people what the Lord had done for him. Who could you tell about your new faith this week? Evangelia's course \"Sharing your faith\" can help."

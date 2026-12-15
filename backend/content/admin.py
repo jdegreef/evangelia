@@ -1,6 +1,8 @@
 from django.contrib import admin, messages
 from django.utils import timezone
 
+from editorial.admin import EditorialAdmin
+
 from .models import (
     Article,
     Guide,
@@ -25,13 +27,8 @@ class TopicAdmin(admin.ModelAdmin):
     inlines = [TopicTranslationInline]
 
 
-class EntryAdmin(admin.ModelAdmin):
-    list_display = ["title", "slug", "language", "status", "published_at"]
-    list_filter = ["language", "status", "source_type"]
-    search_fields = ["title", "slug", "summary"]
-    filter_horizontal = ["topics"]
-    prepopulated_fields = {"slug": ["title"]}
-
+# Drafts, publishing, translations: editorial/workflow.py.
+EntryAdmin = EditorialAdmin
 
 admin.site.register(Article, EntryAdmin)
 admin.site.register(Guide, EntryAdmin)
@@ -134,7 +131,7 @@ class StoryAdmin(EntryAdmin):
             {"fields": ["topics", "ochorus_links", "prayed_count", "encouraged_count"]},
         ),
     ]
-    actions = ["feature_today"]
+    actions = [*EntryAdmin.actions, "feature_today"]
 
     @admin.action(description="Feature from today")
     def feature_today(self, request, queryset):
