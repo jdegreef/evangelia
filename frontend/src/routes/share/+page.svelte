@@ -24,6 +24,11 @@
 	<Empty />
 {/if}
 
+<a class="card prayer-card" href={localizeHref('/prayer/')}>
+	<span class="card-title">{m.prayer_link()}</span>
+	<span class="card-summary">{m.prayer_link_text()}</span>
+</a>
+
 {#each groups as [kind, heading, intro] (kind)}
 	{@const rows = ofKind(kind)}
 	{#if rows.length}
@@ -45,6 +50,10 @@
 {/each}
 
 <style>
+	.prayer-card {
+		margin-top: 1.5rem;
+		max-width: 36rem;
+	}
 	.group {
 		margin-top: 2.5rem;
 	}

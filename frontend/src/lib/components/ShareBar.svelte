@@ -1,4 +1,5 @@
 <script lang="ts">
+	import SaveButton from '$lib/components/SaveButton.svelte';
 	import SendToFriend from '$lib/components/SendToFriend.svelte';
 	import { m } from '$lib/paraglide/messages';
 	import { shareLinks } from '$lib/testimonies';
@@ -23,6 +24,7 @@
 <section class="no-print mt-10">
 	<h2 class="panel-label">{heading}</h2>
 	<div class="flex flex-wrap gap-2">
+		<SaveButton {title} />
 		{#each shareLinks(url, text) as [name, href] (name)}
 			<a class="pill" {href} target="_blank" rel="noopener">{name}</a>
 		{/each}

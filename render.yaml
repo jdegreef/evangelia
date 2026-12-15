@@ -97,6 +97,14 @@ services:
       - path: /*
         name: X-Frame-Options
         value: SAMEORIGIN
+      # The church widget (frontend/static/embed.js) frames /embed/ on other
+      # sites. Where frame-ancestors is set, browsers ignore X-Frame-Options.
+      - path: /embed/*
+        name: Content-Security-Policy
+        value: frame-ancestors *
+      - path: /es/embed/*
+        name: Content-Security-Policy
+        value: frame-ancestors *
       - path: /_app/immutable/*
         name: Cache-Control
         value: public, max-age=31536000, immutable
