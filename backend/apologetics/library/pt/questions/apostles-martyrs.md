@@ -1,0 +1,39 @@
+---
+title: Os apóstolos morreriam por uma mentira?
+summary: As pessoas morrem por crenças falsas, mas não por afirmações que sabem ter inventado. Os apóstolos estavam em posição de saber se tinham visto Jesus ressuscitado, e preferiram sofrer a negar isso.
+category: jesus
+order: 110
+passages: ACT.4.18-20, ACT.5.40-41, ACT.12.2, 2CO.11.24-25, ACT.2.32
+related: did-jesus-rise, empty-tomb, hallucinations, christian-hypocrites
+---
+Muitas pessoas morreram pelas suas crenças, incluindo crenças falsas. Então por que os cristãos apontam para o sofrimento dos apóstolos?
+
+- **Os apóstolos não eram só crentes; eram testemunhas.** Eles afirmavam ter visto, tocado e comido com Jesus ressuscitado. Sabiam se isso era verdade.
+- **Eles sofreram por isso.** Foram ameaçados, açoitados e presos, e responderam: "não podemos ficar calados sobre as coisas que vimos e ouvimos" ([Atos 4:20](owb:ACT.4.18-20)). Tiago foi executado ([Atos 12:2](owb:ACT.12.2)). Paulo foi espancado, apedrejado e sofreu naufrágios ([2 Coríntios 11:24-25](owb:2CO.11.24-25)).
+- **Ninguém cedeu.** Uma conspiração de mentirosos normalmente se desfaz sob pressão. Nenhum deles jamais disse: "Nós inventamos tudo."
+
+Isso não prova a ressurreição sozinho, mas mostra que os apóstolos acreditavam sinceramente que tinham visto Jesus vivo. Mentiras normalmente não produzem mártires; enganos raramente produzem tantas testemunhas concordando sobre os mesmos acontecimentos.
+
+<!-- essay -->
+
+"As pessoas morrem por mentiras o tempo todo. Veja os homens-bomba." Essa é uma resposta comum quando os cristãos mencionam a disposição dos apóstolos de morrer. É uma objeção justa, e ajuda a esclarecer o argumento.
+
+## Crentes e testemunhas
+
+Uma pessoa pode morrer por uma crença falsa se pensa sinceramente que ela é verdadeira. Um homem-bomba acredita no que lhe ensinaram. Mas a crença dele se apoia no que outros lhe disseram. Os apóstolos eram diferentes. A mensagem deles não era uma teoria transmitida por outros; era o seu próprio testemunho. "Foi este Jesus que Deus ressuscitou, e todos nós somos testemunhas disso" ([Atos 2:32](owb:ACT.2.32)). Eles diziam ter andado, conversado e comido com Jesus depois da sua morte.
+
+Portanto, os apóstolos estavam em posição de saber se a sua afirmação era verdadeira. Se tivessem roubado o corpo ou inventado as aparições, saberiam que era mentira. Às vezes as pessoas morrem pelo que *acreditam* ser verdade. É muito difícil encontrar pessoas que morram pelo que *sabem* ser falso, sem ganhar nada com isso.
+
+## O que eles sofreram
+
+O livro de Atos registra o preço desde o início. Depois de curar um homem coxo, Pedro e João receberam a ordem de "não falar nem ensinar de modo nenhum em nome de Jesus". Eles responderam: "não podemos ficar calados sobre as coisas que vimos e ouvimos" ([Atos 4:18-20](owb:ACT.4.18-20)). Pouco depois, os apóstolos foram açoitados, e "saíram do Sinédrio cheios de alegria: tinham sido considerados dignos de sofrer humilhação por causa do Nome" ([Atos 5:40-41](owb:ACT.5.40-41)). Herodes "executou Tiago, irmão de João, à espada" ([Atos 12:2](owb:ACT.12.2)).
+
+Paulo lista os seus próprios sofrimentos: "Cinco vezes as autoridades judaicas me deram os quarenta açoites menos um. Três vezes fui espancado com varas; uma vez fui apedrejado; três vezes o meu navio naufragou" ([2 Coríntios 11:24-25](owb:2CO.11.24-25)).
+
+## O que a história acrescenta
+
+Os detalhes de como a maioria dos apóstolos morreu vêm da tradição posterior, e algumas tradições são mais confiáveis do que outras. Fontes antigas, como Clemente de Roma (por volta de 95 d.C.), e escritores posteriores relatam que Pedro e Paulo foram executados em Roma sob Nero. Sejam quais forem os detalhes exatos de cada apóstolo, está claro que eles viveram vidas de dificuldade e perigo, e que nenhum deles jamais se retratou.
+
+## Por que isso importa
+
+Conspirações são difíceis de manter. Sob ameaça de morte, as pessoas tendem a confessar. Mesmo assim, nenhum dos apóstolos jamais disse que a ressurreição foi inventada. A transformação deles, de homens assustados e escondidos em testemunhas ousadas, é um dos fatos que qualquer teoria precisa explicar. A explicação mais simples é que eles realmente viram o que disseram ter visto (veja [Jesus ressuscitou dos mortos?](/questions/did-jesus-rise/)).
