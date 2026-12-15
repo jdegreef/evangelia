@@ -4,7 +4,7 @@
 
 `GET /api/search/?q=…&language=en` searches everything registered in
 `backend/search/registry.py`: questions, articles, guides, testimonies and the Share resources (presentations, conversation guides, next steps) today.
-On Postgres it is full-text search with English or Spanish stemming, ranked so
+On Postgres it is full-text search with English, Spanish or Portuguese stemming, ranked so
 a word in a title counts for more than one in a body. It also looks up
 Scripture: a reference ("John 3:16", "juan 3:16-18", "JHN.3.16") returns the
 passage, and other words return the verses that contain them, exact phrase

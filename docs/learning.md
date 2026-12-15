@@ -49,8 +49,8 @@ in Keynote and Google Slides.
 
 `backend/learn/seed/*.toml` holds the first course ("Sharing your faith",
 8 lessons), two reading plans ("Meet Jesus: 7 days in John", "First steps: 10
-days for new believers") and a small-group presentation, in English and
-Spanish. Migration `learn.0002` loads them once as drafts, and `learn.0003`
+days for new believers") and a small-group presentation, in English,
+Spanish and Portuguese. Migration `learn.0002` loads them once as drafts, and `learn.0003`
 publishes them (James approved them on 2026-12-15). Every deploy then runs
 `load_learning_seed --publish` (from `release`): a new TOML file added to
 `learn/seed/` is created **published** on the next deploy, and a piece that
@@ -67,7 +67,7 @@ Run on every deploy (`release`): groups **Writers**, **Translators** and
 - Editors (and superusers, and the accounts in `ADMIN_EMAILS`) publish with
   the **Publish** action or by saving as published. A story can't be published
   without its source.
-- **Start a Spanish translation** (or English) copies a piece into the other
+- **Start a Spanish (or Portuguese, or English) translation** copies a piece into that
   language as a draft, with a course's lessons and quiz or a plan's days, for a
   translator to work on. The **In languages** column and the **Not yet in …**
   filter show what still needs translating.
