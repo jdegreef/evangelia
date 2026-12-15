@@ -4,6 +4,7 @@ from django.utils import timezone
 from rest_framework.test import APIClient
 
 from content.models import Article, Story, Topic, TopicTranslation
+from learn.models import Course, Presentation, ReadingPlan
 from scripture import lookup
 
 
@@ -15,6 +16,10 @@ def publish(model, **fields):
 class SearchApiTests(TestCase):
     def setUp(self):
         cache.clear()
+        # Migrations publish the starter course, plans and deck; these tests
+        # count on a site holding only the rows made here.
+        for model in (Course, Presentation, ReadingPlan):
+            model.objects.all().delete()
         self.client = APIClient()
         topic = Topic.objects.create(slug="resurrection")
         TopicTranslation.objects.create(

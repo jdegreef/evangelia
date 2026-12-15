@@ -210,7 +210,7 @@ class PresentationAndPlanTests(TestCase):
         self.assertEqual(self.client.get(missing).status_code, 404)
 
     def test_plan_days_and_progress(self):
-        load(apps.get_model, publish=True)
+        load(apps.get_model, publish=True)  # after clear_starter_content()
         data = self.client.get("/api/learn/plans/meet-jesus/?language=en").json()
         self.assertEqual(len(data["days"]), 7)
         self.assertEqual(data["days"][0]["passages"], ["JHN.1.1-18"])
@@ -223,9 +223,14 @@ class PresentationAndPlanTests(TestCase):
 
 
 class SeedTests(TestCase):
-    def test_migration_loaded_the_starter_content_as_drafts(self):
+    def test_migrations_loaded_and_published_the_starter_content(self):
         course = Course.objects.get(slug="sharing-your-faith", language="es")
-        self.assertEqual(course.status, "draft")
+        self.assertEqual(course.status, "published")
+        self.assertIsNotNone(course.published_at)
+        self.assertFalse(
+            ReadingPlan.objects.exclude(status="published").exists()
+            or Presentation.objects.exclude(status="published").exists()
+        )
         self.assertEqual(course.lessons.count(), 8)
         self.assertTrue(
             all(lesson.questions.count() >= 3 for lesson in course.lessons.all())
@@ -377,9 +382,6 @@ class SearchTests(TestCase):
         cache.clear()
 
     def test_published_courses_and_lessons_are_searchable(self):
-        Course.objects.filter(slug="sharing-your-faith").update(
-            status="published", published_at=NOW
-        )
         found = APIClient().get("/api/search/?q=ambassador&language=en").json()
         paths = [r["path"] for r in found["results"]]
         self.assertIn("/courses/sharing-your-faith/why-share/", paths)
