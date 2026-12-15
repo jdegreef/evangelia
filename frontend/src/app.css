@@ -17,6 +17,9 @@
 @import '@fontsource/gentium-book-plus/400.css';
 @import '@fontsource/gentium-book-plus/400-italic.css';
 @import '@fontsource/gentium-book-plus/700.css';
+/* Atkinson Hyperlegible Next, for the reader who picks the Readable typeface
+   (Open Word Bible's choice). Its files load only when that face is used. */
+@import '@fontsource-variable/atkinson-hyperlegible-next';
 
 @theme {
 	--font-display: 'Fraunces Variable', 'Gentium Book Plus', Georgia, 'Times New Roman', serif;
@@ -79,8 +82,29 @@
 	--shadow-card: 0 6px 20px -12px rgb(90 70 40 / 0.35);
 	--shadow-pop: 0 14px 36px -8px rgb(90 70 40 / 0.25);
 }
+/* Lamplight, the family's dark ground. The reader's choice (the header's Aa
+   panel, $lib/appearance) sets data-theme on <html> before first paint; with
+   no script, the page follows the device. Keep the two dark blocks the same
+   (appearance.test.ts checks it). */
+:root[data-theme='dark'] {
+	color-scheme: dark;
+	--bg: #16130f;
+	--surface: #201b15;
+	--surface-2: #2a241c;
+	--text: #ece3d4;
+	--muted: #ab9f8b;
+	--line: #2d261d;
+	--line-strong: #7c7060;
+	--accent: #ec958a;
+	--accent-contrast: #16130f;
+	--accent-soft: #33201d;
+	--accent-soft-border: #4f2f2a;
+	--gold: #e0b45c;
+	--shadow-card: 0 6px 20px -12px rgb(0 0 0 / 0.55);
+	--shadow-pop: 0 14px 36px -8px rgb(0 0 0 / 0.55);
+}
 @media (prefers-color-scheme: dark) {
-	:root {
+	:root:not([data-theme]) {
 		color-scheme: dark;
 		--bg: #16130f;
 		--surface: #201b15;
@@ -98,6 +122,231 @@
 		--shadow-pop: 0 14px 36px -8px rgb(0 0 0 / 0.55);
 	}
 }
+/* Sepia: warm parchment for long reading, as on Open Word Bible and Ochorus. */
+:root[data-theme='sepia'] {
+	--bg: #f4ecd8;
+	--surface: #fbf5e6;
+	--surface-2: #ece0c8;
+	--text: #40331f;
+	--muted: #716048;
+	--line: #ddcfb1;
+	--line-strong: #8d7b57;
+	--accent-soft: #efdccf;
+	--accent-soft-border: #e0c3b3;
+	--gold: #7f5a14;
+	--shadow-card: 0 6px 20px -12px rgb(80 60 30 / 0.4);
+	--shadow-pop: 0 14px 36px -8px rgb(80 60 30 / 0.3);
+}
+/* Night: near-black with dimmed text and a gold accent, for reading in the
+   dark (Open Word Bible's night). */
+:root[data-theme='night'] {
+	color-scheme: dark;
+	--bg: #000000;
+	--surface: #0e0d0c;
+	--surface-2: #171512;
+	--text: #d4cec4;
+	--muted: #958d80;
+	--line: #27241f;
+	--line-strong: #6b6357;
+	--accent: #e0b45c;
+	--accent-contrast: #000000;
+	--accent-soft: #241c0e;
+	--accent-soft-border: #3d3018;
+	--gold: #e0b45c;
+	--shadow-card: 0 6px 20px -12px rgb(0 0 0 / 0.7);
+	--shadow-pop: 0 14px 36px -8px rgb(0 0 0 / 0.8);
+}
+/* High contrast: black on white, strong edges, links always underlined. */
+:root[data-theme='contrast'] {
+	--bg: #ffffff;
+	--surface: #ffffff;
+	--surface-2: #ffffff;
+	--text: #000000;
+	--muted: #2b2b2b;
+	--line: #000000;
+	--line-strong: #000000;
+	--accent: #6b1d18;
+	--accent-contrast: #ffffff;
+	--accent-soft: #f6e3e0;
+	--accent-soft-border: #6b1d18;
+	--gold: #000000;
+	--shadow-card: none;
+	--shadow-pop: 0 0 0 2px #000000;
+}
+:root[data-theme='contrast'] a {
+	text-decoration: underline;
+}
+
+/* Colour palettes, Ochorus's library palettes: each re-tints the grounds and
+   the accent in light and dark, and only the accent in sepia. Night and high
+   contrast keep their own colours. No attribute is Evangelia's own oxblood. */
+/* Cathedral: navy over cool stone. */
+:root[data-theme='light'][data-palette='cathedral'] {
+	--bg: #f5f6f8;
+	--surface: #ffffff;
+	--surface-2: #eaedf2;
+	--line: #dce1e9;
+	--accent: #1f3a6e;
+	--accent-soft: #e6ebf5;
+	--accent-soft-border: #cdd6e8;
+}
+:root[data-theme='sepia'][data-palette='cathedral'] {
+	--accent: #1f3a6e;
+	--accent-soft: #e6ebf5;
+	--accent-soft-border: #cdd6e8;
+}
+:root[data-theme='dark'][data-palette='cathedral'] {
+	--bg: #10141c;
+	--surface: #171c26;
+	--surface-2: #1f2531;
+	--line: #262d3a;
+	--accent: #93b4ee;
+	--accent-soft: #1a2335;
+	--accent-soft-border: #2c3a55;
+	--accent-contrast: #10141c;
+}
+/* Olive Grove: green over linen. */
+:root[data-theme='light'][data-palette='olive'] {
+	--bg: #f6f5ee;
+	--surface: #ffffff;
+	--surface-2: #ecebdf;
+	--line: #e0dfcd;
+	--accent: #2f5a3a;
+	--accent-soft: #e4efe5;
+	--accent-soft-border: #cfe0d2;
+}
+:root[data-theme='sepia'][data-palette='olive'] {
+	--accent: #2f5a3a;
+	--accent-soft: #e4efe5;
+	--accent-soft-border: #cfe0d2;
+}
+:root[data-theme='dark'][data-palette='olive'] {
+	--bg: #121510;
+	--surface: #1a1e17;
+	--surface-2: #232820;
+	--line: #282e24;
+	--accent: #9fd0a8;
+	--accent-soft: #1c2a1f;
+	--accent-soft-border: #2f4533;
+	--accent-contrast: #121510;
+}
+/* Hearth: ember over warm clay. */
+:root[data-theme='light'][data-palette='hearth'] {
+	--bg: #fbf4ec;
+	--surface: #ffffff;
+	--surface-2: #f5e9dc;
+	--line: #ecdcc9;
+	--accent: #8c3b1e;
+	--accent-soft: #f6e6dd;
+	--accent-soft-border: #ebcfbf;
+}
+:root[data-theme='sepia'][data-palette='hearth'] {
+	--accent: #8c3b1e;
+	--accent-soft: #f6e6dd;
+	--accent-soft-border: #ebcfbf;
+}
+:root[data-theme='dark'][data-palette='hearth'] {
+	--bg: #1a120e;
+	--surface: #231915;
+	--surface-2: #2d211b;
+	--line: #33261e;
+	--accent: #eba98a;
+	--accent-soft: #33211a;
+	--accent-soft-border: #4d3226;
+	--accent-contrast: #1a120e;
+}
+/* Dawn: violet over blush. */
+:root[data-theme='light'][data-palette='dawn'] {
+	--bg: #fbf6f6;
+	--surface: #ffffff;
+	--surface-2: #f4ebec;
+	--line: #ecdfe1;
+	--accent: #6b3a7a;
+	--accent-soft: #f1e8f4;
+	--accent-soft-border: #e2d2e8;
+}
+:root[data-theme='sepia'][data-palette='dawn'] {
+	--accent: #6b3a7a;
+	--accent-soft: #f1e8f4;
+	--accent-soft-border: #e2d2e8;
+}
+:root[data-theme='dark'][data-palette='dawn'] {
+	--bg: #17121a;
+	--surface: #201924;
+	--surface-2: #2a212f;
+	--line: #2f2535;
+	--accent: #d3a8e6;
+	--accent-soft: #2b1f33;
+	--accent-soft-border: #44314f;
+	--accent-contrast: #17121a;
+}
+/* Monastery: slate over grey stone. */
+:root[data-theme='light'][data-palette='monastery'] {
+	--bg: #f6f6f4;
+	--surface: #ffffff;
+	--surface-2: #ececea;
+	--line: #e0e0dc;
+	--accent: #3b4a5c;
+	--accent-soft: #e8ecf0;
+	--accent-soft-border: #d3dbe3;
+}
+:root[data-theme='sepia'][data-palette='monastery'] {
+	--accent: #3b4a5c;
+	--accent-soft: #e8ecf0;
+	--accent-soft-border: #d3dbe3;
+}
+:root[data-theme='dark'][data-palette='monastery'] {
+	--bg: #141414;
+	--surface: #1c1c1c;
+	--surface-2: #252525;
+	--line: #2a2a2a;
+	--accent: #a9bdd4;
+	--accent-soft: #1e252d;
+	--accent-soft-border: #33404d;
+	--accent-contrast: #141414;
+}
+
+/* Text size, typeface, line spacing and motion (Open Word Bible's reading
+   settings). Size scales the root, so every rem in the site follows. */
+:root {
+	--leading: 1;
+}
+:root[data-size='s'] {
+	font-size: 90%;
+}
+:root[data-size='l'] {
+	font-size: 112%;
+}
+:root[data-size='xl'] {
+	font-size: 125%;
+}
+:root[data-size='xxl'] {
+	font-size: 140%;
+}
+:root[data-leading='compact'] {
+	--leading: 0.9;
+}
+:root[data-leading='roomy'] {
+	--leading: 1.15;
+}
+/* Modern: the interface face for reading too. Readable: Atkinson
+   Hyperlegible Next everywhere, headings included, for legibility over voice.
+   Set on body so the house stacks in @theme stay as they are. */
+:root[data-font='modern'] body {
+	--font-serif: var(--font-sans);
+}
+:root[data-font='readable'] body {
+	--font-serif: 'Atkinson Hyperlegible Next Variable', 'Hanken Grotesk Variable', ui-sans-serif, system-ui, sans-serif;
+	--font-sans: var(--font-serif);
+	--font-display: var(--font-serif);
+}
+:root[data-motion='reduce'] *,
+:root[data-motion='reduce'] *::before,
+:root[data-motion='reduce'] *::after {
+	transition: none !important;
+	animation: none !important;
+	scroll-behavior: auto !important;
+}
 
 html {
 	-webkit-text-size-adjust: 100%;
@@ -108,7 +357,9 @@ body {
 	margin: 0;
 	background: var(--bg);
 	color: var(--text);
-	font: 17px/1.6 var(--font-sans);
+	font-family: var(--font-sans);
+	font-size: 1.0625rem;
+	line-height: calc(1.6 * var(--leading));
 	-webkit-font-smoothing: antialiased;
 }
 a {
@@ -680,7 +931,7 @@ footer.site [aria-current] {
 	max-width: 42rem;
 	font-family: var(--font-serif);
 	font-size: 1.18rem;
-	line-height: 1.7;
+	line-height: calc(1.7 * var(--leading));
 }
 .reading p,
 .reading ul,
@@ -721,7 +972,7 @@ footer.site [aria-current] {
 	margin: 0 0 18px;
 	font-family: var(--font-serif);
 	font-size: 1.12rem;
-	line-height: 1.7;
+	line-height: calc(1.7 * var(--leading));
 }
 .passage sup {
 	font-family: var(--font-sans);
@@ -1019,8 +1270,18 @@ footer.site .foot-link:hover {
 	/* Paper grain: a faint fibre noise for the footer and hero grounds. */
 	--paper-grain: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .35 0 0 0 0 .27 0 0 0 0 .16 0 0 0 .09 0'/%3E%3C/filter%3E%3Crect width='160' height='160' filter='url(%23n)'/%3E%3C/svg%3E");
 }
+:root:is([data-theme='dark'], [data-theme='night']) {
+	--art-sky: color-mix(in srgb, var(--accent) 16%, var(--bg));
+	--art-glow: color-mix(in srgb, var(--gold) 45%, var(--bg));
+	--art-sun: color-mix(in srgb, var(--gold) 70%, var(--bg));
+	--art-far: color-mix(in srgb, var(--accent) 22%, var(--surface-2));
+	--art-mid: color-mix(in srgb, var(--accent) 10%, var(--surface));
+	--art-road: color-mix(in srgb, var(--gold) 22%, var(--surface));
+	--art-line: color-mix(in srgb, var(--gold) 60%, var(--bg));
+	--paper-grain: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 1 0 0 0 0 .9 0 0 0 0 .75 0 0 0 .05 0'/%3E%3C/filter%3E%3Crect width='160' height='160' filter='url(%23n)'/%3E%3C/svg%3E");
+}
 @media (prefers-color-scheme: dark) {
-	:root {
+	:root:not([data-theme]) {
 		--art-sky: color-mix(in srgb, var(--accent) 16%, var(--bg));
 		--art-glow: color-mix(in srgb, var(--gold) 45%, var(--bg));
 		--art-sun: color-mix(in srgb, var(--gold) 70%, var(--bg));

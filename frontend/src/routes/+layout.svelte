@@ -13,6 +13,8 @@
 	import SearchDialog from '$lib/components/SearchDialog.svelte';
 	import VersePreview from '$lib/components/VersePreview.svelte';
 	import FeedbackLink from '$lib/components/FeedbackLink.svelte';
+	import AppearanceMenu from '$lib/components/AppearanceMenu.svelte';
+	import { initAppearance } from '$lib/appearance.svelte';
 	import { isSearchShortcut, openSearch, searchUi } from '$lib/searchUi.svelte';
 	import { CF_ANALYTICS_TOKEN, LOGIA_URL, OCHORUS_URL, OWB_SITE_URL, SITE_URL } from '$lib/config';
 	import { alternates, analyticsTag } from '$lib/seo';
@@ -23,6 +25,7 @@
 	// Ask Evangelia is listed only once the API says it is on (docs/ask.md).
 	let askOn = $state(false);
 	onMount(() => {
+		initAppearance();
 		restore();
 		askEnabled().then((on) => (askOn = on));
 		// The app installs and keeps pages for offline (src/service-worker.ts).
@@ -165,6 +168,7 @@
 					><circle cx="11" cy="11" r="6.5" /><path d="M16 16l4.5 4.5" /></svg
 				></button
 			>
+			<AppearanceMenu />
 			<a
 				class="tool-btn"
 				href={localizeHref(switchTo(other), { locale: other })}
@@ -222,6 +226,8 @@
 					<li><a href={localizeHref('/saved/')}>{m.saved_title()}</a></li>
 					<li><a href={localizeHref('/churches/')}>{m.churches_title()}</a></li>
 					<li><a href={localizeHref('/for/')}>{m.hubs_title()}</a></li>
+					<li><a href={localizeHref('/settings/')}>{m.appearance_title()}</a></li>
+					<li><a href={localizeHref('/style-guide/')}>{m.style_guide_title()}</a></li>
 					{#if install.prompt}<li><button type="button" class="foot-link" onclick={installApp}>{m.install_app()}</button></li>{/if}
 				</ul>
 			</nav>

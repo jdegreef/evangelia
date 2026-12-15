@@ -1,7 +1,8 @@
 /**
  * Gentle motion: cards, tiles and set-apart verses fade up a little as they
  * come into view. Only when the reader has not asked for reduced motion, and
- * only once the page's script runs, so prerendered pages never hide anything.
+ * only when the reader has not turned motion off in the Aa panel,
+ * and only once the page's script runs, so prerendered pages never hide anything.
  */
 const SELECTOR = '.card, .tile, .verse-art, .cover-item, .block-head';
 
@@ -10,6 +11,8 @@ let observer: IntersectionObserver | null = null;
 export function watchReveals(root: ParentNode = document): void {
 	if (typeof window === 'undefined' || !('IntersectionObserver' in window)) return;
 	if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+	// The reader's own choice in the Aa panel ($lib/appearance).
+	if (document.documentElement.dataset.motion === 'reduce') return;
 	document.documentElement.classList.add('motion');
 	observer ??= new IntersectionObserver(
 		(entries) => {
