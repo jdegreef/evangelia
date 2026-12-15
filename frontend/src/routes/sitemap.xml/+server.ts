@@ -17,6 +17,7 @@ const SECTIONS = [
 	'/glossary/',
 	'/testimonies/',
 	'/share/',
+	'/new/',
 	'/articles/',
 	'/guides/',
 	'/library/',
