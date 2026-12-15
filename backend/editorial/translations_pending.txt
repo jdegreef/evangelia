@@ -4,11 +4,8 @@ pt apologetics/library/pt/questions/aliens.md
 pt apologetics/library/pt/questions/animal-suffering.md
 pt apologetics/library/pt/questions/anxiety.md
 pt apologetics/library/pt/questions/apocrypha.md
-pt apologetics/library/pt/questions/apostles-martyrs.md
 pt apologetics/library/pt/questions/are-the-gospels-reliable.md
-pt apologetics/library/pt/questions/assurance.md
 pt apologetics/library/pt/questions/baptism.md
-pt apologetics/library/pt/questions/become-a-christian.md
 pt apologetics/library/pt/questions/bible-translations.md
 pt apologetics/library/pt/questions/born-a-christian.md
 pt apologetics/library/pt/questions/can-god-do-anything.md
@@ -21,8 +18,6 @@ pt apologetics/library/pt/questions/crutch.md
 pt apologetics/library/pt/questions/denominations.md
 pt apologetics/library/pt/questions/depression.md
 pt apologetics/library/pt/questions/did-jesus-get-it-wrong.md
-pt apologetics/library/pt/questions/did-jesus-really-die.md
-pt apologetics/library/pt/questions/empty-tomb.md
 pt apologetics/library/pt/questions/evolution.md
 pt apologetics/library/pt/questions/exodus.md
 pt apologetics/library/pt/questions/fairies-and-gods.md
@@ -34,9 +29,6 @@ pt apologetics/library/pt/questions/god-and-man.md
 pt apologetics/library/pt/questions/god-of-the-gaps.md
 pt apologetics/library/pt/questions/good-from-suffering.md
 pt apologetics/library/pt/questions/good-teacher.md
-pt apologetics/library/pt/questions/grief.md
-pt apologetics/library/pt/questions/hallucinations.md
-pt apologetics/library/pt/questions/heaven.md
 pt apologetics/library/pt/questions/holy-spirit.md
 pt apologetics/library/pt/questions/how-to-read-the-bible.md
 pt apologetics/library/pt/questions/hurt-by-church.md
@@ -47,7 +39,6 @@ pt apologetics/library/pt/questions/is-hell-fair.md
 pt apologetics/library/pt/questions/is-suffering-punishment.md
 pt apologetics/library/pt/questions/jesus-in-the-old-testament.md
 pt apologetics/library/pt/questions/karma-and-grace.md
-pt apologetics/library/pt/questions/life-after-death.md
 pt apologetics/library/pt/questions/loneliness.md
 pt apologetics/library/pt/questions/lost-gospels.md
 pt apologetics/library/pt/questions/meaning-of-life.md
@@ -61,7 +52,6 @@ pt apologetics/library/pt/questions/second-coming.md
 pt apologetics/library/pt/questions/sex-and-marriage.md
 pt apologetics/library/pt/questions/shame.md
 pt apologetics/library/pt/questions/slavery.md
-pt apologetics/library/pt/questions/soul.md
 pt apologetics/library/pt/questions/spiritual-not-religious.md
 pt apologetics/library/pt/questions/virgin-birth.md
 pt apologetics/library/pt/questions/western-religion.md
@@ -74,7 +64,6 @@ pt apologetics/library/pt/questions/who-wrote-the-gospels.md
 pt apologetics/library/pt/questions/why-church.md
 pt apologetics/library/pt/questions/why-is-god-hidden.md
 pt apologetics/library/pt/questions/why-pray.md
-pt apologetics/library/pt/questions/why-the-resurrection-matters.md
 pt apologetics/library/pt/questions/why-worship.md
 pt apologetics/library/pt/questions/wishful-thinking.md
 pt apologetics/library/pt/questions/women.md
