@@ -59,7 +59,7 @@
 		['/library/', m.nav_library],
 		['/about/', m.nav_about]
 	] as const;
-	const names: Record<string, string> = { en: 'English', es: 'Español' };
+	const names: Record<string, string> = { en: 'English', es: 'Español', pt: 'Português' };
 	const here = $derived(deLocalizeHref(page.url.pathname));
 	const embedded = $derived(here.startsWith('/embed/'));
 	const current = (href: string) => (here.startsWith(href) ? 'page' : undefined);
@@ -68,9 +68,9 @@
 	const languages = $derived((page.data as { languages?: string[] }).languages);
 	const switchTo = (locale: string) =>
 		!languages || languages.includes(locale) ? here : here.replace(/[^/]+\/$/, '');
-	// The header's language button goes to the next language, as a phone's
-	// header has room for one button; the footer lists them all.
-	const other = $derived(locales.find((l) => l !== getLocale()) ?? getLocale());
+	// The header's language button goes to the next language in turn, as a
+	// phone's header has room for one button; the footer lists them all.
+	const other = $derived(locales[(locales.indexOf(getLocale()) + 1) % locales.length]);
 
 	let menuOpen = $state(false);
 	afterNavigate(() => (menuOpen = false));
@@ -99,7 +99,7 @@
 		};
 	});
 	const ochorus = $derived(getLocale() === 'en' ? `${OCHORUS_URL}/` : `${OCHORUS_URL}/${getLocale()}/`);
-	const ogLocales: Record<string, string> = { en: 'en_US', es: 'es_LA' };
+	const ogLocales: Record<string, string> = { en: 'en_US', es: 'es_LA', pt: 'pt_BR' };
 
 	function onKeydown(event: KeyboardEvent) {
 		if (!searchUi.open && isSearchShortcut(event)) {

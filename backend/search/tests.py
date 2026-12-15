@@ -160,6 +160,9 @@ class ReferenceTests(TestCase):
         cases = {
             "John 3:16": "JHN.3.16",
             "juan 3:16-18": "JHN.3.16-18",
+            "João 3:16": "JHN.3.16",
+            "1 coríntios 15": "1CO.15",
+            "Cântico dos Cânticos 2:1": "SNG.2.1",
             "1 Corinthians 15": "1CO.15",
             "1 corintios 15:3": "1CO.15.3",
             "Génesis 1:1": "GEN.1.1",
