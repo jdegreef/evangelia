@@ -25,7 +25,7 @@ La arqueología no puede probar que Dios habló ni que Jesús resucitó. Pero s�
 
 ## El mundo del Nuevo Testamento
 
-**La Piedra de Pilato** (hallada en Cesarea en 1961). Una inscripción que nombra a «Poncio Pilato, prefecto de Judea», el gobernador que condenó a Jesús ([Lucas 3:1](owb:LUK.3.1)).
+**La Piedra de Pilato** (hallada en Cesarea en 1961). Una inscripción que nombra a Poncio Pilato como prefecto de Judea, el gobernador que condenó a Jesús ([Lucas 3:1](owb:LUK.3.1)).
 
 **El osario de Caifás** (hallado en Jerusalén en 1990). Una caja de huesos decorada con la inscripción «José hijo de Caifás», ampliamente identificada con el sumo sacerdote del juicio de Jesús.
 
