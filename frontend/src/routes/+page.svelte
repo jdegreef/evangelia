@@ -3,6 +3,9 @@
 	import EntryList from '$lib/components/EntryList.svelte';
 	import TestimonyCard from '$lib/components/TestimonyCard.svelte';
 	import TestimonyGrid from '$lib/components/TestimonyGrid.svelte';
+	import HeroArt from '$lib/components/art/HeroArt.svelte';
+	import Icon, { type IconName } from '$lib/components/Icon.svelte';
+	import VerseArt from '$lib/components/VerseArt.svelte';
 	import { m } from '$lib/paraglide/messages';
 	import { getLocale, localizeHref } from '$lib/paraglide/runtime';
 	import { SITE_URL } from '$lib/config';
@@ -14,28 +17,57 @@
 		['articles', m.home_latest_articles, data.articles],
 		['guides', m.home_guides, data.guides]
 	] as const);
+
+	// The hero's line in two beats; the second set in italic oxblood.
+	const [lead, ...rest] = $derived(m.home_hero_title().split(/(?<=\.)\s+/));
+
+	const tiles: [IconName, string, () => string, () => string][] = [
+		['questions', '/questions/', m.nav_questions, m.home_tile_questions],
+		['testimonies', '/testimonies/', m.nav_testimonies, m.home_tile_testimonies],
+		['courses', '/courses/', m.nav_courses, m.home_tile_courses],
+		['share', '/share/', m.nav_share, m.home_tile_share]
+	];
 </script>
 
 <Seo description={m.site_tagline()} jsonLd={websiteLd(SITE_URL, getLocale())} />
 
-<section class="hero">
-	<p class="eyebrow">{m.home_eyebrow()}</p>
-	<h1>{m.site_tagline()}</h1>
-	<p class="hero-sub">{m.home_sub()}</p>
-	<div class="actions">
-		<a class="button" href={localizeHref('/questions/')}>{m.home_cta_questions()}</a>
-		<a class="button ghost" href={localizeHref('/testimonies/')}>{m.home_cta_stories()}</a>
-	</div>
-	{#if data.topics.length}
-		<div class="hero-try">
-			<span id="start-here">{m.home_start_here()}:</span>
-			<ul aria-labelledby="start-here">
-				{#each data.topics as topic (topic.slug)}
-					<li><a class="pill" href={localizeHref(`/topics/${topic.slug}/`)}>{topic.question || topic.name}</a></li>
-				{/each}
-			</ul>
+<section class="hero-full">
+	<div class="hero-inner">
+		<p class="eyebrow">{m.home_eyebrow()}</p>
+		<h1>{lead}{#if rest.length}{' '}<em>{rest.join(' ')}</em>{/if}</h1>
+		<p class="hero-sub">{m.home_sub()}</p>
+		<div class="actions">
+			<a class="button" href={localizeHref('/questions/')}>{m.home_cta_questions()}</a>
+			<a class="button ghost" href={localizeHref('/testimonies/')}>{m.home_cta_stories()}</a>
 		</div>
-	{/if}
+		{#if data.topics.length}
+			<div class="hero-try">
+				<span id="start-here">{m.home_start_here()}:</span>
+				<ul aria-labelledby="start-here">
+					{#each data.topics as topic (topic.slug)}
+						<li><a class="pill" href={localizeHref(`/topics/${topic.slug}/`)}>{topic.question || topic.name}</a></li>
+					{/each}
+				</ul>
+			</div>
+		{/if}
+	</div>
+	<HeroArt />
+</section>
+
+<section class="block" aria-labelledby="home-sections">
+	<div class="block-head"><h2 id="home-sections">{m.home_sections()}</h2></div>
+	<ul class="tiles">
+		{#each tiles as [icon, href, title, text] (href)}
+			<li>
+				<a class="tile" href={localizeHref(href)}>
+					<span class="icon-badge"><Icon name={icon} /></span>
+					<span class="tile-title">{title()}</span>
+					<span class="tile-text">{text()}</span>
+					<span class="tile-go" aria-hidden="true">→</span>
+				</a>
+			</li>
+		{/each}
+	</ul>
 </section>
 
 {#if data.featured}
@@ -52,6 +84,10 @@
 	</div>
 	<TestimonyGrid testimonies={data.testimonies} />
 </section>
+
+{#if data.verse}
+	<section aria-label={m.home_verse_heading()}><VerseArt passage={data.verse} /></section>
+{/if}
 
 {#each blocks as [kind, title, entries] (kind)}
 	<section class="block" aria-labelledby="home-{kind}">

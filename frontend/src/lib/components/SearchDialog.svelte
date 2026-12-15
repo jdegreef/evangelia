@@ -227,7 +227,14 @@
 					{/if}
 				</div>
 			{:else}
-				<p class="search-hint">{m.search_loading()}</p>
+				<div class="grid gap-3 p-4" aria-hidden="true">
+					{#each [0, 1, 2] as i (i)}
+						<div class="grid gap-2">
+							<span class="skeleton skeleton-line wide"></span>
+							<span class="skeleton skeleton-line"></span>
+						</div>
+					{/each}
+				</div>
 			{/if}
 		</div>
 

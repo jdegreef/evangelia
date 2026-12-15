@@ -1,6 +1,6 @@
 <script lang="ts">
 	import Seo from '$lib/components/Seo.svelte';
-	import ReadTogether from '$lib/components/ReadTogether.svelte';
+	import Cover from '$lib/components/art/Cover.svelte';
 	import { marked } from 'marked';
 	import { page } from '$app/state';
 	import { auth, signInUrl } from '$lib/auth.svelte';
@@ -32,11 +32,14 @@
 <Seo title={plan.title} description={plan.summary} type="article" />
 
 <article class="mx-auto max-w-2xl">
-	<header class="page-head">
-		<p class="eyebrow"><a href={localizeHref('/plans/')}>{m.plans_title()}</a></p>
-		<h1>{plan.title}</h1>
-		{#if plan.summary}<p class="dek">{plan.summary}</p>{/if}
-	</header>
+	<div class="course-head">
+		<Cover slug={plan.slug} title={plan.title} label={m.nav_plans()} size="lg" />
+		<header class="page-head">
+			<p class="eyebrow"><a href={localizeHref('/plans/')}>{m.plans_title()}</a></p>
+			<h1>{plan.title}</h1>
+			{#if plan.summary}<p class="dek">{plan.summary}</p>{/if}
+		</header>
+	</div>
 	<div class="reading">{@html html}</div>
 	<ReadTogether titles={plan.days.map((d) => d.title)} defaultPace="daily" unit="day" bind:current={groupDay} />
 

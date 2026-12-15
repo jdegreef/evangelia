@@ -11,9 +11,12 @@
 	import Prose from './Prose.svelte';
 	import RelatedQuestions from './RelatedQuestions.svelte';
 	import { SECTIONS } from './sections';
+	import ReadingProgress from '../ReadingProgress.svelte';
+	import { readingMinutes } from '$lib/reading';
 
 	let { study, passages }: { study: Study; passages: Passage[] } = $props();
 	const info = $derived(SECTIONS[study.section]);
+	const minutes = $derived(readingMinutes(study.body));
 	const ld = $derived(
 		articleLd({
 			url: SITE_URL + localePath(`${info.path}${study.slug}/`, getLocale()),
@@ -29,15 +32,18 @@
 
 <Seo title={study.title} description={study.summary} type="article" jsonLd={ld} />
 
-<article class="mx-auto max-w-2xl">
+<ReadingProgress />
+
+<article class="reading-layout">
 	<header class="page-head">
 		<p class="eyebrow"><a href={localizeHref(info.path)}>{info.title()}</a></p>
 		<h1>{study.title}</h1>
 		{#if study.summary}<p class="dek">{study.summary}</p>{/if}
+		<p class="reading-meta">{m.reading_time({ minutes })}</p>
 	</header>
 
-	<Prose source={study.body} />
-	<Passages {passages} />
+	<Prose source={study.body} dropcap />
+	<aside class="reading-aside"><Passages {passages} /></aside>
 	<RelatedQuestions questions={study.related} />
 	<ShareBar url={SITE_URL + page.url.pathname} title={study.title} heading={m.share_page_heading()} message={m.share_page_message()} />
 

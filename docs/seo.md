@@ -29,7 +29,15 @@ engines points there): it opens the pop-up with the query.
   and Bing Webmaster Tools.
 - Every page has a canonical URL and `hreflang` links (only to languages the
   piece exists in, as there is no English fallback), Open Graph and Twitter
-  card tags, and the default card image `static/og.png`.
+  card tags, and its own social card: `npm run build` ends with
+  `frontend/scripts/og-images.mjs`, which draws a 1200x630 PNG for every
+  prerendered page from its title and description (in the site's faces and
+  the light theme's tokens) at `/og/<path>/card.png`. A page that passes
+  `image` to `Seo` (a testimony with a photo) keeps its own picture.
+  `static/og.png` remains the site-wide card for JSON-LD.
+- App and home-screen icons (`static/icon-*.png`, `apple-touch-icon.png`,
+  `manifest.webmanifest`) are drawn from `static/favicon.svg` by
+  `node frontend/scripts/app-icons.mjs`; run it after changing the mark.
 - Articles, guides and testimonies carry schema.org `Article` JSON-LD; the home
   page carries `WebSite` with a search box. Page titles and descriptions come
   from `$lib/components/Seo.svelte`.

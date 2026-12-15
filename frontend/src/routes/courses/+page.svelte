@@ -2,6 +2,8 @@
 	import Seo from '$lib/components/Seo.svelte';
 	import { auth } from '$lib/auth.svelte';
 	import PageHead from '$lib/components/PageHead.svelte';
+	import Cover from '$lib/components/art/Cover.svelte';
+	import Empty from '$lib/components/Empty.svelte';
 	import { myLearning } from '$lib/learn';
 	import { m } from '$lib/paraglide/messages';
 	import { localizeHref } from '$lib/paraglide/runtime';
@@ -26,13 +28,14 @@
 <PageHead title={m.courses_title()} dek={m.courses_intro()} />
 
 {#if data.courses.length === 0}
-	<p class="empty">{m.empty_list()}</p>
+	<Empty />
 {:else}
-	<ul class="cards">
+	<ul class="shelf">
 		{#each data.courses as course (course.slug)}
 			{@const mineHere = progress(course.slug)}
 			<li>
-				<a href={localizeHref(`/courses/${course.slug}/`)} class="card">
+				<a href={localizeHref(`/courses/${course.slug}/`)} class="cover-item">
+					<Cover slug={course.slug} title={course.title} label={m.nav_courses()} />
 					<span class="card-kind">{levels[course.level]?.() ?? course.level}</span>
 					<span class="card-title">{course.title}</span>
 					{#if course.summary}<span class="card-summary">{course.summary}</span>{/if}
