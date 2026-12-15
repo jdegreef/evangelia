@@ -49,6 +49,7 @@ INSTALLED_APPS = [
     "common",
     "accounts",
     "content",
+    "apologetics",
     "scripture",
 ]
 

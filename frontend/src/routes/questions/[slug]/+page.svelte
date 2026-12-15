@@ -1,30 +1,41 @@
 <script lang="ts">
-	import EntryList from '$lib/components/EntryList.svelte';
-	import PageHead from '$lib/components/PageHead.svelte';
+	import Passages from '$lib/components/apologetics/Passages.svelte';
+	import Prose from '$lib/components/apologetics/Prose.svelte';
+	import RelatedQuestions from '$lib/components/apologetics/RelatedQuestions.svelte';
+	import { CATEGORIES } from '$lib/components/apologetics/sections';
 	import { m } from '$lib/paraglide/messages';
+	import { localizeHref } from '$lib/paraglide/runtime';
 
 	let { data } = $props();
-	const topic = $derived(data.topic);
-	const blocks = $derived(
-		[
-			['articles', m.topic_articles, topic.articles],
-			['guides', m.topic_guides, topic.guides],
-			['stories', m.topic_stories, topic.stories]
-		] as const
-	);
+	const q = $derived(data.question);
+	const category = $derived(CATEGORIES.find(([c]) => c === q.category)?.[1]);
 </script>
 
 <svelte:head>
-	<title>{topic.question || topic.name} · {m.site_name()}</title>
-	{#if topic.summary}<meta name="description" content={topic.summary} />{/if}
+	<title>{q.title} · {m.site_name()}</title>
+	{#if q.summary}<meta name="description" content={q.summary} />{/if}
 </svelte:head>
-<PageHead eyebrow={m.questions_title()} title={topic.question || topic.name} dek={topic.summary} />
 
-{#each blocks as [kind, title, entries] (kind)}
-	{#if entries.length}
-		<section class="block" aria-labelledby="topic-{kind}">
-			<div class="block-head"><h2 id="topic-{kind}">{title()}</h2></div>
-			<EntryList {kind} {entries} />
+<article class="mx-auto max-w-2xl">
+	<header class="page-head">
+		<p class="eyebrow">
+			<a href={localizeHref('/questions/')}>{m.questions_title()}</a>{#if category}&ensp;·&ensp;{category()}{/if}
+		</p>
+		<h1>{q.title}</h1>
+	</header>
+
+	<section class="panel" aria-labelledby="short-answer">
+		<h2 id="short-answer" class="panel-label">{m.short_answer()}</h2>
+		<Prose source={q.short_answer} />
+	</section>
+
+	{#if q.body}
+		<section class="mt-10" aria-labelledby="long-answer">
+			<h2 id="long-answer" class="font-serif text-2xl font-semibold">{m.long_answer()}</h2>
+			<Prose source={q.body} />
 		</section>
 	{/if}
-{/each}
+
+	<Passages passages={data.passages} />
+	<RelatedQuestions questions={q.related} />
+</article>

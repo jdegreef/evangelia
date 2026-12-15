@@ -72,7 +72,7 @@
 	{#if entry.topics.length}
 		<ul class="mt-8 flex flex-wrap gap-2">
 			{#each entry.topics as topic (topic)}
-				<li><a class="pill" href={localizeHref(`/questions/${topic}/`)}>{topic}</a></li>
+				<li><a class="pill" href={localizeHref(`/topics/${topic}/`)}>{topic}</a></li>
 			{/each}
 		</ul>
 	{/if}

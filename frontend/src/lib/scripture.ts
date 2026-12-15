@@ -1,3 +1,5 @@
+import { OWB_SITE_URL } from './config';
+
 /** Book names for showing references like JHN.3.16-18 as "John 3:16–18". */
 const CODES = 'GEN EXO LEV NUM DEU JOS JDG RUT 1SA 2SA 1KI 2KI 1CH 2CH EZR NEH EST JOB PSA PRO ECC SNG ISA JER LAM EZK DAN HOS JOL AMO OBA JON MIC NAM HAB ZEP HAG ZEC MAL MAT MRK LUK JHN ACT ROM 1CO 2CO GAL EPH PHP COL 1TH 2TH 1TI 2TI TIT PHM HEB JAS 1PE 2PE 1JN 2JN 3JN JUD REV'.split(' ');
 
@@ -13,4 +15,17 @@ export function formatRef(ref: string, locale: string): string {
 	const book = (NAMES[locale] ?? NAMES.en)[index] ?? m[1];
 	if (!m[3]) return `${book} ${m[2]}`;
 	return `${book} ${m[2]}:${m[3]}${m[4] ? `–${m[4]}` : ''}`;
+}
+
+/**
+ * The passage on Open Word Bible, in the reader's language.
+ *
+ * TODO: confirm Open Word Bible's reading URLs; this is the one place that
+ * builds them.
+ */
+export function owbUrl(ref: string, locale: string, site = OWB_SITE_URL): string {
+	const m = /^([1-3]?[A-Z]{2,3})\.(\d+)(?:\.(\d+)(?:-\d+)?)?$/.exec(ref);
+	const prefix = locale === 'en' ? '' : `/${locale}`;
+	if (!m) return `${site}${prefix}/`;
+	return `${site}${prefix}/read/${m[1]}/${m[2]}/${m[3] ? `#v${m[3]}` : ''}`;
 }

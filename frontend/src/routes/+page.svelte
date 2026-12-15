@@ -30,7 +30,7 @@
 			<span id="start-here">{m.home_start_here()}:</span>
 			<ul aria-labelledby="start-here">
 				{#each data.topics as topic (topic.slug)}
-					<li><a class="pill" href={localizeHref(`/questions/${topic.slug}/`)}>{topic.question || topic.name}</a></li>
+					<li><a class="pill" href={localizeHref(`/topics/${topic.slug}/`)}>{topic.question || topic.name}</a></li>
 				{/each}
 			</ul>
 		</div>

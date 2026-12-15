@@ -5,7 +5,8 @@ from django.core.management.base import BaseCommand
 
 
 class Command(BaseCommand):
-    help = "Apply migrations for a deploy."
+    help = "Apply migrations and load the bundled library for a deploy."
 
     def handle(self, *args, **options):
         call_command("migrate", interactive=False)
+        call_command("load_apologetics")
