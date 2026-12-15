@@ -2,6 +2,7 @@
 	import Seo from '$lib/components/Seo.svelte';
 	import { marked } from 'marked';
 	import ShareTools from '$lib/components/ShareTools.svelte';
+	import SendToFriend from '$lib/components/SendToFriend.svelte';
 	import { m } from '$lib/paraglide/messages';
 	import { getLocale, localizeHref } from '$lib/paraglide/runtime';
 	import { formatRef } from '$lib/scripture';
@@ -21,6 +22,7 @@
 		<h1>{resource.title}</h1>
 		{#if resource.summary}<p class="dek">{resource.summary}</p>{/if}
 		<ShareTools {resource} />
+		<SendToFriend title={resource.title} />
 	</header>
 
 	{#if resource.intro}<div class="reading">{@html md(resource.intro)}</div>{/if}

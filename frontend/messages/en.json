@@ -298,5 +298,21 @@
 	"search_count": "{count} results",
 	"search_keys_move": "to move",
 	"search_keys_open": "to open",
-	"search_keys_close": "to close"
+	"search_keys_close": "to close",
+	"gift_send": "Send to a friend with a note",
+	"gift_send_intro": "Add a few words of your own. They travel inside the link: nothing is stored on our side.",
+	"gift_your_name": "Your first name (optional)",
+	"gift_your_note": "Your note (optional)",
+	"gift_note_placeholder": "I thought of you when I read this…",
+	"gift_whatsapp_text": "I'm sending you something to read:",
+	"gift_page_title": "Something to read",
+	"gift_from": "{name} sent you this",
+	"gift_from_someone": "Someone sent you this",
+	"gift_open": "Read it",
+	"gift_about": "Evangelia is a free site for anyone who wants to understand the Christian faith: honest answers to hard questions, true stories and the good news of Jesus.",
+	"gift_note_label": "Their note",
+	"gift_broken": "This link seems incomplete. You can still look around.",
+	"gift_explore": "Visit Evangelia",
+	"share_page_heading": "Share this",
+	"share_page_message": "I found this helpful:"
 }

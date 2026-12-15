@@ -6,6 +6,9 @@
 	import Seo from '$lib/components/Seo.svelte';
 	import ReadingProgress from '$lib/components/ReadingProgress.svelte';
 	import { readingMinutes } from '$lib/reading';
+	import ShareBar from '$lib/components/ShareBar.svelte';
+	import { page } from '$app/state';
+	import { SITE_URL } from '$lib/config';
 	import { m } from '$lib/paraglide/messages';
 	import { getLocale, localizeHref } from '$lib/paraglide/runtime';
 	import { faqLd, plainText } from '$lib/seo';
@@ -48,4 +51,5 @@
 
 	<aside class="reading-aside"><Passages passages={data.passages} /></aside>
 	<RelatedQuestions questions={q.related} />
+	<ShareBar url={SITE_URL + page.url.pathname} title={q.title} heading={m.share_page_heading()} message={m.share_page_message()} />
 </article>

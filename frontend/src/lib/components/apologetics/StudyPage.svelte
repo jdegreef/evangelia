@@ -1,5 +1,7 @@
 <script lang="ts">
 	import Seo from '$lib/components/Seo.svelte';
+	import ShareBar from '$lib/components/ShareBar.svelte';
+	import { page } from '$app/state';
 	import { SITE_URL } from '$lib/config';
 	import { m } from '$lib/paraglide/messages';
 	import { getLocale, localizeHref } from '$lib/paraglide/runtime';
@@ -43,6 +45,7 @@
 	<Prose source={study.body} dropcap />
 	<aside class="reading-aside"><Passages {passages} /></aside>
 	<RelatedQuestions questions={study.related} />
+	<ShareBar url={SITE_URL + page.url.pathname} title={study.title} heading={m.share_page_heading()} message={m.share_page_message()} />
 
 	{#if study.previous || study.next}
 		<nav class="mt-10 flex flex-wrap justify-between gap-4 border-t border-line pt-6" aria-label={info.title()}>

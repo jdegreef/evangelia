@@ -298,5 +298,21 @@
 	"search_count": "{count} resultados",
 	"search_keys_move": "para moverte",
 	"search_keys_open": "para abrir",
-	"search_keys_close": "para cerrar"
+	"search_keys_close": "para cerrar",
+	"gift_send": "Envíalo a un amigo con una nota",
+	"gift_send_intro": "Añade unas palabras tuyas. Viajan dentro del enlace: no guardamos nada.",
+	"gift_your_name": "Tu nombre (opcional)",
+	"gift_your_note": "Tu nota (opcional)",
+	"gift_note_placeholder": "Pensé en ti cuando leí esto…",
+	"gift_whatsapp_text": "Te envío algo para leer:",
+	"gift_page_title": "Algo para leer",
+	"gift_from": "{name} te envió esto",
+	"gift_from_someone": "Alguien te envió esto",
+	"gift_open": "Leerlo",
+	"gift_about": "Evangelia es un sitio gratuito para quien quiera entender la fe cristiana: respuestas honestas a preguntas difíciles, historias verdaderas y la buena noticia de Jesús.",
+	"gift_note_label": "Su nota",
+	"gift_broken": "Este enlace parece incompleto. Aun así puedes echar un vistazo.",
+	"gift_explore": "Visitar Evangelia",
+	"share_page_heading": "Compartir",
+	"share_page_message": "Esto me pareció útil:"
 }
