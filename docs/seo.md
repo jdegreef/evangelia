@@ -42,3 +42,13 @@ engines points there): it opens the pop-up with the query.
   page carries `WebSite` with a search box. Page titles and descriptions come
   from `$lib/components/Seo.svelte`.
 - New pages: use `<Seo title=… description=… />` instead of `<svelte:head><title>`.
+
+## llms.txt
+
+`/llms.txt` is a plain Markdown map of every published page, for AI
+assistants and answer engines (the llmstxt.org convention, as on Ochorus).
+The build writes it from `GET /api/search/catalog/?language=…`, which lists
+whatever is registered in `backend/search/registry.py`, so a new content type
+appears there as soon as it registers. Visits that AI assistants send show up
+in Cloudflare Web Analytics under referrers (chatgpt.com, perplexity.ai,
+claude.ai, gemini.google.com…).

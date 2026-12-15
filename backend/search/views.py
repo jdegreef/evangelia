@@ -68,3 +68,29 @@ def sitemap(request):
     )
     response["Cache-Control"] = "public, max-age=3600"
     return response
+
+
+@api_view(["GET"])
+def catalog(request):
+    """GET /api/search/catalog/?language=en: every published page in a language, with its title.
+
+    {results: [{kind, title, summary, path}]}, ordered by kind then title. The
+    site's build writes it into /llms.txt, the map of the site for AI
+    assistants (llmstxt.org).
+    """
+    language = _language(request)
+    results = []
+    for s in searchables():
+        rows = [
+            {
+                "kind": s.kind,
+                "title": s.title(row),
+                "summary": s.summary(row) or "",
+                "path": s.path(row),
+            }
+            for row in s.published(language)
+        ]
+        results.extend(sorted(rows, key=lambda r: r["title"].lower()))
+    response = Response({"results": results})
+    response["Cache-Control"] = "public, max-age=3600"
+    return response

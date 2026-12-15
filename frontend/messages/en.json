@@ -361,5 +361,15 @@
 	"together_finished": "Your group has finished. Well done!",
 	"together_since": "Since {date} · {pace}",
 	"together_today": "Today your group is on:",
-	"together_lesson": "Lesson {number}"
+	"together_lesson": "Lesson {number}",
+	"offline_title": "You're offline",
+	"offline_text": "This page hasn't been saved on this device yet. Pages you have read, and courses or plans you kept for offline, still open without a connection.",
+	"offline_retry": "Try again",
+	"offline_keep": "Keep for offline",
+	"offline_saving": "Saving…",
+	"offline_kept": "Saved on this device for offline reading.",
+	"offline_forget": "Remove",
+	"offline_failed": "Some pages could not be saved. Try again with a connection.",
+	"install_app": "Install the app",
+	"verse_preview_missing": "This verse is not in this language yet."
 }

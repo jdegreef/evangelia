@@ -31,3 +31,14 @@ export function owbUrl(ref: string, locale: string, site = OWB_SITE_URL): string
 	if (!m) return `${site}${prefix}/`;
 	return `${site}${prefix}/${m[1].toLowerCase()}/${m[2]}/${m[3] ? `#v${m[3]}` : ''}`;
 }
+
+/**
+ * The verse an Open Word Bible link points at (owbUrl's reverse), such as
+ * "JHN.3.16" for https://openwordbible.org/es/jhn/3/#v16, or null for any
+ * other link, or a whole chapter.
+ */
+export function refFromOwbUrl(href: string, site = OWB_SITE_URL): string | null {
+	if (!href.startsWith(site + '/')) return null;
+	const m = /^\/(?:[a-z]{2}(?:-[a-z]+)?\/)?([1-3]?[a-z]{2,3})\/(\d+)\/#v(\d+)$/.exec(href.slice(site.length));
+	return m ? `${m[1].toUpperCase()}.${m[2]}.${m[3]}` : null;
+}

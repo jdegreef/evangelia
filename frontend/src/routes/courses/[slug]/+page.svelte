@@ -2,6 +2,7 @@
 	import Seo from '$lib/components/Seo.svelte';
 	import Cover from '$lib/components/art/Cover.svelte';
 	import ReadTogether from '$lib/components/ReadTogether.svelte';
+	import KeepOffline from '$lib/components/KeepOffline.svelte';
 	import { marked } from 'marked';
 	import { page } from '$app/state';
 	import { auth, signInUrl } from '$lib/auth.svelte';
@@ -62,6 +63,9 @@
 		{/if}
 	</div>
 
+	<KeepOffline
+		paths={[localizeHref(`/courses/${course.slug}/`), ...course.lessons.map((l) => localizeHref(`/courses/${course.slug}/${l.slug}/`))]}
+	/>
 	<ReadTogether titles={course.lessons.map((l) => l.title)} defaultPace="weekly" unit="lesson" bind:current={groupLesson} />
 
 	<div class="reading mt-8">{@html html}</div>
