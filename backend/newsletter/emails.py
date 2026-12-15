@@ -23,8 +23,8 @@ TEXT = {
         "subject": "Evangelia this week",
         "question": "This week's question",
         "read_answer": "Read the answer",
-        "story": "A true story",
-        "read_story": "Read the story",
+        "story": "A true testimony",
+        "read_story": "Read the testimony",
         "verse": "A verse to keep",
         "why": "You're receiving this because you signed up at evangelia.life.",
         "unsubscribe": "Unsubscribe",
@@ -38,8 +38,8 @@ TEXT = {
         "subject": "Evangelia esta semana",
         "question": "La pregunta de la semana",
         "read_answer": "Leer la respuesta",
-        "story": "Una historia verdadera",
-        "read_story": "Leer la historia",
+        "story": "Un testimonio verdadero",
+        "read_story": "Leer el testimonio",
         "verse": "Un versículo para guardar",
         "why": "Recibes este correo porque te suscribiste en evangelia.life.",
         "unsubscribe": "Cancelar la suscripción",
@@ -114,8 +114,8 @@ def digest_context(digest: Digest) -> dict:
         context["story"] = {
             "title": story.title,
             "summary": story.summary,
-            "place": " · ".join(p for p in (story.place, story.year) if p),
-            "url": site_url(language, f"/stories/{story.slug}/"),
+            "place": " · ".join(str(p) for p in (story.place, story.year) if p),
+            "url": site_url(language, f"/testimonies/{story.slug}/"),
         }
     if digest.verse:
         try:

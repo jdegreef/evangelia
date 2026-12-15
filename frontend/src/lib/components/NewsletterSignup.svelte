@@ -1,7 +1,7 @@
 <script lang="ts">
 	// Sign up for the weekly email. The API sends a confirmation link; nobody
 	// is on the list until they click it.
-	import { apiPost } from '$lib/api';
+	import { postJson } from '$lib/api';
 	import { m } from '$lib/paraglide/messages';
 	import { getLocale } from '$lib/paraglide/runtime';
 
@@ -14,7 +14,7 @@
 	async function submit(event: SubmitEvent) {
 		event.preventDefault();
 		phase = 'sending';
-		const { status, code } = await apiPost('newsletter/subscribe/', { email, language: getLocale() });
+		const { status, code } = await postJson('newsletter/subscribe/', { email, language: getLocale() });
 		if (status === 202) phase = 'check_email';
 		else if (code === 'bad_email') phase = 'bad_email';
 		else if (code === 'closed') phase = 'closed';

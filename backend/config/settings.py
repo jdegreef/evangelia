@@ -59,6 +59,7 @@ INSTALLED_APPS = [
     "scripture",
     "search",
     "newsletter",
+    "share",
 ]
 
 MIDDLEWARE = [
@@ -138,8 +139,15 @@ REST_FRAMEWORK = {
     "DEFAULT_PERMISSION_CLASSES": ["rest_framework.permissions.AllowAny"],
     "DEFAULT_RENDERER_CLASSES": ["rest_framework.renderers.JSONRenderer"],
     "UNAUTHENTICATED_USER": "django.contrib.auth.models.AnonymousUser",
-    "DEFAULT_THROTTLE_RATES": {"search": "60/min", "newsletter": "10/hour"},
-    # Render's proxy adds the client's address to X-Forwarded-For (for throttling).
+    # Per reader (by address): searches, email signups, testimony submissions
+    # and "I prayed" presses.
+    "DEFAULT_THROTTLE_RATES": {
+        "search": "60/min",
+        "newsletter": "10/hour",
+        "testimony_submissions": "5/hour",
+        "testimony_responses": "60/hour",
+    },
+    # Render's proxy adds the client's address to X-Forwarded-For.
     "NUM_PROXIES": 1,
 }
 

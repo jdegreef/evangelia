@@ -42,12 +42,22 @@ class ContentConfig(AppConfig):
                 path=lambda row: f"/guides/{row.slug}/",
             )
         )
+        # Testimonies are the Story model, served as /testimonies/<slug>/.
         register(
             Searchable(
-                kind="stories",
+                kind="testimonies",
                 published=published(Story),
-                path=lambda row: f"/stories/{row.slug}/",
-                fields={"title": "A", "summary": "B", "place": "B", "body": "C"},
-                extra=lambda row: {"theme": row.theme},
+                path=lambda row: f"/testimonies/{row.slug}/",
+                fields={
+                    "title": "A",
+                    "summary": "B",
+                    "person_name": "B",
+                    "place": "B",
+                    "body": "C",
+                    "before": "C",
+                    "turning_point": "C",
+                    "after": "C",
+                },
+                extra=lambda row: {"category": row.category},
             )
         )

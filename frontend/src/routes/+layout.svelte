@@ -15,8 +15,9 @@
 	onMount(restore);
 
 	const nav = [
+		['/testimonies/', m.nav_testimonies],
 		['/questions/', m.nav_questions],
-		['/stories/', m.nav_stories],
+		['/share/', m.nav_share],
 		['/articles/', m.nav_articles],
 		['/guides/', m.nav_guides],
 		['/library/', m.nav_library],
@@ -48,10 +49,6 @@
 	<meta property="og:site_name" content={m.site_name()} />
 	<meta property="og:url" content={SITE_URL + page.url.pathname} />
 	<meta property="og:locale" content={ogLocales[getLocale()] ?? getLocale()} />
-	<meta property="og:image" content={`${SITE_URL}/og.png`} />
-	<meta property="og:image:width" content="1200" />
-	<meta property="og:image:height" content="630" />
-	<meta name="twitter:card" content="summary_large_image" />
 	{#if CF_ANALYTICS_TOKEN}
 		<!-- Cloudflare Web Analytics: no cookies, no personal data (docs/analytics.md). -->
 		{@html analyticsTag(CF_ANALYTICS_TOKEN)}

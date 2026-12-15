@@ -11,4 +11,5 @@ urlpatterns = [
     path("api/scripture/", include("scripture.urls")),
     path("api/search/", include("search.urls")),
     path("api/newsletter/", include("newsletter.urls")),
+    path("api/share/", include("share.urls")),
 ]

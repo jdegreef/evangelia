@@ -44,7 +44,7 @@ class SearchApiTests(TestCase):
             language="en",
             title="Revival in Wales",
             body="In 1904 thousands came to faith; the tomb of sin was empty.",
-            theme="conversion",
+            category="conversion",
             place="Wales",
         )
         Article.objects.create(
@@ -60,12 +60,15 @@ class SearchApiTests(TestCase):
         found = self.search("tomb")["results"]
         self.assertEqual(
             [(r["kind"], r["path"]) for r in found],
-            [("articles", "/articles/empty-tomb/"), ("stories", "/stories/wales/")],
+            [
+                ("articles", "/articles/empty-tomb/"),
+                ("testimonies", "/testimonies/wales/"),
+            ],
         )
         self.assertEqual(
             found[0]["summary"], "Why the tomb was empty on the third day."
         )
-        self.assertEqual(found[1]["theme"], "conversion")
+        self.assertEqual(found[1]["category"], "conversion")
 
     def test_no_other_language_and_no_drafts(self):
         found = self.search("tumba", language="es")["results"]
@@ -80,9 +83,31 @@ class SearchApiTests(TestCase):
         self.assertEqual(found[0]["path"], "/questions/resurrection/")
         self.assertEqual(found[0]["title"], "Did Jesus rise from the dead?")
 
+    def test_share_resources_are_searched(self):
+        from share.models import Resource
+
+        Resource.objects.create(
+            slug="romans-road",
+            language="en",
+            kind="presentation",
+            title="The Romans Road",
+            summary="Five verses from Romans.",
+            status="published",
+        )
+        Resource.objects.create(
+            slug="next-steps",
+            language="en",
+            kind="next_steps",
+            title="Next steps",
+            summary="Start with Romans.",
+            status="published",
+        )
+        paths = [r["path"] for r in self.search("romans", kind="share")["results"]]
+        self.assertEqual(sorted(paths), ["/next-steps/", "/share/romans-road/"])
+
     def test_kind_filter(self):
-        found = self.search("tomb", kind="stories")["results"]
-        self.assertEqual([r["kind"] for r in found], ["stories"])
+        found = self.search("tomb", kind="testimonies")["results"]
+        self.assertEqual([r["kind"] for r in found], ["testimonies"])
 
     def test_empty_query_and_unknown_language(self):
         self.assertEqual(self.search("  ")["results"], [])
@@ -110,7 +135,7 @@ class SearchApiTests(TestCase):
             for p in self.client.get("/api/search/sitemap/").json()["results"]
         }
         self.assertEqual(set(pages["/articles/empty-tomb/"]), {"en", "es"})
-        self.assertEqual(set(pages["/stories/wales/"]), {"en"})
+        self.assertEqual(set(pages["/testimonies/wales/"]), {"en"})
         self.assertEqual(set(pages["/questions/resurrection/"]), {"en"})
         self.assertNotIn("/articles/draft/", pages)
 

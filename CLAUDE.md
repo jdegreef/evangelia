@@ -38,7 +38,9 @@ plan is James's "Evangelia product plan" doc.
 - Every public content type **registers in `search/registry.py`** (from its
   app's `AppConfig.ready()`) so search and the sitemap include it (docs/seo.md).
   Pages set titles with `$lib/components/Seo.svelte`.
-- A **story** must be true and must say where it comes from (`source`).
+- A **testimony** (the `Story` model, served as `testimonies`) must be true
+  and must say where it comes from (`source`); docs/testimonies.md is the
+  editors' guide.
   Never invent a story, a person, a quotation or a miracle. Claude may draft
   wording only from a source James or an editor supplies.
 

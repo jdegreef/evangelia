@@ -39,7 +39,7 @@ class Searchable:
     summary: Callable[[Model], str] = lambda row: getattr(row, "summary", "")
     # When the row last changed, for the sitemap's <lastmod>.
     updated: Callable[[Model], object] = lambda row: getattr(row, "updated_at", None)
-    # Extra fields for the search result, e.g. a story's theme.
+    # Extra fields for the search result, e.g. a testimony's category.
     extra: Callable[[Model], dict] = lambda row: {}
     # Higher sorts first among equally relevant results.
     boost: float = 1.0

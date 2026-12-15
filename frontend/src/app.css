@@ -426,7 +426,8 @@ footer.site [aria-current] {
 	border-color: var(--accent);
 	color: var(--accent);
 }
-.pill[aria-pressed='true'] {
+.pill[aria-pressed='true'],
+.pill[aria-current='page'] {
 	background: var(--accent-soft);
 	border-color: var(--accent);
 	color: var(--accent);

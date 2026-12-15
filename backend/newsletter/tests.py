@@ -99,7 +99,7 @@ class DigestTests(TestCase):
             language="en",
             title="Revival in Wales",
             body="x",
-            theme="conversion",
+            category="conversion",
             status="published",
             published_at=timezone.now(),
         )
@@ -125,7 +125,7 @@ class DigestTests(TestCase):
         self.assertEqual(email["subject"], "Did Jesus rise from the dead?")
         for text in [
             "https://evangelia.life/questions/resurrection/",
-            "https://evangelia.life/stories/wales/",
+            "https://evangelia.life/testimonies/wales/",
             "John 3:16",
             f"https://evangelia.life/newsletter/unsubscribe/?token={self.ana.token}",
         ]:

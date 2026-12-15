@@ -21,7 +21,8 @@
 		questions: m.kind_questions,
 		articles: m.kind_articles,
 		guides: m.kind_guides,
-		stories: m.kind_stories
+		testimonies: m.kind_testimonies,
+		share: m.nav_share
 	};
 	const kindLabel = (kind: string) => kindLabels[kind]?.() ?? kind;
 

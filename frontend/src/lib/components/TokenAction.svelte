@@ -2,7 +2,7 @@
 	// Confirm or unsubscribe with the token from an email link (?token=...).
 	import { browser } from '$app/environment';
 	import { page } from '$app/state';
-	import { apiPost } from '$lib/api';
+	import { postJson } from '$lib/api';
 	import { m } from '$lib/paraglide/messages';
 
 	let { action, done }: { action: 'confirm' | 'unsubscribe'; done: string } = $props();
@@ -15,7 +15,7 @@
 			phase = 'bad';
 			return;
 		}
-		apiPost(`newsletter/${action}/`, { token }).then(({ status }) => {
+		postJson(`newsletter/${action}/`, { token }).then(({ status }) => {
 			phase = status === 200 ? 'done' : status === 404 ? 'bad' : 'error';
 		});
 	});

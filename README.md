@@ -13,10 +13,10 @@ and its accounts), [Logia](https://logia.faith) and Ochorus (its stack).
 
 | Path | Holds |
 |---|---|
-| `backend/` | Django + DRF API on Render Postgres. Apps: `content` (topics, articles, guides, stories), `scripture` (the bundled Open Word Bible), `search` (site search and sitemap), `newsletter` (the weekly email), `accounts` (sign-in through Open Word Bible), `common` (health, deploy) |
+| `backend/` | Django + DRF API on Render Postgres. Apps: `content` (topics, articles, guides, testimonies), `search` (site search and sitemap), `newsletter` (the weekly email), `share` (gospel presentations, conversation guides and next steps for new believers, seeded from `share/seed/`), `scripture` (the bundled Open Word Bible), `accounts` (sign-in through Open Word Bible), `common` (health, deploy) |
 | `frontend/` | SvelteKit static site, prerendered for search; Paraglide interface text in `messages/<locale>.json` |
 | `render.yaml` | Render blueprint: database, API, site |
-| `docs/` | `deploy.md` (Render + Cloudflare), `accounts.md` (sign-in), `seo.md` (search, sitemap, social cards), `email.md` (weekly email), `analytics.md` |
+| `docs/` | `deploy.md` (Render + Cloudflare), `accounts.md` (sign-in), `testimonies.md` (editors' guide to testimonies), `share-your-faith-course.md` (the first course's lessons), `seo.md` (search, sitemap, social cards), `email.md` (weekly email), `analytics.md` |
 
 ## Local development
 
@@ -37,7 +37,9 @@ npm run dev        # http://localhost:5173, Spanish at /es/
 ```
 
 Write content in the Django admin (http://localhost:8000/admin/). Each article,
-guide or story is one row per language with the same slug.
+guide or testimony is one row per language with the same slug. For placeholder
+testimonies to look at locally, run `uv run python manage.py seed_sample_testimonies`
+(development only; they are marked SAMPLE).
 
 ## Checks
 
@@ -51,7 +53,12 @@ cd frontend && npm run check && npm test && npm run build
 All reads take `?language=en|es`.
 
 - `GET /api/content/topics/`, `/api/content/topics/<slug>/` (the topic with its articles, guides and stories)
-- `GET /api/content/{articles,guides,stories}/`, `.../<slug>/` (stories also take `?theme=`)
+- `GET /api/content/{articles,guides,testimonies}/`, `.../<slug>/`
+- Testimonies filter by `?category=`, `?background=`, `?country=`, `?decade=1990`, `?media=video|audio|written`; a testimony brings `related`, `related_articles`, `related_guides`
+- `GET /api/content/testimonies/featured/`, `/api/content/testimony-collections/`, `.../<slug>/`
+- `GET`/`POST /api/content/testimonies/<slug>/responses/` (`{"response": "prayed" | "encouraged"}`)
+- `POST /api/content/testimonies/submit/` ("Share your story"; private, for editors)
+- `GET /api/share/` (`?kind=presentation|conversation|next_steps`), `/api/share/<slug>/` (sections with their verses in the asked language)
 - `GET /api/scripture/passage/?ref=JHN.3.16-18`
 - `GET /api/search/?q=` (every registered content type, plus Scripture), `/api/search/sitemap/`
 - `POST /api/newsletter/{subscribe,confirm,unsubscribe}/`

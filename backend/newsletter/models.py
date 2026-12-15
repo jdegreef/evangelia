@@ -72,7 +72,7 @@ class Digest(models.Model):
         blank=True,
         on_delete=models.SET_NULL,
         related_name="+",
-        help_text="A published story in this language.",
+        help_text="A published testimony in this language.",
     )
     verse = models.CharField(
         max_length=40, blank=True, help_text="e.g. JHN.3.16 or ROM.5.6-8"

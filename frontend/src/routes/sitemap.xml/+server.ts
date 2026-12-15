@@ -8,7 +8,17 @@ export const prerender = true;
 
 // Section pages exist in every language; pieces only in the languages they
 // are written in (the API lists those).
-const SECTIONS = ['/', '/questions/', '/stories/', '/articles/', '/guides/', '/library/', '/about/', '/newsletter/'];
+const SECTIONS = [
+	'/',
+	'/questions/',
+	'/testimonies/',
+	'/share/',
+	'/articles/',
+	'/guides/',
+	'/library/',
+	'/about/',
+	'/newsletter/'
+];
 
 export const GET = async ({ fetch }) => {
 	const everywhere = Object.fromEntries(locales.map((locale) => [locale, null]));
