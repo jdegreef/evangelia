@@ -56,6 +56,8 @@ services:
         sync: false
       - key: DEFAULT_FROM_EMAIL
         value: Evangelia <hello@evangelia.life>
+      - key: ANTHROPIC_API_KEY # turns on Ask Evangelia (docs/ask.md)
+        sync: false
 
   # --- SvelteKit site (static) ---------------------------------------------
   # Prerendered from the API at build time, so it rebuilds when content changes

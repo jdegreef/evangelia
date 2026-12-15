@@ -2,12 +2,19 @@
 	import Empty from '$lib/components/Empty.svelte';
 	import PageHead from '$lib/components/PageHead.svelte';
 	import Seo from '$lib/components/Seo.svelte';
+	import { onMount } from 'svelte';
+	import { askEnabled } from '$lib/ask';
 	import { CATEGORIES, SECTIONS } from '$lib/components/apologetics/sections';
 	import { m } from '$lib/paraglide/messages';
 	import { localizeHref } from '$lib/paraglide/runtime';
 	import type { StudySection } from '$lib/types';
 
 	let { data } = $props();
+
+	let askOn = $state(false);
+	onMount(() => {
+		askEnabled().then((on) => (askOn = on));
+	});
 
 	const groups = $derived(
 		CATEGORIES.map(([category, label]) => ({
@@ -70,3 +77,17 @@
 		</ul>
 	</section>
 {/each}
+
+{#if askOn}
+	<section class="panel ask-cta" aria-labelledby="ask-cta">
+		<h2 id="ask-cta" class="font-display text-h3">{m.ask_cta_title()}</h2>
+		<p class="mt-1">{m.ask_cta_text()}</p>
+		<div class="mt-3"><a class="button" href={localizeHref('/ask/')}>{m.ask_title()}</a></div>
+	</section>
+{/if}
+
+<style>
+	.ask-cta {
+		margin-top: 3rem;
+	}
+</style>

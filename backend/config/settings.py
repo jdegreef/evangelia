@@ -12,6 +12,8 @@ Environment:
   SITE_URL              the public site (default https://evangelia.life)
   SENTRY_DSN            optional error monitoring
   SITE_URL              the public site, for links in emails (default https://evangelia.life)
+  ANTHROPIC_API_KEY     turns on Ask Evangelia (docs/ask.md); without it the feature is hidden
+  ASK_MODEL, ASK_DAILY_LIMIT, ASK_MONTHLY_BUDGET_USD  its model and spending limits
   API_URL               this API's public URL, for one-click unsubscribe (default https://api.evangelia.life)
   EMAIL_HOST, EMAIL_PORT, EMAIL_HOST_USER, EMAIL_HOST_PASSWORD
                         SMTP for the weekly email (docs/email.md); without EMAIL_HOST,
@@ -65,6 +67,7 @@ INSTALLED_APPS = [
     "newsletter",
     "share",
     "feedback",
+    "ask",
 ]
 
 MIDDLEWARE = [
@@ -153,6 +156,9 @@ REST_FRAMEWORK = {
         "testimony_submissions": "5/hour",
         "testimony_responses": "60/hour",
         "feedback": "10/hour",
+        # Ask Evangelia costs money per question (ask/assistant.py).
+        "ask_burst": "6/min",
+        "ask_daily": "40/day",
     },
     # Render's proxy adds the client's address to X-Forwarded-For.
     "NUM_PROXIES": 1,
@@ -211,3 +217,14 @@ LOGGING = {
     "handlers": {"console": {"class": "logging.StreamHandler"}},
     "root": {"handlers": ["console"], "level": "WARNING"},
 }
+
+# Ask Evangelia (ask app, docs/ask.md): answers from the site's own pages
+# through the Claude API. Hidden on the site until the key is set.
+ANTHROPIC_API_KEY = os.environ.get("ANTHROPIC_API_KEY", "")
+ASK_MODEL = os.environ.get("ASK_MODEL", "claude-opus-5-5")
+# Questions answered by the API per day (UTC), across all readers.
+ASK_DAILY_LIMIT = int(os.environ.get("ASK_DAILY_LIMIT", "300"))
+# Dollars of API use per calendar month; past it, the assistant rests until the 1st.
+ASK_MONTHLY_BUDGET_USD = float(os.environ.get("ASK_MONTHLY_BUDGET_USD", "50"))
+# The same question again within this many days gets the stored answer, free.
+ASK_REPEAT_DAYS = int(os.environ.get("ASK_REPEAT_DAYS", "7"))
