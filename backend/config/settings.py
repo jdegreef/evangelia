@@ -153,6 +153,7 @@ REST_FRAMEWORK = {
         "testimony_submissions": "5/hour",
         "testimony_responses": "60/hour",
         "feedback": "10/hour",
+        "lesson_checks": "120/hour",
     },
     # Render's proxy adds the client's address to X-Forwarded-For.
     "NUM_PROXIES": 1,
