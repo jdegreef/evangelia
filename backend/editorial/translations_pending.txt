@@ -1,10 +1,8 @@
 # Translations still to write. See editorial/translations.py.
 pt apologetics/library/pt/questions/age-of-the-earth.md
 pt apologetics/library/pt/questions/aliens.md
-pt apologetics/library/pt/questions/animal-suffering.md
 pt apologetics/library/pt/questions/born-a-christian.md
 pt apologetics/library/pt/questions/can-science-explain-everything.md
-pt apologetics/library/pt/questions/children-who-die.md
 pt apologetics/library/pt/questions/church-and-science.md
 pt apologetics/library/pt/questions/crusades.md
 pt apologetics/library/pt/questions/crutch.md
@@ -12,12 +10,9 @@ pt apologetics/library/pt/questions/evolution.md
 pt apologetics/library/pt/questions/exodus.md
 pt apologetics/library/pt/questions/fairies-and-gods.md
 pt apologetics/library/pt/questions/fine-tuning.md
-pt apologetics/library/pt/questions/free-will.md
 pt apologetics/library/pt/questions/god-of-the-gaps.md
 pt apologetics/library/pt/questions/is-evangelism-arrogant.md
 pt apologetics/library/pt/questions/karma-and-grace.md
-pt apologetics/library/pt/questions/meaning-of-life.md
-pt apologetics/library/pt/questions/natural-disasters.md
 pt apologetics/library/pt/questions/old-testament-laws.md
 pt apologetics/library/pt/questions/other-holy-books.md
 pt apologetics/library/pt/questions/reincarnation.md
@@ -28,7 +23,6 @@ pt apologetics/library/pt/questions/slavery.md
 pt apologetics/library/pt/questions/spiritual-not-religious.md
 pt apologetics/library/pt/questions/western-religion.md
 pt apologetics/library/pt/questions/what-caused-the-universe.md
-pt apologetics/library/pt/questions/why-is-god-hidden.md
 pt apologetics/library/pt/questions/why-worship.md
 pt apologetics/library/pt/questions/wishful-thinking.md
 pt apologetics/library/pt/questions/women.md
