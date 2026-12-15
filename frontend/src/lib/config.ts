@@ -9,3 +9,5 @@ export const OWB_SITE_URL = trim(env.PUBLIC_OWB_SITE_URL, 'https://openwordbible
 export const OWB_API_URL = trim(env.PUBLIC_OWB_API_URL, 'https://api.openwordbible.org');
 /** Books and sermons live on Ochorus. */
 export const OCHORUS_URL = trim(env.PUBLIC_OCHORUS_URL, 'https://ochorus.com');
+/** Sister sites, linked from the footer. */
+export const LOGIA_URL = trim(env.PUBLIC_LOGIA_URL, 'https://logia.faith');

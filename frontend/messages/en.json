@@ -16,7 +16,6 @@
 	"home_latest_articles": "Answers to hard questions",
 	"home_guides": "Guides for sharing your faith",
 	"empty_list": "Nothing here yet in this language. New pieces are on the way.",
-	"read_more": "Read",
 	"questions_title": "Questions",
 	"questions_intro": "Honest answers to the questions people ask about Jesus, the Bible and faith.",
 	"stories_title": "Stories",
@@ -44,5 +43,18 @@
 	"about_body": "Evangelia is a free place to learn, defend and share the Christian faith: courses, articles, guides and true stories, all tied back to Scripture. It is a sister site to Open Word Bible, Logia and Ochorus, and you can sign in with your Open Word Bible account.",
 	"signing_in": "Signing you in…",
 	"sign_in_failed": "This sign-in has expired. Please sign in again.",
-	"not_found": "We couldn't find that page."
+	"not_found": "We couldn't find that page.",
+	"nav_main": "Main",
+	"nav_menu": "Menu",
+	"home_eyebrow": "Understand · Defend · Share",
+	"home_sub": "Honest answers to hard questions, true stories of what God is doing, and practical guides for talking about Jesus. Free, and tied to Scripture.",
+	"home_cta_questions": "Explore the questions",
+	"home_cta_stories": "Read the stories",
+	"see_all": "See all",
+	"kind_articles": "Article",
+	"kind_guides": "Guide",
+	"kind_stories": "Story",
+	"footer_learn": "Learn",
+	"footer_family": "Sister sites",
+	"footer_language": "Language"
 }
