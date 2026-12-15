@@ -1,0 +1,53 @@
+kind = "plan"
+slug = "psalms-for-hard-days"
+language = "en"
+title = "Psalms for hard days: 7 days"
+summary = "A week in seven psalms for anyone who is anxious, sad, afraid or worn out: honest prayers that lead back to hope."
+audience = "everyone"
+body = """
+The Psalms are the prayer book of the Bible, and many of them were written in hard times. They give us words when we have none, and they show that we can be honest with God about fear, grief and anger.
+
+Each day, read the psalm slowly, perhaps out loud. Then read the note and pray in your own words. If you are struggling, our answers on [anxiety](/questions/anxiety/), [depression](/questions/depression/) and [grief](/questions/grief/) may help too.
+"""
+
+[[days]]
+day = 1
+title = "The LORD is my shepherd"
+passages = ["PSA.23"]
+note = "The best-loved psalm pictures God as a shepherd who leads, feeds and protects, even through the darkest valley. Where do you need his care today?"
+
+[[days]]
+day = 2
+title = "Why are you bent so low?"
+passages = ["PSA.42"]
+note = "The writer is honest about his despair, and talks to his own soul: wait for God in hope. You are allowed to bring your sadness to God just as it is."
+
+[[days]]
+day = 3
+title = "God is our refuge"
+passages = ["PSA.46"]
+note = "Even if the earth gives way and the nations rage, God is a refuge and strength. Near the end God says: stop, and acknowledge that I am God. Take a few minutes of quiet today."
+
+[[days]]
+day = 4
+title = "Close to the brokenhearted"
+passages = ["PSA.34"]
+note = "David praises God who answered him in his fears. He says the LORD stays close to those whose hearts are broken. Write down one thing you are afraid of, and give it to God."
+
+[[days]]
+day = 5
+title = "Pour out your heart"
+passages = ["PSA.62"]
+note = "I am quiet before God alone, the psalmist says. He invites everyone to trust God at all times and pour out their hearts before him. What would you say to God if you were completely honest?"
+
+[[days]]
+day = 6
+title = "My help is from the LORD"
+passages = ["PSA.121"]
+note = "A song for travelers: the God who made heaven and earth never sleeps, and watches over your coming and going. Pray this psalm over the day ahead of you."
+
+[[days]]
+day = 7
+title = "You know me"
+passages = ["PSA.139"]
+note = "God knows you completely, every thought and every step, and there is nowhere you could go where he is not. You were made with care. How does it feel to be fully known and still loved?"

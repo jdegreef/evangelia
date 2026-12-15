@@ -245,21 +245,22 @@ class SeedTests(TestCase):
         self.assertTrue(
             all(lesson.questions.count() >= 3 for lesson in course.lessons.all())
         )
-        self.assertEqual(
-            sorted(ReadingPlan.objects.values_list("slug", "language")),
-            [
+        self.assertLessEqual(
+            {
                 ("first-steps", "en"),
                 ("first-steps", "es"),
                 ("meet-jesus", "en"),
                 ("meet-jesus", "es"),
-            ],
+            },
+            set(ReadingPlan.objects.values_list("slug", "language")),
         )
         self.assertEqual(Presentation.objects.count(), 2)
 
     def test_loading_again_changes_nothing(self):
-        Course.objects.filter(language="en").update(title="Edited")
+        course = Course.objects.filter(slug="sharing-your-faith", language="en")
+        course.update(title="Edited")
         self.assertEqual(load(apps.get_model), [])
-        self.assertEqual(Course.objects.get(language="en").title, "Edited")
+        self.assertEqual(course.get().title, "Edited")
 
     def test_every_starter_quiz_answer_is_one_of_its_choices(self):
         for q in QuizQuestion.objects.all():
