@@ -2,6 +2,7 @@ from django.contrib import admin
 from django.urls import include, path
 
 from common.views import health
+from editorial.views import admin_sign_in
 
 urlpatterns = [
     path("admin/", admin.site.urls),
@@ -9,4 +10,6 @@ urlpatterns = [
     path("api/me/", include("accounts.urls")),
     path("api/content/", include("content.urls")),
     path("api/scripture/", include("scripture.urls")),
+    path("api/learn/", include("learn.urls")),
+    path("api/editorial/sign-in/", admin_sign_in),
 ]

@@ -1,5 +1,7 @@
 from django.contrib import admin
 
+from editorial.admin import EditorialAdmin
+
 from .models import Article, Guide, Story, Topic, TopicTranslation
 
 
@@ -14,13 +16,8 @@ class TopicAdmin(admin.ModelAdmin):
     inlines = [TopicTranslationInline]
 
 
-class EntryAdmin(admin.ModelAdmin):
-    list_display = ["title", "slug", "language", "status", "published_at"]
-    list_filter = ["language", "status", "source_type"]
-    search_fields = ["title", "slug", "summary"]
-    filter_horizontal = ["topics"]
-    prepopulated_fields = {"slug": ["title"]}
-
+# Drafts, publishing, translations: editorial/workflow.py.
+EntryAdmin = EditorialAdmin
 
 admin.site.register(Article, EntryAdmin)
 admin.site.register(Guide, EntryAdmin)

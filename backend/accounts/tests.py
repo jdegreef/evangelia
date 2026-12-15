@@ -31,7 +31,12 @@ class OwbSignInTests(TestCase):
         self.assertEqual(response.status_code, 200)
         self.assertEqual(
             response.json(),
-            {"email": "grace@example.org", "display_name": "Grace", "is_editor": False},
+            {
+                "email": "grace@example.org",
+                "display_name": "Grace",
+                "is_editor": False,
+                "is_staff": False,
+            },
         )
         url = get.call_args.args[0]
         headers = get.call_args.kwargs["headers"]

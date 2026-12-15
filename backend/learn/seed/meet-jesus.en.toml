@@ -1,0 +1,53 @@
+kind = "plan"
+slug = "meet-jesus"
+language = "en"
+title = "Meet Jesus: 7 days in John"
+summary = "A week of short readings from the Gospel of John for anyone who wants to know who Jesus is."
+audience = "seekers"
+body = """
+John wrote his Gospel "so that you may believe Jesus is the Christ, the Son of God, and by believing have life in his name" (John 20:31). This plan takes you through seven of its key moments in a week. Each day, read the passage, then the short note, and ask yourself one question: *who does Jesus say he is?*
+
+You don't need to believe anything to start. Just read honestly, and ask God, if he is there, to show you.
+"""
+
+[[days]]
+day = 1
+title = "The Word became flesh"
+passages = ["JHN.1.1-18"]
+note = "John begins before the beginning. The Word who was with God, and was God, became a human being and lived among us. Notice what John says we can receive through him."
+
+[[days]]
+day = 2
+title = "Born again"
+passages = ["JHN.3.1-21"]
+note = "Nicodemus was a respected religious teacher, and Jesus told him he needed a completely new start. Why do you think God sent his Son, according to this passage?"
+
+[[days]]
+day = 3
+title = "Living water"
+passages = ["JHN.4.1-30"]
+note = "Jesus speaks with a woman others avoided, and knows her life completely. Yet he offers her, not condemnation, but living water. What do you thirst for?"
+
+[[days]]
+day = 4
+title = "The man born blind"
+passages = ["JHN.9.1-41"]
+note = "Jesus heals a man who had never seen, and the religious leaders refuse to believe it. The man's answer is simple: I was blind, and now I see. Who in this story is really blind?"
+
+[[days]]
+day = 5
+title = "The resurrection and the life"
+passages = ["JHN.11.1-44"]
+note = "Jesus weeps at his friend's grave, and then calls him out of it. He asks Martha the question he asks every reader: do you believe this?"
+
+[[days]]
+day = 6
+title = "It is finished"
+passages = ["JHN.19.16-42"]
+note = "Jesus is crucified. John was there, and tells us he is giving true testimony so that we may believe. What does Jesus mean when he says his work is finished?"
+
+[[days]]
+day = 7
+title = "Risen"
+passages = ["JHN.20.1-31"]
+note = "The tomb is empty. Mary, the disciples and finally doubting Thomas meet the risen Jesus. Thomas answers, \"My Lord and my God!\" What would it mean for you to say the same?"

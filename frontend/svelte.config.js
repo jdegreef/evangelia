@@ -13,6 +13,16 @@ const config = {
 			// Each language's home page, from which the crawl finds the rest.
 			entries: ['*', '/es/'],
 			handleMissingId: 'warn',
+			// A broken link in an editor's Markdown (a page not written yet, or
+			// one from a section still to ship) warns rather than failing the
+			// whole deploy. Other errors still fail the build.
+			handleHttpError: ({ status, path, referrer, message }) => {
+				if (status === 404 && referrer) {
+					console.warn(`Broken link: ${path} (linked from ${referrer})`);
+					return;
+				}
+				throw new Error(message);
+			},
 			handleUnseenRoutes: 'warn'
 		}
 	}

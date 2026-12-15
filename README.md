@@ -13,10 +13,10 @@ and its accounts), [Logia](https://logia.faith) and Ochorus (its stack).
 
 | Path | Holds |
 |---|---|
-| `backend/` | Django + DRF API on Render Postgres. Apps: `content` (topics, articles, guides, stories), `scripture` (the bundled Open Word Bible), `accounts` (sign-in through Open Word Bible), `common` (health, deploy) |
+| `backend/` | Django + DRF API on Render Postgres. Apps: `content` (topics, articles, guides, stories), `learn` (courses, reading plans, presentations, progress, certificates), `editorial` (publishing, translations, admin sign-in), `scripture` (the bundled Open Word Bible), `accounts` (sign-in through Open Word Bible), `common` (health, deploy) |
 | `frontend/` | SvelteKit static site, prerendered for search; Paraglide interface text in `messages/<locale>.json` |
 | `render.yaml` | Render blueprint: database, API, site |
-| `docs/` | `deploy.md` (Render + Cloudflare), `accounts.md` (sign-in) |
+| `docs/` | `deploy.md` (Render + Cloudflare), `accounts.md` (sign-in), `learning.md` (courses, plans, presentations, editorial workflow) |
 
 ## Local development
 
@@ -37,7 +37,9 @@ npm run dev        # http://localhost:5173, Spanish at /es/
 ```
 
 Write content in the Django admin (http://localhost:8000/admin/). Each article,
-guide or story is one row per language with the same slug.
+guide, story, course, plan or presentation is one row per language with the same
+slug. In production the admin is reached through Open Word Bible sign-in at
+/editor/ (docs/learning.md).
 
 ## Checks
 
@@ -53,6 +55,12 @@ All reads take `?language=en|es`.
 - `GET /api/content/topics/`, `/api/content/topics/<slug>/` (the topic with its articles, guides and stories)
 - `GET /api/content/{articles,guides,stories}/`, `.../<slug>/` (stories also take `?theme=`)
 - `GET /api/scripture/passage/?ref=JHN.3.16-18`
+- `GET /api/learn/courses/`, `.../<slug>/`, `.../<slug>/lessons/<lesson>/`
+- `POST /api/learn/courses/<slug>/lessons/<lesson>/complete/` `{"answers": [..]}` (signed in; grades the quiz)
+- `GET /api/learn/courses/<slug>/progress/`, `/api/learn/me/` (signed in)
+- `GET /api/learn/certificates/<code>/`
+- `GET /api/learn/presentations/`, `.../<slug>/`, `.../<slug>/download.pptx`
+- `GET /api/learn/plans/`, `.../<slug>/`; `GET .../<slug>/progress/`, `POST|DELETE .../<slug>/days/<n>/done/` (signed in)
 - `GET /api/me/` (signed in)
 - `GET /api/health/`
 

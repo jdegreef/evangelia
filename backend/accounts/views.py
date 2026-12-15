@@ -14,5 +14,7 @@ def me(request):
             "email": user.email,
             "display_name": user.first_name,
             "is_editor": is_editor(user),
+            # May open the Django admin (editorial/views.py).
+            "is_staff": user.is_staff or is_editor(user),
         }
     )
