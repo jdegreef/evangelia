@@ -2,12 +2,19 @@
 	import Empty from '$lib/components/Empty.svelte';
 	import PageHead from '$lib/components/PageHead.svelte';
 	import Seo from '$lib/components/Seo.svelte';
+	import { onMount } from 'svelte';
+	import { askEnabled } from '$lib/ask';
 	import { CATEGORIES, SECTIONS } from '$lib/components/apologetics/sections';
 	import { m } from '$lib/paraglide/messages';
 	import { localizeHref } from '$lib/paraglide/runtime';
 	import type { StudySection } from '$lib/types';
 
 	let { data } = $props();
+
+	let askOn = $state(false);
+	onMount(() => {
+		askEnabled().then((on) => (askOn = on));
+	});
 
 	const groups = $derived(
 		CATEGORIES.map(([category, label]) => ({
@@ -91,5 +98,9 @@
 <aside class="panel no-print mt-12 text-center">
 	<h2 class="text-h2">{m.ask_cta_title()}</h2>
 	<p class="mx-auto mt-2 max-w-xl text-muted">{m.ask_cta_body()}</p>
-	<a class="button mt-5" href={localizeHref('/questions/ask/')}>{m.ask_title()}</a>
+	<div class="mt-5 flex flex-wrap justify-center gap-2">
+		<a class="button" href={localizeHref('/questions/ask/')}>{m.ask_title()}</a>
+		{#if askOn}<a class="button ghost" href={localizeHref('/ask/')}>{m.assistant_title()}</a>{/if}
+	</div>
+	{#if askOn}<p class="mx-auto mt-3 max-w-xl text-small text-muted">{m.assistant_cta_text()}</p>{/if}
 </aside>

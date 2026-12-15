@@ -6,6 +6,7 @@
 	import { tick } from 'svelte';
 	import { goto } from '$app/navigation';
 	import { search } from '$lib/api';
+	import { askEnabled } from '$lib/ask';
 	import { m } from '$lib/paraglide/messages';
 	import { getLocale, localizeHref } from '$lib/paraglide/runtime';
 	import { formatRef, owbUrl } from '$lib/scripture';
@@ -114,6 +115,20 @@
 
 	function scrollActive() {
 		tick().then(() => document.getElementById(`search-hit-${active}`)?.scrollIntoView({ block: 'nearest' }));
+	}
+
+	// Ask Evangelia, offered under the results once the API says it is on.
+	let askOn = $state(false);
+	$effect(() => {
+		if (searchUi.open) askEnabled().then((on) => (askOn = on));
+	});
+
+	async function askInstead(event: MouseEvent) {
+		event.preventDefault();
+		const q = searchUi.query.trim();
+		closeSearch();
+		await tick();
+		await goto(`${localizeHref('/ask/')}?q=${encodeURIComponent(q)}`);
 	}
 
 	async function choose(hit: Hit) {
@@ -235,6 +250,9 @@
 						</div>
 					{/each}
 				</div>
+			{/if}
+			{#if askOn && searchUi.query.trim().length >= 3 && (results || failed)}
+				<a class="search-ask" href={localizeHref('/ask/')} onclick={askInstead}>{m.assistant_in_search({ query: searchUi.query.trim() })}</a>
 			{/if}
 		</div>
 

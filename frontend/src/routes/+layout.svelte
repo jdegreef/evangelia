@@ -4,6 +4,7 @@
 	import { page } from '$app/state';
 	import { afterNavigate, beforeNavigate } from '$app/navigation';
 	import { install } from '$lib/offline.svelte';
+	import { askEnabled } from '$lib/ask';
 	import Mark from '$lib/components/Mark.svelte';
 	import { auth, restore, signInUrl, signOut } from '$lib/auth.svelte';
 	import NewsletterSignup from '$lib/components/NewsletterSignup.svelte';
@@ -19,8 +20,11 @@
 	import { deLocalizeHref, getLocale, localizeHref, locales } from '$lib/paraglide/runtime';
 
 	let { children, data } = $props();
+	// Ask Evangelia is listed only once the API says it is on (docs/ask.md).
+	let askOn = $state(false);
 	onMount(() => {
 		restore();
+		askEnabled().then((on) => (askOn = on));
 		// The app installs and keeps pages for offline (src/service-worker.ts).
 		const keep = (e: Event) => {
 			e.preventDefault();
@@ -213,6 +217,7 @@
 				<ul>
 					{#each nav as [href, label] (href)}<li><a href={localizeHref(href)}>{label()}</a></li>{/each}
 					<li><button type="button" class="foot-link" onclick={() => openSearch()}>{m.nav_search()}</button></li>
+					{#if askOn}<li><a href={localizeHref('/ask/')}>{m.assistant_title()}</a></li>{/if}
 					<li><a href={localizeHref('/newsletter/')}>{m.newsletter_title()}</a></li>
 					<li><a href={localizeHref('/saved/')}>{m.saved_title()}</a></li>
 					<li><a href={localizeHref('/churches/')}>{m.churches_title()}</a></li>
