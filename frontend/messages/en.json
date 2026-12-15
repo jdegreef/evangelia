@@ -16,7 +16,6 @@
 	"home_latest_articles": "Answers to hard questions",
 	"home_guides": "Guides for sharing your faith",
 	"empty_list": "Nothing here yet in this language. New pieces are on the way.",
-	"read_more": "Read",
 	"questions_title": "Questions",
 	"questions_intro": "Honest answers to the questions people ask about Jesus, the Bible and faith.",
 	"stories_title": "Stories",
@@ -65,5 +64,18 @@
 	"share_print": "Print",
 	"share_print_tract": "Print as a tract",
 	"share_print_hint": "A tract prints on landscape pages in two columns, ready to fold in half.",
-	"share_scripture_credit": "Scripture from the Open Word Bible (public domain), openwordbible.org"
+	"share_scripture_credit": "Scripture from the Open Word Bible (public domain), openwordbible.org",
+	"nav_main": "Main",
+	"nav_menu": "Menu",
+	"home_eyebrow": "Understand · Defend · Share",
+	"home_sub": "Honest answers to hard questions, true stories of what God is doing, and practical guides for talking about Jesus. Free, and tied to Scripture.",
+	"home_cta_questions": "Explore the questions",
+	"home_cta_stories": "Read the stories",
+	"see_all": "See all",
+	"kind_articles": "Article",
+	"kind_guides": "Guide",
+	"kind_stories": "Story",
+	"footer_learn": "Learn",
+	"footer_family": "Sister sites",
+	"footer_language": "Language"
 }

@@ -2,7 +2,10 @@
 	import '../app.css';
 	import { onMount } from 'svelte';
 	import { page } from '$app/state';
+	import { afterNavigate } from '$app/navigation';
+	import Mark from '$lib/components/Mark.svelte';
 	import { auth, restore, signInUrl, signOut } from '$lib/auth.svelte';
+	import { LOGIA_URL, OCHORUS_URL, OWB_SITE_URL } from '$lib/config';
 	import { m } from '$lib/paraglide/messages';
 	import { deLocalizeHref, getLocale, localizeHref, locales } from '$lib/paraglide/runtime';
 
@@ -20,44 +23,108 @@
 	] as const;
 	const names: Record<string, string> = { en: 'English', es: 'Español' };
 	const here = $derived(deLocalizeHref(page.url.pathname));
+	const current = (href: string) => (here.startsWith(href) ? 'page' : undefined);
 	// A page that exists only in some languages (an article, a story, a topic)
 	// lists them; in any other language the switcher goes to the section's index.
 	const languages = $derived((page.data as { languages?: string[] }).languages);
 	const switchTo = (locale: string) =>
 		!languages || languages.includes(locale) ? here : here.replace(/[^/]+\/$/, '');
+	// The header's language button goes to the next language, as a phone's
+	// header has room for one button; the footer lists them all.
+	const other = $derived(locales.find((l) => l !== getLocale()) ?? getLocale());
+
+	let menuOpen = $state(false);
+	afterNavigate(() => (menuOpen = false));
+	const ochorus = $derived(getLocale() === 'en' ? `${OCHORUS_URL}/` : `${OCHORUS_URL}/${getLocale()}/`);
 </script>
 
-<header class="border-b border-ink/10 bg-white">
-	<div class="mx-auto flex max-w-5xl flex-wrap items-center gap-x-6 gap-y-2 px-4 py-4">
-		<a href={localizeHref('/')} class="font-serif text-2xl font-semibold text-accent">{m.site_name()}</a>
-		<nav class="flex flex-wrap gap-4 text-sm">
-			{#each nav as [href, label] (href)}<a href={localizeHref(href)}>{label()}</a>{/each}
-		</nav>
-		<div class="ml-auto flex items-center gap-4 text-sm">
-			<nav aria-label={m.language_label()} class="flex gap-2">
-				{#each locales as locale (locale)}
-					<a
-						href={localizeHref(switchTo(locale), { locale })}
-						hreflang={locale}
-						data-sveltekit-reload
-						class:font-semibold={locale === getLocale()}>{names[locale] ?? locale}</a
-					>
+<header class="site">
+	<div class="wrap bar">
+		<a class="brand" href={localizeHref('/')} aria-current={here === '/' ? 'page' : undefined}>
+			<Mark /><span class="brand-name">{m.site_name()}</span>
+		</a>
+		<nav class="primary" class:open={menuOpen} id="site-nav" aria-label={m.nav_main()}>
+			<ul class="nav-list">
+				{#each nav as [href, label] (href)}
+					<li><a class="nav-link" href={localizeHref(href)} aria-current={current(href)}>{label()}</a></li>
 				{/each}
-			</nav>
+			</ul>
+		</nav>
+		<div class="tools">
+			<a
+				class="tool-btn"
+				href={localizeHref(switchTo(other), { locale: other })}
+				hreflang={other}
+				lang={other}
+				data-sveltekit-reload
+				aria-label={names[other] ?? other}
+				title={names[other] ?? other}><span class="lang-code">{other.toUpperCase()}</span></a
+			>
 			{#if auth.user}
-				<button onclick={signOut}>{m.nav_sign_out()}</button>
+				<button class="tool-btn" onclick={signOut}>{m.nav_sign_out()}</button>
 			{:else}
-				<a href={signInUrl(page.url.pathname)}>{m.nav_sign_in()}</a>
+				<a class="tool-btn" href={signInUrl(page.url.pathname)}>{m.nav_sign_in()}</a>
 			{/if}
+			<button
+				class="tool-btn menu-btn"
+				aria-expanded={menuOpen}
+				aria-controls="site-nav"
+				aria-label={m.nav_menu()}
+				onclick={() => (menuOpen = !menuOpen)}
+			>
+				<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true">
+					{#if menuOpen}<path d="M6 6l12 12M18 6L6 18" />{:else}<path d="M4 7h16M4 12h16M4 17h16" />{/if}
+				</svg>
+			</button>
 		</div>
 	</div>
 </header>
 
-<main class="mx-auto max-w-5xl px-4 py-10">
+<main class="wrap">
 	{@render children()}
 </main>
 
-<footer class="border-t border-ink/10 py-8 text-center text-sm text-ink/60">
-	<p>{m.site_tagline()}</p>
-	<p class="mt-1">{m.scripture_credit()}</p>
+<footer class="site">
+	<div class="wrap">
+		<div class="foot-grid">
+			<div class="foot-about">
+				<a class="brand" href={localizeHref('/')}><Mark /><span class="brand-name">{m.site_name()}</span></a>
+				<p>{m.site_tagline()}</p>
+			</div>
+			<nav aria-labelledby="foot-learn">
+				<h2 id="foot-learn">{m.footer_learn()}</h2>
+				<ul>
+					{#each nav as [href, label] (href)}<li><a href={localizeHref(href)}>{label()}</a></li>{/each}
+				</ul>
+			</nav>
+			<nav aria-labelledby="foot-family">
+				<h2 id="foot-family">{m.footer_family()}</h2>
+				<ul>
+					<li><a href={OWB_SITE_URL}>Open Word Bible</a></li>
+					<li><a href={LOGIA_URL}>Logia</a></li>
+					<li><a href={ochorus}>Ochorus</a></li>
+				</ul>
+			</nav>
+			<nav aria-labelledby="foot-lang">
+				<h2 id="foot-lang">{m.footer_language()}</h2>
+				<ul>
+					{#each locales as locale (locale)}
+						<li>
+							<a
+								href={localizeHref(switchTo(locale), { locale })}
+								hreflang={locale}
+								lang={locale}
+								data-sveltekit-reload
+								aria-current={locale === getLocale() ? 'true' : undefined}>{names[locale] ?? locale}</a
+							>
+						</li>
+					{/each}
+				</ul>
+			</nav>
+		</div>
+		<div class="foot-base">
+			<p>{m.scripture_credit()}</p>
+			<p>© {new Date().getFullYear()} {m.site_name()}</p>
+		</div>
+	</div>
 </footer>

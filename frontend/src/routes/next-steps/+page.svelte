@@ -9,7 +9,7 @@
 {#if data.resource}
 	<ResourcePage resource={data.resource} />
 {:else}
-	<h1 class="font-serif text-4xl font-semibold">{m.share_next_steps()}</h1>
-	<p class="mt-4 italic">{m.empty_list()}</p>
-	<p class="mt-4"><a class="underline" href={localizeHref('/share/')}>{m.share_all()}</a></p>
+	<h1 class="font-display text-h1 font-semibold">{m.share_next_steps()}</h1>
+	<p class="empty mt-4">{m.empty_list()}</p>
+	<p class="mt-4"><a href={localizeHref('/share/')}>{m.share_all()}</a></p>
 {/if}

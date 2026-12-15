@@ -4,21 +4,22 @@
 	import type { EntrySummary, Kind } from '$lib/types';
 
 	let { kind, entries }: { kind: Kind; entries: EntrySummary[] } = $props();
+	const label = { articles: m.kind_articles, guides: m.kind_guides, stories: m.kind_stories };
 </script>
 
 {#if entries.length === 0}
-	<p class="text-ink/70 italic">{m.empty_list()}</p>
+	<p class="empty">{m.empty_list()}</p>
 {:else}
-	<ul class="grid gap-4 sm:grid-cols-2">
+	<ul class="cards">
 		{#each entries as entry (entry.slug)}
-			<li class="rounded-lg border border-ink/10 bg-white p-5">
-				<a href={localizeHref(`/${kind}/${entry.slug}/`)} class="block">
-					<h3 class="font-serif text-xl font-semibold">{entry.title}</h3>
+			<li>
+				<a href={localizeHref(`/${kind}/${entry.slug}/`)} class="card">
+					<span class="card-kind">{label[kind]()}</span>
+					<span class="card-title">{entry.title}</span>
+					{#if entry.summary}<span class="card-summary">{entry.summary}</span>{/if}
 					{#if entry.place || entry.year}
-						<p class="mt-1 text-sm text-ink/60">{[entry.place, entry.year].filter(Boolean).join(' · ')}</p>
+						<span class="card-meta">{[entry.place, entry.year].filter(Boolean).join(' · ')}</span>
 					{/if}
-					{#if entry.summary}<p class="mt-2 text-ink/80">{entry.summary}</p>{/if}
-					<span class="mt-3 inline-block text-accent">{m.read_more()} →</span>
 				</a>
 			</li>
 		{/each}

@@ -59,15 +59,15 @@
 </script>
 
 <section class="share-tools no-print" aria-label={m.share_tools()}>
-	<a class="share-btn primary" href={whatsappUrl(resource.share_text, url)} target="_blank" rel="noopener"
+	<a class="button" href={whatsappUrl(resource.share_text, url)} target="_blank" rel="noopener"
 		>{m.share_whatsapp()}</a
 	>
 	{#if resource.card}
-		<button class="share-btn" onclick={card}>{m.share_card()}</button>
+		<button class="button ghost" onclick={card}>{m.share_card()}</button>
 	{/if}
-	<button class="share-btn" onclick={copy}>{copied ? m.share_copied() : m.share_copy_link()}</button>
-	<button class="share-btn" onclick={() => window.print()}>{m.share_print()}</button>
-	<button class="share-btn" onclick={printTract}>{m.share_print_tract()}</button>
+	<button class="button ghost" onclick={copy}>{copied ? m.share_copied() : m.share_copy_link()}</button>
+	<button class="button ghost" onclick={() => window.print()}>{m.share_print()}</button>
+	<button class="button ghost" onclick={printTract}>{m.share_print_tract()}</button>
 	<p class="hint">{m.share_print_hint()}</p>
 	{#if cardUrl}
 		<figure class="card-preview">
@@ -85,39 +85,23 @@
 		margin-top: 1.5rem;
 		align-items: center;
 	}
-	.share-btn {
-		border: 1px solid var(--color-line, rgb(31 36 48 / 0.15));
-		border-radius: 999px;
-		padding: 0.45rem 1rem;
-		font-size: 0.9rem;
-		background: var(--color-surface, #fff);
-		color: inherit;
-		cursor: pointer;
-		text-decoration: none;
-	}
-	.share-btn.primary {
-		background: var(--color-accent);
-		border-color: var(--color-accent);
-		color: var(--color-accent-contrast, #fff);
-	}
 	.hint {
 		flex-basis: 100%;
 		font-size: 0.8rem;
-		color: var(--color-muted, rgb(31 36 48 / 0.6));
+		color: var(--color-muted);
 	}
 	.card-preview {
 		flex-basis: 100%;
-		margin-top: 0.5rem;
+		margin: 0.5rem 0 0;
 	}
 	.card-preview img {
 		max-width: min(100%, 360px);
 		height: auto;
-		border-radius: 12px;
-		box-shadow: 0 6px 20px -12px rgb(90 70 40 / 0.35);
+		border-radius: var(--radius-card);
+		box-shadow: var(--shadow-card);
 	}
-	.card-preview a {
-		color: var(--color-accent);
-		text-decoration: underline;
+	.card-preview figcaption {
+		margin-top: 0.4rem;
 		font-size: 0.9rem;
 	}
 </style>
