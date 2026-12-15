@@ -19,6 +19,8 @@ const SECTIONS = [
 	'/share/',
 	'/new/',
 	'/prayer/',
+	'/prayer-wall/',
+	'/share/daily/',
 	'/churches/',
 	'/for/',
 	'/for/skeptics/',
