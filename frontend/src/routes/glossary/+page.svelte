@@ -1,4 +1,5 @@
 <script lang="ts">
+	import Empty from '$lib/components/Empty.svelte';
 	import PageHead from '$lib/components/PageHead.svelte';
 	import Seo from '$lib/components/Seo.svelte';
 	import Prose from '$lib/components/apologetics/Prose.svelte';
@@ -14,7 +15,7 @@
 <PageHead eyebrow={m.questions_title()} title={m.glossary_title()} dek={m.glossary_intro()} />
 
 {#if terms.length === 0}
-	<p class="empty">{m.empty_list()}</p>
+	<Empty />
 {:else}
 	<dl class="mx-auto max-w-2xl">
 		{#each terms as term (term.slug)}

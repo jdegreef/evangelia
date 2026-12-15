@@ -1,4 +1,5 @@
 <script lang="ts">
+	import Empty from '$lib/components/Empty.svelte';
 	import Seo from '$lib/components/Seo.svelte';
 	import PageHead from '$lib/components/PageHead.svelte';
 	import { m } from '$lib/paraglide/messages';
@@ -20,7 +21,7 @@
 <PageHead title={m.share_title()} dek={m.share_intro()} />
 
 {#if data.resources.length === 0}
-	<p class="empty">{m.empty_list()}</p>
+	<Empty />
 {/if}
 
 {#each groups as [kind, heading, intro] (kind)}

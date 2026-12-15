@@ -1,11 +1,13 @@
 <script lang="ts">
 	import '../app.css';
-	import { onMount } from 'svelte';
+	import { onMount, tick } from 'svelte';
 	import { page } from '$app/state';
 	import { afterNavigate } from '$app/navigation';
 	import Mark from '$lib/components/Mark.svelte';
 	import { auth, restore, signInUrl, signOut } from '$lib/auth.svelte';
 	import NewsletterSignup from '$lib/components/NewsletterSignup.svelte';
+	import VerseArt from '$lib/components/VerseArt.svelte';
+	import { watchReveals } from '$lib/reveal';
 	import SearchDialog from '$lib/components/SearchDialog.svelte';
 	import { isSearchShortcut, openSearch, searchUi } from '$lib/searchUi.svelte';
 	import { CF_ANALYTICS_TOKEN, LOGIA_URL, OCHORUS_URL, OWB_SITE_URL, SITE_URL } from '$lib/config';
@@ -13,8 +15,10 @@
 	import { m } from '$lib/paraglide/messages';
 	import { deLocalizeHref, getLocale, localizeHref, locales } from '$lib/paraglide/runtime';
 
-	let { children } = $props();
+	let { children, data } = $props();
 	onMount(restore);
+	// Gentle motion for what each page shows (reveal.ts; off for reduced motion).
+	afterNavigate(() => watchReveals());
 
 	const nav = [
 		['/testimonies/', m.nav_testimonies],
@@ -42,6 +46,30 @@
 
 	let menuOpen = $state(false);
 	afterNavigate(() => (menuOpen = false));
+
+	// Fold the sections into the menu whenever they do not fit on one line.
+	let bar = $state<HTMLElement>();
+	let compact = $state(false);
+	async function fit() {
+		if (!bar || window.innerWidth < 1240) return void (compact = false);
+		compact = false;
+		await tick();
+		compact = bar.scrollWidth > bar.clientWidth + 1;
+	}
+	// The page's width without a scrollbar, for full-bleed sections (app.css --page-w).
+	const measure = () =>
+		document.documentElement.style.setProperty('--page-w', `${document.documentElement.clientWidth}px`);
+	onMount(() => {
+		measure();
+		window.addEventListener('resize', measure);
+		fit();
+		const watch = new ResizeObserver(() => fit());
+		if (bar) watch.observe(bar);
+		return () => {
+			watch.disconnect();
+			window.removeEventListener('resize', measure);
+		};
+	});
 	const ochorus = $derived(getLocale() === 'en' ? `${OCHORUS_URL}/` : `${OCHORUS_URL}/${getLocale()}/`);
 	const ogLocales: Record<string, string> = { en: 'en_US', es: 'es_LA' };
 
@@ -69,8 +97,8 @@
 	{/if}
 </svelte:head>
 
-<header class="site">
-	<div class="wrap bar">
+<header class="site" class:compact>
+	<div class="wrap bar" bind:this={bar}>
 		<a class="brand" href={localizeHref('/')} aria-current={here === '/' ? 'page' : undefined}>
 			<Mark /><span class="brand-name">{m.site_name()}</span>
 		</a>
@@ -79,6 +107,13 @@
 				{#each nav as [href, label] (href)}
 					<li><a class="nav-link" href={localizeHref(href)} aria-current={current(href)}>{label()}</a></li>
 				{/each}
+				<li class="menu-only">
+					{#if auth.user}
+						<button class="nav-link w-full" onclick={signOut}>{m.nav_sign_out()}</button>
+					{:else}
+						<a class="nav-link" href={signInUrl(page.url.pathname)}>{m.nav_sign_in()}</a>
+					{/if}
+				</li>
 			</ul>
 		</nav>
 		<div class="tools">
@@ -104,9 +139,9 @@
 				title={names[other] ?? other}><span class="lang-code">{other.toUpperCase()}</span></a
 			>
 			{#if auth.user}
-				<button class="tool-btn" onclick={signOut}>{m.nav_sign_out()}</button>
+				<button class="tool-btn signin" onclick={signOut}>{m.nav_sign_out()}</button>
 			{:else}
-				<a class="tool-btn" href={signInUrl(page.url.pathname)}>{m.nav_sign_in()}</a>
+				<a class="tool-btn signin" href={signInUrl(page.url.pathname)}>{m.nav_sign_in()}</a>
 			{/if}
 			<button
 				class="tool-btn menu-btn"
@@ -129,6 +164,11 @@
 
 <footer class="site">
 	<div class="wrap">
+		{#if data.footerVerse}
+			<section class="foot-verse" aria-label={m.footer_verse_heading()}>
+				<VerseArt passage={data.footerVerse} compact />
+			</section>
+		{/if}
 		{#if !here.startsWith('/newsletter/')}<div class="foot-signup"><NewsletterSignup compact /></div>{/if}
 		<div class="foot-grid">
 			<div class="foot-about">

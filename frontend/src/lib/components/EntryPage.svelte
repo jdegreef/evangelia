@@ -8,6 +8,8 @@
 	import { m } from '$lib/paraglide/messages';
 	import { getLocale, localizeHref } from '$lib/paraglide/runtime';
 	import { formatRef } from '$lib/scripture';
+	import { readingMinutes } from '$lib/reading';
+	import ReadingProgress from './ReadingProgress.svelte';
 	import type { Entry, Kind, Passage } from '$lib/types';
 
 	let {
@@ -20,6 +22,7 @@
 	// Bodies are written by the site's editors in the admin, so their Markdown is trusted.
 	const html = $derived(marked.parse(entry.body, { async: false }) as string);
 	const section = { articles: m.articles_title, guides: m.guides_title };
+	const minutes = $derived(readingMinutes(entry.body));
 </script>
 
 <Seo
@@ -37,20 +40,23 @@
 	})}
 />
 
-<article class="mx-auto max-w-2xl">
+<ReadingProgress />
+
+<article class="reading-layout">
 	<header class="page-head">
 		<p class="eyebrow"><a href={localizeHref(`/${kind}/`)}>{section[kind]()}</a></p>
 		<h1>{entry.title}</h1>
 		{#if entry.summary}<p class="dek">{entry.summary}</p>{/if}
+		<p class="reading-meta">{m.reading_time({ minutes })}</p>
 		{#if printable}
 			<button class="button ghost no-print mt-6" onclick={() => window.print()}>{m.print()}</button>
 		{/if}
 	</header>
 
-	<div class="reading">{@html html}</div>
+	<div class="reading dropcap">{@html html}</div>
 
 	{#if passages.length}
-		<section class="panel mt-10" aria-labelledby="scripture">
+		<aside class="reading-aside"><section class="panel mt-10" aria-labelledby="scripture">
 			<h2 id="scripture" class="panel-label">{m.scripture_heading()}</h2>
 			{#each passages as passage (passage.ref)}
 				<blockquote class="passage">
@@ -59,7 +65,7 @@
 				</blockquote>
 			{/each}
 			<p class="text-small text-muted">{m.scripture_credit()}</p>
-		</section>
+		</section></aside>
 	{/if}
 
 	{#if entry.ochorus_links.length}

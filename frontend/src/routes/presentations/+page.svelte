@@ -1,4 +1,5 @@
 <script lang="ts">
+	import Empty from '$lib/components/Empty.svelte';
 	import Seo from '$lib/components/Seo.svelte';
 	import PageHead from '$lib/components/PageHead.svelte';
 	import { m } from '$lib/paraglide/messages';
@@ -12,7 +13,7 @@
 <PageHead title={m.presentations_title()} dek={m.presentations_intro()} />
 
 {#if data.presentations.length === 0}
-	<p class="empty">{m.empty_list()}</p>
+	<Empty />
 {:else}
 	<ul class="cards">
 		{#each data.presentations as p (p.slug)}

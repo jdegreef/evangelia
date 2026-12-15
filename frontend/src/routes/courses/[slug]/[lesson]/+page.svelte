@@ -1,5 +1,6 @@
 <script lang="ts">
 	import Seo from '$lib/components/Seo.svelte';
+	import ReadingProgress from '$lib/components/ReadingProgress.svelte';
 	import { marked } from 'marked';
 	import { auth } from '$lib/auth.svelte';
 	import Passages from '$lib/components/Passages.svelte';
@@ -31,7 +32,9 @@
 
 <Seo title={`${lesson.title} · ${lesson.course.title}`} description={lesson.summary} type="article" />
 
-<article class="mx-auto max-w-2xl">
+<ReadingProgress />
+
+<article class="reading-layout">
 	<header class="page-head">
 		<p class="eyebrow"><a href={localizeHref(`/courses/${course}/`)}>{lesson.course.title}</a></p>
 		<h1>{lesson.title}</h1>
@@ -57,9 +60,9 @@
 		<p class="mt-6"><a class="text-accent underline" href={lesson.video_url} rel="noopener">{lesson.video_url}</a></p>
 	{/if}
 
-	<div class="reading">{@html html}</div>
+	<div class="reading dropcap">{@html html}</div>
 
-	<Passages passages={data.passages} heading={m.lesson_read_first()} />
+	<aside class="reading-aside"><Passages passages={data.passages} heading={m.lesson_read_first()} /></aside>
 
 	<Quiz {course} lesson={lesson.slug} questions={lesson.questions} {done} {onresult} />
 

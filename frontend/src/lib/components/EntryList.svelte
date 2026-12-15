@@ -1,4 +1,5 @@
 <script lang="ts">
+	import Empty from '$lib/components/Empty.svelte';
 	import { localizeHref } from '$lib/paraglide/runtime';
 	import { m } from '$lib/paraglide/messages';
 	import type { EntrySummary, Kind } from '$lib/types';
@@ -8,7 +9,7 @@
 </script>
 
 {#if entries.length === 0}
-	<p class="empty">{m.empty_list()}</p>
+	<Empty />
 {:else}
 	<ul class="cards">
 		{#each entries as entry (entry.slug)}
