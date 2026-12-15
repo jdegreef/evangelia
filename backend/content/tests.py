@@ -1,8 +1,20 @@
+from datetime import timedelta
+
+from django.core.cache import cache
+from django.core.exceptions import ValidationError
 from django.test import TestCase
 from django.utils import timezone
 from rest_framework.test import APIClient
 
-from .models import Article, Story, Topic, TopicTranslation
+from .models import (
+    Article,
+    Story,
+    TestimonyCollection,
+    TestimonyCollectionTranslation,
+    TestimonySubmission,
+    Topic,
+    TopicTranslation,
+)
 
 
 def publish(model, **fields):
@@ -60,20 +72,135 @@ class ContentApiTests(TestCase):
 
     def test_topic_page_gathers_every_kind(self):
         story = publish(
-            Story, slug="wales", language="en", title="Wales 1904", theme="conversion"
+            Story,
+            slug="wales",
+            language="en",
+            title="Wales 1904",
+            category="conversion",
         )
         story.topics.add(self.topic)
         data = self.client.get("/api/content/topics/resurrection/?language=en").json()
         self.assertEqual(data["question"], "Did Jesus rise from the dead?")
         self.assertEqual([a["slug"] for a in data["articles"]], ["empty-tomb"])
-        self.assertEqual([s["slug"] for s in data["stories"]], ["wales"])
+        self.assertEqual([s["slug"] for s in data["testimonies"]], ["wales"])
         self.assertEqual(data["guides"], [])
         self.assertEqual(data["languages"], ["en", "es"])
 
-    def test_stories_filter_by_theme(self):
-        publish(Story, slug="a", language="en", title="A", theme="prayer")
-        publish(Story, slug="b", language="en", title="B", theme="miracle")
-        found = self.client.get(
-            "/api/content/stories/?language=en&theme=prayer"
-        ).json()["results"]
-        self.assertEqual([s["slug"] for s in found], ["a"])
+
+class TestimonyApiTests(TestCase):
+    def setUp(self):
+        cache.clear()
+        self.client = APIClient()
+        self.topic = Topic.objects.create(slug="deity-of-christ")
+        self.a = publish(
+            Story,
+            slug="a",
+            language="en",
+            title="A",
+            category="conversion",
+            background="muslim",
+            country="EG",
+            year=1995,
+            video_url="https://youtu.be/x",
+            editor_notes="private",
+        )
+        self.b = publish(
+            Story, slug="b", language="en", title="B", category="miracle", year=2012
+        )
+        self.c = publish(
+            Story, slug="c", language="en", title="C", category="conversion"
+        )
+        self.a.topics.add(self.topic)
+        self.article = publish(
+            Article, slug="is-jesus-god", language="en", title="Is Jesus God?"
+        )
+        self.article.topics.add(self.topic)
+
+    def slugs(self, query):
+        found = self.client.get(f"/api/content/testimonies/?language=en&{query}")
+        return sorted(t["slug"] for t in found.json()["results"])
+
+    def test_filters(self):
+        self.assertEqual(self.slugs("category=conversion"), ["a", "c"])
+        self.assertEqual(self.slugs("background=muslim"), ["a"])
+        self.assertEqual(self.slugs("country=EG"), ["a"])
+        self.assertEqual(self.slugs("decade=1990"), ["a"])
+        self.assertEqual(self.slugs("decade=2010"), ["b"])
+        self.assertEqual(self.slugs("media=video"), ["a"])
+        self.assertEqual(self.slugs("media=written"), ["b", "c"])
+
+    def test_detail_hides_editorial_fields_and_brings_related(self):
+        data = self.client.get("/api/content/testimonies/a/?language=en").json()
+        self.assertNotIn("editor_notes", data)
+        self.assertNotIn("consent_on_file", data)
+        self.assertTrue(data["has_video"])
+        self.assertEqual([r["slug"] for r in data["related"]], ["c", "b"])
+        self.assertEqual(
+            [r["slug"] for r in data["related_articles"]], ["is-jesus-god"]
+        )
+
+    def test_featured_is_newest_feature_date_not_in_the_future(self):
+        today = timezone.localdate()
+        Story.objects.filter(pk=self.b.pk).update(featured_from=today - timedelta(7))
+        Story.objects.filter(pk=self.c.pk).update(featured_from=today + timedelta(7))
+        data = self.client.get("/api/content/testimonies/featured/?language=en").json()
+        self.assertEqual(data["slug"], "b")
+
+    def test_responses_count_and_reject_unknown(self):
+        url = "/api/content/testimonies/a/responses/?language=en"
+        self.client.post(url, {"response": "prayed"}, format="json")
+        data = self.client.post(url, {"response": "prayed"}, format="json").json()
+        self.assertEqual(data, {"prayed": 2, "encouraged": 0})
+        bad = self.client.post(url, {"response": "x"}, format="json")
+        self.assertEqual(bad.status_code, 400)
+        missing = "/api/content/testimonies/nope/responses/?language=en"
+        self.assertEqual(
+            self.client.post(
+                missing, {"response": "prayed"}, format="json"
+            ).status_code,
+            404,
+        )
+
+    def test_collection_lists_published_rows_in_order(self):
+        collection = TestimonyCollection.objects.create(
+            slug="from-islam", story_slugs=["c", "missing", "a"]
+        )
+        TestimonyCollectionTranslation.objects.create(
+            collection=collection, language="en", title="From Islam to Christ"
+        )
+        data = self.client.get(
+            "/api/content/testimony-collections/from-islam/?language=en"
+        ).json()
+        self.assertEqual([t["slug"] for t in data["testimonies"]], ["c", "a"])
+        listed = self.client.get("/api/content/testimony-collections/?language=es")
+        self.assertEqual(listed.json()["results"], [])
+
+    def test_submission_needs_consent_and_drops_bots(self):
+        url = "/api/content/testimonies/submit/"
+        story = {"name": "Ana", "story": "God answered.", "language": "es"}
+        self.assertEqual(
+            self.client.post(url, {**story, "consent_publish": False}).status_code, 400
+        )
+        self.assertEqual(
+            self.client.post(url, {**story, "consent_publish": True}).status_code, 201
+        )
+        self.client.post(url, {**story, "consent_publish": True, "website": "spam"})
+        self.assertEqual(TestimonySubmission.objects.count(), 1)
+
+    def test_publishing_needs_source_consent_and_a_valid_verse(self):
+        story = Story(
+            slug="d", title="D", category="prayer", body="x", status="published"
+        )
+        with self.assertRaises(ValidationError) as caught:
+            story.full_clean()
+        self.assertIn("source", caught.exception.message_dict)
+        self.assertIn("consent_on_file", caught.exception.message_dict)
+        story.source, story.consent_on_file, story.key_verse = "Interview", True, "XYZ"
+        with self.assertRaises(ValidationError) as caught:
+            story.full_clean()
+        self.assertEqual(list(caught.exception.message_dict), ["key_verse"])
+        story.key_verse = "2CO.5.17"
+        story.full_clean()
+        story.slug = "share"
+        with self.assertRaises(ValidationError):
+            story.full_clean()

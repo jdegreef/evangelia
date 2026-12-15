@@ -1,4 +1,5 @@
 <script lang="ts">
+	import Seo from '$lib/components/Seo.svelte';
 	import { marked } from 'marked';
 	import { page } from '$app/state';
 	import { auth, signInUrl } from '$lib/auth.svelte';
@@ -26,10 +27,7 @@
 	}
 </script>
 
-<svelte:head>
-	<title>{plan.title} · {m.site_name()}</title>
-	{#if plan.summary}<meta name="description" content={plan.summary} />{/if}
-</svelte:head>
+<Seo title={plan.title} description={plan.summary} type="article" />
 
 <article class="mx-auto max-w-2xl">
 	<header class="page-head">

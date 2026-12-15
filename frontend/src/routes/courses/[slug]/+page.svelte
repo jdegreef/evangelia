@@ -1,4 +1,5 @@
 <script lang="ts">
+	import Seo from '$lib/components/Seo.svelte';
 	import { marked } from 'marked';
 	import { page } from '$app/state';
 	import { auth, signInUrl } from '$lib/auth.svelte';
@@ -21,10 +22,7 @@
 	const nextLesson = $derived(course.lessons.find((l) => !done(l.slug)) ?? course.lessons[0]);
 </script>
 
-<svelte:head>
-	<title>{course.title} · {m.site_name()}</title>
-	{#if course.summary}<meta name="description" content={course.summary} />{/if}
-</svelte:head>
+<Seo title={course.title} description={course.summary} type="article" />
 
 <article class="mx-auto max-w-2xl">
 	<header class="page-head">

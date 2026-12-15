@@ -1,4 +1,5 @@
 <script lang="ts">
+	import Seo from '$lib/components/Seo.svelte';
 	import { auth } from '$lib/auth.svelte';
 	import PageHead from '$lib/components/PageHead.svelte';
 	import { myLearning } from '$lib/learn';
@@ -20,10 +21,7 @@
 	const progress = (slug: string) => mine?.courses.find((c) => c.slug === slug);
 </script>
 
-<svelte:head>
-	<title>{m.courses_title()} · {m.site_name()}</title>
-	<meta name="description" content={m.courses_intro()} />
-</svelte:head>
+<Seo title={m.courses_title()} description={m.courses_intro()} />
 
 <PageHead title={m.courses_title()} dek={m.courses_intro()} />
 

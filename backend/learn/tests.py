@@ -370,3 +370,16 @@ class AdminSignInTests(TestCase):
     def test_admin_login_page_points_to_open_word_bible(self):
         r = self.client.get("/admin/login/")
         self.assertContains(r, "/editor/")
+
+
+class SearchTests(TestCase):
+    def setUp(self):
+        cache.clear()
+
+    def test_published_courses_and_lessons_are_searchable(self):
+        Course.objects.filter(slug="sharing-your-faith").update(
+            status="published", published_at=NOW
+        )
+        found = APIClient().get("/api/search/?q=ambassador&language=en").json()
+        paths = [r["path"] for r in found["results"]]
+        self.assertIn("/courses/sharing-your-faith/why-share/", paths)

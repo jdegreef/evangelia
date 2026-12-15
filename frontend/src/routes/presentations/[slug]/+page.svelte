@@ -1,4 +1,5 @@
 <script lang="ts">
+	import Seo from '$lib/components/Seo.svelte';
 	import { marked } from 'marked';
 	import { pptxUrl } from '$lib/learn';
 	import { slideForKey } from '$lib/learnHelpers';
@@ -27,9 +28,8 @@
 	}
 </script>
 
+<Seo title={deck.title} description={deck.summary} type="article" />
 <svelte:head>
-	<title>{deck.title} · {m.site_name()}</title>
-	{#if deck.summary}<meta name="description" content={deck.summary} />{/if}
 	<style>
 	.slide-body {
 		font-size: clamp(1.2rem, 2.2vw, 1.75rem);

@@ -7,8 +7,10 @@ from editorial.workflow import ensure_groups
 
 
 class Command(BaseCommand):
-    help = "Apply migrations and set up the editorial groups for a deploy."
+    help = "Apply migrations, load missing seed content and set up the editorial groups for a deploy."
 
     def handle(self, *args, **options):
         call_command("migrate", interactive=False)
+        # Creates only the share resources that are missing; never overwrites edits.
+        call_command("load_share_seed")
         ensure_groups()

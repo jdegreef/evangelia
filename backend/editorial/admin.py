@@ -31,7 +31,7 @@ class MissingTranslationFilter(admin.SimpleListFilter):
 
 def _publish_problem(obj) -> str | None:
     """Why this piece may not be published yet, or None."""
-    if hasattr(obj, "source") and hasattr(obj, "theme") and not obj.source.strip():
+    if obj._meta.model_name == "story" and not (obj.source or "").strip():
         return f"“{obj.title}” needs a source before it can be published."
     return None
 

@@ -1,4 +1,5 @@
 <script lang="ts">
+	import Seo from '$lib/components/Seo.svelte';
 	import { onMount } from 'svelte';
 	import { goto } from '$app/navigation';
 	import { readHandoff, redeem } from '$lib/auth.svelte';
@@ -17,5 +18,5 @@
 	});
 </script>
 
-<svelte:head><meta name="robots" content="noindex" /></svelte:head>
+<Seo noindex />
 <p class="py-24 text-center text-h3 text-muted">{failed ? m.sign_in_failed() : m.signing_in()}</p>

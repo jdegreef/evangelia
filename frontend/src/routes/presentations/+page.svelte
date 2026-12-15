@@ -1,4 +1,5 @@
 <script lang="ts">
+	import Seo from '$lib/components/Seo.svelte';
 	import PageHead from '$lib/components/PageHead.svelte';
 	import { m } from '$lib/paraglide/messages';
 	import { localizeHref } from '$lib/paraglide/runtime';
@@ -6,10 +7,7 @@
 	let { data } = $props();
 </script>
 
-<svelte:head>
-	<title>{m.presentations_title()} · {m.site_name()}</title>
-	<meta name="description" content={m.presentations_intro()} />
-</svelte:head>
+<Seo title={m.presentations_title()} description={m.presentations_intro()} />
 
 <PageHead title={m.presentations_title()} dek={m.presentations_intro()} />
 

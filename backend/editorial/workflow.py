@@ -19,7 +19,17 @@ WRITERS, TRANSLATORS, EDITORS = "Writers", "Translators", "Editors"
 
 # app label -> models the groups work on.
 CONTENT_MODELS = {
-    "content": ["topic", "topictranslation", "article", "guide", "story"],
+    "content": [
+        "topic",
+        "topictranslation",
+        "article",
+        "guide",
+        "story",
+        "testimonycollection",
+        "testimonycollectiontranslation",
+        "testimonysubmission",
+    ],
+    "share": ["resource", "section"],
     "learn": [
         "course",
         "lesson",

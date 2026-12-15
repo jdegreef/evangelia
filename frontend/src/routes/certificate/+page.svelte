@@ -1,4 +1,5 @@
 <script lang="ts">
+	import Seo from '$lib/components/Seo.svelte';
 	import { onMount } from 'svelte';
 	import { getCertificate, type Certificate } from '$lib/learn';
 	import { m } from '$lib/paraglide/messages';
@@ -19,9 +20,8 @@
 	const here = $derived(typeof window === 'undefined' ? '' : window.location.href);
 </script>
 
+<Seo title={m.certificate_title()} noindex />
 <svelte:head>
-	<title>{m.certificate_title()} · {m.site_name()}</title>
-	<meta name="robots" content="noindex" />
 	<style>
 		@media print {
 			@page {

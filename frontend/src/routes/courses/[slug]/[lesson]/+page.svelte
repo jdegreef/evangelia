@@ -1,4 +1,5 @@
 <script lang="ts">
+	import Seo from '$lib/components/Seo.svelte';
 	import { marked } from 'marked';
 	import { auth } from '$lib/auth.svelte';
 	import Passages from '$lib/components/Passages.svelte';
@@ -28,10 +29,7 @@
 	}
 </script>
 
-<svelte:head>
-	<title>{lesson.title} · {lesson.course.title} · {m.site_name()}</title>
-	{#if lesson.summary}<meta name="description" content={lesson.summary} />{/if}
-</svelte:head>
+<Seo title={`${lesson.title} · ${lesson.course.title}`} description={lesson.summary} type="article" />
 
 <article class="mx-auto max-w-2xl">
 	<header class="page-head">

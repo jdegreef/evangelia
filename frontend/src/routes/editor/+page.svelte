@@ -1,4 +1,5 @@
 <script lang="ts">
+	import Seo from '$lib/components/Seo.svelte';
 	import { onMount } from 'svelte';
 	import { auth, restore, signInUrl } from '$lib/auth.svelte';
 	import { API_BASE_URL } from '$lib/config';
@@ -15,10 +16,7 @@
 	});
 </script>
 
-<svelte:head>
-	<title>{m.editor_title()} · {m.site_name()}</title>
-	<meta name="robots" content="noindex" />
-</svelte:head>
+<Seo title={m.editor_title()} noindex />
 
 <div class="mx-auto max-w-xl">
 	<header class="page-head">

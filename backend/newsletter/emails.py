@@ -1,0 +1,201 @@
+"""Building and sending the weekly email and its confirmation."""
+
+import logging
+
+from django.conf import settings
+from django.core.mail import EmailMultiAlternatives, get_connection
+from django.template.loader import render_to_string
+from django.utils import timezone
+
+from content.models import Entry, TopicTranslation
+from scripture import bible, lookup
+
+from .models import Delivery, Digest, Subscriber
+
+log = logging.getLogger(__name__)
+
+TEXT = {
+    "en": {
+        "confirm_subject": "Confirm your Evangelia weekly email",
+        "confirm_intro": "Please confirm that you would like Evangelia's weekly email: one question, one true story and one verse from Scripture, once a week.",
+        "confirm_button": "Yes, send it to me",
+        "confirm_ignore": "If you didn't ask for this, ignore this email and you won't hear from us.",
+        "subject": "Evangelia this week",
+        "question": "This week's question",
+        "read_answer": "Read the answer",
+        "story": "A true testimony",
+        "read_story": "Read the testimony",
+        "verse": "A verse to keep",
+        "why": "You're receiving this because you signed up at evangelia.life.",
+        "unsubscribe": "Unsubscribe",
+        "credit": "Scripture from the Open Word Bible (public domain).",
+    },
+    "es": {
+        "confirm_subject": "Confirma tu correo semanal de Evangelia",
+        "confirm_intro": "Confirma que quieres recibir el correo semanal de Evangelia: una pregunta, una historia verdadera y un versículo de las Escrituras, una vez por semana.",
+        "confirm_button": "Sí, envíamelo",
+        "confirm_ignore": "Si no lo pediste, ignora este correo y no volverás a saber de nosotros.",
+        "subject": "Evangelia esta semana",
+        "question": "La pregunta de la semana",
+        "read_answer": "Leer la respuesta",
+        "story": "Un testimonio verdadero",
+        "read_story": "Leer el testimonio",
+        "verse": "Un versículo para guardar",
+        "why": "Recibes este correo porque te suscribiste en evangelia.life.",
+        "unsubscribe": "Cancelar la suscripción",
+        "credit": "Escrituras de la Open Word Bible (dominio público).",
+    },
+}
+
+
+def text(language: str) -> dict:
+    return TEXT.get(language, TEXT["en"])
+
+
+def site_url(language: str, path: str) -> str:
+    """A page on the site in a language: English has no prefix, others /<code>/."""
+    prefix = "" if language == settings.CONTENT_LANGUAGES[0] else f"/{language}"
+    return f"{settings.SITE_URL}{prefix}{path}"
+
+
+def unsubscribe_links(subscriber: Subscriber) -> tuple[str, str]:
+    """(the page a person clicks, the API URL mail apps POST to for one-click unsubscribe)."""
+    page = site_url(
+        subscriber.language, f"/newsletter/unsubscribe/?token={subscriber.token}"
+    )
+    one_click = (
+        f"{settings.API_URL}/api/newsletter/unsubscribe/?token={subscriber.token}"
+    )
+    return page, one_click
+
+
+def _send(messages) -> None:
+    with get_connection() as connection:
+        connection.send_messages(messages)
+
+
+def send_confirmation(subscriber: Subscriber) -> None:
+    t = text(subscriber.language)
+    context = {
+        "t": t,
+        "confirm_url": site_url(
+            subscriber.language, f"/newsletter/confirm/?token={subscriber.token}"
+        ),
+    }
+    message = EmailMultiAlternatives(
+        subject=t["confirm_subject"],
+        body=render_to_string("newsletter/confirm.txt", context),
+        to=[subscriber.email],
+    )
+    message.attach_alternative(
+        render_to_string("newsletter/confirm.html", context), "text/html"
+    )
+    _send([message])
+    subscriber.confirm_sent_at = timezone.now()
+    subscriber.save(update_fields=["confirm_sent_at"])
+
+
+def digest_context(digest: Digest) -> dict:
+    """What the digest shows: its question, story and verse, each only if it exists in its language."""
+    language = digest.language
+    context = {"t": text(language), "digest": digest, "site": site_url(language, "/")}
+    if digest.question:
+        found = TopicTranslation.objects.filter(
+            topic=digest.question, language=language
+        ).first()
+        if found:
+            context["question"] = {
+                "title": found.question or found.name,
+                "summary": found.summary,
+                "url": site_url(language, f"/questions/{digest.question.slug}/"),
+            }
+    story = digest.story
+    if story and story.language == language and story.status == Entry.Status.PUBLISHED:
+        context["story"] = {
+            "title": story.title,
+            "summary": story.summary,
+            "place": " · ".join(str(p) for p in (story.place, story.year) if p),
+            "url": site_url(language, f"/testimonies/{story.slug}/"),
+        }
+    if digest.verse:
+        try:
+            passage = bible.passage(digest.verse, language)
+        except (bible.BadReference, LookupError):
+            passage = None
+        if passage:
+            context["verse"] = {
+                "text": " ".join(v["text"] for v in passage["verses"]),
+                "ref": format_ref(digest.verse, language),
+            }
+    return context
+
+
+def format_ref(ref: str, language: str) -> str:
+    """JHN.3.16-18 → "John 3:16–18" (or "Juan 3:16–18")."""
+    book, chapter, first, last = bible.parse(ref)
+    names = lookup.NAMES.get(language, lookup.NAMES["en"]).split("|")
+    name = names[bible.BOOK_CODES.index(book)]
+    if first is None:
+        return f"{name} {chapter}"
+    return f"{name} {chapter}:{first}" + (f"–{last}" if last != first else "")
+
+
+def digest_subject(digest: Digest, context: dict) -> str:
+    if digest.subject:
+        return digest.subject
+    if question := context.get("question"):
+        return question["title"]
+    return context["t"]["subject"]
+
+
+def render_digest(digest: Digest, subscriber: Subscriber | None = None) -> dict:
+    """{subject, text, html} for one subscriber (or a preview, with no unsubscribe token)."""
+    context = digest_context(digest)
+    page, one_click = (
+        unsubscribe_links(subscriber) if subscriber else ("#unsubscribe", "")
+    )
+    context["unsubscribe_url"] = page
+    return {
+        "subject": digest_subject(digest, context),
+        "text": render_to_string("newsletter/digest.txt", context),
+        "html": render_to_string("newsletter/digest.html", context),
+        "one_click": one_click,
+    }
+
+
+def send_digest(digest: Digest) -> int:
+    """Send a digest to every confirmed subscriber in its language who has not had it. Returns how many."""
+    already = Delivery.objects.filter(digest=digest).values("subscriber_id")
+    subscribers = Subscriber.objects.filter(
+        language=digest.language, status=Subscriber.Status.CONFIRMED
+    ).exclude(id__in=already)
+    sent = 0
+    with get_connection() as connection:
+        for subscriber in subscribers.iterator():
+            email = render_digest(digest, subscriber)
+            message = EmailMultiAlternatives(
+                subject=email["subject"],
+                body=email["text"],
+                to=[subscriber.email],
+                headers={
+                    "List-Unsubscribe": f"<{email['one_click']}>",
+                    "List-Unsubscribe-Post": "List-Unsubscribe=One-Click",
+                },
+                connection=connection,
+            )
+            message.attach_alternative(email["html"], "text/html")
+            try:
+                message.send()
+            except Exception:
+                log.exception(
+                    "Could not send digest %s to subscriber %s",
+                    digest.pk,
+                    subscriber.pk,
+                )
+                continue
+            Delivery.objects.create(digest=digest, subscriber=subscriber)
+            sent += 1
+    digest.status = Digest.Status.SENT
+    digest.sent_at = timezone.now()
+    digest.save(update_fields=["status", "sent_at"])
+    return sent
