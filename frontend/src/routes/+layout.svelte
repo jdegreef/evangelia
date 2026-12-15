@@ -8,6 +8,8 @@
 	import NewsletterSignup from '$lib/components/NewsletterSignup.svelte';
 	import VerseArt from '$lib/components/VerseArt.svelte';
 	import { watchReveals } from '$lib/reveal';
+	import SearchDialog from '$lib/components/SearchDialog.svelte';
+	import { isSearchShortcut, openSearch, searchUi } from '$lib/searchUi.svelte';
 	import { CF_ANALYTICS_TOKEN, LOGIA_URL, OCHORUS_URL, OWB_SITE_URL, SITE_URL } from '$lib/config';
 	import { alternates, analyticsTag } from '$lib/seo';
 	import { m } from '$lib/paraglide/messages';
@@ -70,7 +72,16 @@
 	});
 	const ochorus = $derived(getLocale() === 'en' ? `${OCHORUS_URL}/` : `${OCHORUS_URL}/${getLocale()}/`);
 	const ogLocales: Record<string, string> = { en: 'en_US', es: 'es_LA' };
+
+	function onKeydown(event: KeyboardEvent) {
+		if (!searchUi.open && isSearchShortcut(event)) {
+			event.preventDefault();
+			openSearch();
+		}
+	}
 </script>
+
+<svelte:window onkeydown={onKeydown} />
 
 <svelte:head>
 	<link rel="canonical" href={SITE_URL + page.url.pathname} />
@@ -106,15 +117,17 @@
 			</ul>
 		</nav>
 		<div class="tools">
-			<a
-				class="tool-btn"
-				href={localizeHref('/search/')}
+			<button
+				type="button"
+				class="tool-btn search-btn"
+				aria-haspopup="dialog"
+				aria-keyshortcuts="Control+K Meta+K /"
 				aria-label={m.nav_search()}
-				title={m.nav_search()}
-				aria-current={current('/search/')}
+				title={`${m.nav_search()} (Ctrl K)`}
+				onclick={() => openSearch()}
 				><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"
 					><circle cx="11" cy="11" r="6.5" /><path d="M16 16l4.5 4.5" /></svg
-				></a
+				></button
 			>
 			<a
 				class="tool-btn"
@@ -166,7 +179,7 @@
 				<h2 id="foot-learn">{m.footer_learn()}</h2>
 				<ul>
 					{#each nav as [href, label] (href)}<li><a href={localizeHref(href)}>{label()}</a></li>{/each}
-					<li><a href={localizeHref('/search/')}>{m.nav_search()}</a></li>
+					<li><button type="button" class="foot-link" onclick={() => openSearch()}>{m.nav_search()}</button></li>
 					<li><a href={localizeHref('/newsletter/')}>{m.newsletter_title()}</a></li>
 				</ul>
 			</nav>
@@ -201,3 +214,5 @@
 		</div>
 	</div>
 </footer>
+
+<SearchDialog />
