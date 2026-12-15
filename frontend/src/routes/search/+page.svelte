@@ -18,10 +18,10 @@
 	let failed = $state(false);
 
 	const kindLabels: Record<string, () => string> = {
-		questions: m.nav_questions,
-		articles: m.nav_articles,
-		guides: m.nav_guides,
-		stories: m.nav_stories
+		questions: m.kind_questions,
+		articles: m.kind_articles,
+		guides: m.kind_guides,
+		stories: m.kind_stories
 	};
 	const kindLabel = (kind: string) => kindLabels[kind]?.() ?? kind;
 

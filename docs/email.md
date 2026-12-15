@@ -44,16 +44,22 @@ and at `/newsletter/`.
 
 ## Email service
 
-Any SMTP service works. Set on the API service in Render:
+The same service as Open Word Bible: **Resend**, over plain SMTP (James chose
+this, 2026-12-15). Set on `evangelia-api` in Render, copying the values from
+Open Word Bible's `owb-api` service:
 
-| Variable | Example |
+| Variable | Value |
 |---|---|
-| `EMAIL_HOST` | `smtp-relay.brevo.com`, `email-smtp.us-east-1.amazonaws.com` |
-| `EMAIL_PORT` | `587` (the default) |
-| `EMAIL_HOST_USER`, `EMAIL_HOST_PASSWORD` | the service's SMTP credentials |
+| `EMAIL_HOST` | `smtp.resend.com` |
+| `EMAIL_PORT` | `587` (the default; `465` switches to SSL) |
+| `EMAIL_HOST_USER` | `resend` |
+| `EMAIL_HOST_PASSWORD` | the Resend API key |
 | `DEFAULT_FROM_EMAIL` | `Evangelia <hello@evangelia.life>` |
 
+In Resend, add `evangelia.life` as a sending domain and put the SPF, DKIM and
+DMARC records it shows in Cloudflare DNS, or mail from hello@evangelia.life
+will be refused.
+
 Until `EMAIL_HOST` is set, signups answer "opening soon" (code `closed`), so
-nobody is left waiting for an email that will never come. The service must
-be allowed to send for evangelia.life: add its SPF, DKIM and DMARC records in
-Cloudflare DNS.
+nobody is left waiting for an email that will never come. Any other SMTP
+service works the same way.

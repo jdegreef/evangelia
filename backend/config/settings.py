@@ -12,7 +12,7 @@ Environment:
   SENTRY_DSN            optional error monitoring
   SITE_URL              the public site, for links in emails (default https://evangelia.life)
   API_URL               this API's public URL, for one-click unsubscribe (default https://api.evangelia.life)
-  EMAIL_HOST, EMAIL_PORT, EMAIL_HOST_USER, EMAIL_HOST_PASSWORD, EMAIL_USE_TLS
+  EMAIL_HOST, EMAIL_PORT, EMAIL_HOST_USER, EMAIL_HOST_PASSWORD
                         SMTP for the weekly email (docs/email.md); without EMAIL_HOST,
                         signups are closed (in DEBUG, mail is printed to the console)
   DEFAULT_FROM_EMAIL    e.g. "Evangelia <hello@evangelia.life>"
@@ -153,7 +153,9 @@ if EMAIL_HOST:
     EMAIL_PORT = int(os.environ.get("EMAIL_PORT", "587"))
     EMAIL_HOST_USER = os.environ.get("EMAIL_HOST_USER", "")
     EMAIL_HOST_PASSWORD = os.environ.get("EMAIL_HOST_PASSWORD", "")
-    EMAIL_USE_TLS = os.environ.get("EMAIL_USE_TLS", "true").lower() == "true"
+    # As Open Word Bible: port 465 is SSL, any other port STARTTLS.
+    EMAIL_USE_SSL = EMAIL_PORT == 465
+    EMAIL_USE_TLS = not EMAIL_USE_SSL
     EMAIL_TIMEOUT = 20
 else:
     EMAIL_BACKEND = "django.core.mail.backends.console.EmailBackend"
