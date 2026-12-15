@@ -7,7 +7,9 @@
 	import { page } from '$app/state';
 	import { auth, signInUrl } from '$lib/auth.svelte';
 	import Passages from '$lib/components/Passages.svelte';
+	import { claimDeviceProgress, deviceDone } from '$lib/deviceProgress';
 	import { courseProgress, type CourseProgress } from '$lib/learn';
+	import { onMount } from 'svelte';
 	import { m } from '$lib/paraglide/messages';
 	import { localizeHref } from '$lib/paraglide/runtime';
 
@@ -20,9 +22,15 @@
 	let groupLesson = $state(0);
 	let progress = $state<CourseProgress | null>(null);
 	$effect(() => {
-		if (auth.token) courseProgress(course.slug).then((found) => (progress = found));
+		if (auth.token)
+			claimDeviceProgress(course.slug)
+				.then(() => courseProgress(course.slug))
+				.then((found) => (progress = found));
 	});
-	const done = (slug: string) => progress?.completed.includes(slug) ?? false;
+	// Lessons passed before signing in ($lib/deviceProgress).
+	let onDevice = $state<string[]>([]);
+	onMount(() => (onDevice = deviceDone(course.slug)));
+	const done = (slug: string) => (progress ? progress.completed.includes(slug) : onDevice.includes(slug));
 	const nextLesson = $derived(course.lessons.find((l) => !done(l.slug)) ?? course.lessons[0]);
 </script>
 
@@ -50,6 +58,9 @@
 			>
 		{:else if progress}
 			<p>{m.course_progress({ done: progress.completed.length, total: course.lessons.length })}</p>
+		{:else if !auth.token && onDevice.length}
+			<p class="text-text">{m.course_device_progress({ done: onDevice.length, total: course.lessons.length })}</p>
+			<a class="mt-2 inline-block font-semibold" href={signInUrl(page.url.pathname)}>{m.nav_sign_in()}</a>
 		{:else if !auth.token}
 			<p class="text-text">{m.course_sign_in_prompt()}</p>
 			<a class="mt-2 inline-block font-semibold" href={signInUrl(page.url.pathname)}>{m.nav_sign_in()}</a>
@@ -58,7 +69,7 @@
 			<a
 				class="button mt-4"
 				href={localizeHref(`/courses/${course.slug}/${nextLesson.slug}/`)}
-				>{progress?.completed.length ? m.course_continue() : m.course_start()} →</a
+				>{progress?.completed.length || (!progress && onDevice.length) ? m.course_continue() : m.course_start()} →</a
 			>
 		{/if}
 	</div>
@@ -66,6 +77,7 @@
 	<KeepOffline
 		paths={[localizeHref(`/courses/${course.slug}/`), ...course.lessons.map((l) => localizeHref(`/courses/${course.slug}/${l.slug}/`))]}
 	/>
+	<p class="no-print mt-3"><a class="pill" href={localizeHref(`/courses/${course.slug}/guide/`)}>{m.guide_link()} →</a></p>
 	<ReadTogether titles={course.lessons.map((l) => l.title)} defaultPace="weekly" unit="lesson" bind:current={groupLesson} />
 
 	<div class="reading mt-8">{@html html}</div>

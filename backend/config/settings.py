@@ -156,6 +156,7 @@ REST_FRAMEWORK = {
         "testimony_submissions": "5/hour",
         "testimony_responses": "60/hour",
         "feedback": "10/hour",
+        "lesson_checks": "120/hour",
         # Ask Evangelia costs money per question (ask/assistant.py).
         "ask_burst": "6/min",
         "ask_daily": "40/day",

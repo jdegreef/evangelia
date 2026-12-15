@@ -221,6 +221,7 @@
 					<li><a href={localizeHref('/newsletter/')}>{m.newsletter_title()}</a></li>
 					<li><a href={localizeHref('/saved/')}>{m.saved_title()}</a></li>
 					<li><a href={localizeHref('/churches/')}>{m.churches_title()}</a></li>
+					<li><a href={localizeHref('/for/')}>{m.hubs_title()}</a></li>
 					{#if install.prompt}<li><button type="button" class="foot-link" onclick={installApp}>{m.install_app()}</button></li>{/if}
 				</ul>
 			</nav>
