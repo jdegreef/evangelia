@@ -15,7 +15,7 @@ Atheism is not one organized belief system but the absence of belief in God. Som
 - **Meaning and morality are human creations.** We can make our own purpose and agree on rules that help us flourish.
 - **Death is the end** of the person.
 
-Atheists reach their views for many reasons: arguments, the problem of evil, the behaviour of religious people, or simply a secular upbringing.
+Atheists reach their views for many reasons: arguments, the problem of evil, the behavior of religious people, or simply a secular upbringing.
 
 ## Where we agree
 

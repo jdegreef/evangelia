@@ -13,7 +13,7 @@ related: why-did-jesus-die
 The work by which God brings sinners back into a right relationship with himself, above all through the death of Jesus on the cross. The word comes from "at-one-ment."
 
 ## Baptism {#baptism}
-The washing with water, "into the name of the Father and of the Son and of the Holy Spirit" ([Matthew 28:19](owb:MAT.28.19)), that marks a person's entry into the Christian life and the church. Christians differ on whether to baptize infants and on the mode, but all practise it.
+The washing with water, "into the name of the Father and of the Son and of the Holy Spirit" ([Matthew 28:19](owb:MAT.28.19)), that marks a person's entry into the Christian life and the church. Christians differ on whether to baptize infants and on the mode, but all practice it.
 
 ## Canon {#canon}
 related: who-chose-the-books
@@ -53,7 +53,7 @@ related: why-did-jesus-die
 ## Grace {#grace}
 passages: EPH.2.8-9
 related: good-enough
-God's undeserved kindness and favour. Christians are saved by grace: forgiveness and new life are God's free gift, not a reward for good behaviour.
+God's undeserved kindness and favor. Christians are saved by grace: forgiveness and new life are God's free gift, not a reward for good behavior.
 
 ## Heaven {#heaven}
 related: hell
@@ -152,7 +152,7 @@ A title of Jesus. It does not mean God had a child in a physical sense. It means
 
 ## Son of Man {#son-of-man}
 related: did-jesus-claim-to-be-god
-Jesus' favourite title for himself. It recalls the heavenly figure in Daniel 7:13-14 who receives everlasting dominion from God.
+Jesus' favorite title for himself. It recalls the heavenly figure in Daniel 7:13-14 who receives everlasting dominion from God.
 
 ## Trinity {#trinity}
 related: trinity

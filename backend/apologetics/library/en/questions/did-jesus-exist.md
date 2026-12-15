@@ -10,7 +10,7 @@ Yes. The existence of Jesus is not seriously doubted by historians, including th
 
 - **Early Christian sources.** Paul's letters were written within about 20 to 30 years of Jesus' death. Paul knew Peter and James, the brother of Jesus, personally ([Galatians 1:18-19](owb:GAL.1.18-19)). The four Gospels followed within a lifetime.
 - **Non-Christian sources.** The Jewish historian Josephus mentions Jesus and "James, the brother of Jesus who was called Christ." The Roman historian Tacitus records that "Christus" was executed by Pontius Pilate in the reign of Tiberius.
-- **Scholarly consensus.** Even sceptical scholars such as Bart Ehrman have written books defending the fact that Jesus existed.
+- **Scholarly consensus.** Even skeptical scholars such as Bart Ehrman have written books defending the fact that Jesus existed.
 
 The real debate is not whether Jesus lived, but who he was. See the [evidence from ancient writers](/evidence/historical-sources/).
 

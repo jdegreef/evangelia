@@ -23,7 +23,7 @@ A common view is that Jesus was a wise teacher whose followers later turned him 
 
 Jesus did not only teach about God's law; he spoke as its author. "You have heard the saying... But I tell you" ([Matthew 5:43-44](owb:MAT.5.43-44)). He healed on his own authority. He calmed a storm with a word, something the Psalms say only God does.
 
-When a paralysed man was lowered through a roof, Jesus said, "My child, your sins are forgiven." The scribes reacted at once: "It is blasphemy! Who but God alone can forgive sins?" ([Mark 2:5-7](owb:MRK.2.5-7)). They were right that only the one who is wronged can forgive, and every sin is ultimately against God. Jesus did not correct them. He healed the man to show that he had that authority.
+When a paralyzed man was lowered through a roof, Jesus said, "My child, your sins are forgiven." The scribes reacted at once: "It is blasphemy! Who but God alone can forgive sins?" ([Mark 2:5-7](owb:MRK.2.5-7)). They were right that only the one who is wronged can forgive, and every sin is ultimately against God. Jesus did not correct them. He healed the man to show that he had that authority.
 
 ## What Jesus said
 

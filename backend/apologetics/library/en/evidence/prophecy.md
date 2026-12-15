@@ -33,9 +33,9 @@ Daniel 9 speaks of a period of "seventy sevens" after which "an anointed one wil
 
 ## How strong is this evidence?
 
-Sceptics sometimes say Jesus or the Gospel writers arranged things to fit the prophecies. But Jesus could not choose where he was born, how he would die, that soldiers would gamble for his clothes, or that he would be buried in a rich man's tomb. And no amount of arranging can produce a resurrection.
+Skeptics sometimes say Jesus or the Gospel writers arranged things to fit the prophecies. But Jesus could not choose where he was born, how he would die, that soldiers would gamble for his clothes, or that he would be buried in a rich man's tomb. And no amount of arranging can produce a resurrection.
 
-It is also true that some passages the New Testament quotes are not predictions in the simple sense, but patterns that Jesus completes. The Old Testament's sacrifices, kings, prophets and priests all find their fulfilment in him.
+It is also true that some passages the New Testament quotes are not predictions in the simple sense, but patterns that Jesus completes. The Old Testament's sacrifices, kings, prophets and priests all find their fulfillment in him.
 
 ## The point of prophecy
 

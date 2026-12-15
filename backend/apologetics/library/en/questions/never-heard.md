@@ -29,7 +29,7 @@ Abraham, pleading for the city of Sodom, asked, "Will not the Judge of all the e
 
 The Bible teaches that no one is left with no knowledge of God at all. Creation itself shows "his everlasting power and divine nature" ([Romans 1:20](owb:ROM.1.20)). Everyone has a conscience; God's law is "written in their hearts" ([Romans 2:15](owb:ROM.2.15)). Paul told the Athenians that God arranged human history "so that they would seek God and perhaps grope their way toward him and find him. And yet he is not far away from any of us" ([Acts 17:27](owb:ACT.17.27)).
 
-But the Bible is also honest that people do not live up to the light they have. That is why everyone needs a Saviour.
+But the Bible is also honest that people do not live up to the light they have. That is why everyone needs a Savior.
 
 ## Through Jesus, always
 

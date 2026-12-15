@@ -23,11 +23,11 @@ Some of the hardest passages in the Bible describe God commanding Israel to dest
 
 The Bible presents the conquest as God's judgment on societies that had become deeply corrupt. Their practices included child sacrifice to their gods (see [Deuteronomy 12:31](owb:DEU.12.31)). God told Abraham that his descendants would wait four hundred years, "because the Amorites' wickedness has not yet run its full course" ([Genesis 15:16](owb:GEN.15.16)). That is not a God eager to destroy, but one who gives centuries of patience.
 
-Nor were the Israelites favourites who could do no wrong. "It is not because you are righteous... It is because of the wickedness of these nations" ([Deuteronomy 9:5](owb:DEU.9.5)). When Israel later did the same things, God sent them into exile too. The issue was evil, not ethnicity. Rahab, a Canaanite, was saved and became an ancestor of Jesus ([Matthew 1:5](owb:MAT.1.5)).
+Nor were the Israelites favorites who could do no wrong. "It is not because you are righteous... It is because of the wickedness of these nations" ([Deuteronomy 9:5](owb:DEU.9.5)). When Israel later did the same things, God sent them into exile too. The issue was evil, not ethnicity. Rahab, a Canaanite, was saved and became an ancestor of Jesus ([Matthew 1:5](owb:MAT.1.5)).
 
 ## The language of ancient warfare
 
-Ancient Near Eastern war reports regularly used sweeping, exaggerated language. A king would claim to have "utterly destroyed" a nation that appears alive and well in his next campaign. The Bible uses the same conventions. Joshua speaks of total destruction, yet the books of Joshua and Judges show many Canaanites still living in the land, and the commands also speak of driving people out. Many scholars think that the main targets were fortified military and religious centres, not every family in the countryside.
+Ancient Near Eastern war reports regularly used sweeping, exaggerated language. A king would claim to have "utterly destroyed" a nation that appears alive and well in his next campaign. The Bible uses the same conventions. Joshua speaks of total destruction, yet the books of Joshua and Judges show many Canaanites still living in the land, and the commands also speak of driving people out. Many scholars think that the main targets were fortified military and religious centers, not every family in the countryside.
 
 None of this removes the reality of war. But it does mean that the picture of a systematic campaign to exterminate every person is not the most careful reading of the texts.
 

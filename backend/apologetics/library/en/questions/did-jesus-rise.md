@@ -6,13 +6,13 @@ order: 20
 passages: 1CO.15.3-8, LUK.24.36-43, ACT.2.32
 related: did-jesus-exist, miracles, is-faith-blind, did-jesus-claim-to-be-god
 ---
-The resurrection is the center of Christianity. If it happened, Jesus is who he said he was. Historians, including many sceptics, agree on several facts:
+The resurrection is the center of Christianity. If it happened, Jesus is who he said he was. Historians, including many skeptics, agree on several facts:
 
 1. **Jesus died by crucifixion** under Pontius Pilate.
 2. **His tomb was found empty** a few days later, first by women, whose testimony counted for little in that culture, which is an unlikely detail to invent.
 3. **Many people, alone and in groups, were convinced they saw him alive.** Paul lists them, including "more than 500" at once, "most of them are alive to this day" ([1 Corinthians 15:6](owb:1CO.15.6)).
 4. **The disciples were transformed** from frightened men into bold witnesses who suffered for their message.
-5. **Sceptics were converted,** including James, Jesus' brother, and Paul, a persecutor.
+5. **Skeptics were converted,** including James, Jesus' brother, and Paul, a persecutor.
 
 Theories such as a stolen body, hallucinations or the wrong tomb each fail to explain all the facts. The simplest explanation is the one the first witnesses gave: "It is this Jesus whom God raised up, and every one of us is a witness to it" ([Acts 2:32](owb:ACT.2.32)).
 
@@ -32,7 +32,7 @@ Scholars who study the New Testament hold a wide range of beliefs, but most acce
 
 **The disciples changed.** The men who ran away at Jesus' arrest soon preached openly in the city that had killed him, and many suffered and died for it. People may die for something false that they believe is true, but they do not die for something they know they have made up.
 
-**Sceptics believed.** James, Jesus' brother, did not believe in him during his ministry ([John 7:5](owb:JHN.7.5)) but became a leader of the Jerusalem church. Paul was hunting Christians until, he said, the risen Jesus appeared to him.
+**Skeptics believed.** James, Jesus' brother, did not believe in him during his ministry ([John 7:5](owb:JHN.7.5)) but became a leader of the Jerusalem church. Paul was hunting Christians until, he said, the risen Jesus appeared to him.
 
 ## Other explanations
 

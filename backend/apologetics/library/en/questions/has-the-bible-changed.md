@@ -33,7 +33,7 @@ Compare that with other ancient works. We have only a handful of manuscripts of 
 
 With so many copies, there are many small differences, called variants. But most are trivial: spelling, word order, a missing "the", or an obvious slip of the pen. A much smaller number affect meaning, and only a few of those are uncertain. The best known are the ending of Mark (16:9-20) and the story of the woman caught in adultery (John 7:53-8:11). Most modern Bibles mark these passages with a note explaining that the earliest manuscripts do not include them. Nothing is hidden.
 
-Even scholars who are sceptical about Christianity agree that no central Christian belief, such as the divinity of Jesus, his death and resurrection, or salvation by grace, depends on a doubtful reading.
+Even scholars who are skeptical about Christianity agree that no central Christian belief, such as the divinity of Jesus, his death and resurrection, or salvation by grace, depends on a doubtful reading.
 
 ## The Old Testament
 

@@ -5,7 +5,7 @@ order: 1
 passages: ACT.17.11, JER.29.13
 related: is-faith-blind, doubt
 ---
-Maybe you have never believed in God. Maybe you grew up in church and drifted away. Maybe you are curious, or sceptical, or both. Whoever you are, welcome.
+Maybe you have never believed in God. Maybe you grew up in church and drifted away. Maybe you are curious, or skeptical, or both. Whoever you are, welcome.
 
 This short path is for honest seekers. It does not ask you to believe anything without reasons. It asks you to look at the evidence and think it through, the way you would with any important question.
 

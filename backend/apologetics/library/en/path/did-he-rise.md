@@ -15,7 +15,7 @@ Most scholars who study this period, believers or not, accept a set of facts:
 - **His tomb was found empty** a few days later, first by a group of women.
 - **Many people were convinced they saw him alive,** individually and in groups. Paul lists the witnesses, including more than 500 at once, most still alive when he wrote ([1 Corinthians 15:3-8](owb:1CO.15.3-8)).
 - **The disciples were transformed** from frightened deserters into bold witnesses, willing to suffer and die.
-- **Sceptics believed,** including James, Jesus' brother, and Paul, who had been persecuting Christians.
+- **Skeptics believed,** including James, Jesus' brother, and Paul, who had been persecuting Christians.
 
 ## The explanations
 

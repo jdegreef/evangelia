@@ -8,7 +8,7 @@ related: why-did-jesus-die, good-without-god, only-one-way, hell
 ---
 Most people hope that if their good deeds outweigh their bad, God will accept them. The Bible says two surprising things.
 
-- **None of us is good enough.** "Everyone has sinned, and all come short of God's glory" ([Romans 3:23](owb:ROM.3.23)). God's standard is not "better than average" but perfect love for God and neighbour. We do not even meet our own standards.
+- **None of us is good enough.** "Everyone has sinned, and all come short of God's glory" ([Romans 3:23](owb:ROM.3.23)). God's standard is not "better than average" but perfect love for God and neighbor. We do not even meet our own standards.
 - **We do not need to be.** God saves us "not because of righteous things we had done, but because of his mercy" ([Titus 3:5](owb:TIT.3.5)). Salvation is "God's gift. It is not the result of what anyone has done" ([Ephesians 2:8-9](owb:EPH.2.8-9)).
 
 Jesus told of a proud religious man and a dishonest tax collector who prayed, "God, be merciful to me, the sinner!" It was the tax collector "who went home put right with God" ([Luke 18:13-14](owb:LUK.18.13-14)).
@@ -23,7 +23,7 @@ The Bible's answer is both more troubling and far more hopeful.
 
 ## How good is good enough?
 
-When we call ourselves "good people," we usually compare ourselves with others, especially others who seem worse. But God's standard is not the average of humanity. Jesus summarized the law as loving God with all our heart, soul, mind and strength, and our neighbour as ourselves. He said, "You, then, are to be perfect, as your heavenly Father is perfect" ([Matthew 5:48](owb:MAT.5.48)).
+When we call ourselves "good people," we usually compare ourselves with others, especially others who seem worse. But God's standard is not the average of humanity. Jesus summarized the law as loving God with all our heart, soul, mind and strength, and our neighbor as ourselves. He said, "You, then, are to be perfect, as your heavenly Father is perfect" ([Matthew 5:48](owb:MAT.5.48)).
 
 By that standard, none of us is good. "Everyone has sinned, and all come short of God's glory" ([Romans 3:23](owb:ROM.3.23)). We might keep the big rules, but what about our thoughts, our motives, our pride, the good we failed to do? We do not even keep the standards we set for others.
 

@@ -12,7 +12,7 @@ Many religions agree on some moral basics, such as do not murder, do not steal, 
 - **Who is Jesus?** God the Son (Christianity); a great prophet who was not crucified (Islam); a wise teacher (many others).
 - **What is the problem, and the solution?** Sin and forgiveness by grace; ignorance and enlightenment; bad karma and release from rebirth.
 
-These cannot all be true. Saying they are the same does not honour any of them; it ignores what their followers actually believe. The honest thing is to listen carefully to each and ask which is true. Christianity rests on a historical claim that can be checked: that Jesus rose from the dead.
+These cannot all be true. Saying they are the same does not honor any of them; it ignores what their followers actually believe. The honest thing is to listen carefully to each and ask which is true. Christianity rests on a historical claim that can be checked: that Jesus rose from the dead.
 
 <!-- essay -->
 
@@ -29,7 +29,7 @@ It is true that religions share much moral wisdom. Most teach some form of the g
 But religions are not mainly moral codes. They are accounts of reality: who God is, what is wrong with the world, and how it can be put right. On these questions, they differ deeply.
 
 - **God.** Christianity, Judaism and Islam teach one personal Creator, though they differ on whether God is a Trinity. Many forms of Hinduism teach many gods, or a divine reality that is ultimately impersonal. Classical Buddhism does not teach a creator God.
-- **Jesus.** Christians worship Jesus as God the Son who died and rose. Islam honours him as a prophet but denies that he was God, that he was crucified, or that he rose. Judaism does not accept him as Messiah.
+- **Jesus.** Christians worship Jesus as God the Son who died and rose. Islam honors him as a prophet but denies that he was God, that he was crucified, or that he rose. Judaism does not accept him as Messiah.
 - **The human problem.** Christianity says it is sin, a broken relationship with God. Hinduism and Buddhism point to ignorance, desire and the cycle of rebirth.
 - **Salvation.** Christianity teaches grace: God saves us as a gift ([Ephesians 2:8-9](owb:EPH.2.8-9)). Most other paths depend on our own effort, devotion or enlightenment.
 

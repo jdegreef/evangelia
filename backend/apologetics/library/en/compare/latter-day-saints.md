@@ -15,7 +15,7 @@ Latter-day Saints teach that God the Father, Jesus Christ and the Holy Ghost are
 
 ## Where we agree
 
-- Jesus Christ is the Son of God and the Saviour of the world.
+- Jesus Christ is the Son of God and the Savior of the world.
 - Jesus died for our sins and rose bodily from the dead.
 - The Bible is Scripture.
 - Faith, repentance and baptism matter.

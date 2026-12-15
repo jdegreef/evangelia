@@ -35,6 +35,6 @@ There are no magic words, but if you want to turn to Jesus, you could pray somet
 
 ## What next
 
-If you have prayed that prayer, tell someone. Find a church where the Bible is taught and Jesus is honoured. Start reading a Gospel, a little each day. Talk to God about everything. "If anyone is in Christ, that person is part of a new creation" ([2 Corinthians 5:17](owb:2CO.5.17)).
+If you have prayed that prayer, tell someone. Find a church where the Bible is taught and Jesus is honored. Start reading a Gospel, a little each day. Talk to God about everything. "If anyone is in Christ, that person is part of a new creation" ([2 Corinthians 5:17](owb:2CO.5.17)).
 
 If you are not ready yet, that is all right. Keep asking, keep reading, and keep bringing your questions to God. The [questions](/questions/) on this site are here to help.

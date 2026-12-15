@@ -1,3 +1,4 @@
+import re
 import tempfile
 from io import StringIO
 from pathlib import Path
@@ -62,6 +63,22 @@ class LibraryTests(TestCase):
         for item in items:
             for slug in item.fields.get("related", []):
                 self.assertIn(slug, questions, f"{item.slug} relates to {slug}")
+
+    def test_links_inside_the_library_lead_somewhere(self):
+        items = library.read()
+        pages = {f"/questions/{i.slug}/" for i in items if i.model == "question"}
+        sections = {"path": "/why-i-believe/", "compare": "/compare/"}
+        for i in items:
+            if i.model == "study":
+                prefix = sections.get(i.fields["section"], "/evidence/")
+                pages |= {f"{prefix}{i.slug}/", prefix}
+        pages |= {"/questions/", "/stories/", "/glossary/"}
+        for item in items:
+            text = item.fields.get("body", "") + item.fields.get("short_answer", "")
+            for href in re.findall(r"\]\((/[^)]*)\)", text):
+                self.assertIn(
+                    href, pages, f"{item.language}/{item.slug} links to {href}"
+                )
 
 
 class LoaderTests(TestCase):

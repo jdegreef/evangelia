@@ -3,7 +3,7 @@ title: Archaeology
 summary: Again and again, archaeology has confirmed the people, places and customs the Bible describes.
 order: 2
 passages: JHN.5.2, JHN.9.7, ACT.18.12, LUK.3.1-2
-related: did-jesus-exist, has-the-bible-changed, can-i-trust-the-bible
+related: did-jesus-exist, has-the-bible-changed, bible-contradictions
 ---
 Archaeology cannot prove that God spoke or that Jesus rose. But it can test whether the Bible's writers knew the world they described. Time after time, it has shown that they did. Here are some of the most important finds.
 
