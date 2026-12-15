@@ -1,5 +1,6 @@
 <script lang="ts">
 	import PageHead from '$lib/components/PageHead.svelte';
+	import Seo from '$lib/components/Seo.svelte';
 	import Prose from '$lib/components/apologetics/Prose.svelte';
 	import { m } from '$lib/paraglide/messages';
 	import { getLocale, localizeHref } from '$lib/paraglide/runtime';
@@ -9,10 +10,7 @@
 	const terms = $derived([...data.terms].sort((a, b) => a.title.localeCompare(b.title, getLocale())));
 </script>
 
-<svelte:head>
-	<title>{m.glossary_title()} · {m.site_name()}</title>
-	<meta name="description" content={m.glossary_intro()} />
-</svelte:head>
+<Seo title={m.glossary_title()} description={m.glossary_intro()} />
 <PageHead eyebrow={m.questions_title()} title={m.glossary_title()} dek={m.glossary_intro()} />
 
 {#if terms.length === 0}

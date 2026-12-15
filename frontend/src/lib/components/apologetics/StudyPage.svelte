@@ -1,6 +1,9 @@
 <script lang="ts">
+	import Seo from '$lib/components/Seo.svelte';
+	import { SITE_URL } from '$lib/config';
 	import { m } from '$lib/paraglide/messages';
-	import { localizeHref } from '$lib/paraglide/runtime';
+	import { getLocale, localizeHref } from '$lib/paraglide/runtime';
+	import { articleLd, localePath } from '$lib/seo';
 	import type { Passage, Study } from '$lib/types';
 	import Passages from './Passages.svelte';
 	import Prose from './Prose.svelte';
@@ -9,12 +12,20 @@
 
 	let { study, passages }: { study: Study; passages: Passage[] } = $props();
 	const info = $derived(SECTIONS[study.section]);
+	const ld = $derived(
+		articleLd({
+			url: SITE_URL + localePath(`${info.path}${study.slug}/`, getLocale()),
+			siteUrl: SITE_URL,
+			title: study.title,
+			summary: study.summary,
+			language: getLocale(),
+			published: null,
+			updated: study.updated_at
+		})
+	);
 </script>
 
-<svelte:head>
-	<title>{study.title} · {m.site_name()}</title>
-	{#if study.summary}<meta name="description" content={study.summary} />{/if}
-</svelte:head>
+<Seo title={study.title} description={study.summary} type="article" jsonLd={ld} />
 
 <article class="mx-auto max-w-2xl">
 	<header class="page-head">

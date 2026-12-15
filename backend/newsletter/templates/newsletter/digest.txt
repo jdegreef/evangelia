@@ -1,0 +1,21 @@
+{% autoescape off %}{% if digest.intro %}{{ digest.intro }}
+
+{% endif %}{% if question %}{{ t.question|upper }}
+{{ question.title }}
+{% if question.summary %}{{ question.summary }}
+{% endif %}{{ t.read_answer }}: {{ question.url }}
+
+{% endif %}{% if story %}{{ t.story|upper }}
+{{ story.title }}{% if story.place %} ({{ story.place }}){% endif %}
+{% if story.summary %}{{ story.summary }}
+{% endif %}{{ t.read_story }}: {{ story.url }}
+
+{% endif %}{% if verse %}{{ t.verse|upper }}
+"{{ verse.text }}"
+{{ verse.ref }}
+{{ t.credit }}
+
+{% endif %}--
+{{ t.why }}
+{{ t.unsubscribe }}: {{ unsubscribe_url }}
+{% endautoescape %}

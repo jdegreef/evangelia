@@ -1,21 +1,22 @@
 <script lang="ts">
+	import Seo from '$lib/components/Seo.svelte';
 	import EntryList from '$lib/components/EntryList.svelte';
+	import TestimonyCard from '$lib/components/TestimonyCard.svelte';
+	import TestimonyGrid from '$lib/components/TestimonyGrid.svelte';
 	import { m } from '$lib/paraglide/messages';
-	import { localizeHref } from '$lib/paraglide/runtime';
+	import { getLocale, localizeHref } from '$lib/paraglide/runtime';
+	import { SITE_URL } from '$lib/config';
+	import { websiteLd } from '$lib/seo';
 
 	let { data } = $props();
 
 	const blocks = $derived([
-		['stories', m.home_latest_stories, data.stories],
 		['articles', m.home_latest_articles, data.articles],
 		['guides', m.home_guides, data.guides]
 	] as const);
 </script>
 
-<svelte:head>
-	<title>{m.site_name()}: {m.site_tagline()}</title>
-	<meta name="description" content={m.site_tagline()} />
-</svelte:head>
+<Seo description={m.site_tagline()} jsonLd={websiteLd(SITE_URL, getLocale())} />
 
 <section class="hero">
 	<p class="eyebrow">{m.home_eyebrow()}</p>
@@ -23,7 +24,7 @@
 	<p class="hero-sub">{m.home_sub()}</p>
 	<div class="actions">
 		<a class="button" href={localizeHref('/questions/')}>{m.home_cta_questions()}</a>
-		<a class="button ghost" href={localizeHref('/stories/')}>{m.home_cta_stories()}</a>
+		<a class="button ghost" href={localizeHref('/testimonies/')}>{m.home_cta_stories()}</a>
 	</div>
 	{#if data.topics.length}
 		<div class="hero-try">
@@ -35,6 +36,21 @@
 			</ul>
 		</div>
 	{/if}
+</section>
+
+{#if data.featured}
+	<section class="block" aria-labelledby="home-featured">
+		<div class="block-head"><h2 id="home-featured">{m.home_featured_testimony()}</h2></div>
+		<TestimonyCard testimony={data.featured} large />
+	</section>
+{/if}
+
+<section class="block" aria-labelledby="home-testimonies">
+	<div class="block-head">
+		<h2 id="home-testimonies">{m.home_latest_testimonies()}</h2>
+		<a class="more" href={localizeHref('/testimonies/')}>{m.see_all()} →</a>
+	</div>
+	<TestimonyGrid testimonies={data.testimonies} />
 </section>
 
 {#each blocks as [kind, title, entries] (kind)}

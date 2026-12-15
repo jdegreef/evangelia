@@ -31,7 +31,7 @@ Se suele decir que Dios responde la oración de tres maneras: sí, no y espera. 
 
 - **No.** Pablo rogó al Señor tres veces que le quitara una dolorosa «espina en la carne». Dios dijo que no, y le dio otra cosa: «Mi gracia te basta, porque el poder llega a su plenitud en la debilidad» ([2 Corintios 12:8-9](owb:2CO.12.8-9)).
 - **Espera.** Abraham y Sara esperaron décadas al hijo que Dios había prometido. Muchos creyentes pueden mirar atrás y ver que una demora fue un regalo.
-- **Sí.** Y muchas oraciones son respondidas, a veces de maneras asombrosas. Lee los relatos verdaderos de nuestra página de [historias](/stories/).
+- **Sí.** Y muchas oraciones son respondidas, a veces de maneras asombrosas. Lee los relatos verdaderos de nuestra página de [testimonios](/testimonies/).
 
 ## Lo que estorba la oración
 

@@ -1,0 +1,116 @@
+"""Finding Scripture from what someone types into site search.
+
+Two things: a reference written the way people write it ("John 3:16",
+"juan 3:16-18", "JHN.3.16", "Romans 8") and the verses that contain every word
+of a query ("love your enemies").
+"""
+
+import re
+import unicodedata
+from functools import cache
+
+from . import bible
+
+NAMES = {
+    "en": "Genesis|Exodus|Leviticus|Numbers|Deuteronomy|Joshua|Judges|Ruth|1 Samuel|2 Samuel|1 Kings|2 Kings|1 Chronicles|2 Chronicles|Ezra|Nehemiah|Esther|Job|Psalm|Proverbs|Ecclesiastes|Song of Songs|Isaiah|Jeremiah|Lamentations|Ezekiel|Daniel|Hosea|Joel|Amos|Obadiah|Jonah|Micah|Nahum|Habakkuk|Zephaniah|Haggai|Zechariah|Malachi|Matthew|Mark|Luke|John|Acts|Romans|1 Corinthians|2 Corinthians|Galatians|Ephesians|Philippians|Colossians|1 Thessalonians|2 Thessalonians|1 Timothy|2 Timothy|Titus|Philemon|Hebrews|James|1 Peter|2 Peter|1 John|2 John|3 John|Jude|Revelation",
+    "es": "Génesis|Éxodo|Levítico|Números|Deuteronomio|Josué|Jueces|Rut|1 Samuel|2 Samuel|1 Reyes|2 Reyes|1 Crónicas|2 Crónicas|Esdras|Nehemías|Ester|Job|Salmo|Proverbios|Eclesiastés|Cantares|Isaías|Jeremías|Lamentaciones|Ezequiel|Daniel|Oseas|Joel|Amós|Abdías|Jonás|Miqueas|Nahúm|Habacuc|Sofonías|Hageo|Zacarías|Malaquías|Mateo|Marcos|Lucas|Juan|Hechos|Romanos|1 Corintios|2 Corintios|Gálatas|Efesios|Filipenses|Colosenses|1 Tesalonicenses|2 Tesalonicenses|1 Timoteo|2 Timoteo|Tito|Filemón|Hebreos|Santiago|1 Pedro|2 Pedro|1 Juan|2 Juan|3 Juan|Judas|Apocalipsis",
+}
+# Other names people commonly type.
+ALIASES = {
+    "psalms": "PSA",
+    "salmos": "PSA",
+    "song of solomon": "SNG",
+    "cantar de los cantares": "SNG",
+    "revelations": "REV",
+}
+SPOKEN = re.compile(
+    r"^(?P<book>[1-3]?\s*[^\d\s][^\d]*?)\s*(?P<chapter>\d{1,3})"
+    r"(?:\s*[:.,]\s*(?P<first>\d{1,3})(?:\s*[-–]\s*(?P<last>\d{1,3}))?)?$"
+)
+MAX_VERSES = 5
+
+
+def fold(text: str) -> str:
+    """Lowercase without accents, so "génesis" and "Genesis" match."""
+    text = unicodedata.normalize("NFKD", text.lower())
+    return "".join(c for c in text if not unicodedata.combining(c))
+
+
+@cache
+def _book_codes() -> dict[str, str]:
+    codes = {fold(name): code for name, code in ALIASES.items()}
+    for names in NAMES.values():
+        for code, name in zip(bible.BOOK_CODES, names.split("|"), strict=True):
+            codes[fold(name)] = code
+            codes[fold(name).replace(" ", "")] = code
+    for code in bible.BOOK_CODES:
+        codes[code.lower()] = code
+    return codes
+
+
+def reference(query: str) -> str | None:
+    """The USFM reference a query names, e.g. "John 3:16" → "JHN.3.16", else None."""
+    text = query.strip()
+    try:
+        bible.parse(text.upper())
+        return text.upper()
+    except bible.BadReference:
+        pass
+    m = SPOKEN.match(fold(text))
+    if not m:
+        return None
+    code = _book_codes().get(re.sub(r"\s+", " ", m["book"]).strip())
+    if code is None:
+        return None
+    ref = f"{code}.{int(m['chapter'])}"
+    if m["first"]:
+        ref += f".{int(m['first'])}"
+        if m["last"] and int(m["last"]) > int(m["first"]):
+            ref += f"-{int(m['last'])}"
+    return ref
+
+
+@cache
+def _folded_verses(language: str) -> list[tuple[str, str]]:
+    return [
+        (vid, fold(text)) for vid, text in bible.edition(language)["verses"].items()
+    ]
+
+
+def _ref_of(vid: str) -> str:
+    n = int(vid)
+    return f"{bible.BOOK_CODES[n // 1_000_000 - 1]}.{n // 1000 % 1000}.{n % 1000}"
+
+
+def verses(query: str, language: str, limit: int = MAX_VERSES) -> list[dict]:
+    """Verses with the query's words: the exact phrase first, then every word anywhere."""
+    words = re.findall(r"\w+", fold(query))
+    if not words or sum(len(w) for w in words) < 3:
+        return []
+    phrase = re.compile(r"\b" + r"\W+".join(re.escape(w) for w in words) + r"\b")
+    patterns = [re.compile(rf"\b{re.escape(w)}\b") for w in words]
+    exact, loose = [], []
+    for vid, folded in _folded_verses(language):
+        if phrase.search(folded):
+            exact.append(vid)
+            if len(exact) == limit:
+                break
+        elif len(loose) < limit and all(p.search(folded) for p in patterns):
+            loose.append(vid)
+    text = bible.edition(language)["verses"]
+    return [{"ref": _ref_of(v), "text": text[v]} for v in (exact + loose)[:limit]]
+
+
+def find(query: str, language: str) -> dict:
+    """{passage: the passage the query names or None, verses: verses that match its words}."""
+    if language not in bible.languages():
+        return {"passage": None, "verses": []}
+    ref = reference(query)
+    if ref:
+        try:
+            passage = bible.passage(ref, language)
+        except bible.BadReference:
+            passage = None
+        else:
+            return {"passage": passage, "verses": []}
+    return {"passage": None, "verses": verses(query, language)}

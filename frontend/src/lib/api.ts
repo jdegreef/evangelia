@@ -1,6 +1,7 @@
 import { API_BASE_URL } from './config';
 import { getLocale } from './paraglide/runtime';
 import type {
+	Collection,
 	Entry,
 	EntrySummary,
 	Kind,
@@ -11,6 +12,11 @@ import type {
 	StudySection,
 	StudySummary,
 	Term,
+	Responses,
+	SearchResponse,
+	SitemapPage,
+	Testimony,
+	TestimonySummary,
 	Topic,
 	TopicPage
 } from './types';
@@ -35,12 +41,16 @@ export async function apiGet<T>(fetch: Fetch, path: string, params: Record<strin
 	return (await response.json()) as T;
 }
 
-export async function listEntries(fetch: Fetch, kind: Kind, params: Record<string, string> = {}) {
+export async function listEntries(
+	fetch: Fetch,
+	kind: Exclude<Kind, 'testimonies'>,
+	params: Record<string, string> = {}
+) {
 	const data = await apiGet<{ results: EntrySummary[] }>(fetch, `content/${kind}/`, params);
 	return data?.results ?? [];
 }
 
-export const getEntry = (fetch: Fetch, kind: Kind, slug: string) =>
+export const getEntry = (fetch: Fetch, kind: Exclude<Kind, 'testimonies'>, slug: string) =>
 	apiGet<Entry>(fetch, `content/${kind}/${slug}/`);
 
 export async function listTopics(fetch: Fetch) {
@@ -76,4 +86,69 @@ export const getStudy = (fetch: Fetch, slug: string) => apiGet<Study>(fetch, `ap
 export async function listTerms(fetch: Fetch) {
 	const data = await apiGet<{ results: Term[] }>(fetch, 'apologetics/glossary/');
 	return data?.results ?? [];
+}
+// Testimonies
+
+export async function listTestimonies(fetch: Fetch, params: Record<string, string> = {}) {
+	const data = await apiGet<{ results: TestimonySummary[] }>(fetch, 'content/testimonies/', params);
+	return data?.results ?? [];
+}
+
+export const getTestimony = (fetch: Fetch, slug: string) => apiGet<Testimony>(fetch, `content/testimonies/${slug}/`);
+
+export const getFeaturedTestimony = (fetch: Fetch) => apiGet<TestimonySummary>(fetch, 'content/testimonies/featured/');
+
+export async function listCollections(fetch: Fetch) {
+	const data = await apiGet<{ results: Collection[] }>(fetch, 'content/testimony-collections/');
+	return data?.results ?? [];
+}
+
+export const getCollection = (fetch: Fetch, slug: string) =>
+	apiGet<Collection>(fetch, `content/testimony-collections/${slug}/`);
+
+/** POST JSON to the API from the browser. Throws with the response's errors on failure. */
+async function apiPost<T>(path: string, body: unknown, params: Record<string, string> = {}): Promise<T> {
+	const query = new URLSearchParams(params);
+	const response = await fetch(`${API_BASE_URL}/api/${path}${query.size ? `?${query}` : ''}`, {
+		method: 'POST',
+		headers: { 'Content-Type': 'application/json' },
+		body: JSON.stringify(body)
+	});
+	if (!response.ok) throw new Error(await response.text());
+	return (await response.json()) as T;
+}
+
+export const getResponses = (slug: string) => apiGet<Responses>(fetch, `content/testimonies/${slug}/responses/`);
+
+export const addResponse = (slug: string, response: 'prayed' | 'encouraged') =>
+	apiPost<Responses>(`content/testimonies/${slug}/responses/`, { response }, { language: getLocale() });
+
+export const submitTestimony = (form: Record<string, string | boolean>) =>
+	apiPost<{ ok: boolean }>('content/testimonies/submit/', form);
+
+/** Site search, run in the browser (GET /api/search/). */
+export const search = (fetch: Fetch, q: string) => apiGet<SearchResponse>(fetch, 'search/', { q });
+
+/** Every published page and the languages it exists in, for sitemap.xml. */
+export async function listSitemapPages(fetch: Fetch) {
+	const data = await apiGet<{ results: SitemapPage[] }>(fetch, 'search/sitemap/');
+	return data?.results ?? [];
+}
+
+/**
+ * POST JSON to the API from the browser. Resolves to the HTTP status and the
+ * `code` the API answered with, or `network` if it could not be reached.
+ */
+export async function postJson(path: string, body: Record<string, string>): Promise<{ status: number; code: string }> {
+	try {
+		const response = await fetch(`${API_BASE_URL}/api/${path}`, {
+			method: 'POST',
+			headers: { 'Content-Type': 'application/json' },
+			body: JSON.stringify(body)
+		});
+		const data = (await response.json().catch(() => ({}))) as { code?: string };
+		return { status: response.status, code: data.code ?? '' };
+	} catch {
+		return { status: 0, code: 'network' };
+	}
 }

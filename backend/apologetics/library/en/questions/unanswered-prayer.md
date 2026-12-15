@@ -31,7 +31,7 @@ People sometimes say God answers prayer in three ways: yes, no and wait. That ca
 
 - **No.** Paul begged the Lord three times to remove a painful "thorn in the flesh." God said no, and gave him something else: "My grace is enough for you, for power comes to its fullness in weakness" ([2 Corinthians 12:8-9](owb:2CO.12.8-9)).
 - **Wait.** Abraham and Sarah waited decades for the son God had promised. Many believers can look back and see that a delay was a gift.
-- **Yes.** And many prayers are answered, sometimes in remarkable ways. Read the true accounts on our [stories](/stories/) page.
+- **Yes.** And many prayers are answered, sometimes in remarkable ways. Read the true accounts on our [testimonies](/testimonies/) page.
 
 ## Things that hinder prayer
 

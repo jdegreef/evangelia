@@ -426,7 +426,8 @@ footer.site [aria-current] {
 	border-color: var(--accent);
 	color: var(--accent);
 }
-.pill[aria-pressed='true'] {
+.pill[aria-pressed='true'],
+.pill[aria-current='page'] {
 	background: var(--accent-soft);
 	border-color: var(--accent);
 	color: var(--accent);
@@ -686,6 +687,93 @@ footer.site [aria-current] {
 	font-style: normal;
 	font-weight: 600;
 	color: var(--accent);
+}
+
+/* Form fields: search and the weekly email signup. */
+.field-row {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 10px;
+}
+.field {
+	flex: 1 1 14rem;
+	min-width: 0;
+	padding: 10px 14px;
+	font: inherit;
+	color: var(--text);
+	background: var(--surface);
+	border: 1px solid var(--line-strong);
+	border-radius: var(--radius-card);
+}
+.field:focus-visible {
+	outline: 2px solid var(--accent);
+	outline-offset: 1px;
+}
+.field-lg {
+	font-size: 1.1rem;
+	padding: 12px 16px;
+}
+.button:disabled {
+	opacity: 0.6;
+}
+
+/* Search. */
+.search-form {
+	max-width: 42rem;
+	margin-bottom: 32px;
+}
+.search-results {
+	display: grid;
+	gap: 28px;
+	max-width: 42rem;
+}
+.result-list {
+	list-style: none;
+	padding: 0;
+	margin: 0;
+	display: grid;
+	gap: 22px;
+}
+.result-list .card-title {
+	display: inline-block;
+	color: var(--text);
+	text-decoration: none;
+}
+.result-list .card-title:hover {
+	color: var(--accent);
+	text-decoration: underline;
+}
+
+/* The weekly email signup. */
+.foot-signup {
+	max-width: 34rem;
+	margin-bottom: 40px;
+}
+.signup-title {
+	margin-bottom: 6px !important;
+}
+.signup-pitch {
+	margin: 0 0 12px;
+	color: var(--muted);
+}
+.signup-note {
+	margin: 10px 0 0;
+}
+.signup-ok {
+	font-weight: 600;
+	color: var(--accent);
+}
+.signup-error {
+	color: var(--accent);
+}
+.signup-privacy {
+	margin: 8px 0 0;
+	font-size: 13px;
+	color: var(--muted);
+}
+.signup-panel {
+	max-width: 42rem;
+	margin-top: 8px;
 }
 
 @media (prefers-reduced-motion: reduce) {

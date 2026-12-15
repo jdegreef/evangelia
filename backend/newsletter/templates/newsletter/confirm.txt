@@ -1,0 +1,6 @@
+{% autoescape off %}{{ t.confirm_intro }}
+
+{{ t.confirm_button }}: {{ confirm_url }}
+
+{{ t.confirm_ignore }}
+{% endautoescape %}

@@ -3,18 +3,22 @@
 	import Prose from '$lib/components/apologetics/Prose.svelte';
 	import RelatedQuestions from '$lib/components/apologetics/RelatedQuestions.svelte';
 	import { CATEGORIES } from '$lib/components/apologetics/sections';
+	import Seo from '$lib/components/Seo.svelte';
 	import { m } from '$lib/paraglide/messages';
-	import { localizeHref } from '$lib/paraglide/runtime';
+	import { getLocale, localizeHref } from '$lib/paraglide/runtime';
+	import { faqLd, plainText } from '$lib/seo';
 
 	let { data } = $props();
 	const q = $derived(data.question);
 	const category = $derived(CATEGORIES.find(([c]) => c === q.category)?.[1]);
 </script>
 
-<svelte:head>
-	<title>{q.title} · {m.site_name()}</title>
-	{#if q.summary}<meta name="description" content={q.summary} />{/if}
-</svelte:head>
+<Seo
+	title={q.title}
+	description={q.summary}
+	type="article"
+	jsonLd={faqLd(q.title, plainText(q.short_answer), getLocale())}
+/>
 
 <article class="mx-auto max-w-2xl">
 	<header class="page-head">

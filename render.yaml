@@ -43,6 +43,19 @@ services:
         sync: false
       - key: SENTRY_DSN # optional
         sync: false
+      # The weekly email (docs/email.md). Signups stay closed until EMAIL_HOST is set.
+      - key: SITE_URL
+        value: https://evangelia.life
+      - key: API_URL
+        value: https://api.evangelia.life
+      - key: EMAIL_HOST # smtp.resend.com, as Open Word Bible
+        sync: false
+      - key: EMAIL_HOST_USER
+        sync: false
+      - key: EMAIL_HOST_PASSWORD
+        sync: false
+      - key: DEFAULT_FROM_EMAIL
+        value: Evangelia <hello@evangelia.life>
 
   # --- SvelteKit site (static) ---------------------------------------------
   # Prerendered from the API at build time, so it rebuilds when content changes
@@ -63,6 +76,10 @@ services:
         value: https://api.openwordbible.org
       - key: PUBLIC_OCHORUS_URL
         value: https://ochorus.com
+      - key: PUBLIC_SITE_URL
+        value: https://evangelia.life
+      - key: PUBLIC_CF_ANALYTICS_TOKEN # Cloudflare Web Analytics (docs/analytics.md); optional
+        sync: false
     routes:
       - type: rewrite
         source: /*

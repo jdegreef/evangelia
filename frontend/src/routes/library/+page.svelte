@@ -1,4 +1,5 @@
 <script lang="ts">
+	import Seo from '$lib/components/Seo.svelte';
 	import PageHead from '$lib/components/PageHead.svelte';
 	import { OCHORUS_URL } from '$lib/config';
 	import { m } from '$lib/paraglide/messages';
@@ -7,6 +8,6 @@
 	const ochorus = $derived(getLocale() === 'en' ? `${OCHORUS_URL}/` : `${OCHORUS_URL}/${getLocale()}/`);
 </script>
 
-<svelte:head><title>{m.library_title()} · {m.site_name()}</title></svelte:head>
+<Seo title={m.library_title()} description={m.library_intro()} />
 <PageHead title={m.library_title()} dek={m.library_intro()} />
 <a class="button" href={ochorus}>{m.library_link()} →</a>

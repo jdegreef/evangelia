@@ -1,5 +1,6 @@
 <script lang="ts">
 	import PageHead from '$lib/components/PageHead.svelte';
+	import Seo from '$lib/components/Seo.svelte';
 	import { CATEGORIES, SECTIONS } from '$lib/components/apologetics/sections';
 	import { m } from '$lib/paraglide/messages';
 	import { localizeHref } from '$lib/paraglide/runtime';
@@ -22,10 +23,7 @@
 	);
 </script>
 
-<svelte:head>
-	<title>{m.questions_title()} · {m.site_name()}</title>
-	<meta name="description" content={m.questions_intro()} />
-</svelte:head>
+<Seo title={m.questions_title()} description={m.questions_intro()} />
 <PageHead title={m.questions_title()} dek={m.questions_intro()} />
 
 {#if data.questions.length === 0}
