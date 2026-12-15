@@ -67,6 +67,7 @@ INSTALLED_APPS = [
     "newsletter",
     "share",
     "feedback",
+    "prayer",
     "ask",
 ]
 
@@ -157,6 +158,8 @@ REST_FRAMEWORK = {
         "testimony_responses": "60/hour",
         "feedback": "10/hour",
         "lesson_checks": "120/hour",
+        "prayer_requests": "5/hour",
+        "prayed": "120/hour",
         # Ask Evangelia costs money per question (ask/assistant.py).
         "ask_burst": "6/min",
         "ask_daily": "40/day",
