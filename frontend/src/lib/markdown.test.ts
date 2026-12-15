@@ -6,7 +6,7 @@ const localize = (href: string) => `/es${href}`;
 describe('renderMarkdown', () => {
 	it('links Scripture to Open Word Bible', () => {
 		const html = renderMarkdown('See [John 3:16](owb:JHN.3.16).', 'en', localize);
-		expect(html).toContain('href="https://openwordbible.org/read/JHN/3/#v16"');
+		expect(html).toContain('href="https://openwordbible.org/jhn/3/#v16"');
 	});
 	it('gives site links the reader’s language', () => {
 		const html = renderMarkdown('[Evil](/questions/problem-of-evil/)', 'es', localize);

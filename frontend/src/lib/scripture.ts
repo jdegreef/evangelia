@@ -20,12 +20,14 @@ export function formatRef(ref: string, locale: string): string {
 /**
  * The passage on Open Word Bible, in the reader's language.
  *
- * TODO: confirm Open Word Bible's reading URLs; this is the one place that
- * builds them.
+ * Chapters are /<book, lower case>/<chapter>/ with a #v<verse> anchor, and
+ * every language but English has a /<lang>/ prefix: /es/jhn/3/#v16 (from
+ * open-word-bible's scripts/build_site.py). This is the one place that builds
+ * Open Word Bible links.
  */
 export function owbUrl(ref: string, locale: string, site = OWB_SITE_URL): string {
 	const m = /^([1-3]?[A-Z]{2,3})\.(\d+)(?:\.(\d+)(?:-\d+)?)?$/.exec(ref);
 	const prefix = locale === 'en' ? '' : `/${locale}`;
 	if (!m) return `${site}${prefix}/`;
-	return `${site}${prefix}/read/${m[1]}/${m[2]}/${m[3] ? `#v${m[3]}` : ''}`;
+	return `${site}${prefix}/${m[1].toLowerCase()}/${m[2]}/${m[3] ? `#v${m[3]}` : ''}`;
 }

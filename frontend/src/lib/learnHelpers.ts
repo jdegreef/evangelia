@@ -29,7 +29,7 @@ export function videoEmbedUrl(url: string): string | null {
 
 /**
  * Where to read a reference on openwordbible.org: its chapter page in the
- * reader's language, e.g. JHN.3.16 -> /read/JHN/3/ (Spanish under /es/).
+ * reader's language, e.g. JHN.3.16 -> /jhn/3/ (Spanish under /es/).
  */
 export function owbReadUrl(ref: string, locale: string, site: string): string {
   // The chapter, whatever verses the reference names; scripture.ts builds every Open Word Bible link.

@@ -21,8 +21,8 @@ describe('videoEmbedUrl', () => {
 describe('owbReadUrl', () => {
 	const site = 'https://openwordbible.org';
 	it('links to the chapter, in the reader language', () => {
-		expect(owbReadUrl('JHN.3.16-18', 'en', site)).toBe('https://openwordbible.org/read/JHN/3/');
-		expect(owbReadUrl('1CO.15', 'es', site)).toBe('https://openwordbible.org/es/read/1CO/15/');
+		expect(owbReadUrl('JHN.3.16-18', 'en', site)).toBe('https://openwordbible.org/jhn/3/');
+		expect(owbReadUrl('1CO.15', 'es', site)).toBe('https://openwordbible.org/es/1co/15/');
 	});
 });
 
