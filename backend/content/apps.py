@@ -14,18 +14,17 @@ class ContentConfig(AppConfig):
                 language=language, status=Entry.Status.PUBLISHED
             )
 
-        # Topics are the site's questions (/questions/<slug>/), so they rank first.
+        # Topic pages gather articles, guides and testimonies (/topics/<slug>/).
         register(
             Searchable(
-                kind="questions",
+                kind="topics",
                 published=lambda language: TopicTranslation.objects.filter(
                     language=language
                 ).select_related("topic"),
-                path=lambda row: f"/questions/{row.topic.slug}/",
+                path=lambda row: f"/topics/{row.topic.slug}/",
                 fields={"question": "A", "name": "A", "summary": "B"},
                 title=lambda row: row.question or row.name,
                 updated=lambda row: None,
-                boost=1.5,
             )
         )
         register(

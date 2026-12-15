@@ -11,6 +11,10 @@ export const prerender = true;
 const SECTIONS = [
 	'/',
 	'/questions/',
+	'/why-i-believe/',
+	'/compare/',
+	'/evidence/',
+	'/glossary/',
 	'/testimonies/',
 	'/share/',
 	'/articles/',

@@ -6,6 +6,12 @@ import type {
 	EntrySummary,
 	Kind,
 	Passage,
+	Question,
+	QuestionSummary,
+	Study,
+	StudySection,
+	StudySummary,
+	Term,
 	Responses,
 	SearchResponse,
 	SitemapPage,
@@ -59,6 +65,28 @@ export async function getPassages(fetch: Fetch, refs: string[]) {
 	return found.filter((p): p is Passage => p !== null);
 }
 
+export async function listQuestions(fetch: Fetch) {
+	const data = await apiGet<{ results: QuestionSummary[] }>(fetch, 'apologetics/questions/');
+	return data?.results ?? [];
+}
+
+export const getQuestion = (fetch: Fetch, slug: string) => apiGet<Question>(fetch, `apologetics/questions/${slug}/`);
+
+export async function listStudies(fetch: Fetch, section?: StudySection) {
+	const data = await apiGet<{ results: StudySummary[] }>(
+		fetch,
+		'apologetics/studies/',
+		section ? { section } : {}
+	);
+	return data?.results ?? [];
+}
+
+export const getStudy = (fetch: Fetch, slug: string) => apiGet<Study>(fetch, `apologetics/studies/${slug}/`);
+
+export async function listTerms(fetch: Fetch) {
+	const data = await apiGet<{ results: Term[] }>(fetch, 'apologetics/glossary/');
+	return data?.results ?? [];
+}
 // Testimonies
 
 export async function listTestimonies(fetch: Fetch, params: Record<string, string> = {}) {

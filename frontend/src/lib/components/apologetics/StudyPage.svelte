@@ -1,0 +1,53 @@
+<script lang="ts">
+	import Seo from '$lib/components/Seo.svelte';
+	import { SITE_URL } from '$lib/config';
+	import { m } from '$lib/paraglide/messages';
+	import { getLocale, localizeHref } from '$lib/paraglide/runtime';
+	import { articleLd, localePath } from '$lib/seo';
+	import type { Passage, Study } from '$lib/types';
+	import Passages from './Passages.svelte';
+	import Prose from './Prose.svelte';
+	import RelatedQuestions from './RelatedQuestions.svelte';
+	import { SECTIONS } from './sections';
+
+	let { study, passages }: { study: Study; passages: Passage[] } = $props();
+	const info = $derived(SECTIONS[study.section]);
+	const ld = $derived(
+		articleLd({
+			url: SITE_URL + localePath(`${info.path}${study.slug}/`, getLocale()),
+			siteUrl: SITE_URL,
+			title: study.title,
+			summary: study.summary,
+			language: getLocale(),
+			published: null,
+			updated: study.updated_at
+		})
+	);
+</script>
+
+<Seo title={study.title} description={study.summary} type="article" jsonLd={ld} />
+
+<article class="mx-auto max-w-2xl">
+	<header class="page-head">
+		<p class="eyebrow"><a href={localizeHref(info.path)}>{info.title()}</a></p>
+		<h1>{study.title}</h1>
+		{#if study.summary}<p class="dek">{study.summary}</p>{/if}
+	</header>
+
+	<Prose source={study.body} />
+	<Passages {passages} />
+	<RelatedQuestions questions={study.related} />
+
+	{#if study.previous || study.next}
+		<nav class="mt-10 flex flex-wrap justify-between gap-4 border-t border-line pt-6" aria-label={info.title()}>
+			{#if study.previous}
+				<a class="button ghost" href={localizeHref(`${info.path}${study.previous.slug}/`)}
+					>← {m.previous()}: {study.previous.title}</a
+				>
+			{:else}<span></span>{/if}
+			{#if study.next}
+				<a class="button" href={localizeHref(`${info.path}${study.next.slug}/`)}>{m.next()}: {study.next.title} →</a>
+			{/if}
+		</nav>
+	{/if}
+</article>

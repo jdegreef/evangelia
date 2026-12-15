@@ -1,35 +1,45 @@
 <script lang="ts">
+	import Passages from '$lib/components/apologetics/Passages.svelte';
+	import Prose from '$lib/components/apologetics/Prose.svelte';
+	import RelatedQuestions from '$lib/components/apologetics/RelatedQuestions.svelte';
+	import { CATEGORIES } from '$lib/components/apologetics/sections';
 	import Seo from '$lib/components/Seo.svelte';
-	import EntryList from '$lib/components/EntryList.svelte';
-	import PageHead from '$lib/components/PageHead.svelte';
-	import TestimonyGrid from '$lib/components/TestimonyGrid.svelte';
 	import { m } from '$lib/paraglide/messages';
+	import { getLocale, localizeHref } from '$lib/paraglide/runtime';
+	import { faqLd, plainText } from '$lib/seo';
 
 	let { data } = $props();
-	const topic = $derived(data.topic);
-	const blocks = $derived(
-		[
-			['articles', m.topic_articles, topic.articles],
-			['guides', m.topic_guides, topic.guides]
-		] as const
-	);
+	const q = $derived(data.question);
+	const category = $derived(CATEGORIES.find(([c]) => c === q.category)?.[1]);
 </script>
 
-<Seo title={topic.question || topic.name} description={topic.summary} />
-<PageHead eyebrow={m.questions_title()} title={topic.question || topic.name} dek={topic.summary} />
+<Seo
+	title={q.title}
+	description={q.summary}
+	type="article"
+	jsonLd={faqLd(q.title, plainText(q.short_answer), getLocale())}
+/>
 
-{#each blocks as [kind, title, entries] (kind)}
-	{#if entries.length}
-		<section class="block" aria-labelledby="topic-{kind}">
-			<div class="block-head"><h2 id="topic-{kind}">{title()}</h2></div>
-			<EntryList {kind} {entries} />
+<article class="mx-auto max-w-2xl">
+	<header class="page-head">
+		<p class="eyebrow">
+			<a href={localizeHref('/questions/')}>{m.questions_title()}</a>{#if category}&ensp;·&ensp;{category()}{/if}
+		</p>
+		<h1>{q.title}</h1>
+	</header>
+
+	<section class="panel" aria-labelledby="short-answer">
+		<h2 id="short-answer" class="panel-label">{m.short_answer()}</h2>
+		<Prose source={q.short_answer} />
+	</section>
+
+	{#if q.body}
+		<section class="mt-10" aria-labelledby="long-answer">
+			<h2 id="long-answer" class="font-serif text-2xl font-semibold">{m.long_answer()}</h2>
+			<Prose source={q.body} />
 		</section>
 	{/if}
-{/each}
 
-{#if topic.testimonies.length}
-	<section class="block" aria-labelledby="topic-testimonies">
-		<div class="block-head"><h2 id="topic-testimonies">{m.topic_testimonies()}</h2></div>
-		<TestimonyGrid testimonies={topic.testimonies} />
-	</section>
-{/if}
+	<Passages passages={data.passages} />
+	<RelatedQuestions questions={q.related} />
+</article>

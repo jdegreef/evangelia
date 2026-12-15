@@ -124,7 +124,7 @@ class DigestTests(TestCase):
         email = render_digest(self.digest, self.ana)
         self.assertEqual(email["subject"], "Did Jesus rise from the dead?")
         for text in [
-            "https://evangelia.life/questions/resurrection/",
+            "https://evangelia.life/topics/resurrection/",
             "https://evangelia.life/testimonies/wales/",
             "John 3:16",
             f"https://evangelia.life/newsletter/unsubscribe/?token={self.ana.token}",

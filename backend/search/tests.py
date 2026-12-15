@@ -78,9 +78,9 @@ class SearchApiTests(TestCase):
             "Empty draft", [r["title"] for r in self.search("empty")["results"]]
         )
 
-    def test_questions_are_searched(self):
+    def test_topics_are_searched(self):
         found = self.search("rise dead")["results"]
-        self.assertEqual(found[0]["path"], "/questions/resurrection/")
+        self.assertEqual(found[0]["path"], "/topics/resurrection/")
         self.assertEqual(found[0]["title"], "Did Jesus rise from the dead?")
 
     def test_share_resources_are_searched(self):
@@ -136,7 +136,7 @@ class SearchApiTests(TestCase):
         }
         self.assertEqual(set(pages["/articles/empty-tomb/"]), {"en", "es"})
         self.assertEqual(set(pages["/testimonies/wales/"]), {"en"})
-        self.assertEqual(set(pages["/questions/resurrection/"]), {"en"})
+        self.assertEqual(set(pages["/topics/resurrection/"]), {"en"})
         self.assertNotIn("/articles/draft/", pages)
 
 

@@ -19,6 +19,8 @@
 
 	const kindLabels: Record<string, () => string> = {
 		questions: m.kind_questions,
+		studies: m.kind_studies,
+		topics: m.kind_topics,
 		articles: m.kind_articles,
 		guides: m.kind_guides,
 		testimonies: m.kind_testimonies,

@@ -107,7 +107,7 @@ def digest_context(digest: Digest) -> dict:
             context["question"] = {
                 "title": found.question or found.name,
                 "summary": found.summary,
-                "url": site_url(language, f"/questions/{digest.question.slug}/"),
+                "url": site_url(language, f"/topics/{digest.question.slug}/"),
             }
     story = digest.story
     if story and story.language == language and story.status == Entry.Status.PUBLISHED:

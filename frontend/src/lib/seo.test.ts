@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { alternates, jsonLdTag, localePath, sitemapXml } from './seo';
+import { alternates, faqLd, jsonLdTag, localePath, plainText, sitemapXml } from './seo';
 
 const SITE = 'https://evangelia.life';
 
@@ -44,5 +44,12 @@ describe('sitemapXml', () => {
 describe('jsonLdTag', () => {
 	it('cannot close its script tag early', () => {
 		expect(jsonLdTag({ x: '</script><b>' })).not.toContain('</script><b>');
+	});
+});
+
+describe('faqLd', () => {
+	it('describes a question and its answer as plain text', () => {
+		const ld = faqLd('Did Jesus rise?', plainText('**Yes.** See [Acts 2:32](owb:ACT.2.32).'), 'en');
+		expect(ld.mainEntity[0].acceptedAnswer.text).toBe('Yes. See Acts 2:32.');
 	});
 });

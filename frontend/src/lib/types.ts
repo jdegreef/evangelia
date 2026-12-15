@@ -1,117 +1,181 @@
-export type Kind = 'articles' | 'guides' | 'testimonies';
+export type Kind = "articles" | "guides" | "testimonies";
 
 export interface EntrySummary {
-	slug: string;
-	language: string;
-	title: string;
-	summary: string;
-	published_at: string | null;
+  slug: string;
+  language: string;
+  title: string;
+  summary: string;
+  published_at: string | null;
 }
 
 export interface Entry extends EntrySummary {
-	body: string;
-	source_type: string;
-	updated_at: string;
-	passages: string[];
-	ochorus_links: string[];
-	topics: string[];
-	languages: string[];
+  body: string;
+  source_type: string;
+  updated_at: string;
+  passages: string[];
+  ochorus_links: string[];
+  topics: string[];
+  languages: string[];
 }
 
-export type Category = 'conversion' | 'miracle' | 'prayer' | 'ministry' | 'deliverance';
-export type Verification = 'self_reported' | 'church' | 'documented' | 'published';
+export type Category =
+  | "conversion"
+  | "miracle"
+  | "prayer"
+  | "ministry"
+  | "deliverance";
+export type Verification =
+  | "self_reported"
+  | "church"
+  | "documented"
+  | "published";
 
 export interface TestimonySummary extends EntrySummary {
-	category: Category;
-	background: string;
-	person_name: string;
-	protect_identity: boolean;
-	country: string;
-	place: string;
-	year: number | null;
-	verification: Verification;
-	image_url: string;
-	has_video: boolean;
-	has_audio: boolean;
-	featured_from: string | null;
+  category: Category;
+  background: string;
+  person_name: string;
+  protect_identity: boolean;
+  country: string;
+  place: string;
+  year: number | null;
+  verification: Verification;
+  image_url: string;
+  has_video: boolean;
+  has_audio: boolean;
+  featured_from: string | null;
 }
 
 export interface Testimony extends TestimonySummary {
-	body: string;
-	source_type: string;
-	updated_at: string;
-	passages: string[];
-	ochorus_links: string[];
-	topics: string[];
-	languages: string[];
-	before: string;
-	turning_point: string;
-	after: string;
-	key_verse: string;
-	video_url: string;
-	audio_url: string;
-	verification_note: string;
-	source: string;
-	source_url: string;
-	prayed_count: number;
-	encouraged_count: number;
-	related: TestimonySummary[];
-	related_articles: EntrySummary[];
-	related_guides: EntrySummary[];
+  body: string;
+  source_type: string;
+  updated_at: string;
+  passages: string[];
+  ochorus_links: string[];
+  topics: string[];
+  languages: string[];
+  before: string;
+  turning_point: string;
+  after: string;
+  key_verse: string;
+  video_url: string;
+  audio_url: string;
+  verification_note: string;
+  source: string;
+  source_url: string;
+  prayed_count: number;
+  encouraged_count: number;
+  related: TestimonySummary[];
+  related_articles: EntrySummary[];
+  related_guides: EntrySummary[];
 }
 
 export interface Collection {
-	slug: string;
-	title: string;
-	description: string;
-	count: number;
-	testimonies?: TestimonySummary[];
-	languages?: string[];
+  slug: string;
+  title: string;
+  description: string;
+  count: number;
+  testimonies?: TestimonySummary[];
+  languages?: string[];
 }
 
 export interface Responses {
-	prayed: number;
-	encouraged: number;
+  prayed: number;
+  encouraged: number;
 }
 
 export interface Topic {
-	slug: string;
-	name: string;
-	question: string;
-	summary: string;
+  slug: string;
+  name: string;
+  question: string;
+  summary: string;
 }
 
 export interface TopicPage extends Topic {
-	articles: EntrySummary[];
-	guides: EntrySummary[];
-	testimonies: TestimonySummary[];
-	languages: string[];
+  articles: EntrySummary[];
+  guides: EntrySummary[];
+  testimonies: TestimonySummary[];
+  languages: string[];
 }
 
 export interface Passage {
-	ref: string;
-	book: string;
-	chapter: number;
-	verses: { verse: number; text: string }[];
+  ref: string;
+  book: string;
+  chapter: number;
+  verses: { verse: number; text: string }[];
 }
 
+export type QuestionCategory =
+  | "god"
+  | "jesus"
+  | "bible"
+  | "suffering"
+  | "science"
+  | "religions"
+  | "life";
+export type StudySection = "path" | "compare" | "evidence";
+
+export interface QuestionSummary {
+  slug: string;
+  title: string;
+  summary: string;
+  order: number;
+  category: QuestionCategory;
+}
+
+export interface Question extends QuestionSummary {
+  short_answer: string;
+  body: string;
+  passages: string[];
+  updated_at: string;
+  related: QuestionSummary[];
+  languages: string[];
+}
+
+export interface StudySummary {
+  slug: string;
+  title: string;
+  summary: string;
+  order: number;
+  section: StudySection;
+}
+
+export interface Study extends StudySummary {
+  body: string;
+  passages: string[];
+  updated_at: string;
+  related: QuestionSummary[];
+  languages: string[];
+  previous: { slug: string; title: string } | null;
+  next: { slug: string; title: string } | null;
+}
+
+export interface Term {
+  slug: string;
+  title: string;
+  body: string;
+  passages: string[];
+  related: { slug: string; title: string }[];
+}
 export interface SearchResult {
-	kind: string;
-	title: string;
-	summary: string;
-	/** Path on the site without the language prefix, e.g. "/articles/empty-tomb/". */
-	path: string;
-	theme?: string;
+  kind: string;
+  title: string;
+  summary: string;
+  /** Path on the site without the language prefix, e.g. "/articles/empty-tomb/". */
+  path: string;
+  theme?: string;
 }
 
 export interface SearchResponse {
-	query: string;
-	results: SearchResult[];
-	scripture: { passage: Passage | null; verses: { ref: string; text: string }[] };
+  query: string;
+  results: SearchResult[];
+  scripture: {
+    passage: Passage | null;
+    verses: { ref: string; text: string }[];
+  };
 }
 
 export interface SitemapPage {
-	path: string;
-	/** Language code → last modified date (YYYY-MM-DD) or null. */
-	languages: Record<string, string | null>;
+  path: string;
+  /** Language code → last modified date (YYYY-MM-DD) or null. */
+  languages: Record<string, string | null>;
 }

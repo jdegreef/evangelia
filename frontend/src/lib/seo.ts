@@ -101,3 +101,23 @@ export const websiteLd = (siteUrl: string, locale: string) => ({
 /** Cloudflare Web Analytics' beacon: cookieless, counts visits without personal data. */
 export const analyticsTag = (token: string) =>
 	`<script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='${JSON.stringify({ token }).replace(/[<>&']/g, '')}'></script>`;
+
+/**
+ * schema.org FAQPage for a question page: the question with its short answer
+ * as plain text, so search engines can show it as a rich result.
+ */
+export const faqLd = (question: string, answer: string, language: string) => ({
+	'@context': 'https://schema.org',
+	'@type': 'FAQPage',
+	inLanguage: language,
+	mainEntity: [{ '@type': 'Question', name: question, acceptedAnswer: { '@type': 'Answer', text: answer } }]
+});
+
+/** Markdown to plain text, for structured data: links keep their words. */
+export const plainText = (markdown: string) =>
+	markdown
+		.replace(/\[([^\]]*)\]\([^)]*\)/g, '$1')
+		.replace(/[*_#>`]/g, '')
+		.replace(/^\s*[-\d.]+\s+/gm, '')
+		.replace(/\s+/g, ' ')
+		.trim();
