@@ -2,8 +2,6 @@
 pt apologetics/library/pt/questions/age-of-the-earth.md
 pt apologetics/library/pt/questions/aliens.md
 pt apologetics/library/pt/questions/animal-suffering.md
-pt apologetics/library/pt/questions/apocrypha.md
-pt apologetics/library/pt/questions/bible-translations.md
 pt apologetics/library/pt/questions/born-a-christian.md
 pt apologetics/library/pt/questions/can-science-explain-everything.md
 pt apologetics/library/pt/questions/children-who-die.md
@@ -23,7 +21,6 @@ pt apologetics/library/pt/questions/interpretation.md
 pt apologetics/library/pt/questions/is-evangelism-arrogant.md
 pt apologetics/library/pt/questions/is-suffering-punishment.md
 pt apologetics/library/pt/questions/karma-and-grace.md
-pt apologetics/library/pt/questions/lost-gospels.md
 pt apologetics/library/pt/questions/meaning-of-life.md
 pt apologetics/library/pt/questions/natural-disasters.md
 pt apologetics/library/pt/questions/old-testament-laws.md
