@@ -72,7 +72,7 @@ class LibraryTests(TestCase):
             if i.model == "study":
                 prefix = sections.get(i.fields["section"], "/evidence/")
                 pages |= {f"{prefix}{i.slug}/", prefix}
-        pages |= {"/questions/", "/testimonies/", "/glossary/"}
+        pages |= {"/questions/", "/testimonies/", "/glossary/", "/plans/", "/courses/"}
         for item in items:
             text = item.fields.get("body", "") + item.fields.get("short_answer", "")
             for href in re.findall(r"\]\((/[^)]*)\)", text):
