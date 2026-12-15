@@ -58,10 +58,15 @@ services:
         value: Evangelia <hello@evangelia.life>
       - key: ANTHROPIC_API_KEY # turns on Ask Evangelia (docs/ask.md)
         sync: false
+      # evangelia-web's deploy hook (Settings → Deploy Hook). The release command
+      # calls it so new content reaches the prerendered site (docs/deploy.md).
+      - key: WEB_DEPLOY_HOOK_URL
+        sync: false
 
   # --- SvelteKit site (static) ---------------------------------------------
-  # Prerendered from the API at build time, so it rebuilds when content changes
-  # (a deploy hook from the admin comes later) and on every frontend change.
+  # Prerendered from the API at build time. It rebuilds on every frontend change
+  # and, through WEB_DEPLOY_HOOK_URL, after every API deploy. The build waits
+  # for the API and fails rather than publish empty pages (scripts/check-api.mjs).
   - name: evangelia-web
     type: web
     runtime: static
