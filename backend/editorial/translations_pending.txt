@@ -83,6 +83,3 @@ pt apologetics/library/pt/questions/why-worship.md
 pt apologetics/library/pt/questions/wishful-thinking.md
 pt apologetics/library/pt/questions/women.md
 pt apologetics/library/pt/questions/wrath.md
-pt learn/seed/gospel-of-john.pt.toml
-pt learn/seed/psalms-for-hard-days.pt.toml
-pt learn/seed/the-resurrection.pt.toml

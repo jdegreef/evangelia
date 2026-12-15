@@ -1,0 +1,139 @@
+kind = "plan"
+slug = "gospel-of-john"
+language = "pt"
+title = "O Evangelho de João em 21 dias"
+summary = "Um capítulo por dia por todo o Evangelho de João, com uma nota curta e uma pergunta, para quem quer descobrir quem é Jesus."
+audience = "seekers"
+body = """
+João nos diz por que escreveu o seu Evangelho: para que os leitores creiam que Jesus é o Cristo, o Filho de Deus, e para que, crendo, tenham vida no seu nome ([João 20:31](owb:JHN.20.31)). Este plano percorre o livro inteiro em três semanas, um capítulo por dia.
+
+Você não precisa crer em nada para começar. Leia cada capítulo como leria qualquer relato sobre uma pessoa extraordinária. Depois leia a nota e pense na pergunta. Se quiser, peça a Deus, se ele existe, que lhe mostre se isto é verdade.
+
+Se surgir alguma pergunta pelo caminho, procure-a na nossa seção [Perguntas](/questions/). Quando terminar, o curso sobre [a ressurreição](/courses/) examina as evidências do acontecimento para o qual o Evangelho de João vai conduzindo.
+"""
+
+[[days]]
+day = 1
+title = "O Verbo se tornou carne"
+passages = ["JHN.1"]
+note = "João começa antes do começo, com o Verbo que estava com Deus e era Deus, e que se tornou um ser humano. Enquanto lê o Evangelho inteiro, continue perguntando: quem é este homem?"
+
+[[days]]
+day = 2
+title = "Água transformada em vinho"
+passages = ["JHN.2"]
+note = "O primeiro sinal de Jesus acontece num casamento: ele transforma água no melhor vinho. Depois purifica o templo. O que essas duas cenas dizem sobre o que Jesus veio trazer?"
+
+[[days]]
+day = 3
+title = "Nascer do alto"
+passages = ["JHN.3"]
+note = "Um mestre respeitado procura Jesus à noite, e Jesus lhe diz que ele precisa de um nascimento totalmente novo. Leia o versículo 16 devagar. O que ele diz sobre o amor de Deus, e sobre você?"
+
+[[days]]
+day = 4
+title = "Água viva"
+passages = ["JHN.4"]
+note = "Jesus conversa com uma mulher samaritana que os outros evitavam. Ele conhece toda a vida dela e lhe oferece água viva. Do que você tem sede?"
+
+[[days]]
+day = 5
+title = "Você quer ficar são?"
+passages = ["JHN.5"]
+note = "Jesus cura um homem que estava doente havia trinta e oito anos e depois faz afirmações surpreendentes sobre a sua relação com o Pai. Repare no que ele diz sobre a vida e o juízo."
+
+[[days]]
+day = 6
+title = "O pão da vida"
+passages = ["JHN.6"]
+note = "Depois de alimentar cinco mil pessoas, Jesus diz que ele mesmo é o pão da vida. Muitos vão embora. Pedro pergunta para quem mais eles iriam. Como você responderia?"
+
+[[days]]
+day = 7
+title = "Quem é ele?"
+passages = ["JHN.7"]
+note = "Numa festa em Jerusalém, as pessoas discutem sobre Jesus. Alguns dizem que ele é bom, outros que engana o povo. Jesus convida quem tem sede a vir a ele e beber."
+
+[[days]]
+day = 8
+title = "A luz do mundo"
+passages = ["JHN.8"]
+note = "Jesus protege uma mulher apanhada em adultério e depois se chama a luz do mundo. No fim ele diz: antes que Abraão existisse, Eu sou. Por que você acha que a multidão reagiu com tanta força?"
+
+[[days]]
+day = 9
+title = "Eu era cego e agora enxergo"
+passages = ["JHN.9"]
+note = "Jesus cura um homem que nasceu cego. O homem não tem todas as respostas, mas sabe o que aconteceu com ele. Qual é a diferença entre ver com os olhos e ver quem Jesus é?"
+
+[[days]]
+day = 10
+title = "O bom pastor"
+passages = ["JHN.10"]
+note = "Jesus se chama o bom pastor, que dá a vida pelas ovelhas. Ele conhece as suas ovelhas, e elas conhecem a sua voz. Que tipo de líder é Jesus?"
+
+[[days]]
+day = 11
+title = "A ressurreição e a vida"
+passages = ["JHN.11"]
+note = "Lázaro, amigo de Jesus, morre. Jesus chora e depois o ressuscita dos mortos. Ele faz a Marta uma pergunta que faz também a cada leitor: você crê nisso?"
+
+[[days]]
+day = 12
+title = "Chegou a hora"
+passages = ["JHN.12"]
+note = "Jesus entra em Jerusalém como rei, montado num jumentinho. Ele diz que o grão de trigo precisa morrer para dar fruto. O que você acha que ele quer dizer?"
+
+[[days]]
+day = 13
+title = "Ele lavou os pés deles"
+passages = ["JHN.13"]
+note = "Na sua última noite, Jesus faz o trabalho de um servo e lava os pés dos seus discípulos, até os daquele que vai traí-lo. O que isso mostra sobre Deus?"
+
+[[days]]
+day = 14
+title = "O caminho, a verdade e a vida"
+passages = ["JHN.14"]
+note = "Jesus consola os seus amigos angustiados: ele vai preparar um lugar para eles. Diz que é o caminho, a verdade e a vida, e promete o Espírito Santo. De qual das suas palavras você mais precisa hoje?"
+
+[[days]]
+day = 15
+title = "A videira e os ramos"
+passages = ["JHN.15"]
+note = "Jesus diz que ele é a videira e os seus seguidores são os ramos. A vida e o fruto vêm de permanecer ligados a ele. Ele os chama de amigos, não de servos."
+
+[[days]]
+day = 16
+title = "Eu venci o mundo"
+passages = ["JHN.16"]
+note = "Jesus é sincero: os seus seguidores vão enfrentar aflição e tristeza. Mas ele promete que a tristeza deles vai se transformar em alegria, e que ele venceu o mundo."
+
+[[days]]
+day = 17
+title = "Jesus ora por nós"
+passages = ["JHN.17"]
+note = "Antes de ser preso, Jesus ora pelos seus discípulos e por todos os que viriam a crer por meio da mensagem deles. Isso inclui quem lê hoje. O que ele pede ao Pai?"
+
+[[days]]
+day = 18
+title = "Preso e negado"
+passages = ["JHN.18"]
+note = "Jesus é preso e interrogado. Pedro, que prometeu morrer por ele, nega conhecê-lo três vezes. Pilatos pergunta: o que é a verdade? Repare em quem realmente está no controle."
+
+[[days]]
+day = 19
+title = "Está consumado"
+passages = ["JHN.19"]
+note = "Jesus é crucificado. A sua última palavra em João é que a sua obra está consumada. Por que ele precisou morrer? Leia devagar e lembre-se de que ele fez isso por vontade própria, por pessoas como nós."
+
+[[days]]
+day = 20
+title = "Ele ressuscitou"
+passages = ["JHN.20"]
+note = "Maria encontra o túmulo vazio e depois encontra o próprio Jesus. Tomé duvida até ver, e então adora. No fim, João nos diz por que escreveu este livro. Leia o versículo 31 e pergunte o que ele significa para você."
+
+[[days]]
+day = 21
+title = "Você me ama?"
+passages = ["JHN.21"]
+note = "Jesus ressuscitado prepara o café da manhã para os seus amigos e restaura com delicadeza Pedro, que o tinha negado. Três vezes ele pergunta: você me ama? Depois diz: siga-me. Jesus pergunta o mesmo a você."
