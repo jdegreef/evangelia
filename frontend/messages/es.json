@@ -37,7 +37,7 @@
 	"not_found": "No encontramos esa página.",
 	"nav_search": "Buscar",
 	"search_title": "Buscar",
-	"search_intro": "Busca en todas las preguntas, testimonios, artículos y guías, y en la Biblia.",
+	"search_intro": "Busca en preguntas, testimonios, cursos, artículos, guías y la Biblia.",
 	"search_placeholder": "Prueba «resurrección», «Juan 3:16» o «amad a vuestros enemigos»",
 	"search_button": "Buscar",
 	"search_loading": "Buscando…",
@@ -283,5 +283,11 @@
 	"previous": "Anterior",
 	"next": "Siguiente",
 	"kind_topics": "Tema",
-	"kind_studies": "A fondo"
+	"kind_studies": "A fondo",
+	"kind_lessons": "Lección",
+	"search_close": "Cerrar la búsqueda",
+	"search_count": "{count} resultados",
+	"search_keys_move": "para moverte",
+	"search_keys_open": "para abrir",
+	"search_keys_close": "para cerrar"
 }
