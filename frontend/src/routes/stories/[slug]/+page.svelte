@@ -4,4 +4,4 @@
 	let { data } = $props();
 </script>
 
-<EntryPage entry={data.entry} passages={data.passages} />
+<EntryPage kind="stories" entry={data.entry} passages={data.passages} />

@@ -1,25 +1,28 @@
 <script lang="ts">
 	import Seo from '$lib/components/Seo.svelte';
 	import EntryList from '$lib/components/EntryList.svelte';
+	import PageHead from '$lib/components/PageHead.svelte';
 	import { m } from '$lib/paraglide/messages';
 
 	let { data } = $props();
 	const topic = $derived(data.topic);
+	const blocks = $derived(
+		[
+			['articles', m.topic_articles, topic.articles],
+			['guides', m.topic_guides, topic.guides],
+			['stories', m.topic_stories, topic.stories]
+		] as const
+	);
 </script>
 
 <Seo title={topic.question || topic.name} description={topic.summary} />
-<h1 class="font-serif text-4xl font-semibold">{topic.question || topic.name}</h1>
-{#if topic.summary}<p class="mt-3 max-w-2xl text-lg text-ink/80">{topic.summary}</p>{/if}
+<PageHead eyebrow={m.questions_title()} title={topic.question || topic.name} dek={topic.summary} />
 
-{#if topic.articles.length}
-	<h2 class="mt-10 mb-4 text-2xl font-semibold">{m.topic_articles()}</h2>
-	<EntryList kind="articles" entries={topic.articles} />
-{/if}
-{#if topic.guides.length}
-	<h2 class="mt-10 mb-4 text-2xl font-semibold">{m.topic_guides()}</h2>
-	<EntryList kind="guides" entries={topic.guides} />
-{/if}
-{#if topic.stories.length}
-	<h2 class="mt-10 mb-4 text-2xl font-semibold">{m.topic_stories()}</h2>
-	<EntryList kind="stories" entries={topic.stories} />
-{/if}
+{#each blocks as [kind, title, entries] (kind)}
+	{#if entries.length}
+		<section class="block" aria-labelledby="topic-{kind}">
+			<div class="block-head"><h2 id="topic-{kind}">{title()}</h2></div>
+			<EntryList {kind} {entries} />
+		</section>
+	{/if}
+{/each}

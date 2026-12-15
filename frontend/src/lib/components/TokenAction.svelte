@@ -21,6 +21,6 @@
 	});
 </script>
 
-<p class="text-lg" role="status">
+<p class="dek" role="status">
 	{#if phase === 'working'}{m.newsletter_working()}{:else if phase === 'done'}{done}{:else if phase === 'bad'}{m.newsletter_bad_link()}{:else}{m.newsletter_error()}{/if}
 </p>

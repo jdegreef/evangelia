@@ -13,3 +13,5 @@ export const OWB_API_URL = trim(env.PUBLIC_OWB_API_URL, 'https://api.openwordbib
 export const OCHORUS_URL = trim(env.PUBLIC_OCHORUS_URL, 'https://ochorus.com');
 /** Cloudflare Web Analytics site token: cookieless page counts. Unset, no analytics. */
 export const CF_ANALYTICS_TOKEN = env.PUBLIC_CF_ANALYTICS_TOKEN ?? '';
+/** Sister sites, linked from the footer. */
+export const LOGIA_URL = trim(env.PUBLIC_LOGIA_URL, 'https://logia.faith');

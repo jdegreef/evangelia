@@ -17,6 +17,17 @@ plan is James's "Evangelia product plan" doc.
 - **Cloudflare** sits in front of the site and the API (docs/deploy.md).
 - Phone apps (Phase 3) will be the same site wrapped by Capacitor, as Ochorus.
 
+## Design
+
+- Evangelia shares the family design of Open Word Bible, Logia and Ochorus:
+  Fraunces headings, Hanken Grotesk interface, Gentium Book Plus reading text,
+  the paper (light) and lamplight (dark) tokens, 12px/9px radii, pill nav and
+  buttons, the accent-to-gold footer hairline. Its own accent is the family
+  palette's oxblood where the others use indigo.
+- Every colour is a token in `frontend/src/app.css`; components use its
+  classes (`.card`, `.button`, `.pill`, `.page-head`, `.reading`…) and never a
+  raw hex. A shared value changes in the sister sites first.
+
 ## Content model
 
 - Articles, guides and stories are **one row per language sharing a slug**,

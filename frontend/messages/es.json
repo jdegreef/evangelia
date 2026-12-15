@@ -16,7 +16,6 @@
 	"home_latest_articles": "Respuestas a preguntas difíciles",
 	"home_guides": "Guías para compartir tu fe",
 	"empty_list": "Todavía no hay nada aquí en este idioma. Pronto habrá más.",
-	"read_more": "Leer",
 	"questions_title": "Preguntas",
 	"questions_intro": "Respuestas honestas a las preguntas que la gente hace sobre Jesús, la Biblia y la fe.",
 	"stories_title": "Historias",
@@ -67,5 +66,18 @@
 	"newsletter_working": "Un momento…",
 	"newsletter_confirmed": "Ya estás suscrito. El primer correo llega el viernes.",
 	"newsletter_unsubscribed": "Cancelaste la suscripción y ya no recibirás el correo semanal.",
-	"newsletter_bad_link": "Este enlace ya no funciona. Si quieres, suscríbete de nuevo en la página del correo semanal."
+	"newsletter_bad_link": "Este enlace ya no funciona. Si quieres, suscríbete de nuevo en la página del correo semanal.",
+	"nav_main": "Principal",
+	"nav_menu": "Menú",
+	"home_eyebrow": "Entender · Defender · Compartir",
+	"home_sub": "Respuestas honestas a preguntas difíciles, historias verdaderas de lo que Dios está haciendo y guías prácticas para hablar de Jesús. Gratis, y unido a la Escritura.",
+	"home_cta_questions": "Explora las preguntas",
+	"home_cta_stories": "Lee las historias",
+	"see_all": "Ver todo",
+	"kind_articles": "Artículo",
+	"kind_guides": "Guía",
+	"kind_stories": "Historia",
+	"footer_learn": "Aprende",
+	"footer_family": "Sitios hermanos",
+	"footer_language": "Idioma"
 }
