@@ -51,8 +51,11 @@ in Keynote and Google Slides.
 8 lessons), two reading plans ("Meet Jesus: 7 days in John", "First steps: 10
 days for new believers") and a small-group presentation, in English and
 Spanish. Migration `learn.0002` loads them once as drafts, and `learn.0003`
-publishes them (James approved them on 2026-12-15). `manage.py load_learning_seed`
-adds any that are missing, as drafts, without touching existing ones.
+publishes them (James approved them on 2026-12-15). Every deploy then runs
+`load_learning_seed --publish` (from `release`): a new TOML file added to
+`learn/seed/` is created **published** on the next deploy, and a piece that
+already exists (same slug and language) is never changed, so edits made in the
+admin stay. To start a piece as a draft instead, add it in the admin.
 
 ## Editorial workflow
 
