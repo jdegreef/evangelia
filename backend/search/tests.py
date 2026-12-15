@@ -144,6 +144,16 @@ class SearchApiTests(TestCase):
         self.assertEqual(set(pages["/topics/resurrection/"]), {"en"})
         self.assertNotIn("/articles/draft/", pages)
 
+    def test_catalog_lists_titles_in_one_language(self):
+        rows = self.client.get("/api/search/catalog/?language=en").json()["results"]
+        by_path = {r["path"]: r for r in rows}
+        self.assertEqual(by_path["/articles/empty-tomb/"]["title"], "The empty tomb")
+        self.assertEqual(by_path["/articles/empty-tomb/"]["kind"], "articles")
+        self.assertNotIn("/articles/draft/", by_path)
+        self.assertEqual(
+            self.client.get("/api/search/catalog/?language=xx").status_code, 404
+        )
+
 
 class ReferenceTests(TestCase):
     def test_spoken_references(self):

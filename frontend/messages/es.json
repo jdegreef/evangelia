@@ -361,5 +361,15 @@
 	"together_finished": "Tu grupo ha terminado. ¡Bien hecho!",
 	"together_since": "Desde el {date} · {pace}",
 	"together_today": "Hoy tu grupo va en:",
-	"together_lesson": "Lección {number}"
+	"together_lesson": "Lección {number}",
+	"offline_title": "Estás sin conexión",
+	"offline_text": "Esta página aún no se ha guardado en este dispositivo. Las páginas que ya leíste, y los cursos o planes que guardaste, se abren sin conexión.",
+	"offline_retry": "Reintentar",
+	"offline_keep": "Guardar para leer sin conexión",
+	"offline_saving": "Guardando…",
+	"offline_kept": "Guardado en este dispositivo para leer sin conexión.",
+	"offline_forget": "Quitar",
+	"offline_failed": "No se pudieron guardar algunas páginas. Inténtalo de nuevo con conexión.",
+	"install_app": "Instalar la app",
+	"verse_preview_missing": "Este versículo aún no está en este idioma."
 }

@@ -2,6 +2,7 @@
 	import Seo from '$lib/components/Seo.svelte';
 	import Cover from '$lib/components/art/Cover.svelte';
 	import ReadTogether from '$lib/components/ReadTogether.svelte';
+	import KeepOffline from '$lib/components/KeepOffline.svelte';
 	import { marked } from 'marked';
 	import { page } from '$app/state';
 	import { auth, signInUrl } from '$lib/auth.svelte';
@@ -42,6 +43,7 @@
 		</header>
 	</div>
 	<div class="reading">{@html html}</div>
+	<KeepOffline paths={[localizeHref(`/plans/${plan.slug}/`)]} />
 	<ReadTogether titles={plan.days.map((d) => d.title)} defaultPace="daily" unit="day" bind:current={groupDay} />
 
 	<p class="no-print mt-4 text-muted">

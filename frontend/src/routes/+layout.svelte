@@ -2,13 +2,15 @@
 	import '../app.css';
 	import { onMount, tick } from 'svelte';
 	import { page } from '$app/state';
-	import { afterNavigate } from '$app/navigation';
+	import { afterNavigate, beforeNavigate } from '$app/navigation';
+	import { install } from '$lib/offline.svelte';
 	import Mark from '$lib/components/Mark.svelte';
 	import { auth, restore, signInUrl, signOut } from '$lib/auth.svelte';
 	import NewsletterSignup from '$lib/components/NewsletterSignup.svelte';
 	import VerseArt from '$lib/components/VerseArt.svelte';
 	import { watchReveals } from '$lib/reveal';
 	import SearchDialog from '$lib/components/SearchDialog.svelte';
+	import VersePreview from '$lib/components/VersePreview.svelte';
 	import { isSearchShortcut, openSearch, searchUi } from '$lib/searchUi.svelte';
 	import { CF_ANALYTICS_TOKEN, LOGIA_URL, OCHORUS_URL, OWB_SITE_URL, SITE_URL } from '$lib/config';
 	import { alternates, analyticsTag } from '$lib/seo';
@@ -16,9 +18,33 @@
 	import { deLocalizeHref, getLocale, localizeHref, locales } from '$lib/paraglide/runtime';
 
 	let { children, data } = $props();
-	onMount(restore);
+	onMount(() => {
+		restore();
+		// The app installs and keeps pages for offline (src/service-worker.ts).
+		const keep = (e: Event) => {
+			e.preventDefault();
+			install.prompt = e as typeof install.prompt;
+		};
+		window.addEventListener('beforeinstallprompt', keep);
+		window.addEventListener('appinstalled', () => (install.prompt = null));
+		return () => window.removeEventListener('beforeinstallprompt', keep);
+	});
 	// Gentle motion for what each page shows (reveal.ts; off for reduced motion).
 	afterNavigate(() => watchReveals());
+	// Offline, a page's data can't come from the API, so a link loads the
+	// saved page whole from the service worker instead.
+	beforeNavigate((nav) => {
+		if (nav.type === 'link' && nav.to && !navigator.onLine && nav.to.url.origin === location.origin) {
+			nav.cancel();
+			location.href = nav.to.url.href;
+		}
+	});
+	async function installApp() {
+		const prompt = install.prompt;
+		if (!prompt) return;
+		await prompt.prompt();
+		install.prompt = null;
+	}
 
 	const nav = [
 		['/testimonies/', m.nav_testimonies],
@@ -181,6 +207,7 @@
 					{#each nav as [href, label] (href)}<li><a href={localizeHref(href)}>{label()}</a></li>{/each}
 					<li><button type="button" class="foot-link" onclick={() => openSearch()}>{m.nav_search()}</button></li>
 					<li><a href={localizeHref('/newsletter/')}>{m.newsletter_title()}</a></li>
+					{#if install.prompt}<li><button type="button" class="foot-link" onclick={installApp}>{m.install_app()}</button></li>{/if}
 				</ul>
 			</nav>
 			<nav aria-labelledby="foot-family">
@@ -216,3 +243,4 @@
 </footer>
 
 <SearchDialog />
+<VersePreview />
