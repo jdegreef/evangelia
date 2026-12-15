@@ -5,7 +5,9 @@ from django.core.management.base import BaseCommand
 
 
 class Command(BaseCommand):
-    help = "Apply migrations for a deploy."
+    help = "Apply migrations and load missing seed content for a deploy."
 
     def handle(self, *args, **options):
         call_command("migrate", interactive=False)
+        # Creates only the share resources that are missing; never overwrites edits.
+        call_command("load_share_seed")

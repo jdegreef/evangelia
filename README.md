@@ -13,10 +13,10 @@ and its accounts), [Logia](https://logia.faith) and Ochorus (its stack).
 
 | Path | Holds |
 |---|---|
-| `backend/` | Django + DRF API on Render Postgres. Apps: `content` (topics, articles, guides, stories), `scripture` (the bundled Open Word Bible), `accounts` (sign-in through Open Word Bible), `common` (health, deploy) |
+| `backend/` | Django + DRF API on Render Postgres. Apps: `content` (topics, articles, guides, stories), `share` (gospel presentations, conversation guides and next steps for new believers, seeded from `share/seed/`), `scripture` (the bundled Open Word Bible), `accounts` (sign-in through Open Word Bible), `common` (health, deploy) |
 | `frontend/` | SvelteKit static site, prerendered for search; Paraglide interface text in `messages/<locale>.json` |
 | `render.yaml` | Render blueprint: database, API, site |
-| `docs/` | `deploy.md` (Render + Cloudflare), `accounts.md` (sign-in) |
+| `docs/` | `deploy.md` (Render + Cloudflare), `accounts.md` (sign-in), `share-your-faith-course.md` (the first course's lessons) |
 
 ## Local development
 
@@ -52,6 +52,7 @@ All reads take `?language=en|es`.
 
 - `GET /api/content/topics/`, `/api/content/topics/<slug>/` (the topic with its articles, guides and stories)
 - `GET /api/content/{articles,guides,stories}/`, `.../<slug>/` (stories also take `?theme=`)
+- `GET /api/share/` (`?kind=presentation|conversation|next_steps`), `/api/share/<slug>/` (sections with their verses in the asked language)
 - `GET /api/scripture/passage/?ref=JHN.3.16-18`
 - `GET /api/me/` (signed in)
 - `GET /api/health/`

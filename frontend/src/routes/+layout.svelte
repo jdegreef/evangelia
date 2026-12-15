@@ -11,6 +11,7 @@
 
 	const nav = [
 		['/questions/', m.nav_questions],
+		['/share/', m.nav_share],
 		['/stories/', m.nav_stories],
 		['/articles/', m.nav_articles],
 		['/guides/', m.nav_guides],
