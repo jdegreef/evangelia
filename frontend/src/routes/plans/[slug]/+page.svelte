@@ -1,5 +1,6 @@
 <script lang="ts">
 	import Seo from '$lib/components/Seo.svelte';
+	import ReadTogether from '$lib/components/ReadTogether.svelte';
 	import { marked } from 'marked';
 	import { page } from '$app/state';
 	import { auth, signInUrl } from '$lib/auth.svelte';
@@ -16,6 +17,7 @@
 	const html = $derived(marked.parse(plan.body, { async: false }) as string);
 	const text = $derived(new Map(data.passages.map((p) => [p.ref, p])));
 
+	let groupDay = $state(0);
 	let completed = $state<number[] | null>(null);
 	$effect(() => {
 		if (auth.token) planProgress(plan.slug).then((found) => (completed = found?.completed ?? null));
@@ -36,6 +38,7 @@
 		{#if plan.summary}<p class="dek">{plan.summary}</p>{/if}
 	</header>
 	<div class="reading">{@html html}</div>
+	<ReadTogether titles={plan.days.map((d) => d.title)} defaultPace="daily" unit="day" bind:current={groupDay} />
 
 	<p class="no-print mt-4 text-muted">
 		{#if completed}
@@ -48,7 +51,7 @@
 	<ol class="mt-8 space-y-4">
 		{#each plan.days as day (day.day)}
 			{@const isDone = completed?.includes(day.day) ?? false}
-			<li class="panel" class:opacity-70={isDone}>
+			<li class="panel" id={`item-${day.day}`} class:opacity-70={isDone} class:group-today={groupDay === day.day}>
 				<div class="flex items-start justify-between gap-4">
 					<div>
 						<p class="text-small text-muted">{m.plan_day({ day: day.day })}</p>
@@ -86,3 +89,11 @@
 	</ol>
 	<p class="mt-6 text-xs text-muted">{m.scripture_credit()}</p>
 </article>
+
+<style>
+	.group-today {
+		border-color: var(--accent);
+		box-shadow: 0 0 0 1px var(--accent);
+		scroll-margin-top: calc(var(--header-h) + 1rem);
+	}
+</style>

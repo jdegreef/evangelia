@@ -337,5 +337,20 @@
 	"new_church_text": "Busca una iglesia cerca de ti que enseñe la Biblia y ame a Jesús, y dile al pastor que acabas de hacerte cristiano. Si un amigo te envió esta página, pídele que lea contigo los primeros pasos.",
 	"new_share_heading": "Envía esto a un nuevo creyente",
 	"new_share_message": "¡Bienvenido a la familia de Dios! Empieza aquí:",
-	"new_link": "¿Nuevo en la fe? Empieza aquí"
+	"new_link": "¿Nuevo en la fe? Empieza aquí",
+	"together_title": "Leyendo juntos",
+	"together_make": "Leer en grupo",
+	"together_make_intro": "Elige una fecha de inicio y un ritmo, y envía el enlace a tu grupo o iglesia. Todos los que lo abran verán el mismo día. No se guarda nada y nadie necesita una cuenta.",
+	"together_start": "Fecha de inicio",
+	"together_pace": "Ritmo",
+	"together_daily": "Cada día",
+	"together_weekdays": "De lunes a viernes",
+	"together_weekly": "Una vez por semana",
+	"together_message": "Leamos esto juntos:",
+	"together_open": "Abrir la página del grupo",
+	"together_starts": "Tu grupo empieza el {date}.",
+	"together_finished": "Tu grupo ha terminado. ¡Bien hecho!",
+	"together_since": "Desde el {date} · {pace}",
+	"together_today": "Hoy tu grupo va en:",
+	"together_lesson": "Lección {number}"
 }

@@ -337,5 +337,20 @@
 	"new_church_text": "Find a church near you that teaches the Bible and loves Jesus, and tell the pastor you have just become a Christian. If a friend sent you this page, ask them to read the first steps with you.",
 	"new_share_heading": "Send this to a new believer",
 	"new_share_message": "Welcome to God's family! Start here:",
-	"new_link": "New to the faith? Start here"
+	"new_link": "New to the faith? Start here",
+	"together_title": "Reading together",
+	"together_make": "Read together with a group",
+	"together_make_intro": "Pick a start date and a pace, then send the link to your group or church. Everyone who opens it sees the same day. Nothing is stored and no one needs an account.",
+	"together_start": "Start date",
+	"together_pace": "Pace",
+	"together_daily": "Every day",
+	"together_weekdays": "Monday to Friday",
+	"together_weekly": "Once a week",
+	"together_message": "Let's read this together:",
+	"together_open": "Open the group's page",
+	"together_starts": "Your group starts on {date}.",
+	"together_finished": "Your group has finished. Well done!",
+	"together_since": "Since {date} · {pace}",
+	"together_today": "Today your group is on:",
+	"together_lesson": "Lesson {number}"
 }

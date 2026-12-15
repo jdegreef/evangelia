@@ -1,5 +1,6 @@
 <script lang="ts">
 	import Seo from '$lib/components/Seo.svelte';
+	import ReadTogether from '$lib/components/ReadTogether.svelte';
 	import { marked } from 'marked';
 	import { page } from '$app/state';
 	import { auth, signInUrl } from '$lib/auth.svelte';
@@ -14,6 +15,7 @@
 	const html = $derived(marked.parse(course.body, { async: false }) as string);
 	const minutes = $derived(course.lessons.reduce((sum, l) => sum + l.minutes, 0));
 
+	let groupLesson = $state(0);
 	let progress = $state<CourseProgress | null>(null);
 	$effect(() => {
 		if (auth.token) courseProgress(course.slug).then((found) => (progress = found));
@@ -56,13 +58,15 @@
 		{/if}
 	</div>
 
+	<ReadTogether titles={course.lessons.map((l) => l.title)} defaultPace="weekly" unit="lesson" bind:current={groupLesson} />
+
 	<div class="reading mt-8">{@html html}</div>
 
 	<h2 class="mt-12 mb-4 text-2xl">{m.course_lessons_heading()}</h2>
 	<ol class="grid gap-3">
 		{#each course.lessons as lesson, i (lesson.slug)}
-			<li>
-				<a href={localizeHref(`/courses/${course.slug}/${lesson.slug}/`)} class="card">
+			<li id={`item-${i + 1}`}>
+				<a href={localizeHref(`/courses/${course.slug}/${lesson.slug}/`)} class="card" class:group-today={groupLesson === i + 1}>
 					<span class="card-kind">
 						{m.lesson_of({ number: i + 1, count: course.lessons.length })} · {m.minutes_short({
 							minutes: lesson.minutes
@@ -78,3 +82,13 @@
 
 	<Passages passages={data.passages} />
 </article>
+
+<style>
+	.group-today {
+		border-color: var(--accent);
+		box-shadow: 0 0 0 1px var(--accent);
+	}
+	li {
+		scroll-margin-top: calc(var(--header-h) + 1rem);
+	}
+</style>
