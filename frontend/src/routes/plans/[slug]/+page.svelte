@@ -1,6 +1,7 @@
 <script lang="ts">
 	import Seo from '$lib/components/Seo.svelte';
 	import Cover from '$lib/components/art/Cover.svelte';
+	import ReadTogether from '$lib/components/ReadTogether.svelte';
 	import { marked } from 'marked';
 	import { page } from '$app/state';
 	import { auth, signInUrl } from '$lib/auth.svelte';
