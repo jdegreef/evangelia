@@ -19,7 +19,7 @@ Muchas religiones se basan sobre todo en enseñanzas. El cristianismo se basa en
 
 ## Jesús es quien dijo ser
 
-Jesús hizo afirmaciones extraordinarias: perdonar pecados, ser uno con el Padre, ser el juez del mundo. También predijo Su propia muerte y resurrección. Si se hubiera quedado muerto, Sus afirmaciones habrían muerto con Él. Al resucitarlo, Dios Le dio la razón. Pablo dice que Jesús fue declarado Hijo de Dios con poder por Su resurrección de entre los muertos ([Romanos 1:4](owb:ROM.1.4)).
+Jesús hizo afirmaciones extraordinarias: perdonar pecados, ser uno con el Padre, ser el juez del mundo. También predijo Su propia muerte y resurrección. Si se hubiera quedado muerto, Sus afirmaciones habrían muerto con Él. Al resucitarlo, Dios Le dio la razón. Pablo dice que Jesús «fue constituido Hijo de Dios con poder» mediante la resurrección ([Romanos 1:4](owb:ROM.1.4)).
 
 ## Su muerte logró algo
 

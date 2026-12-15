@@ -19,7 +19,7 @@ Many religions are built mainly on teachings. Christianity is built on an event.
 
 ## Jesus is who he claimed to be
 
-Jesus made extraordinary claims: to forgive sins, to be one with the Father, to be the judge of the world. He also predicted his own death and resurrection. If he had stayed dead, his claims would have died with him. By raising him, God vindicated him. Paul says Jesus was declared to be the Son of God in power by his resurrection from the dead ([Romans 1:4](owb:ROM.1.4)).
+Jesus made extraordinary claims: to forgive sins, to be one with the Father, to be the judge of the world. He also predicted his own death and resurrection. If he had stayed dead, his claims would have died with him. By raising him, God vindicated him. Paul says Jesus was "appointed Son of God in power" by the resurrection ([Romans 1:4](owb:ROM.1.4)).
 
 ## His death accomplished something
 
