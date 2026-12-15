@@ -1,0 +1,61 @@
+# Evangelia
+
+**[evangelia.life](https://evangelia.life)**: a free, multilingual place to learn
+to understand, defend and share the Christian faith. Courses, articles, guides
+and true stories of evangelism, prayer, miracles and conversions, all tied back
+to Scripture. Books and sermons live on the sister site
+[Ochorus](https://ochorus.com) and are linked from here.
+
+A sister site to [Open Word Bible](https://openwordbible.org) (its Bible text
+and its accounts), [Logia](https://logia.faith) and Ochorus (its stack).
+
+## Layout
+
+| Path | Holds |
+|---|---|
+| `backend/` | Django + DRF API on Render Postgres. Apps: `content` (topics, articles, guides, stories), `scripture` (the bundled Open Word Bible), `accounts` (sign-in through Open Word Bible), `common` (health, deploy) |
+| `frontend/` | SvelteKit static site, prerendered for search; Paraglide interface text in `messages/<locale>.json` |
+| `render.yaml` | Render blueprint: database, API, site |
+| `docs/` | `deploy.md` (Render + Cloudflare), `accounts.md` (sign-in) |
+
+## Local development
+
+```bash
+# API, on SQLite with no other services
+cd backend
+cp .env.example .env
+uv sync
+uv run python manage.py migrate
+uv run python manage.py createsuperuser   # for /admin/
+uv run python manage.py runserver
+
+# Site, in another terminal
+cd frontend
+cp .env.example .env
+npm install
+npm run dev        # http://localhost:5173, Spanish at /es/
+```
+
+Write content in the Django admin (http://localhost:8000/admin/). Each article,
+guide or story is one row per language with the same slug.
+
+## Checks
+
+```bash
+cd backend && uv run python manage.py test && uv run ruff check . && uv run ruff format --check .
+cd frontend && npm run check && npm test && npm run build
+```
+
+## API
+
+All reads take `?language=en|es`.
+
+- `GET /api/content/topics/`, `/api/content/topics/<slug>/` (the topic with its articles, guides and stories)
+- `GET /api/content/{articles,guides,stories}/`, `.../<slug>/` (stories also take `?theme=`)
+- `GET /api/scripture/passage/?ref=JHN.3.16-18`
+- `GET /api/me/` (signed in)
+- `GET /api/health/`
+
+## Licence
+
+Scripture: the Open Word Bible, CC0. Code and site content: to be decided.
