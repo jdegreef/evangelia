@@ -7,6 +7,7 @@
 	import { PHOTOS } from '$lib/photos';
 	import Icon, { type IconName } from '$lib/components/Icon.svelte';
 	import VerseArt from '$lib/components/VerseArt.svelte';
+	import SeasonBand from '$lib/components/SeasonBand.svelte';
 	import { m } from '$lib/paraglide/messages';
 	import { getLocale, localizeHref } from '$lib/paraglide/runtime';
 	import { SITE_URL } from '$lib/config';
@@ -69,6 +70,8 @@
 		</p>
 	{/if}
 </section>
+
+<SeasonBand questions={data.questionTitles} />
 
 <section class="block" aria-labelledby="home-sections">
 	<div class="block-head"><h2 id="home-sections">{m.home_sections()}</h2></div>

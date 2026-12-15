@@ -25,7 +25,7 @@ Archaeology cannot prove that God spoke or that Jesus rose. But it can test whet
 
 ## The New Testament world
 
-**The Pilate Stone** (found at Caesarea in 1961). An inscription naming "Pontius Pilate, prefect of Judea," the governor who condemned Jesus ([Luke 3:1](owb:LUK.3.1)).
+**The Pilate Stone** (found at Caesarea in 1961). An inscription naming Pontius Pilate as prefect of Judea, the governor who condemned Jesus ([Luke 3:1](owb:LUK.3.1)).
 
 **The Caiaphas ossuary** (found in Jerusalem in 1990). An ornate bone box inscribed "Joseph son of Caiaphas," widely identified with the high priest at Jesus' trial.
 

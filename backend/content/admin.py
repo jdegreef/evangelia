@@ -158,10 +158,18 @@ class TestimonySubmissionAdmin(admin.ModelAdmin):
         "country",
         "status",
         "at_risk",
+        "prefers_call",
         "created_at",
     ]
-    list_filter = ["status", "language", "category", "at_risk", "anonymous"]
-    search_fields = ["name", "email", "title", "story", "church"]
+    list_filter = [
+        "status",
+        "language",
+        "category",
+        "at_risk",
+        "prefers_call",
+        "anonymous",
+    ]
+    search_fields = ["name", "email", "title", "story", "turning_point", "church"]
     readonly_fields = ["created_at", "consent_publish", "consent_contact"]
     actions = ["make_draft"]
 
@@ -177,12 +185,16 @@ class TestimonySubmissionAdmin(admin.ModelAdmin):
                 category=sub.category or Story.Category.CONVERSION,
                 person_name="" if sub.anonymous else sub.name,
                 protect_identity=sub.at_risk,
+                before=sub.before,
+                turning_point=sub.turning_point,
+                after=sub.after,
                 body=sub.story,
                 video_url=sub.media_url,
                 source=f"Testimony sent to Evangelia on {sub.created_at:%Y-%m-%d}"
                 + ("" if sub.anonymous else f" by {sub.name}"),
                 consent_on_file=sub.consent_publish,
-                editor_notes=f"From submission {sub.pk}. Church: {sub.church or 'none given'}.",
+                editor_notes=f"From submission {sub.pk}. Church: {sub.church or 'none given'}."
+                + (f" Their verse: {sub.key_verse}." if sub.key_verse else ""),
             )
             sub.testimony = story
             sub.status = TestimonySubmission.Status.DRAFTED

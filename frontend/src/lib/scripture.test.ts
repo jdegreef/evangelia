@@ -5,6 +5,7 @@ describe('formatRef', () => {
 	it('names the book in the reader’s language', () => {
 		expect(formatRef('JHN.3.16-18', 'en')).toBe('John 3:16–18');
 		expect(formatRef('JHN.3.16', 'es')).toBe('Juan 3:16');
+		expect(formatRef('JHN.3.16', 'pt')).toBe('João 3:16');
 		expect(formatRef('1CO.15', 'en')).toBe('1 Corinthians 15');
 	});
 	it('leaves an unknown shape as written', () => {
@@ -23,7 +24,8 @@ describe('refFromOwbUrl', () => {
 	it('reads the verse back from owbUrl', () => {
 		for (const [ref, locale] of [
 			['JHN.3.16', 'en'],
-			['1CO.15.3', 'es']
+			['1CO.15.3', 'es'],
+			['ROM.10.9', 'pt']
 		]) {
 			expect(refFromOwbUrl(owbUrl(ref, locale, 'https://owb.test'), 'https://owb.test')).toBe(ref);
 		}

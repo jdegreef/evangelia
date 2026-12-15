@@ -5,6 +5,7 @@
 	import { auth } from '$lib/auth.svelte';
 	import Passages from '$lib/components/Passages.svelte';
 	import Quiz from '$lib/components/Quiz.svelte';
+	import { claimDeviceProgress } from '$lib/deviceProgress';
 	import { courseProgress, type CourseProgress, type QuizResult } from '$lib/learn';
 	import { videoEmbedUrl } from '$lib/learnHelpers';
 	import { m } from '$lib/paraglide/messages';
@@ -19,7 +20,10 @@
 
 	let progress = $state<CourseProgress | null>(null);
 	$effect(() => {
-		if (auth.token) courseProgress(course).then((found) => (progress = found));
+		if (auth.token)
+			claimDeviceProgress(course)
+				.then(() => courseProgress(course))
+				.then((found) => (progress = found));
 	});
 	const done = $derived(progress?.completed.includes(lesson.slug) ?? false);
 

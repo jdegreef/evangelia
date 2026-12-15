@@ -1,0 +1,31 @@
+title = "Augustine: a voice in a garden in Milan"
+summary = "A brilliant teacher of rhetoric who had tried every philosophy found peace with God in a garden in Milan in 386, after reading one sentence of Paul."
+category = "conversion"
+background = "other_faith"
+person_name = "Augustine of Hippo"
+country = "IT"
+place = "Milan"
+year = 386
+key_verse = "ROM.13.13-14"
+verification = "published"
+verification_note = "Augustine's own account, in Book 8 of his Confessions (about AD 400)."
+source = "Augustine of Hippo, Confessions, Book 8 (written about AD 397–400; public domain). Summarised in Evangelia's words."
+source_url = "https://ccel.org/ccel/augustine/confessions"
+editor_notes = "Claude's summary of Confessions Book 8; check against the text before publishing. Public domain."
+before = '''
+Augustine grew up in North Africa in the 300s. His mother, Monica, was a Christian who prayed for him for years; his father was not. He was gifted, ambitious and restless. As a young man he lived with a woman he did not marry and had a son, and for nine years he followed the Manichees, a religion that promised secret knowledge.
+
+He became a celebrated teacher of rhetoric, first in Carthage, then in Rome, then in Milan, where the emperor's court was. He had come to admire the Christian faith through the preaching of Ambrose, Milan's bishop, and he no longer doubted that it was true. But he could not bring himself to give up the life he had. By his own account, he prayed for purity, "but not yet".
+'''
+turning_point = '''
+In the summer of 386, a visitor told Augustine and his friend Alypius about others who had left everything to follow Christ. Augustine was overwhelmed with shame at his own delay. He went out into the garden of the house where they were staying, threw himself down under a fig tree, and wept.
+
+Then he heard a child's voice from a nearby house, chanting again and again, "Take up and read." He could not remember any children's game with those words. He took it as a command from God, went back to where he had left a book of Paul's letters, and read the first passage his eyes fell on: Romans 13:13–14, which tells the reader to put away drunkenness and sexual immorality and to put on the Lord Jesus Christ.
+
+He wrote that he had no wish to read further, and no need: as he finished the sentence, it was as if light flooded his heart and every shadow of doubt fled away.
+'''
+after = '''
+Augustine told Alypius, who also turned to Christ that day, and together they went in and told Monica, who rejoiced. Augustine gave up his post, and at Easter 387 he was baptised by Ambrose in Milan, with his son Adeodatus and Alypius.
+
+He returned to Africa, became a priest and then bishop of Hippo, and served there for over thirty years. His Confessions, written as a long prayer to God, has helped readers for sixteen centuries to see their own restlessness in his. It opens with the line that sums up his story: our heart is restless until it rests in God.
+'''

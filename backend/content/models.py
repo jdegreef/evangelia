@@ -343,7 +343,19 @@ class TestimonySubmission(models.Model):
         max_length=20, choices=Story.Category.choices, blank=True
     )
     title = models.CharField(max_length=200, blank=True)
-    story = models.TextField()
+    # The story, told in the three-part shape the form asks for, or all at once
+    # in `story` (older submissions, and readers who prefer to write freely).
+    before = models.TextField(blank=True, help_text="Life before.")
+    turning_point = models.TextField(blank=True, help_text="What happened.")
+    after = models.TextField(blank=True, help_text="Life since.")
+    story = models.TextField(blank=True)
+    key_verse = models.CharField(
+        max_length=80, blank=True, help_text="The verse they chose, as they wrote it."
+    )
+    prefers_call = models.BooleanField(
+        default=False,
+        help_text="Would rather tell the story in a call than in writing.",
+    )
     media_url = models.URLField(
         blank=True, help_text="A video or audio link the reader sent."
     )
@@ -369,4 +381,5 @@ class TestimonySubmission(models.Model):
         ordering = ["-created_at"]
 
     def __str__(self):
-        return f"{self.title or self.story[:40]} ({self.name})"
+        text = self.title or self.turning_point or self.story or self.before
+        return f"{text[:40]} ({self.name})"

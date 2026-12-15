@@ -8,6 +8,7 @@ urlpatterns = [
     path("courses/<slug:slug>/progress/", views.course_progress),
     path("courses/<slug:slug>/lessons/<slug:lesson>/", views.lesson_detail),
     path("courses/<slug:slug>/lessons/<slug:lesson>/complete/", views.lesson_complete),
+    path("courses/<slug:slug>/lessons/<slug:lesson>/check/", views.lesson_check),
     path("certificates/<str:code>/", views.certificate_detail),
     path("me/", views.my_learning),
     path("presentations/", views.presentation_list),

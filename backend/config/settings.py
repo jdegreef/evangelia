@@ -65,6 +65,7 @@ INSTALLED_APPS = [
     "newsletter",
     "share",
     "feedback",
+    "prayer",
 ]
 
 MIDDLEWARE = [
@@ -129,7 +130,7 @@ STORAGES = {
 
 # Languages content can be written in. Each article, guide or story is one row
 # per language sharing a slug; there is no fallback to English.
-CONTENT_LANGUAGES = ["en", "es"]
+CONTENT_LANGUAGES = ["en", "es", "pt"]
 
 # The site's build prerenders pages by calling the API from SvelteKit, whose
 # fetch applies browser CORS rules from this made-up origin.
@@ -153,6 +154,10 @@ REST_FRAMEWORK = {
         "testimony_submissions": "5/hour",
         "testimony_responses": "60/hour",
         "feedback": "10/hour",
+        "reader_questions": "5/hour",
+        "lesson_checks": "120/hour",
+        "prayer_requests": "5/hour",
+        "prayed": "120/hour",
     },
     # Render's proxy adds the client's address to X-Forwarded-For.
     "NUM_PROXIES": 1,

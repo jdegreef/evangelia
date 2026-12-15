@@ -1,6 +1,7 @@
 from unittest import mock
 
 from django.apps import apps
+from django.conf import settings
 from django.contrib.admin.sites import site
 from django.contrib.auth import get_user_model
 from django.contrib.auth.models import Group
@@ -111,6 +112,16 @@ class CourseApiTests(TestCase):
     def test_progress_needs_sign_in(self):
         url = "/api/learn/courses/sharing-your-faith/lessons/why/complete/?language=en"
         self.assertEqual(self.client.post(url, {"answers": [1, 0]}).status_code, 401)
+
+    def test_checking_a_quiz_without_sign_in_records_nothing(self):
+        url = "/api/learn/courses/sharing-your-faith/lessons/why/check/?language=en"
+        passed = self.client.post(url, {"answers": [1, 0]}, format="json").json()
+        failed = self.client.post(url, {"answers": [0, 0]}, format="json").json()
+        self.assertTrue(passed["passed"])
+        self.assertEqual(passed["score"], 100)
+        self.assertEqual(failed["score"], 50)
+        self.assertIsNone(passed["certificate"])
+        self.assertEqual(LessonCompletion.objects.count(), 0)
 
     def test_failing_a_quiz_records_nothing(self):
         signed_in(self.client)
@@ -235,21 +246,25 @@ class SeedTests(TestCase):
         self.assertTrue(
             all(lesson.questions.count() >= 3 for lesson in course.lessons.all())
         )
-        self.assertEqual(
-            sorted(ReadingPlan.objects.values_list("slug", "language")),
-            [
+        self.assertLessEqual(
+            {
                 ("first-steps", "en"),
                 ("first-steps", "es"),
                 ("meet-jesus", "en"),
                 ("meet-jesus", "es"),
-            ],
+            },
+            set(ReadingPlan.objects.values_list("slug", "language")),
         )
-        self.assertEqual(Presentation.objects.count(), 2)
+        self.assertEqual(
+            set(Presentation.objects.values_list("language", flat=True)),
+            set(settings.CONTENT_LANGUAGES),
+        )
 
     def test_loading_again_changes_nothing(self):
-        Course.objects.filter(language="en").update(title="Edited")
+        course = Course.objects.filter(slug="sharing-your-faith", language="en")
+        course.update(title="Edited")
         self.assertEqual(load(apps.get_model), [])
-        self.assertEqual(Course.objects.get(language="en").title, "Edited")
+        self.assertEqual(course.get().title, "Edited")
 
     def test_every_starter_quiz_answer_is_one_of_its_choices(self):
         for q in QuizQuestion.objects.all():

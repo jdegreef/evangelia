@@ -64,6 +64,23 @@ class LibraryTests(TestCase):
             for slug in item.fields.get("related", []):
                 self.assertIn(slug, questions, f"{item.slug} relates to {slug}")
 
+    def test_bundled_text_fits_its_fields(self):
+        # SQLite ignores max_length but Postgres does not.
+        limits = {
+            f.name: f.max_length
+            for model in (Question, Study, Term)
+            for f in model._meta.fields
+            if getattr(f, "max_length", None)
+        }
+        for item in library.read():
+            for name, value in item.fields.items():
+                if isinstance(value, str) and name in limits:
+                    self.assertLessEqual(
+                        len(value),
+                        limits[name],
+                        f"{item.language}/{item.slug}: {name} is too long",
+                    )
+
     def test_links_inside_the_library_lead_somewhere(self):
         items = library.read()
         pages = {f"/questions/{i.slug}/" for i in items if i.model == "question"}
@@ -72,7 +89,7 @@ class LibraryTests(TestCase):
             if i.model == "study":
                 prefix = sections.get(i.fields["section"], "/evidence/")
                 pages |= {f"{prefix}{i.slug}/", prefix}
-        pages |= {"/questions/", "/testimonies/", "/glossary/"}
+        pages |= {"/questions/", "/testimonies/", "/glossary/", "/plans/", "/courses/"}
         for item in items:
             text = item.fields.get("body", "") + item.fields.get("short_answer", "")
             for href in re.findall(r"\]\((/[^)]*)\)", text):
@@ -187,6 +204,15 @@ class ApiTests(TestCase):
         self.assertEqual(data["short_answer"], "Yes.")
         self.assertEqual(data["languages"], ["en", "es"])
         self.assertEqual([r["slug"] for r in data["related"]], ["did-jesus-exist"])
+        self.assertEqual(data["video_url"], "")
+
+    def test_loading_keeps_a_video_set_in_the_admin(self):
+        url = "https://www.youtube.com/watch?v=abcdefghijk"
+        call_command("load_apologetics", stdout=StringIO())
+        Question.objects.filter(language="en").update(video_url=url)
+        call_command("load_apologetics", "--force", stdout=StringIO())
+        q = Question.objects.get(slug="did-jesus-rise", language="en")
+        self.assertEqual(q.video_url, url)
 
     def test_no_english_fallback_and_no_drafts(self):
         self.assertEqual(
@@ -207,3 +233,87 @@ class ApiTests(TestCase):
         self.assertEqual(
             grace["related"], [{"slug": "did-jesus-rise", "title": "Did Jesus rise?"}]
         )
+
+
+class AskTests(TestCase):
+    def setUp(self):
+        from django.core.cache import cache
+
+        cache.clear()
+        self.client = APIClient()
+
+    def post(self, **over):
+        body = {
+            "question": "If God is good, why did my mother die so young?",
+            "language": "en",
+            "may_publish": True,
+            **over,
+        }
+        return self.client.post("/api/apologetics/ask/", body, format="json")
+
+    def test_keeps_question_privately(self):
+        from .models import ReaderQuestion
+
+        self.assertEqual(self.post(email="r@example.com").status_code, 201)
+        rq = ReaderQuestion.objects.get()
+        self.assertEqual(rq.status, "new")
+        self.assertEqual(rq.email, "r@example.com")
+
+    def test_refuses_bad_input_and_ignores_bots(self):
+        from .models import ReaderQuestion
+
+        self.assertEqual(self.post(question="why").status_code, 400)
+        self.assertEqual(self.post(language="xx").status_code, 400)
+        self.assertEqual(self.post(website="spam").status_code, 201)
+        self.assertFalse(ReaderQuestion.objects.exists())
+
+
+class ReaderQuestionAdminTests(TestCase):
+    def setUp(self):
+        from django.contrib.auth import get_user_model
+
+        from .models import ReaderQuestion
+
+        self.admin = get_user_model().objects.create_superuser("ed", "ed@example.com")
+        self.client.force_login(self.admin)
+        self.rq = ReaderQuestion.objects.create(
+            question="Can I trust the Gospels?", email="r@example.com", language="es"
+        )
+
+    def act(self, action):
+        return self.client.post(
+            "/admin/apologetics/readerquestion/",
+            {"action": action, "_selected_action": [self.rq.pk]},
+        )
+
+    def test_start_answer_then_email_once_published(self):
+        from django.core import mail
+
+        self.act("start_answer")
+        self.rq.refresh_from_db()
+        draft = Question.objects.get(slug=self.rq.answer_slug, language="es")
+        self.assertTrue(draft.from_reader)
+        self.assertEqual(draft.status, "draft")
+        self.assertEqual(self.rq.status, "answering")
+
+        self.act("email_answer")
+        self.assertEqual(len(mail.outbox), 0)  # not published yet
+
+        draft.status = "published"
+        draft.save()
+        self.act("email_answer")
+        self.assertEqual(len(mail.outbox), 1)
+        self.assertIn(f"/es/questions/{draft.slug}/", mail.outbox[0].body)
+        self.rq.refresh_from_db()
+        self.assertEqual(self.rq.status, "answered")
+        self.act("email_answer")
+        self.assertEqual(len(mail.outbox), 1)  # never twice
+
+    def test_reserved_slug(self):
+        from django.core.exceptions import ValidationError
+
+        q = Question(
+            slug="ask", language="en", title="Ask", category="god", short_answer="x"
+        )
+        with self.assertRaises(ValidationError):
+            q.full_clean()

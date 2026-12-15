@@ -1,5 +1,6 @@
 from io import StringIO
 
+from django.conf import settings
 from django.core.management import call_command
 from django.test import TestCase
 from rest_framework.test import APIClient
@@ -20,8 +21,9 @@ class SeedFileTests(TestCase):
         by_language = {}
         for s in self.seeds:
             by_language.setdefault(s.language, set()).add(s.slug)
-        self.assertEqual(set(by_language), {"en", "es"})
-        self.assertEqual(by_language["en"], by_language["es"])
+        self.assertEqual(set(by_language), set(settings.CONTENT_LANGUAGES))
+        for language in settings.CONTENT_LANGUAGES:
+            self.assertEqual(by_language[language], by_language["en"], language)
 
     def test_every_reference_reads_in_its_language(self):
         for s in self.seeds:
