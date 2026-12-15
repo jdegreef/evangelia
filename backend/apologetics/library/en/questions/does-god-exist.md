@@ -1,0 +1,40 @@
+---
+title: Does God exist?
+summary: The universe had a beginning, is finely tuned for life, and contains minds that know right from wrong. The best explanation of all three is God.
+category: god
+order: 10
+passages: ROM.1.20, PSA.19.1-4, ACT.17.24-28
+related: who-made-god, is-faith-blind, science-and-faith, good-without-god
+---
+Christians believe God exists not as a leap in the dark but because the world points beyond itself.
+
+- **Something exists rather than nothing.** The universe began to exist, and whatever begins to exist has a cause. That cause must be beyond space, time and matter: powerful, timeless and personal.
+- **The universe is fine-tuned.** Physical constants sit within narrow ranges that allow life. Design is a better explanation than a lucky accident.
+- **We know right from wrong.** If there is no God, morality is preference. Yet we know cruelty to children is truly evil, not just unfashionable.
+- **Jesus.** Most of all, Christians believe God has not left us guessing. He has spoken and shown himself in Jesus of Nazareth, who rose from the dead.
+
+None of this forces belief, but together it makes God the most reasonable explanation of the world we live in.
+
+<!-- essay -->
+
+People sometimes speak as though belief in God were a matter of taste, like preferring coffee to tea. But the question of God is a question about what is real, and it deserves the same honest thinking we give to anything else that matters. The Bible itself says the world is not silent about its Maker: "the heavens tell over and over how glorious God is" ([Psalm 19:1](owb:PSA.19.1)), and God's "everlasting power and divine nature" have been "in plain view, understood from the things he made" ([Romans 1:20](owb:ROM.1.20)).
+
+## Why is there something rather than nothing?
+
+Everything we see depends on something else. You depend on your parents, the earth on the sun, the sun on the physics of the early universe. But the chain cannot go back forever; something must exist that does not depend on anything else. Modern cosmology adds that the universe as we know it had a beginning, roughly 13.8 billion years ago. Whatever brought space, time and matter into being cannot itself be made of space, time and matter. It must be timeless, immensely powerful, and able to choose to create. That is a description of what people have always meant by God.
+
+## Why is the universe fit for life?
+
+Physicists have found that many of the basic numbers of nature, such as the strength of gravity or the balance of forces inside the atom, must lie within very narrow ranges for stars, chemistry and life to exist. Change them slightly and the universe would be lifeless. Some answer that there might be countless universes and we happen to be in a lucky one. But there is no evidence for these other universes, and even a universe-generator would need fine-tuning of its own. A mind behind the cosmos explains the fit far more simply.
+
+## Why do we know that some things are really wrong?
+
+We all live as though some things are truly good and others truly evil, not just disliked. Torturing a child for fun is wrong whatever a culture or a vote decides. If there is no God, it is hard to say where such binding moral facts could come from. If there is a good God, they make sense: our sense of right and wrong is an echo of his character. (See [Can I be good without God?](/questions/good-without-god/).)
+
+## God has shown himself
+
+Arguments can point toward God, but Christians believe God has done more than leave clues. Paul told the philosophers of Athens that God "is not far from each one of us" and has given proof to everyone "by raising him from the dead" ([Acts 17:27-31](owb:ACT.17.27-31)). The strongest reason to believe in God is Jesus: his life, his claims and, above all, his resurrection. If Jesus rose, the question of God is settled. That is why the next step is to look at [whether Jesus rose from the dead](/questions/did-jesus-rise/).
+
+## What if I am still unsure?
+
+Belief in God is not certainty about every hard question. It is trust based on good reasons. If you are unsure, you can do what many sincere seekers have done: read one of the Gospels, perhaps Mark or John, and honestly ask God, if he is there, to show himself to you. God promises, "You will seek me and you will find me, when you search for me with all your heart" ([Jeremiah 29:13](owb:JER.29.13)).
