@@ -11,6 +11,7 @@
 	import { watchReveals } from '$lib/reveal';
 	import SearchDialog from '$lib/components/SearchDialog.svelte';
 	import VersePreview from '$lib/components/VersePreview.svelte';
+	import FeedbackLink from '$lib/components/FeedbackLink.svelte';
 	import { isSearchShortcut, openSearch, searchUi } from '$lib/searchUi.svelte';
 	import { CF_ANALYTICS_TOKEN, LOGIA_URL, OCHORUS_URL, OWB_SITE_URL, SITE_URL } from '$lib/config';
 	import { alternates, analyticsTag } from '$lib/seo';
@@ -60,6 +61,7 @@
 	] as const;
 	const names: Record<string, string> = { en: 'English', es: 'Español' };
 	const here = $derived(deLocalizeHref(page.url.pathname));
+	const embedded = $derived(here.startsWith('/embed/'));
 	const current = (href: string) => (here.startsWith(href) ? 'page' : undefined);
 	// A page that exists only in some languages (an article, a story, a topic)
 	// lists them; in any other language the switcher goes to the section's index.
@@ -123,6 +125,10 @@
 	{/if}
 </svelte:head>
 
+{#if embedded}
+	<!-- The church widget's frame ($lib/embed): the card alone. -->
+	{@render children()}
+{:else}
 <header class="site" class:compact>
 	<div class="wrap bar" bind:this={bar}>
 		<a class="brand" href={localizeHref('/')} aria-current={here === '/' ? 'page' : undefined}>
@@ -186,6 +192,7 @@
 
 <main class="wrap">
 	{@render children()}
+	<FeedbackLink />
 </main>
 
 <footer class="site">
@@ -207,6 +214,8 @@
 					{#each nav as [href, label] (href)}<li><a href={localizeHref(href)}>{label()}</a></li>{/each}
 					<li><button type="button" class="foot-link" onclick={() => openSearch()}>{m.nav_search()}</button></li>
 					<li><a href={localizeHref('/newsletter/')}>{m.newsletter_title()}</a></li>
+					<li><a href={localizeHref('/saved/')}>{m.saved_title()}</a></li>
+					<li><a href={localizeHref('/churches/')}>{m.churches_title()}</a></li>
 					{#if install.prompt}<li><button type="button" class="foot-link" onclick={installApp}>{m.install_app()}</button></li>{/if}
 				</ul>
 			</nav>
@@ -244,3 +253,4 @@
 
 <SearchDialog />
 <VersePreview />
+{/if}

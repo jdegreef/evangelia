@@ -3,6 +3,7 @@
 	import { marked } from 'marked';
 	import ShareTools from '$lib/components/ShareTools.svelte';
 	import SendToFriend from '$lib/components/SendToFriend.svelte';
+	import SaveButton from '$lib/components/SaveButton.svelte';
 	import { m } from '$lib/paraglide/messages';
 	import { getLocale, localizeHref } from '$lib/paraglide/runtime';
 	import { formatRef } from '$lib/scripture';
@@ -22,6 +23,7 @@
 		<h1>{resource.title}</h1>
 		{#if resource.summary}<p class="dek">{resource.summary}</p>{/if}
 		<ShareTools {resource} />
+		<p class="no-print mt-3"><SaveButton title={resource.title} /></p>
 		<SendToFriend title={resource.title} />
 	</header>
 
