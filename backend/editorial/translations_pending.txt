@@ -1,11 +1,7 @@
 # Translations still to write. See editorial/translations.py.
-pt apologetics/library/pt/questions/age-of-the-earth.md
 pt apologetics/library/pt/questions/aliens.md
 pt apologetics/library/pt/questions/born-a-christian.md
-pt apologetics/library/pt/questions/can-science-explain-everything.md
-pt apologetics/library/pt/questions/church-and-science.md
 pt apologetics/library/pt/questions/crusades.md
-pt apologetics/library/pt/questions/evolution.md
 pt apologetics/library/pt/questions/exodus.md
 pt apologetics/library/pt/questions/fairies-and-gods.md
 pt apologetics/library/pt/questions/is-evangelism-arrogant.md
