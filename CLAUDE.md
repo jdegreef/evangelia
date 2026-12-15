@@ -55,9 +55,15 @@ plan is James's "Evangelia product plan" doc.
 
 ## Languages
 
-- English and Spanish at launch. Every interface word goes in
+- English, Spanish and Portuguese (Brazilian, "você"). Every interface word goes in
   `frontend/messages/<locale>.json` (Paraglide); add a locale to
-  `project.inlang/settings.json` and `CONTENT_LANGUAGES` in settings together.
+  `project.inlang/settings.json` and `CONTENT_LANGUAGES` in settings together,
+  and bundle that language's Open Word Bible (`build_owb_bible.py --language`).
+- English is the source. A new English seed file (library Markdown, share
+  guide, course or plan TOML) comes with its Spanish and Portuguese files, or
+  gets a line in `backend/editorial/translations_pending.txt` until they come;
+  a test enforces this (`manage.py translation_status` lists what is missing).
+  Quote Scripture in each language from that language's OWB text.
 
 ## Checks
 
