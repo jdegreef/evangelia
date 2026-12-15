@@ -1,6 +1,7 @@
 <script lang="ts">
 	import { page } from '$app/state';
 	import { auth, signInUrl } from '$lib/auth.svelte';
+	import { checkLesson, keepOnDevice } from '$lib/deviceProgress';
 	import { completeLesson, type QuizResult } from '$lib/learn';
 	import { m } from '$lib/paraglide/messages';
 
@@ -33,12 +34,15 @@
 	async function submit() {
 		busy = true;
 		failed = false;
-		const found = await completeLesson(course, lesson, answers.map((a) => a ?? -1));
+		const given = answers.map((a) => a ?? -1);
+		// Not signed in: graded but kept on this device until they sign in ($lib/deviceProgress).
+		const found = auth.token ? await completeLesson(course, lesson, given) : await checkLesson(course, lesson, given);
 		busy = false;
 		if (!found) {
 			failed = true;
 			return;
 		}
+		if (!auth.token && found.passed) keepOnDevice(course, lesson, given);
 		result = found;
 		onresult(found);
 	}
@@ -90,16 +94,15 @@
 	{/if}
 
 	<div class="mt-6">
-		{#if !auth.token}
-			<p class="mb-3 text-text">{m.lesson_sign_in_to_check()}</p>
-			<a class="inline-block button" href={signInUrl(page.url.pathname)}
-				>{m.nav_sign_in()}</a
-			>
-		{:else if result}
+		{#if result}
 			{#if result.passed}
 				<p class="font-semibold text-green-800">
 					{result.score === null ? m.lesson_finished_marked() : m.lesson_passed({ score: result.score })}
 				</p>
+				{#if !auth.token}
+					<p class="mt-2 text-small text-muted">{m.lesson_kept_on_device()}</p>
+					<a class="mt-2 inline-block font-semibold" href={signInUrl(page.url.pathname)}>{m.nav_sign_in()} →</a>
+				{/if}
 			{:else}
 				<p class="font-semibold text-red-800">{m.lesson_failed({ score: result.score ?? 0, mark: result.pass_mark })}</p>
 				<button class="mt-3 button ghost" onclick={retry}

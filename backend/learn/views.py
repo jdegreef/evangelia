@@ -7,9 +7,10 @@ sign-in (a Bearer token) and answers 401 without one.
 from django.db import IntegrityError, transaction
 from django.http import Http404, HttpResponse
 from django.shortcuts import get_object_or_404
-from rest_framework.decorators import api_view, permission_classes
+from rest_framework.decorators import api_view, permission_classes, throttle_classes
 from rest_framework.permissions import IsAuthenticated
 from rest_framework.response import Response
+from rest_framework.throttling import ScopedRateThrottle
 
 from content.models import Entry
 from content.views import _language, _published
@@ -182,20 +183,12 @@ def _issue_certificate_if_done(user, course: Course) -> Certificate | None:
     return cert
 
 
-@api_view(["POST"])
-@permission_classes([IsAuthenticated])
-def lesson_complete(request, slug, lesson):
-    """Grade the quiz (if any) and, on a pass, record the lesson as finished.
-
-    Body: {"answers": [index, ...]}, one chosen index per question in order.
-    """
-    course = _one(Course, request, slug)
-    found = get_object_or_404(course.lessons, slug=lesson)
+def _grade(request, course: Course, found: Lesson):
+    """The quiz's results for the posted answers: (results, score, passed)."""
     questions = list(found.questions.all())
     answers = request.data.get("answers", []) if isinstance(request.data, dict) else []
     if not isinstance(answers, list):
         answers = []
-
     results, right = [], 0
     for i, q in enumerate(questions):
         given = answers[i] if i < len(answers) else None
@@ -206,7 +199,46 @@ def lesson_complete(request, slug, lesson):
         )
     score = round(100 * right / len(questions)) if questions else None
     passed = score is None or score >= course.pass_mark
+    return results, score, passed
 
+
+class CheckThrottle(ScopedRateThrottle):
+    scope = "lesson_checks"
+
+
+@api_view(["POST"])
+@throttle_classes([CheckThrottle])
+def lesson_check(request, slug, lesson):
+    """Grade the quiz without recording anything, for a reader not signed in.
+
+    The site keeps the passed lesson on their device and, once they sign in,
+    sends the same answers to lesson_complete, which grades them again and
+    records them; so a lesson is never recorded without a pass.
+    """
+    course = _one(Course, request, slug)
+    found = get_object_or_404(course.lessons, slug=lesson)
+    results, score, passed = _grade(request, course, found)
+    return Response(
+        {
+            "passed": passed,
+            "score": score,
+            "pass_mark": course.pass_mark,
+            "results": results,
+            "certificate": None,
+        }
+    )
+
+
+@api_view(["POST"])
+@permission_classes([IsAuthenticated])
+def lesson_complete(request, slug, lesson):
+    """Grade the quiz (if any) and, on a pass, record the lesson as finished.
+
+    Body: {"answers": [index, ...]}, one chosen index per question in order.
+    """
+    course = _one(Course, request, slug)
+    found = get_object_or_404(course.lessons, slug=lesson)
+    results, score, passed = _grade(request, course, found)
     if passed:
         done, created = LessonCompletion.objects.get_or_create(
             user=request.user, lesson=found, defaults={"score": score}
