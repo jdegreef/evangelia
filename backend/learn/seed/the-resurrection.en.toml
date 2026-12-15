@@ -1,0 +1,304 @@
+kind = "course"
+slug = "the-resurrection"
+language = "en"
+title = "The resurrection of Jesus"
+summary = "Six lessons on the event everything rests on: why it matters, the death, the empty tomb, the appearances, the changed disciples, and what it means for you."
+level = "beginner"
+passages = ["1CO.15.3-8", "1CO.15.12-20"]
+body = """
+Christianity stands or falls on one claim: that Jesus of Nazareth, who was crucified under Pontius Pilate, rose bodily from the dead. Paul said that if this did not happen, Christian faith is empty.
+
+This course looks at that claim carefully. In six lessons you will see why the resurrection matters so much, then weigh the evidence: Jesus' death and burial, the empty tomb, the appearances, and the transformation of his followers. You will look at the main alternative explanations, and finally at what the resurrection means for your life.
+
+Each lesson takes about fifteen minutes. Read the passages, work through the lesson, then answer a few questions. Sign in with your Open Word Bible account to keep your progress and receive a certificate when you finish.
+
+Whether you are a believer who wants to be ready to give a reason for your hope, or someone who is not sure, you are welcome. Follow the evidence where it leads.
+"""
+
+[[lessons]]
+slug = "why-it-matters"
+title = "Why it matters so much"
+summary = "Paul staked the whole Christian faith on one event."
+minutes = 12
+passages = ["1CO.15.12-20"]
+body = """
+## Everything rests on it
+
+Most religions could survive if their founder's life story turned out to be partly legend, because they rest on teachings. Christianity is different. It rests on an event.
+
+Paul put it bluntly: "if Christ has not been raised, then what we proclaim is empty, and your faith is empty too" ([1 Corinthians 15:14](owb:1CO.15.14)). And again: "if Christ has not been raised, your faith is worthless, and you are still in your sins" ([1 Corinthians 15:17](owb:1CO.15.17-20)).
+
+That is a remarkable thing to write. Paul is inviting people to check. If the resurrection is false, he says, abandon the faith.
+
+## What the resurrection shows
+
+If Jesus did rise, it changes everything:
+
+- **It confirms who Jesus is.** He claimed authority to forgive sins and spoke of himself as the Son of the Father. The resurrection is God's vindication of those claims.
+- **It shows that his death achieved something.** A dead Messiah would have been a failed Messiah. A risen one has defeated sin and death.
+- **It gives real hope.** "Christ has been raised from the dead: he is the firstfruits of those who have died" ([1 Corinthians 15:20](owb:1CO.15.17-20)). His resurrection is the first sheaf of a harvest that includes all who belong to him.
+
+## A historical question
+
+Because the resurrection is claimed as an event in history, we can ask historical questions about it. What do the sources say? What facts do most historians, Christian or not, accept? What explanation best fits those facts?
+
+That is what the rest of this course will do. You don't have to switch off your mind to believe. You are invited to think.
+
+**This week:** read 1 Corinthians 15 in one sitting. Notice how many times Paul says "raised".
+"""
+
+[[lessons.questions]]
+prompt = "According to Paul in 1 Corinthians 15, what follows if Christ has not been raised?"
+choices = ["Christians should simply follow his teachings", "Christian faith is empty and worthless", "Nothing important changes"]
+answer = 1
+explanation = "Paul stakes everything on the resurrection: without it, faith is empty and we are still in our sins."
+
+[[lessons.questions]]
+prompt = "What does Paul call the risen Christ in 1 Corinthians 15:20?"
+choices = ["The firstfruits of those who have died", "A spirit who appeared", "A great teacher"]
+answer = 0
+explanation = "Firstfruits were the first part of the harvest, a promise of more to come. Jesus' resurrection promises ours."
+
+[[lessons.questions]]
+prompt = "Why can we ask historical questions about the resurrection?"
+choices = ["Because it is only a symbol", "Because it is claimed as a real event in history", "Because the Bible avoids details"]
+answer = 1
+explanation = "Christianity claims something happened in a real place and time, so the evidence can be examined."
+
+[[lessons]]
+slug = "he-really-died"
+title = "He really died"
+summary = "Roman crucifixion, the spear, and the burial."
+minutes = 14
+passages = ["JHN.19.28-42", "MRK.15.42-47"]
+body = """
+## A public execution
+
+Before there can be a resurrection, there must be a death. That Jesus was crucified is one of the best-established facts of ancient history. All four Gospels report it, Paul refers to it constantly, and non-Christian writers such as the Roman historian Tacitus mention that Christ "suffered the extreme penalty" under Pontius Pilate.
+
+Roman soldiers were professional executioners. Crucifixion was designed to kill slowly and publicly, and the soldiers' own lives could depend on making sure the condemned were dead.
+
+## The spear
+
+John records that the soldiers broke the legs of the two men crucified with Jesus, to hasten death, but found Jesus already dead. "One of the soldiers, however, drove a spear into his side, and at once blood and water flowed out." John adds that he saw this himself: "The one who saw this has testified to it, and his testimony is true" ([John 19:34-35](owb:JHN.19.34-35)).
+
+## Confirmed and buried
+
+Mark tells us that when Joseph of Arimathea, a member of the council, asked for the body, "Pilate was surprised that he could already be dead. He called the centurion and asked him whether he had been dead for some time. When the centurion told him, he gave the body to Joseph" ([Mark 15:44-45](owb:MRK.15.44-45)). The body was wrapped in linen and laid in a tomb cut out of rock, and a stone was rolled across the entrance.
+
+## The "swoon" idea
+
+Some have suggested that Jesus only fainted on the cross and revived in the tomb. Almost no historians accept this today. A man who had been flogged, crucified and pierced, then left in a cold tomb without care, would not have pushed away a heavy stone and appeared to his followers as the conqueror of death. At most, he would have inspired pity, not worship. (See [Did Jesus really die on the cross?](/questions/did-jesus-really-die/))
+
+**This week:** read John 19:28-42 slowly. Note every detail that shows Jesus was truly dead and buried.
+"""
+
+[[lessons.questions]]
+prompt = "Which non-Christian Roman historian mentions Christ's execution under Pontius Pilate?"
+choices = ["Tacitus", "Homer", "Plato"]
+answer = 0
+explanation = "Tacitus, writing in the early second century, mentions Christ's execution under Pilate."
+
+[[lessons.questions]]
+prompt = "What did Pilate do when Joseph asked for the body?"
+choices = ["He refused", "He checked with the centurion that Jesus was dead", "He sent his own doctor"]
+answer = 1
+explanation = "Pilate was surprised and confirmed the death with the centurion before releasing the body (Mark 15:44-45)."
+
+[[lessons.questions]]
+prompt = "Why do historians reject the idea that Jesus only fainted?"
+choices = ["Because the Gospels never mention the cross", "Because a half-dead man could not have convinced anyone he had conquered death", "Because tombs had no doors"]
+answer = 1
+explanation = "A badly wounded survivor would have inspired pity, not the conviction that he had risen in power."
+
+[[lessons]]
+slug = "the-empty-tomb"
+title = "The empty tomb"
+summary = "Why the tomb was found empty, and why even Jesus' opponents admitted it."
+minutes = 15
+passages = ["MRK.16.1-8", "MAT.28.11-15"]
+body = """
+## Women at dawn
+
+Early on the Sunday after the crucifixion, some women who had followed Jesus went to the tomb to finish anointing his body. They found the stone rolled away. A young man in white told them, "Do not be alarmed. You have come looking for Jesus from Nazareth, the one who was crucified. He has been raised; he is not here. Look, this is the place where they laid him" ([Mark 16:6](owb:MRK.16.6)).
+
+## Reasons to take it seriously
+
+Many historians, including some who are not Christians, accept that the tomb was found empty. Here are some of the reasons:
+
+- **It was proclaimed in Jerusalem.** The first Christians preached the resurrection in the very city where Jesus was buried. If the body were still in the tomb, it would have been easy to show it.
+- **The first witnesses were women.** In that culture, women's testimony was often given less weight. If the story had been invented, it is unlikely the inventors would have made women the first witnesses. The Gospels include it because that is what happened. Even the apostles at first thought the women's report "sounded like nonsense" ([Luke 24:11](owb:LUK.24.11)).
+- **The opponents admitted it.** Matthew records that the authorities paid the guards to say, "His disciples came in the night while we were asleep and stole him away" ([Matthew 28:13](owb:MAT.28.12-15)). That explanation only makes sense if the tomb really was empty.
+
+## Not proof on its own
+
+An empty tomb by itself does not prove a resurrection. The disciples did not believe simply because the tomb was empty. They believed because they met the risen Jesus, which is the subject of the next lesson. But the empty tomb is a firm fact that any explanation has to account for. (See [Was the tomb empty because the body was stolen?](/questions/empty-tomb/))
+
+**This week:** read Mark 16:1-8 and Matthew 28:11-15. What explanations for the empty tomb do you find there?
+"""
+
+[[lessons.questions]]
+prompt = "Who were the first people to find the tomb empty?"
+choices = ["The chief priests", "Some women who had followed Jesus", "Roman officials"]
+answer = 1
+explanation = "All four Gospels name women as the first witnesses, a detail unlikely to be invented in that culture."
+
+[[lessons.questions]]
+prompt = "What story did the authorities tell, according to Matthew 28?"
+choices = ["That Jesus never died", "That the disciples stole the body while the guards slept", "That they had moved the body"]
+answer = 1
+explanation = "Their story assumes the tomb was empty; they only disputed why."
+
+[[lessons.questions]]
+prompt = "Why is it significant that the resurrection was first preached in Jerusalem?"
+choices = ["Because no one there had heard of Jesus", "Because the tomb was nearby and the claim could easily be checked", "Because Jerusalem had no tombs"]
+answer = 1
+explanation = "Preaching it near the tomb invited checking; producing the body would have ended the movement."
+
+[[lessons]]
+slug = "he-appeared"
+title = "He appeared to many"
+summary = "An early list of witnesses, and appearances to groups, skeptics and enemies."
+minutes = 15
+passages = ["1CO.15.1-11", "LUK.24.36-49", "JHN.20.24-29"]
+body = """
+## A very early creed
+
+In 1 Corinthians 15, Paul passes on a summary of the faith that he says he "had received": "that Christ died for our sins, in keeping with the Scriptures; that he was buried; that he has been raised on the third day, in keeping with the Scriptures; and that he appeared to Cephas, and after that to the Twelve. Next he appeared to more than 500 brothers and sisters on a single occasion. Most of them are alive to this day, but some have died. Then he appeared to James, and after him to all the apostles. Last of all... he appeared to me as well" ([1 Corinthians 15:3-8](owb:1CO.15.3-8)).
+
+Most scholars, including skeptical ones, date this creed to within a few years of Jesus' death. That is extraordinarily early for an ancient source. It is not a legend that grew over centuries.
+
+Notice too Paul's comment that most of the five hundred were still alive. In effect he is saying: go and ask them.
+
+## Different people, different places
+
+The appearances were not to one person in a dream. They were to individuals and groups, indoors and outdoors, over several weeks. Jesus ate with his disciples, and invited them to touch him: "Look at my hands and my feet, and see that it is really I. Feel me and see. Spirits have no flesh and bones; you can see that I do" ([Luke 24:39](owb:LUK.24.39)).
+
+## Skeptics and enemies
+
+Some of the witnesses were not eager believers. Thomas refused to believe without evidence; when he saw Jesus he said, "My Lord and my God!" ([John 20:28](owb:JHN.20.27-29)). James, Jesus' brother, did not believe in him during his ministry, but became a leader of the Jerusalem church. Paul was a persecutor of Christians until he met the risen Jesus.
+
+## Hallucinations?
+
+Some suggest the disciples had hallucinations. But hallucinations are private experiences; groups do not share the same one. They would not explain the empty tomb, nor convince a skeptic like James or an enemy like Paul. (See [Could the disciples have hallucinated?](/questions/hallucinations/))
+
+**This week:** read 1 Corinthians 15:1-11. Make a list of everyone Paul says saw the risen Jesus.
+"""
+
+[[lessons.questions]]
+prompt = "Roughly how early do most scholars date the creed in 1 Corinthians 15:3-8?"
+choices = ["Within a few years of Jesus' death", "About 300 years later", "In the Middle Ages"]
+answer = 0
+explanation = "Even many skeptical scholars date this creed to within a few years of the crucifixion."
+
+[[lessons.questions]]
+prompt = "How many people does Paul say saw the risen Jesus on a single occasion?"
+choices = ["Twelve", "More than 500", "Three"]
+answer = 1
+explanation = "Paul adds that most of them were still alive, inviting his readers to check."
+
+[[lessons.questions]]
+prompt = "Which of these witnesses had been a persecutor of Christians?"
+choices = ["Peter", "Paul", "Mary Magdalene"]
+answer = 1
+explanation = "Paul was an enemy of the church until the risen Jesus appeared to him."
+
+[[lessons]]
+slug = "changed-lives"
+title = "Frightened people made bold"
+summary = "What turned scared disciples into fearless witnesses, and launched the church."
+minutes = 13
+passages = ["ACT.2.22-36", "ACT.4.1-22"]
+body = """
+## From hiding to preaching
+
+When Jesus was arrested, his disciples ran. Peter denied knowing him three times. After the crucifixion they met behind locked doors, afraid. Yet within weeks the same people were preaching openly in Jerusalem: "It is this Jesus whom God raised up, and every one of us is a witness to it" ([Acts 2:32](owb:ACT.2.32)).
+
+Something changed them. They said it was meeting the risen Jesus.
+
+## Willing to suffer
+
+The authorities arrested Peter and John and ordered them to stop speaking about Jesus. They answered, "For our part, we cannot stay silent about the things we have seen and heard" ([Acts 4:20](owb:ACT.4.20)). Many of the apostles went on to suffer imprisonment, beatings and, according to early tradition, death for their testimony.
+
+People sometimes die for things they believe are true, even if they are mistaken. But the apostles were in a position to know whether they had really seen Jesus alive. People do not usually suffer and die for what they know to be a lie. (See [Would the apostles die for a lie?](/questions/apostles-martyrs/))
+
+## A new movement
+
+The resurrection also explains other striking facts:
+
+- **Sunday worship.** Jewish believers began gathering on the first day of the week, the day of the resurrection, alongside the Sabbath.
+- **A crucified Messiah.** A Messiah who died on a cross was a contradiction to most Jews of the time. Only the resurrection could have made the first believers proclaim a crucified man as Lord.
+- **Rapid growth.** The church spread across the Roman world within a generation, despite having no power, wealth or army.
+
+## The best explanation
+
+When we put the facts together, the death, the empty tomb, the appearances and the transformation of the disciples, the explanation the disciples themselves gave fits best: God raised Jesus from the dead. Other explanations struggle to account for all the facts at once.
+
+**This week:** read Acts 4:1-22. What gave Peter and John their courage?
+"""
+
+[[lessons.questions]]
+prompt = "What did Peter and John say when ordered to stop speaking about Jesus?"
+choices = ["We will keep quiet", "We cannot stay silent about what we have seen and heard", "We will ask the Romans"]
+answer = 1
+explanation = "Their boldness came from what they had seen and heard (Acts 4:20)."
+
+[[lessons.questions]]
+prompt = "Why is the apostles' willingness to suffer significant?"
+choices = ["They were in a position to know whether they had seen Jesus alive", "They wanted to become rich", "They had nothing else to do"]
+answer = 0
+explanation = "People may die for mistaken beliefs, but rarely for something they know they made up."
+
+[[lessons.questions]]
+prompt = "Which change in practice points to the resurrection?"
+choices = ["Worship on the first day of the week", "Building a new temple", "Stopping all prayer"]
+answer = 0
+explanation = "The first day of the week, Sunday, became the Christian day of worship because Jesus rose on that day."
+
+[[lessons]]
+slug = "what-it-means"
+title = "What it means for you"
+summary = "New birth, a living hope, and an invitation to believe."
+minutes = 12
+passages = ["JHN.11.17-27", "1PE.1.3-9", "JHN.20.24-31"]
+body = """
+## A living hope
+
+If Jesus is risen, this is not just interesting history. It changes how we live and how we face death. Peter wrote: "Out of his great mercy he has given us a new birth. Through the resurrection of Jesus Christ from the dead he has brought us into a hope that is alive" ([1 Peter 1:3](owb:1PE.1.3)).
+
+## Death is not the end
+
+Standing by the tomb of his friend Lazarus, Jesus said: "I am the resurrection and the life. Those who believe in me, even if they die, will live, and all who live and believe in me will never die. Do you believe this?" ([John 11:25-26](owb:JHN.11.25-26)). Because he rose, those who belong to him will rise too. (See [Is there life after death?](/questions/life-after-death/))
+
+## Jesus is Lord
+
+The resurrection means that Jesus' claims are true. He is not just a wise teacher; he is Lord. That calls for a response. Thomas, the doubter, responded by falling at Jesus' feet: "My Lord and my God!" Jesus answered, "Have you believed because you have seen me? Blessed are those who have believed without having seen" ([John 20:28-29](owb:JHN.20.27-29)).
+
+We cannot see Jesus as Thomas did. But we have the testimony of those who did, written "so that you may believe".
+
+## Your response
+
+If you have followed this course as someone exploring, you have looked at the evidence. The next step is not just to agree with a conclusion, but to trust the living Jesus. You can talk to him now. (See [How do I become a Christian?](/questions/become-a-christian/))
+
+If you already follow Jesus, let the resurrection give you courage. Your faith is not empty. Your labor for him is not wasted. And be ready to share the reason for your hope with others, with gentleness and respect.
+
+**This week:** tell one person what you have learned in this course, and why it matters to you.
+"""
+
+[[lessons.questions]]
+prompt = "According to 1 Peter 1:3, what has the resurrection brought us into?"
+choices = ["A hope that is alive", "A set of rules", "A new religion of works"]
+answer = 0
+explanation = "Peter speaks of a new birth and a living hope through Jesus' resurrection."
+
+[[lessons.questions]]
+prompt = "What did Jesus say to Martha before raising Lazarus?"
+choices = ["I am the resurrection and the life", "I am a prophet", "Death is the end"]
+answer = 0
+explanation = "Jesus promised that those who believe in him will live, even if they die (John 11:25-26)."
+
+[[lessons.questions]]
+prompt = "What did Thomas say when he saw the risen Jesus?"
+choices = ["I still doubt", "My Lord and my God!", "Show me more signs"]
+answer = 1
+explanation = "Thomas moved from doubt to worship, recognizing Jesus as Lord and God."

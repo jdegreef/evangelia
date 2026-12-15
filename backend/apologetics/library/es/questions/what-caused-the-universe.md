@@ -1,0 +1,45 @@
+---
+title: ¿Qué causó el universo?
+summary: Todo lo que comienza a existir tiene una causa, y el universo comenzó a existir. La mejor explicación es una causa más allá del espacio, el tiempo y la materia: muy parecida al Dios de la Biblia.
+category: god
+order: 50
+passages: GEN.1.1, HEB.11.3, PSA.19.1, ROM.1.20
+related: does-god-exist, who-made-god, fine-tuning, science-and-faith
+---
+Un argumento sencillo, a menudo llamado argumento *kalam*, dice así:
+
+1. **Todo lo que comienza a existir tiene una causa.** Las cosas no surgen de la nada, sin ninguna razón.
+2. **El universo comenzó a existir.** La cosmología moderna apunta a un comienzo del espacio, el tiempo, la materia y la energía, y una cadena infinita de sucesos pasados choca con enigmas profundos.
+3. **Por lo tanto, el universo tiene una causa.**
+
+Esa causa no puede formar parte del universo. Debe estar más allá del espacio y el tiempo, ser enormemente poderosa y capaz de decidir crear. Eso se parece mucho a lo que dice la Biblia en su primera línea: «En el principio Dios creó los cielos y la tierra» ([Génesis 1:1](owb:GEN.1.1)).
+
+Esto no demuestra todo lo que creen los cristianos. Pero muestra que creer en un Creador es razonable, y que «nada» es una mala respuesta a la pregunta más antigua que existe.
+
+<!-- essay -->
+
+¿Por qué hay algo en lugar de nada? Lo preguntan los niños, y también los filósofos. Es una de esas preguntas que no desaparecen.
+
+## Las cosas no salen de la nada
+
+En la vida diaria, y en toda la ciencia, damos por sentado que las cosas tienen causas. Si un fuerte golpe te despertara de noche, no aceptarías «nada lo causó» como respuesta. La «nada» no tiene propiedades ni poder. No puede producir nada. Algunos señalan la física cuántica, donde aparecen partículas en el vacío. Pero un vacío cuántico no es la nada: es un mar de energía regido por leyes físicas. Es parte del universo que hay que explicar.
+
+## El universo tuvo un comienzo
+
+Durante gran parte de la historia, muchos pensadores supusieron que el universo había existido siempre. En el siglo XX eso cambió. La expansión del universo, la radiación de fondo que dejó su estado inicial y las leyes de la termodinámica apuntan a un comienzo hace un tiempo finito. La mayoría de los cosmólogos hablan hoy de que el universo tuvo un comienzo, aun cuando debaten qué hubo, si hubo algo, «antes».
+
+También hay una razón filosófica. Si el pasado fuera infinito, tendría que haber transcurrido un número infinito de días antes de hoy. Pero no se puede terminar de contar hasta el infinito, día a día. El día de hoy nunca llegaría.
+
+## ¿Qué clase de causa?
+
+Si el universo tuvo una causa, ¿qué podemos decir de ella? Creó el espacio y el tiempo, así que no está dentro del espacio y el tiempo: es atemporal e inmaterial. Hizo existir toda la materia y la energía, así que es enormemente poderosa. Y como una causa atemporal produjo un efecto con comienzo, parece que *decidió* crear. Eso sugiere una causa personal, una mente, no un proceso ciego.
+
+Esto se acerca mucho a la manera en que la Biblia habla de Dios. «Por la fe entendemos que las edades fueron ordenadas por la palabra de Dios, de modo que lo que vemos no surgió de nada visible» ([Hebreos 11:3](owb:HEB.11.3)).
+
+## «¿Entonces quién hizo a Dios?»
+
+El argumento no dice que *todo* tenga una causa, sino solo lo que *comienza* a existir. Dios, por definición, nunca comenzó. (Ver [Si Dios hizo todo, ¿quién hizo a Dios?](/questions/who-made-god/).)
+
+## Hacia dónde lleva
+
+Un argumento cosmológico no puede decirnos el nombre de Dios ni mostrarnos Su amor. Para eso necesitamos que Él hable. Pero sí despeja el terreno. Pablo escribió que «Su poder sempiterno y Su naturaleza divina» han estado «a la vista», y se entienden «por las cosas que Él hizo» ([Romanos 1:20](owb:ROM.1.20)). El universo mismo plantea la pregunta; Jesús es la respuesta de Dios sobre quién es el Creador.

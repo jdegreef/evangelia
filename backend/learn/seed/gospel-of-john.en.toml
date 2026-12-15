@@ -1,0 +1,139 @@
+kind = "plan"
+slug = "gospel-of-john"
+language = "en"
+title = "The Gospel of John in 21 days"
+summary = "One chapter a day through the whole Gospel of John, with a short note and a question, for anyone who wants to find out who Jesus is."
+audience = "seekers"
+body = """
+John tells us why he wrote his Gospel: so that readers may believe that Jesus is the Christ, the Son of God, and by believing have life in his name ([John 20:31](owb:JHN.20.31)). This plan takes you through the whole book in three weeks, one chapter a day.
+
+You don't need to believe anything to start. Read each chapter like you would any account of a remarkable person. Then read the note and think about the question. If you want to, ask God, if he is there, to show you whether this is true.
+
+If a question comes up along the way, look for it in our [Questions](/questions/) section. When you finish, the course on [the resurrection](/courses/) looks at the evidence for the event John's Gospel builds up to.
+"""
+
+[[days]]
+day = 1
+title = "The Word became flesh"
+passages = ["JHN.1"]
+note = "John begins before the beginning, with the Word who was with God and was God, and who became a human being. As you read the whole Gospel, keep asking: who is this man?"
+
+[[days]]
+day = 2
+title = "Water into wine"
+passages = ["JHN.2"]
+note = "Jesus' first sign is at a wedding: he turns water into the best wine. Then he clears the temple. What do these two scenes say about what Jesus came to bring?"
+
+[[days]]
+day = 3
+title = "Born from above"
+passages = ["JHN.3"]
+note = "A respected teacher comes to Jesus at night, and Jesus tells him he needs a completely new birth. Read verse 16 slowly. What does it say about God's love, and about you?"
+
+[[days]]
+day = 4
+title = "Living water"
+passages = ["JHN.4"]
+note = "Jesus talks with a Samaritan woman whom others avoided. He knows her whole life, and offers her living water. What are you thirsty for?"
+
+[[days]]
+day = 5
+title = "Do you want to be healed?"
+passages = ["JHN.5"]
+note = "Jesus heals a man who had been ill for thirty-eight years, then makes astonishing claims about his relationship with the Father. Notice what he says about life and judgment."
+
+[[days]]
+day = 6
+title = "The bread of life"
+passages = ["JHN.6"]
+note = "After feeding five thousand people, Jesus says he himself is the bread of life. Many walk away. Peter asks where else they could go. How would you answer?"
+
+[[days]]
+day = 7
+title = "Who is he?"
+passages = ["JHN.7"]
+note = "At a festival in Jerusalem, people argue about Jesus. Some say he is good, others that he deceives the people. Jesus invites anyone who is thirsty to come to him and drink."
+
+[[days]]
+day = 8
+title = "The light of the world"
+passages = ["JHN.8"]
+note = "Jesus protects a woman caught in adultery, then calls himself the light of the world. At the end he says, before Abraham was, I am. Why do you think the crowd reacted so strongly?"
+
+[[days]]
+day = 9
+title = "I was blind, now I see"
+passages = ["JHN.9"]
+note = "Jesus heals a man born blind. The man does not have all the answers, but he knows what happened to him. What is the difference between seeing with your eyes and seeing who Jesus is?"
+
+[[days]]
+day = 10
+title = "The good shepherd"
+passages = ["JHN.10"]
+note = "Jesus calls himself the good shepherd who lays down his life for the sheep. He knows his sheep, and they know his voice. What kind of leader is Jesus?"
+
+[[days]]
+day = 11
+title = "The resurrection and the life"
+passages = ["JHN.11"]
+note = "Jesus' friend Lazarus dies. Jesus weeps, and then raises him from the dead. He asks Martha a question that he asks every reader too: do you believe this?"
+
+[[days]]
+day = 12
+title = "The hour has come"
+passages = ["JHN.12"]
+note = "Jesus enters Jerusalem as king, riding a young donkey. He says a grain of wheat must die to bear fruit. What do you think he means?"
+
+[[days]]
+day = 13
+title = "He washed their feet"
+passages = ["JHN.13"]
+note = "On his last night, Jesus does the work of a servant and washes his disciples' feet, even the one who will betray him. What does this show about God?"
+
+[[days]]
+day = 14
+title = "The way, the truth and the life"
+passages = ["JHN.14"]
+note = "Jesus comforts his troubled friends: he is going to prepare a place for them. He says he is the way, the truth and the life, and promises the Holy Spirit. Which of his words do you most need today?"
+
+[[days]]
+day = 15
+title = "The vine and the branches"
+passages = ["JHN.15"]
+note = "Jesus says he is the vine and his followers are the branches. Life and fruit come from staying connected to him. He calls them friends, not servants."
+
+[[days]]
+day = 16
+title = "I have overcome the world"
+passages = ["JHN.16"]
+note = "Jesus is honest that his followers will face trouble and grief. But he promises that their grief will turn to joy, and that he has overcome the world."
+
+[[days]]
+day = 17
+title = "Jesus prays for us"
+passages = ["JHN.17"]
+note = "Before his arrest, Jesus prays for his disciples, and for everyone who would believe through their message. That includes people reading today. What does he ask the Father for?"
+
+[[days]]
+day = 18
+title = "Arrested and denied"
+passages = ["JHN.18"]
+note = "Jesus is arrested and questioned. Peter, who promised to die for him, denies knowing him three times. Pilate asks, what is truth? Notice who is really in control."
+
+[[days]]
+day = 19
+title = "It is finished"
+passages = ["JHN.19"]
+note = "Jesus is crucified. His last word in John is that his work is finished. Why did he have to die? Read slowly, and remember that he did this willingly, for people like us."
+
+[[days]]
+day = 20
+title = "He is risen"
+passages = ["JHN.20"]
+note = "Mary finds the tomb empty, and then meets Jesus himself. Thomas doubts until he sees, then worships. At the end, John tells us why he wrote this book. Read verse 31 and ask what it means for you."
+
+[[days]]
+day = 21
+title = "Do you love me?"
+passages = ["JHN.21"]
+note = "The risen Jesus cooks breakfast for his friends, and gently restores Peter, who had denied him. Three times he asks, do you love me? Then he says, follow me. Jesus asks you the same."
