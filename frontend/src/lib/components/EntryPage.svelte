@@ -1,5 +1,6 @@
 <script lang="ts">
 	import Seo from '$lib/components/Seo.svelte';
+	import ShareBar from '$lib/components/ShareBar.svelte';
 	import { marked } from 'marked';
 	import { page } from '$app/state';
 	import { OCHORUS_URL, SITE_URL } from '$lib/config';
@@ -79,4 +80,6 @@
 			{/each}
 		</ul>
 	{/if}
+
+	<ShareBar url={SITE_URL + page.url.pathname} title={entry.title} heading={m.share_page_heading()} message={m.share_page_message()} />
 </article>
