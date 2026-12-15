@@ -50,9 +50,9 @@ in Keynote and Google Slides.
 `backend/learn/seed/*.toml` holds the first course ("Sharing your faith",
 8 lessons), two reading plans ("Meet Jesus: 7 days in John", "First steps: 10
 days for new believers") and a small-group presentation, in English and
-Spanish. Migration `learn.0002` loads them once, **as drafts**: an editor reads
-them in the admin and publishes them. `manage.py load_learning_seed` adds any
-that are missing without touching existing ones.
+Spanish. Migration `learn.0002` loads them once as drafts, and `learn.0003`
+publishes them (James approved them on 2026-12-15). `manage.py load_learning_seed`
+adds any that are missing, as drafts, without touching existing ones.
 
 ## Editorial workflow
 
