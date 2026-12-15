@@ -1,0 +1,53 @@
+kind = "plan"
+slug = "meet-jesus"
+language = "es"
+title = "Conoce a Jesús: 7 días en Juan"
+summary = "Una semana de lecturas breves del Evangelio de Juan para quien quiera saber quién es Jesús."
+audience = "seekers"
+body = """
+Juan escribió su Evangelio para que sus lectores crean que Jesús es el Cristo, el Hijo de Dios, y al creer tengan vida en su nombre (Juan 20:31). Este plan te lleva por siete de sus momentos clave en una semana. Cada día lee el pasaje y la nota breve, y hazte una pregunta: *¿quién dice Jesús que es?*
+
+No necesitas creer nada para empezar. Solo lee con honestidad y pídele a Dios, si está ahí, que te lo muestre.
+"""
+
+[[days]]
+day = 1
+title = "La Palabra se hizo carne"
+passages = ["JHN.1.1-18"]
+note = "Juan empieza antes del principio. La Palabra que estaba con Dios, y que era Dios, se hizo ser humano y vivió entre nosotros. Fíjate en lo que Juan dice que podemos recibir por medio de él."
+
+[[days]]
+day = 2
+title = "Nacer de nuevo"
+passages = ["JHN.3.1-21"]
+note = "Nicodemo era un maestro religioso respetado, y Jesús le dijo que necesitaba empezar de nuevo por completo. Según este pasaje, ¿por qué envió Dios a su Hijo?"
+
+[[days]]
+day = 3
+title = "Agua viva"
+passages = ["JHN.4.1-30"]
+note = "Jesús habla con una mujer a la que otros evitaban, y conoce toda su vida. Aun así no le ofrece condena, sino agua viva. ¿De qué tienes sed tú?"
+
+[[days]]
+day = 4
+title = "El hombre que nació ciego"
+passages = ["JHN.9.1-41"]
+note = "Jesús sana a un hombre que nunca había visto, y los líderes religiosos se niegan a creerlo. La respuesta del hombre es sencilla: era ciego y ahora veo. ¿Quién es realmente ciego en esta historia?"
+
+[[days]]
+day = 5
+title = "La resurrección y la vida"
+passages = ["JHN.11.1-44"]
+note = "Jesús llora ante la tumba de su amigo, y luego lo llama a salir de ella. Le hace a Marta la pregunta que le hace a cada lector: ¿crees esto?"
+
+[[days]]
+day = 6
+title = "Consumado está"
+passages = ["JHN.19.16-42"]
+note = "Jesús es crucificado. Juan estaba allí, y nos dice que da un testimonio verdadero para que creamos. ¿Qué quiere decir Jesús cuando dice que su obra está terminada?"
+
+[[days]]
+day = 7
+title = "Resucitado"
+passages = ["JHN.20.1-31"]
+note = "La tumba está vacía. María, los discípulos y por último Tomás, el que dudaba, se encuentran con Jesús resucitado. Tomás responde: «¡Señor mío y Dios mío!» ¿Qué significaría para ti decir lo mismo?"

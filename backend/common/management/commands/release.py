@@ -3,9 +3,14 @@
 from django.core.management import call_command
 from django.core.management.base import BaseCommand
 
+from editorial.workflow import ensure_groups
+
 
 class Command(BaseCommand):
-    help = "Apply migrations and load the bundled content for a deploy."
+    help = (
+        "Apply migrations, load the bundled content and set up the editorial"
+        " groups for a deploy."
+    )
 
     def handle(self, *args, **options):
         call_command("migrate", interactive=False)
@@ -13,3 +18,4 @@ class Command(BaseCommand):
         call_command("load_share_seed")
         # Creates or updates the apologetics library; keeps rows edited in the admin.
         call_command("load_apologetics")
+        ensure_groups()

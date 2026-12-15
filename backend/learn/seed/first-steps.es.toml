@@ -1,0 +1,71 @@
+kind = "plan"
+slug = "first-steps"
+language = "es"
+title = "Primeros pasos: 10 días para nuevos creyentes"
+summary = "Diez lecturas para quien acaba de empezar a seguir a Jesús: seguridad, oración, la Biblia, la iglesia, el bautismo y compartir la fe."
+audience = "new_believers"
+body = """
+Si hace poco pusiste tu confianza en Jesús, bienvenido a la familia de Dios. Este plan te lleva por diez fundamentos de la vida cristiana, uno cada día.
+
+Lee cada pasaje con calma. Luego ora sobre lo que leíste, con tus propias palabras. Si puedes, léelo con otro cristiano y conversen sobre ello.
+"""
+
+[[days]]
+day = 1
+title = "Estás perdonado"
+passages = ["ROM.5.1-11"]
+note = "Por medio de Jesús tenemos paz con Dios. Esa paz no depende de cómo te sientas hoy, sino de lo que hizo Cristo al morir por nosotros cuando todavía éramos pecadores."
+
+[[days]]
+day = 2
+title = "Eres una nueva creación"
+passages = ["2CO.5.14-21"]
+note = "Quien está en Cristo es una nueva creación. Lo viejo pasó. Da gracias a Dios por la nueva vida que te dio, y por el mensaje de reconciliación que ahora te da para compartir."
+
+[[days]]
+day = 3
+title = "Nada puede separarte"
+passages = ["ROM.8.28-39"]
+note = "Tu salvación la sostiene Dios, no tu fuerza. Vuelve a leer los versículos 38 y 39 y haz una lista de lo que Pablo dice que no puede separarte del amor de Dios."
+
+[[days]]
+day = 4
+title = "Aprender a orar"
+passages = ["MAT.6.5-15"]
+note = "Jesús nos enseña a orar a Dios como nuestro Padre, con sencillez y honestidad. Hoy ora el Padre Nuestro despacio, línea por línea, con tus propias palabras."
+
+[[days]]
+day = 5
+title = "La palabra de Dios"
+passages = ["PSA.119.1-16", "2TI.3.14-17"]
+note = "Las Escrituras son inspiradas por Dios y útiles para enseñar y formar. Elige un momento y un lugar para leer la Biblia cada día. Empieza con uno de los Evangelios."
+
+[[days]]
+day = 6
+title = "La vida en comunidad"
+passages = ["ACT.2.36-47"]
+note = "Los primeros creyentes se reunían, aprendían de los apóstoles, compartían la mesa y oraban. Seguir a Jesús no es para hacerlo solo. Busca una iglesia donde se enseñe la Biblia y ve esta semana."
+
+[[days]]
+day = 7
+title = "El bautismo"
+passages = ["ROM.6.1-11", "ACT.8.26-40"]
+note = "El bautismo es una imagen de morir y resucitar con Cristo, y una señal pública de que le perteneces. Si no te has bautizado como creyente, habla de ello con un pastor."
+
+[[days]]
+day = 8
+title = "Cuando caes"
+passages = ["1JN.1.5-10", "1JN.2.1-2"]
+note = "Los cristianos seguimos pecando. Cuando pase, no te escondas: confiésalo a Dios, que es fiel para perdonar. Jesús mismo habla al Padre a nuestro favor."
+
+[[days]]
+day = 9
+title = "El Espíritu Santo"
+passages = ["GAL.5.13-26"]
+note = "El Espíritu de Dios vive en cada creyente y hace crecer su fruto en nosotros: amor, alegría, paz y más. ¿Cuál de estos frutos te gustaría ver crecer en tu vida? Pídeselo a Dios."
+
+[[days]]
+day = 10
+title = "Cuéntaselo a alguien"
+passages = ["MRK.5.1-20"]
+note = "Jesús envió al hombre sanado a su casa para contarle a su gente lo que el Señor había hecho por él. ¿A quién podrías contarle esta semana de tu nueva fe? El curso de Evangelia «Comparte tu fe» puede ayudarte."

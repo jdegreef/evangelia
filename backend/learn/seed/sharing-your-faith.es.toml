@@ -1,0 +1,456 @@
+kind = "course"
+slug = "sharing-your-faith"
+language = "es"
+title = "Comparte tu fe"
+summary = "Ocho lecciones breves para hablar de Jesús a otros: el mensaje, tu historia, la oración, buenas preguntas, preguntas difíciles, distintas personas y la invitación a responder."
+level = "beginner"
+passages = ["MAT.28.18-20", "1PE.3.15-16"]
+body = """
+La mayoría de los cristianos quiere hablarles a otros de Jesús, y la mayoría sentimos que no sabemos cómo. Este curso es para ti si alguna vez has pensado: *no sabría qué decir.*
+
+En ocho lecciones aprenderás el mensaje del evangelio con palabras sencillas, cómo contar tu propia historia, cómo orar por personas con nombre y apellido, cómo empezar una conversación, cómo responder preguntas difíciles con amabilidad, cómo hablar con la familia, los compañeros de trabajo y amigos de otras religiones, y cómo invitar a alguien a responder.
+
+Cada lección dura unos quince minutos. Lee los pasajes, estudia la lección y responde unas pocas preguntas. Inicia sesión con tu cuenta de Open Word Bible para guardar tu avance y recibir un certificado al terminar.
+
+No necesitas ser experto. Los primeros discípulos eran pescadores. Lo que tenían era a Jesús, y una historia que contar.
+"""
+
+[[lessons]]
+slug = "why-share"
+title = "¿Por qué compartir?"
+summary = "Jesús envía a su pueblo, y el amor por los demás nos mueve a hablar."
+minutes = 12
+passages = ["MAT.28.18-20", "2CO.5.14-20", "ROM.10.13-15"]
+body = """
+## Jesús nos envía
+
+Después de su resurrección, Jesús reunió a sus discípulos y les dijo que se le había dado toda autoridad en el cielo y en la tierra. Con esa autoridad los envió: vayan y hagan discípulos de todas las naciones, bautizándolos y enseñándoles a guardar todo lo que él había mandado. Y prometió estar con ellos todos los días (Mateo 28:18–20).
+
+Ese mandato no era solo para los once. Atraviesa cada generación de sus seguidores. Si perteneces a Jesús, eres enviado.
+
+## El amor nos impulsa
+
+Pablo escribe: «Es el amor de Cristo lo que nos impulsa» (2 Corintios 5:14). Él había sido enemigo de la iglesia, y Dios lo reconcilió. Ahora se llama a sí mismo embajador: alguien que lleva un mensaje de parte de un rey.
+
+Compartimos el evangelio porque lo hemos recibido. Si encontraras la cura de una enfermedad que está matando a tus amigos, no te la guardarías.
+
+## Alguien tiene que hablar
+
+En Romanos 10, Pablo hace una cadena de preguntas sencillas: ¿cómo invocarán a alguien en quien no han creído? ¿Cómo creerán en alguien de quien no han oído? ¿Cómo oirán si nadie les habla?
+
+Dios pudo haber elegido cualquier manera de difundir la noticia. Eligió a personas. Alguien te lo contó a ti, o escribió lo que leíste. Ahora te toca a ti.
+
+## No solos, ni con nuestras propias fuerzas
+
+Compartir la fe no es un trabajo de ventas, y los resultados no dependen de ti. Dios abre los corazones. Nuestra parte es ser fieles: vivir, orar y hablar. El resto del curso te ayudará con cada una.
+
+**Esta semana:** escribe los nombres de tres a cinco personas de tu vida que todavía no siguen a Jesús. Usarás esta lista en las próximas lecciones.
+"""
+
+[[lessons.questions]]
+prompt = "En Mateo 28, ¿con qué base envía Jesús a sus discípulos?"
+choices = ["Su preparación y experiencia", "Toda la autoridad en el cielo y en la tierra que se le ha dado a él", "La aprobación de los líderes religiosos"]
+answer = 1
+explanation = "Jesús empieza con su propia autoridad y termina con la promesa de estar con ellos todos los días."
+
+[[lessons.questions]]
+prompt = "¿Cómo se llama Pablo a sí mismo y a los demás creyentes en 2 Corintios 5?"
+choices = ["Jueces", "Embajadores de Cristo", "Filósofos"]
+answer = 1
+explanation = "Un embajador lleva el mensaje de un rey. El mensaje es: reconcíliense con Dios."
+
+[[lessons.questions]]
+prompt = "¿Quién hace que alguien llegue a la fe?"
+choices = ["Dios, que abre los corazones; nosotros somos fieles en hablar", "Nosotros, si nuestros argumentos son buenos", "Nadie: es cuestión de suerte"]
+answer = 0
+explanation = "Nosotros plantamos y regamos; Dios da el crecimiento (1 Corintios 3:6–7). Eso nos libera de la presión."
+
+[[lessons]]
+slug = "the-message"
+title = "El mensaje en cuatro palabras"
+summary = "Dios, pecado, Jesús, respuesta: el evangelio que puedes explicar en una servilleta."
+minutes = 15
+passages = ["1CO.15.1-8", "ROM.3.21-26", "ROM.6.23", "EPH.2.8-10"]
+body = """
+Antes de compartir el evangelio, necesitas poder decir qué es. Pablo lo resumió como «lo primero y más importante»: que Cristo murió por nuestros pecados de acuerdo con las Escrituras, que fue sepultado, que resucitó al tercer día y que se apareció a muchos testigos (1 Corintios 15:3–8).
+
+Una manera sencilla de recordar toda la historia es con cuatro palabras.
+
+## 1. Dios
+
+Dios nos hizo a nosotros y a todo lo que existe. Es bueno, santo y justo, y nos creó para conocerlo y vivir en su amor. Le pertenecemos.
+
+## 2. Pecado
+
+Nos hemos alejado de Dios. Cada uno de nosotros ha seguido su propio camino. Como dice Pablo: «Todos han pecado, y a todos les falta la gloria de Dios» (Romanos 3:23). El pecado no es solo mala conducta; es una relación rota. Su resultado es la muerte y la separación de Dios (Romanos 6:23).
+
+## 3. Jesús
+
+Dios no nos dejó ahí. Envió a su Hijo. Jesús vivió la vida que nosotros debimos vivir, murió en la cruz en nuestro lugar cargando nuestro pecado, y resucitó de entre los muertos. Gracias a él, Dios puede ser justo y a la vez el que perdona (Romanos 3:26).
+
+## 4. Respuesta
+
+La salvación es un regalo, recibido por gracia mediante la fe, no ganado por buenas obras (Efesios 2:8–9). Dios llama a todos a apartarse del pecado (arrepentirse) y confiar en Jesús como Salvador y Señor. Quien lo hace es perdonado, hecho nuevo y recibido en la familia de Dios.
+
+## Practica
+
+Intenta decir los cuatro puntos en voz alta en dos minutos, con tus propias palabras. Si te ayuda, dibújalos como cuatro imágenes sencillas: una corona o el sol (Dios), un abismo (pecado), una cruz que cruza el abismo (Jesús) y una persona que lo atraviesa (respuesta).
+
+Que todo gire en torno a Jesús. La gente puede discutir muchas cosas; el centro de nuestro mensaje es una persona, que murió y resucitó.
+
+Cuando estés listo para explicárselo a alguien, usa una de las presentaciones sencillas de Evangelia: [el camino de Romanos](/es/share/romans-road/), [la gran historia](/es/share/the-big-story/) o [Juan 3:16](/es/share/john-3-16/). Cada una se puede enviar como tarjeta por WhatsApp.
+"""
+
+[[lessons.questions]]
+prompt = "Según 1 Corintios 15, ¿qué es «lo primero y más importante»?"
+choices = ["Que Cristo murió por nuestros pecados, fue sepultado, resucitó al tercer día y se apareció a testigos", "Que guardemos el sábado", "Que nos unamos a una iglesia antes de creer"]
+answer = 0
+explanation = "El resumen de Pablo se centra en la muerte y la resurrección de Jesús."
+
+[[lessons.questions]]
+prompt = "Según Romanos 6:23, ¿cuál es el regalo de Dios?"
+choices = ["Riqueza y salud", "La vida eterna en Cristo Jesús nuestro Señor", "Una vida larga en la tierra"]
+answer = 1
+explanation = "La paga del pecado es muerte, pero el regalo de Dios es vida eterna en Cristo Jesús."
+
+[[lessons.questions]]
+prompt = "Según Efesios 2:8–9, ¿cómo se salva una persona?"
+choices = ["Haciendo más obras buenas que malas", "Por gracia mediante la fe, como regalo de Dios", "Naciendo en una familia cristiana"]
+answer = 1
+explanation = "La salvación no viene de nosotros ni de nuestras obras, para que nadie se jacte. Las buenas obras vienen después como fruto (versículo 10)."
+
+[[lessons]]
+slug = "your-story"
+title = "Cuenta tu propia historia"
+summary = "Cómo contar en tres minutos lo que Jesús ha hecho por ti."
+minutes = 15
+passages = ["ACT.26.1-29", "MRK.5.18-20", "1PE.3.15-16"]
+body = """
+Cuando Jesús sanó al hombre de la región de los gerasenos, el hombre le rogó que lo dejara ir con él. Jesús le dijo que no: «Vete a tu casa, con tu gente, y cuéntales todo lo que el Señor ha hecho por ti» (Marcos 5:19). No necesitaba un título en teología. Tenía una historia.
+
+Tu historia es una de las formas más naturales de hablar de Jesús. La gente puede discutir una idea; es más difícil discutir lo que te pasó a ti.
+
+## Una forma sencilla
+
+Cuando Pablo estuvo ante el rey Agripa (Hechos 26), contó su historia en tres partes. Tú puedes usar la misma forma:
+
+1. **Antes:** cómo era tu vida, qué buscabas o en qué confiabas.
+2. **Cómo:** cómo llegaste a confiar en Jesús. A quién o qué usó Dios.
+3. **Después:** qué es distinto ahora. Sé honesto: no «se acabaron todos mis problemas», sino lo que Jesús significa para ti hoy.
+
+Si llegaste a la fe de niño, tu «antes» puede ser corto. Está bien. Habla en cambio de un momento en que tu fe se hizo tuya, o en que Jesús te sostuvo en algo difícil.
+
+## Algunos consejos
+
+- **Que dure unos tres minutos.** Siempre puedes decir más si te preguntan.
+- **Que Jesús sea el protagonista.** Tu historia apunta a él, no a ti.
+- **Evita el lenguaje de iglesia.** Palabras como «salvo», «nacer de nuevo» o «santificado» quizá no signifiquen nada para tu amigo. Di lo que quieres decir con palabras cotidianas.
+- **Sé honesto.** No exageres. Una historia verdadera y sencilla es mejor que una dramática que no sea del todo cierta.
+- **Termina con un puente.** Por ejemplo: «¿Te ha pasado algo parecido?» o «¿Tú cómo ves todo esto?»
+
+## Practica
+
+Escribe tu historia en unas 300 palabras, con antes, cómo y después. Luego cuéntasela a un amigo cristiano y pregúntale qué quedó claro y qué no.
+
+Pedro nos dice que estemos siempre listos para dar el motivo de la esperanza que tenemos, con amabilidad y respeto (1 Pedro 3:15–16). Tu historia es parte de ese motivo.
+"""
+
+[[lessons.questions]]
+prompt = "¿Qué le dijo Jesús que hiciera al hombre sanado en Marcos 5?"
+choices = ["Seguirlo al siguiente pueblo", "Ir a su casa y contar a su gente todo lo que el Señor había hecho por él", "Guardarlo en secreto"]
+answer = 1
+explanation = "Jesús lo envió a casa con una historia que contar, y el hombre la contó por toda la Decápolis."
+
+[[lessons.questions]]
+prompt = "¿Cuál es una forma sencilla, en tres partes, para tu historia?"
+choices = ["Antes, cómo, después", "Problema, argumento, conclusión", "Pasado, presente y futuro de la iglesia"]
+answer = 0
+explanation = "Antes de confiar en Jesús, cómo llegaste a confiar en él y qué es distinto después."
+
+[[lessons.questions]]
+prompt = "¿Quién debe ser el protagonista de tu historia?"
+choices = ["Tú", "La persona que te llevó a la iglesia", "Jesús"]
+answer = 2
+explanation = "Tu historia es una flecha que apunta a Jesús."
+
+[[lessons]]
+slug = "prayer-and-the-spirit"
+title = "La oración y el Espíritu Santo"
+summary = "Ora por personas con nombre y apellido, y confía en el Espíritu que va delante de ti."
+minutes = 12
+passages = ["COL.4.2-6", "JHN.16.7-11", "ACT.1.8", "1TI.2.1-6"]
+body = """
+## Habla con Dios de las personas antes de hablar con las personas de Dios
+
+Pablo pidió a los colosenses que oraran para que Dios abriera una puerta al mensaje y para que él lo diera a conocer con claridad (Colosenses 4:3–4). La evangelización empieza en la oración.
+
+Toma la lista de nombres que escribiste en la lección 1. Ora por cada persona, por su nombre, cada día de esta semana. Algunas cosas por las que puedes orar:
+
+- Que Dios los atraiga a sí mismo (Juan 6:44).
+- Que vean su necesidad y vean a Jesús con claridad.
+- Que Dios te dé oportunidades, y valor para aprovecharlas.
+- Por sus necesidades diarias: trabajo, salud, familia. Luego pregúntales cómo van esas cosas.
+
+## El Espíritu va delante de ti
+
+Jesús dijo a sus discípulos que, cuando viniera el Espíritu Santo, convencería al mundo de pecado, de justicia y de juicio (Juan 16:8). Esa no es nuestra tarea. No podemos hacer que nadie sienta su necesidad de Dios; el Espíritu sí puede.
+
+Antes de ascender, Jesús prometió: «cuando el Espíritu Santo venga sobre ustedes, recibirán poder, y darán testimonio de Mí» (Hechos 1:8). El mismo Espíritu que resucitó a Jesús vive en cada creyente. No vas solo.
+
+## Atento en el camino
+
+Pide a Dios durante el día que te muestre en quién ya está obrando. Muchas veces es el amigo que te pregunta por tu fin de semana, el compañero que pasa por un momento difícil o el vecino que menciona un funeral. Fíjate en ellos.
+
+## Orar con las personas
+
+Una de las cosas más sencillas y poderosas que puedes hacer es ofrecerte a orar por alguien en ese mismo momento. «Siento mucho que estés pasando por eso. ¿Puedo orar por ti?» Pocos dicen que no, y a muchos les conmueve que alguien se preocupe. Sé breve y sencillo, y vuelve a preguntar después: «¿Cómo sigue tu mamá?»
+
+**Esta semana:** ora cada día por los nombres de tu lista, y ofrécete a orar en persona por alguien.
+"""
+
+[[lessons.questions]]
+prompt = "¿Qué pidió Pablo a los colosenses que oraran?"
+choices = ["Que Dios abriera una puerta al mensaje y lo diera a conocer con claridad", "Que ganara todos los debates", "Que terminara la persecución"]
+answer = 0
+explanation = "Colosenses 4:3–4. Pablo dependía de la oración, no de la técnica."
+
+[[lessons.questions]]
+prompt = "Según Juan 16, ¿quién convence al mundo de pecado?"
+choices = ["El predicador", "El Espíritu Santo", "El gobierno"]
+answer = 1
+explanation = "Esa obra le pertenece al Espíritu. Nuestra parte es hablar y amar."
+
+[[lessons.questions]]
+prompt = "¿Cuál es una manera sencilla de empezar a orar con alguien?"
+choices = ["Esperar a que vaya a la iglesia", "Ofrecerte a orar por esa persona en el momento en que comparte una necesidad", "Orar solo en privado"]
+answer = 1
+explanation = "Una oración breve en el momento muestra cariño y abre la puerta a más."
+
+[[lessons]]
+slug = "starting-conversations"
+title = "Cómo empezar conversaciones"
+summary = "Aprende de cómo habló Jesús con la mujer junto al pozo: fíjate, pregunta, escucha."
+minutes = 15
+passages = ["JHN.4.1-42", "COL.4.5-6"]
+body = """
+Muchos cristianos se bloquean no por lo que van a decir de Jesús, sino por cómo llegar ahí. La conversación de Jesús con una mujer samaritana en Juan 4 es un modelo.
+
+## Jesús empezó con algo cotidiano
+
+Estaba cansado y con sed, y le pidió agua (Juan 4:7). Para hacerlo cruzó barreras sociales: los judíos evitaban a los samaritanos, y los hombres no solían hablar en público con mujeres desconocidas. Empezó con el momento que compartían.
+
+Tú puedes hacer lo mismo. Pregunta por el día de alguien, su trabajo, su familia, qué está leyendo o viendo. Interésate por las personas, no solo por llegar «al punto».
+
+## Pasó de lo cotidiano a lo espiritual
+
+Del agua, Jesús pasó al «agua viva» (versículo 10). Usó lo que tenían delante para señalar algo más profundo. Busca puentes naturales:
+
+- Después de escuchar que alguien tuvo una semana dura: «¿Cómo sigues adelante cuando las cosas están así?»
+- Cuando alguien menciona una pérdida: «¿Qué crees que pasa después de morir?»
+- Cuando te preguntan por tu fin de semana: menciona la iglesia y lo que escuchaste allí.
+
+## Hizo preguntas y escuchó
+
+Jesús dejó hablar a la mujer y respondió a sus objeciones. Las buenas preguntas abren a las personas. Algunas para probar:
+
+- «¿Tienes alguna creencia espiritual?»
+- «¿Quién crees que fue Jesús?»
+- «Si pudieras hacerle una pregunta a Dios, ¿cuál sería?»
+- «¿Qué tendría que ser verdad para que pensaras en seguir a Jesús?»
+
+Luego escucha. De verdad. Aprenderás lo que le importa a esa persona y te ganarás el derecho a hablar.
+
+## Habló con honestidad de la vida de ella, y de sí mismo
+
+Jesús sacó a la luz con delicadeza la vida de ella (versículos 16–18), y luego le dijo con claridad quién era: el Mesías (versículo 26). Con el tiempo, las conversaciones necesitan llegar a Jesús mismo.
+
+## Que tu conversación sea amable
+
+Pablo dice que aprovechemos cada oportunidad y que nuestra conversación sea «siempre amable y sazonada con sal» (Colosenses 4:5–6). Amable, interesante, honesta.
+
+**Esta semana:** hazle una de las preguntas de arriba a alguien de tu lista, y escucha.
+"""
+
+[[lessons.questions]]
+prompt = "¿Cómo empezó Jesús su conversación con la mujer samaritana?"
+choices = ["Diciéndole que era pecadora", "Pidiéndole agua", "Citando la ley de Moisés"]
+answer = 1
+explanation = "Empezó con un momento cotidiano y compartido, y cruzó barreras sociales para hacerlo."
+
+[[lessons.questions]]
+prompt = "¿Qué usó Jesús como puente hacia lo espiritual?"
+choices = ["El agua, que se convirtió en «agua viva»", "El clima", "Un milagro de panes"]
+answer = 0
+explanation = "Pasó del agua del pozo al agua viva que él da."
+
+[[lessons.questions]]
+prompt = "Según Colosenses 4:6, ¿cómo debe ser nuestra conversación?"
+choices = ["Ingeniosa, ganando cada discusión", "Amable y sazonada con sal", "Breve y directa"]
+answer = 1
+explanation = "Amable e interesante, para saber cómo responder a cada persona."
+
+[[lessons]]
+slug = "hard-questions"
+title = "Responder preguntas difíciles"
+summary = "Amabilidad, respeto, honestidad, y siempre volver a Jesús."
+minutes = 15
+passages = ["1PE.3.15-16", "2TI.2.24-26", "ACT.17.16-34", "JUD.1.22"]
+body = """
+Tarde o temprano, alguien te hará una pregunta difícil. ¿Y el sufrimiento? ¿Y las otras religiones? ¿No está la Biblia llena de errores? ¿Cómo sabes que Jesús resucitó?
+
+## Estar listos, y ser amables
+
+Pedro escribe: estén siempre listos para dar el motivo de la esperanza que tienen, pero háganlo con amabilidad y respeto (1 Pedro 3:15–16). Las dos mitades importan. Una respuesta verdadera dada con desprecio no es una respuesta cristiana.
+
+Pablo le dice a Timoteo que el siervo del Señor no debe ser peleador, sino amable con todos, corrigiendo con mansedumbre a los que se oponen (2 Timoteo 2:24–25). La meta no es ganar una discusión, sino ganar a una persona.
+
+## Pregunta qué hay detrás de la pregunta
+
+Algunas preguntas son intelectuales; otras nacen del dolor. «¿Cómo puede un Dios bueno permitir el sufrimiento?» puede significar «¿Por qué murió mi hijo?» Pregunta: «Es una gran pregunta. ¿Qué te hace preguntarlo?» Luego escucha. La respuesta puede cambiar todo lo que digas.
+
+## Está bien decir «no sé»
+
+No necesitas tener todas las respuestas. Di: «Buena pregunta. No lo sé, pero me gustaría averiguarlo. ¿Lo hablamos otra vez la próxima semana?» Luego haz tu tarea. La sección de Preguntas de Evangelia es un buen lugar para empezar.
+
+## Vuelve a Jesús
+
+Muchas preguntas terminan llevando a una sola: ¿quién es Jesús, y resucitó de entre los muertos? Si Jesús resucitó, es quien dijo ser, y eso cambia cómo enfrentamos todas las demás preguntas. En Atenas, Pablo dialogó con los filósofos en sus propios términos, pero terminó con la resurrección (Hechos 17:31).
+
+## Tres preguntas comunes, en breve
+
+- **«¿No son iguales todas las religiones?»** Hacen afirmaciones muy distintas sobre Dios, el pecado y la salvación. La afirmación de Jesús es única: que Dios mismo vino a rescatarnos, por gracia, no por nuestro esfuerzo.
+- **«¿Por qué hay sufrimiento?»** La Biblia no lo esconde. Dios entró en nuestro sufrimiento en Jesús y promete ponerle fin. La cruz muestra que no está lejos.
+- **«¿Puedo confiar en la Biblia?»** Tenemos muchos más manuscritos antiguos del Nuevo Testamento que de otras obras de la antigüedad, y sus relatos sobre Jesús se escribieron cuando aún vivían testigos de los hechos.
+
+Sean misericordiosos con los que vacilan (Judas 22). La duda no es el fin de la fe; muchas veces es el camino hacia ella.
+"""
+
+[[lessons.questions]]
+prompt = "Según 1 Pedro 3:15–16, ¿cómo debemos dar el motivo de nuestra esperanza?"
+choices = ["En voz alta y con seguridad", "Con amabilidad y respeto", "Solo si somos pastores"]
+answer = 1
+explanation = "Pedro une el estar listos con la amabilidad y el respeto."
+
+[[lessons.questions]]
+prompt = "¿Cuál es una buena primera respuesta a una pregunta difícil?"
+choices = ["Dar enseguida una respuesta larga", "Preguntar qué hay detrás de la pregunta, y escuchar", "Cambiar de tema"]
+answer = 1
+explanation = "Muchas preguntas traen dolor o una historia personal. Entender viene antes de responder."
+
+[[lessons.questions]]
+prompt = "¿Qué debes hacer si no sabes la respuesta?"
+choices = ["Inventar algo", "Admitirlo, y ofrecer averiguarlo y volver a hablar", "Terminar la amistad"]
+answer = 1
+explanation = "La honestidad genera confianza, y una conversación futura mantiene la puerta abierta."
+
+[[lessons]]
+slug = "different-people"
+title = "Distintas personas, distintas conversaciones"
+summary = "Familia, compañeros de trabajo y amigos de otras religiones: el mismo evangelio, otro punto de partida."
+minutes = 15
+passages = ["1CO.9.19-23", "ACT.17.22-31"]
+body = """
+Pablo escribió: «Me he hecho todo para todos, para que, de una manera o de otra, salve a algunos» (1 Corintios 9:22). Nunca cambió el mensaje. Cambió el punto de partida, para que la gente pudiera escucharlo.
+
+## La familia
+
+La familia suele vernos en nuestros peores momentos, así que aquí nuestra vida habla más fuerte. Ten paciencia. Pide perdón cuando te equivoques. Sirve sin segundas intenciones. Busca momentos sinceros en vez de forzar una conversación en una comida de fiesta. Ora por ellos a largo plazo. Mira la guía [Hablar con la familia](/es/share/talking-with-family/).
+
+## Compañeros de trabajo
+
+En el trabajo, la confianza se construye poco a poco con buen trabajo, amabilidad y honestidad. Respeta las normas de tu lugar de trabajo y el tiempo de tus compañeros. Sé abierto cuando te pregunten por tu fin de semana o cómo enfrentas el estrés, y ten lista una versión breve de tu historia. Mira [Hablar con un compañero de trabajo](/es/share/talking-with-a-coworker/).
+
+## Amigos de otras religiones
+
+Empieza por aprender. Pregúntale a tu amigo qué cree y qué significa para él, y escucha con atención. Muestra respeto por la persona aunque no estés de acuerdo. Busca puntos en común y luego habla con claridad de Jesús: quién es, su muerte y su resurrección. En Atenas, Pablo empezó con un altar dedicado «A un dios desconocido» y terminó con Jesús resucitado (Hechos 17:23, 31). Mira [Hablar con un amigo musulmán](/es/share/talking-with-a-muslim-friend/) como ejemplo.
+
+## Amigos sin fe
+
+Mucha gente nunca ha pensado en serio en Dios. Aquí las preguntas son tus aliadas: «¿Qué crees que le da sentido a la vida?» «¿Quién crees que fue Jesús?» Invítalos a leer uno de los Evangelios contigo. El plan de Evangelia [Conoce a Jesús: 7 días en Juan](/es/plans/meet-jesus/) es un buen comienzo.
+
+## Un mensaje, muchas puertas
+
+Hables con quien hables, el centro del mensaje es el mismo: Dios, pecado, Jesús, respuesta. Ama a la persona que tienes delante, y deja que la conversación se ajuste a ella.
+
+**Esta semana:** elige una guía que encaje con alguien de tu lista, y léela dos veces.
+"""
+
+[[lessons.questions]]
+prompt = "¿Qué cambiaba Pablo cuando hablaba con distintas personas?"
+choices = ["El mensaje mismo", "El punto de partida, para que oyeran el mismo mensaje", "Nada: decía las mismas palabras a todos"]
+answer = 1
+explanation = "Se hizo todo para todos, pero el evangelio que predicaba seguía siendo el mismo."
+
+[[lessons.questions]]
+prompt = "¿Cómo empezó Pablo a hablar a los atenienses?"
+choices = ["Burlándose de sus ídolos", "Con un altar que había visto, dedicado «A un dios desconocido»", "Citando la ley de Moisés"]
+answer = 1
+explanation = "Empezó con algo que ellos conocían y terminó con la resurrección de Jesús (Hechos 17:23, 31)."
+
+[[lessons.questions]]
+prompt = "¿Cuál es un buen primer paso con un amigo de otra religión?"
+choices = ["Preguntarle qué cree y escuchar con atención", "Decirle que está equivocado", "Evitar el tema por completo"]
+answer = 0
+explanation = "Escuchar muestra respeto y te ayuda a hablar de Jesús con claridad después."
+
+[[lessons]]
+slug = "inviting-a-response"
+title = "Invitar a responder"
+summary = "Cómo preguntarle a alguien si quiere seguir a Jesús, y qué viene después."
+minutes = 15
+passages = ["ROM.10.9-13", "ACT.2.36-42", "MAT.28.19-20", "LUK.15.1-10"]
+body = """
+## No tengas miedo de preguntar
+
+En algún momento, lo más amoroso que puedes hacer es preguntar: «¿Hay algo que te impida confiar en Jesús hoy?» Mucha gente nunca ha escuchado esa pregunta.
+
+Cuando Pedro predicó en Pentecostés, la multitud preguntó: «Hermanos, ¿qué debemos hacer?» Él respondió con claridad: arrepiéntanse y bautícense en el nombre de Jesucristo para el perdón de los pecados (Hechos 2:37–38).
+
+## Qué significa responder
+
+Pablo escribe que si declaras con tus labios que Jesús es Señor y crees en tu corazón que Dios lo resucitó de entre los muertos, serás salvo (Romanos 10:9). Responder a Jesús significa:
+
+- **Reconocer** que hemos pecado y necesitamos perdón.
+- **Creer** que Jesús murió por nuestros pecados y resucitó.
+- **Volverse** de nuestro propio camino y confiar en Jesús como Señor.
+
+No hay palabras mágicas. Pero a menudo ayuda orar juntos. Podrías decir: «¿Te gustaría orar ahora y decírselo a Dios? Puedes usar tus propias palabras, o yo puedo decir una oración y tú repetirla si expresa lo que quieres decir.»
+
+## Si dicen «todavía no»
+
+Está bien. Agradece su honestidad. Pregunta qué los detiene, sigue orando y sigue siendo su amigo. Mucha gente tarda años. Nunca hagas que tu amistad dependa de su respuesta.
+
+## Si dicen que sí
+
+Hay alegría en el cielo (Lucas 15:7, 10), y también debe haberla en ti. Luego ayúdales a dar los siguientes pasos que Jesús dio en Mateo 28: hacerse discípulos, bautizarse y aprender a obedecerle. En la práctica:
+
+- **Lean la Biblia juntos.** Empiecen con el Evangelio de Juan. Los planes de lectura de Evangelia pueden ayudar.
+- **Preséntales una iglesia**, y acompáñalos la primera vez.
+- **Hablen del bautismo** con un pastor.
+- **Enséñales a orar**, con sencillez y honestidad.
+- **Ayúdales a contárselo a alguien más.** Los nuevos creyentes muchas veces son los mejores evangelistas.
+
+La página [Próximos pasos](/es/next-steps/) de Evangelia y el plan [Primeros pasos: 10 días para nuevos creyentes](/es/plans/first-steps/) están hechos para esto.
+
+## Sigue adelante
+
+Terminaste este curso, pero esto es solo el comienzo. Sigue orando por los nombres de tu lista. Ten lista tu historia. Sigue haciendo buenas preguntas. Y recuerda la promesa de Jesús: «yo mismo estoy con ustedes todos los días, hasta el fin de la era» (Mateo 28:20).
+"""
+
+[[lessons.questions]]
+prompt = "¿Qué le dijo Pedro a la multitud en Pentecostés?"
+choices = ["Arrepiéntanse y bautícense en el nombre de Jesucristo", "Vayan a casa y piénsenlo un año", "Ofrezcan un sacrificio en el templo"]
+answer = 0
+explanation = "Hechos 2:38. La respuesta al evangelio es el arrepentimiento y la fe, que se expresan en el bautismo."
+
+[[lessons.questions]]
+prompt = "Según Romanos 10:9, ¿qué debe creer una persona en su corazón?"
+choices = ["Que es una buena persona", "Que Dios resucitó a Jesús de entre los muertos", "Que todas las religiones llevan a Dios"]
+answer = 1
+explanation = "Declarar que Jesús es Señor y creer que Dios lo resucitó de entre los muertos."
+
+[[lessons.questions]]
+prompt = "¿Cómo debes responder si tu amigo dice «todavía no»?"
+choices = ["Dejar de ser su amigo", "Presionarlo hasta que acepte", "Agradecerle, seguir orando y seguir siendo su amigo"]
+answer = 2
+explanation = "Nuestra amistad no es una estrategia. Dios obra a su tiempo."

@@ -20,6 +20,9 @@
 		['/share/', m.nav_share],
 		['/articles/', m.nav_articles],
 		['/guides/', m.nav_guides],
+		['/courses/', m.nav_courses],
+		['/plans/', m.nav_plans],
+		['/presentations/', m.nav_presentations],
 		['/library/', m.nav_library],
 		['/about/', m.nav_about]
 	] as const;

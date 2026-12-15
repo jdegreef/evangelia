@@ -9,6 +9,7 @@ Environment:
   OWB_API_URL           Open Word Bible's API, which owns sign-in (default https://api.openwordbible.org)
   OWB_API_KEY           Evangelia's key for Open Word Bible's API (X-OWB-Key)
   ADMIN_EMAILS          comma-separated Open Word Bible accounts allowed to edit content
+  SITE_URL              the public site (default https://evangelia.life)
   SENTRY_DSN            optional error monitoring
   SITE_URL              the public site, for links in emails (default https://evangelia.life)
   API_URL               this API's public URL, for one-click unsubscribe (default https://api.evangelia.life)
@@ -44,6 +45,7 @@ if host := os.environ.get("RENDER_EXTERNAL_HOSTNAME"):
     ALLOWED_HOSTS.append(host)
 
 INSTALLED_APPS = [
+    "editorial",  # before admin: its login page points to Open Word Bible sign-in
     "django.contrib.admin",
     "django.contrib.auth",
     "django.contrib.contenttypes",
@@ -57,6 +59,7 @@ INSTALLED_APPS = [
     "accounts",
     "content",
     "apologetics",
+    "learn",
     "scripture",
     "search",
     "newsletter",
@@ -88,6 +91,7 @@ TEMPLATES = [
                 "django.template.context_processors.request",
                 "django.contrib.auth.context_processors.auth",
                 "django.contrib.messages.context_processors.messages",
+                "editorial.context.editor_url",
             ]
         },
     }
@@ -181,6 +185,9 @@ OWB_API_URL = os.environ.get("OWB_API_URL", "https://api.openwordbible.org").rst
 OWB_API_KEY = os.environ.get("OWB_API_KEY", "")
 OWB_TOKEN_CACHE_SECONDS = 300
 ADMIN_EMAILS = [e.lower() for e in env_list("ADMIN_EMAILS")]
+
+# The public site, for links back from the API and the admin.
+SITE_URL = os.environ.get("SITE_URL", "https://evangelia.life").rstrip("/")
 
 CACHES = {"default": {"BACKEND": "django.core.cache.backends.locmem.LocMemCache"}}
 
