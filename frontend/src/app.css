@@ -1,51 +1,714 @@
 @import 'tailwindcss';
 
+/* Evangelia's look is the family's: Open Word Bible, Logia and Ochorus share
+   one design system (their style guides: ochorus/STYLE_GUIDE.md and
+   open-word-bible/web/style.css). The same faces, the same paper and
+   lamplight grounds, type scale, radii and component shapes. What is
+   Evangelia's own is the accent: the family palette's oxblood where Open
+   Word Bible and Ochorus use indigo (Logia strikes its mark in gold), with
+   the family's gold beside it. Change a shared value in the sister sites
+   first; never hardcode a colour in a component, use a token. */
+
+/* Faces (SIL OFL, self-hosted by fontsource): Fraunces for headings and the
+   wordmark, Hanken Grotesk for the interface, Gentium Book Plus for reading
+   text and Scripture, as on Open Word Bible. */
+@import '@fontsource-variable/fraunces';
+@import '@fontsource-variable/hanken-grotesk';
+@import '@fontsource/gentium-book-plus/400.css';
+@import '@fontsource/gentium-book-plus/400-italic.css';
+@import '@fontsource/gentium-book-plus/700.css';
+
 @theme {
-	--font-serif: 'Iowan Old Style', 'Palatino Linotype', Palatino, Georgia, serif;
-	--color-ink: #1f2430;
-	--color-accent: #9a3b26;
-	--color-paper: #fbf8f3;
+	--font-display: 'Fraunces Variable', 'Gentium Book Plus', Georgia, 'Times New Roman', serif;
+	--font-serif: 'Gentium Book Plus', Georgia, 'Times New Roman', serif;
+	--font-sans: 'Hanken Grotesk Variable', ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
 }
 
+/* Semantic tokens as Tailwind utilities (bg-surface, text-muted, border-line…). */
+@theme inline {
+	--color-bg: var(--bg);
+	--color-surface: var(--surface);
+	--color-surface-2: var(--surface-2);
+	--color-text: var(--text);
+	--color-muted: var(--muted);
+	--color-line: var(--line);
+	--color-line-strong: var(--line-strong);
+	--color-accent: var(--accent);
+	--color-accent-contrast: var(--accent-contrast);
+	--color-accent-soft: var(--accent-soft);
+	--color-accent-soft-border: var(--accent-soft-border);
+	--color-gold: var(--gold);
+	--radius-card: 12px;
+	--radius-sm: 9px;
+
+	/* The family type scale: modular ratio 1.25, anchored at 1rem. */
+	--text-eyebrow: 0.75rem;
+	--text-eyebrow--line-height: 1.4;
+	--text-small: 0.875rem;
+	--text-small--line-height: 1.5;
+	--text-body: 1rem;
+	--text-body--line-height: 1.65;
+	--text-h3: 1.25rem;
+	--text-h3--line-height: 1.3;
+	--text-h2: 1.563rem;
+	--text-h2--line-height: 1.2;
+	--text-h1: 1.953rem;
+	--text-h1--line-height: 1.15;
+}
+
+/* Colour modes, the family's paper and lamplight grounds. With no choice the
+   page follows the device's light or dark setting, as Open Word Bible does. */
+:root {
+	color-scheme: light;
+	--header-h: 64px;
+	--fast: 150ms;
+	--bg: #faf6ef;
+	--surface: #ffffff;
+	--surface-2: #f4eee3;
+	--text: #221c15;
+	--muted: #6e6358;
+	--line: #e8dfcf;
+	--line-strong: #968462;
+	/* Evangelia's accent: the family palette's oxblood (Ochorus --hue-oxblood). */
+	--accent: #8a2f2a;
+	--accent-contrast: #ffffff;
+	--accent-soft: #f7e7e3;
+	--accent-soft-border: #ecd0c9;
+	/* Gold is ornament (eyebrows, hairlines, the hero wash), darkened to AA as text. */
+	--gold: #8a6114;
+	--shadow-card: 0 6px 20px -12px rgb(90 70 40 / 0.35);
+	--shadow-pop: 0 14px 36px -8px rgb(90 70 40 / 0.25);
+}
+@media (prefers-color-scheme: dark) {
+	:root {
+		color-scheme: dark;
+		--bg: #16130f;
+		--surface: #201b15;
+		--surface-2: #2a241c;
+		--text: #ece3d4;
+		--muted: #ab9f8b;
+		--line: #2d261d;
+		--line-strong: #7c7060;
+		--accent: #ec958a;
+		--accent-contrast: #16130f;
+		--accent-soft: #33201d;
+		--accent-soft-border: #4f2f2a;
+		--gold: #e0b45c;
+		--shadow-card: 0 6px 20px -12px rgb(0 0 0 / 0.55);
+		--shadow-pop: 0 14px 36px -8px rgb(0 0 0 / 0.55);
+	}
+}
+
+html {
+	-webkit-text-size-adjust: 100%;
+	scroll-padding-top: calc(var(--header-h) + 16px);
+	overflow-x: clip;
+}
 body {
-	background: var(--color-paper);
-	color: var(--color-ink);
+	margin: 0;
+	background: var(--bg);
+	color: var(--text);
+	font: 17px/1.6 var(--font-sans);
+	-webkit-font-smoothing: antialiased;
+}
+a {
+	color: var(--accent);
+	text-underline-offset: 3px;
+}
+:focus-visible {
+	outline: 2px solid var(--accent);
+	outline-offset: 2px;
+}
+h1,
+h2,
+h3 {
+	font-family: var(--font-display);
+	font-weight: 600;
+	line-height: 1.2;
+	letter-spacing: -0.01em;
+	text-wrap: balance;
 }
 
-.prose-body p,
-.prose-body ul,
-.prose-body ol,
-.prose-body blockquote {
-	margin: 0 0 1rem;
-	line-height: 1.7;
+/* The page column, as Open Word Bible's .wrap. */
+.wrap {
+	max-width: 1160px;
+	margin-inline: auto;
+	padding-inline: 20px;
 }
-.prose-body h2 {
-	font-size: 1.4rem;
+
+/* Header: sticky, a translucent surface with a hairline under it; the brand
+   at the start, the sections as pills, the tools at the end. */
+header.site {
+	position: sticky;
+	top: 0;
+	z-index: 40;
+	border-bottom: 1px solid var(--line);
+	background: color-mix(in srgb, var(--surface-2) 90%, transparent);
+	-webkit-backdrop-filter: saturate(1.4) blur(12px);
+	backdrop-filter: saturate(1.4) blur(12px);
+}
+header.site .bar {
+	display: flex;
+	align-items: center;
+	gap: 16px;
+	height: var(--header-h);
+}
+.brand {
+	display: inline-flex;
+	align-items: center;
+	gap: 10px;
+	flex: none;
+	color: var(--text);
+	text-decoration: none;
+	white-space: nowrap;
+}
+.brand-name {
+	font-family: var(--font-display);
+	font-size: 21px;
 	font-weight: 600;
-	margin: 2rem 0 0.75rem;
+	letter-spacing: -0.01em;
 }
-.prose-body ul {
-	list-style: disc;
-	padding-left: 1.5rem;
+.mark rect {
+	fill: var(--accent);
 }
-.prose-body ol {
-	list-style: decimal;
-	padding-left: 1.5rem;
+.mark path {
+	fill: var(--bg);
 }
-.prose-body blockquote {
-	border-left: 3px solid var(--color-accent);
-	padding-left: 1rem;
+.mark .cross {
+	fill: none;
+	stroke: var(--accent);
+}
+header.site nav.primary {
+	flex: 1;
+	display: flex;
+	justify-content: center;
+}
+.nav-list {
+	display: flex;
+	align-items: center;
+	gap: 4px;
+	list-style: none;
+	margin: 0;
+	padding: 0;
+}
+.nav-link {
+	display: inline-flex;
+	align-items: center;
+	padding: 6px 13px;
+	border-radius: 999px;
+	color: var(--muted);
+	font-size: 15.5px;
+	line-height: 24px;
+	text-decoration: none;
+	white-space: nowrap;
+	transition:
+		color var(--fast) ease,
+		background-color var(--fast) ease;
+}
+.nav-link:hover {
+	color: var(--text);
+	background: var(--accent-soft);
+}
+.nav-link[aria-current] {
+	color: var(--accent);
+	font-weight: 600;
+	background: var(--accent-soft);
+	box-shadow: inset 0 0 0 1.5px var(--accent);
+}
+header.site .tools {
+	display: flex;
+	align-items: center;
+	gap: 8px;
+	flex: none;
+	margin-inline-start: auto;
+}
+.tool-btn {
+	display: inline-grid;
+	place-items: center;
+	min-width: 38px;
+	height: 38px;
+	padding: 0 12px;
+	border: 1px solid var(--line);
+	border-radius: 999px;
+	background: var(--surface);
+	color: var(--text);
+	font: inherit;
+	font-size: 14.5px;
+	font-weight: 600;
+	text-decoration: none;
+	cursor: pointer;
+	transition:
+		color var(--fast) ease,
+		border-color var(--fast) ease;
+}
+.tool-btn:hover,
+.tool-btn[aria-expanded='true'] {
+	color: var(--accent);
+	border-color: var(--line-strong);
+}
+.lang-code {
+	font-size: 12.5px;
+	letter-spacing: 0.04em;
+}
+.menu-btn {
+	display: none;
+	padding: 0;
+}
+@media (max-width: 1023.98px) {
+	.menu-btn {
+		display: inline-grid;
+	}
+	header.site nav.primary {
+		display: none;
+		position: absolute;
+		inset-inline: 0;
+		top: var(--header-h);
+		padding: 12px 20px 16px;
+		background: var(--surface);
+		border-bottom: 1px solid var(--line);
+		box-shadow: var(--shadow-pop);
+	}
+	header.site nav.primary.open {
+		display: block;
+	}
+	.nav-list {
+		flex-direction: column;
+		align-items: stretch;
+	}
+	.nav-link {
+		padding: 10px 14px;
+		font-size: 16.5px;
+	}
+}
+
+/* Footer: an accent-to-gold hairline, then the columns, then one small line. */
+footer.site {
+	position: relative;
+	background: var(--surface-2);
+	margin-top: 96px;
+	padding: 52px 0 28px;
+	font-size: 15px;
+}
+footer.site::before {
+	content: '';
+	position: absolute;
+	top: 0;
+	inset-inline: 0;
+	height: 2px;
+	background: linear-gradient(90deg, var(--accent) 0%, var(--accent) 55%, var(--gold) 100%);
+}
+:dir(rtl) footer.site::before {
+	background: linear-gradient(-90deg, var(--accent) 0%, var(--accent) 55%, var(--gold) 100%);
+}
+footer.site h2 {
+	font-family: var(--font-sans);
+	font-size: 12px;
+	font-weight: 700;
+	text-transform: uppercase;
+	letter-spacing: 0.08em;
+	color: var(--muted);
+	margin: 0 0 14px;
+}
+footer.site ul {
+	list-style: none;
+	padding: 0;
+	margin: 0;
+	display: grid;
+	gap: 9px;
+}
+footer.site ul a {
+	color: var(--text);
+	text-decoration: none;
+}
+footer.site ul a:hover {
+	color: var(--accent);
+	text-decoration: underline;
+}
+footer.site [aria-current] {
+	font-weight: 700;
+}
+.foot-grid {
+	display: grid;
+	grid-template-columns: minmax(0, 1.6fr) repeat(3, minmax(0, 1fr));
+	gap: 32px;
+}
+@media (max-width: 767.98px) {
+	.foot-grid {
+		grid-template-columns: repeat(2, minmax(0, 1fr));
+	}
+	.foot-about {
+		grid-column: 1 / -1;
+	}
+}
+.foot-about p {
+	margin: 12px 0 0;
+	max-width: 40ch;
+	color: var(--muted);
+}
+.foot-base {
+	display: flex;
+	flex-wrap: wrap;
+	justify-content: space-between;
+	gap: 8px 24px;
+	border-top: 1px solid var(--line);
+	margin-top: 36px;
+	padding-top: 20px;
+	color: var(--muted);
+	font-size: 13px;
+}
+.foot-base p {
+	margin: 0;
+}
+
+/* Buttons: one solid call, one outline (Open Word Bible's .button). */
+.button {
+	display: inline-flex;
+	align-items: center;
+	justify-content: center;
+	gap: 8px;
+	background: var(--accent);
+	color: var(--accent-contrast);
+	padding: 11px 20px;
+	border-radius: 999px;
+	border: 1px solid var(--accent);
+	text-decoration: none;
+	font: inherit;
+	font-weight: 600;
+	font-size: 16px;
+	cursor: pointer;
+	box-shadow:
+		inset 0 0 0 1px color-mix(in srgb, var(--gold) 60%, transparent),
+		0 7px 18px -10px var(--accent);
+	transition:
+		transform var(--fast) ease,
+		filter var(--fast) ease;
+}
+.button:hover {
+	transform: translateY(-1px);
+	filter: brightness(1.06);
+}
+.button.ghost {
+	background: var(--surface);
+	color: var(--text);
+	border-color: var(--line-strong);
+	box-shadow: none;
+}
+.button.ghost:hover {
+	border-color: var(--accent);
+	color: var(--accent);
+}
+.actions {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 12px;
+	margin: 0;
+}
+
+/* Pills: topics, filters. Selected = soft fill and an accent edge. */
+.pill {
+	display: inline-flex;
+	align-items: center;
+	padding: 5px 14px;
+	border: 1px solid var(--line-strong);
+	border-radius: 999px;
+	background: var(--surface);
+	color: var(--text);
+	font: inherit;
+	font-size: 14.5px;
+	text-decoration: none;
+	cursor: pointer;
+	transition:
+		color var(--fast) ease,
+		border-color var(--fast) ease,
+		background-color var(--fast) ease;
+}
+.pill:hover {
+	border-color: var(--accent);
+	color: var(--accent);
+}
+.pill[aria-pressed='true'] {
+	background: var(--accent-soft);
+	border-color: var(--accent);
+	color: var(--accent);
+	font-weight: 600;
+}
+
+/* Home: a centred hero on a soft accent-and-gold wash. */
+.hero {
+	position: relative;
+	text-align: center;
+	padding: 88px 0 56px;
+	margin: 0 auto;
+	max-width: 860px;
+	isolation: isolate;
+}
+.hero::before {
+	content: '';
+	position: absolute;
+	z-index: -1;
+	inset: 0 calc(50% - 50vw);
+	pointer-events: none;
+	background:
+		radial-gradient(ellipse 40% 60% at 30% 30%, color-mix(in srgb, var(--accent) 12%, transparent), transparent 70%),
+		radial-gradient(ellipse 35% 55% at 72% 60%, color-mix(in srgb, var(--gold) 12%, transparent), transparent 70%);
+}
+.hero .eyebrow {
+	color: var(--gold);
+	letter-spacing: 0.14em;
+	font-size: 12px;
+	margin-bottom: 18px;
+}
+.hero h1 {
+	font-size: clamp(36px, 6vw, 58px);
+	line-height: 1.08;
+	letter-spacing: -0.02em;
+	margin: 0 auto 20px;
+	max-width: 22ch;
+}
+.hero-sub {
+	font-size: 19px;
+	color: var(--muted);
+	margin: 0 auto 30px;
+	max-width: 60ch;
+}
+.hero .actions {
+	justify-content: center;
+}
+.hero-try {
+	display: flex;
+	flex-wrap: wrap;
+	justify-content: center;
+	align-items: center;
+	gap: 8px 10px;
+	margin: 28px 0 0;
+	font-size: 14px;
+	color: var(--muted);
+}
+.hero-try ul {
+	display: contents;
+	list-style: none;
+}
+
+/* Page heads: an eyebrow, the title, a dek. */
+.eyebrow {
+	font-size: 12.5px;
+	font-weight: 700;
+	text-transform: uppercase;
+	letter-spacing: 0.1em;
+	color: var(--accent);
+	margin: 0 0 12px;
+}
+.eyebrow a {
+	text-decoration: none;
+}
+.dek {
+	font-family: var(--font-serif);
+	font-size: 21px;
+	line-height: 1.5;
+	color: var(--muted);
+	margin: 0;
+}
+.page-head {
+	max-width: 760px;
+	padding: 56px 0 32px;
+}
+.page-head h1 {
+	letter-spacing: -0.02em;
+	font-size: clamp(32px, 5vw, 46px);
+	line-height: 1.15;
+	margin: 0 0 16px;
+}
+
+/* A titled block of a page, with an optional "see all" link. */
+.block {
+	margin: 52px 0 0;
+}
+.block-head {
+	display: flex;
+	align-items: baseline;
+	justify-content: space-between;
+	gap: 16px;
+	margin: 0 0 16px;
+}
+.block-head h2 {
+	font-size: 26px;
+	margin: 0;
+}
+.more {
+	font-weight: 600;
+	font-size: 15px;
+	text-decoration: none;
+	white-space: nowrap;
+}
+.more:hover {
+	text-decoration: underline;
+}
+.empty {
+	color: var(--muted);
 	font-style: italic;
 }
-.prose-body a {
-	color: var(--color-accent);
+
+/* Cards: the article card of Open Word Bible's index. */
+.cards {
+	list-style: none;
+	padding: 0;
+	margin: 0;
+	display: grid;
+	gap: 16px;
+	grid-template-columns: repeat(auto-fill, minmax(min(100%, 300px), 1fr));
+}
+.card {
+	display: flex;
+	flex-direction: column;
+	gap: 8px;
+	height: 100%;
+	box-sizing: border-box;
+	padding: 20px 22px;
+	background: var(--surface);
+	border: 1px solid var(--line);
+	border-radius: var(--radius-card);
+	text-decoration: none;
+	box-shadow: var(--shadow-card);
+	transition:
+		border-color var(--fast) ease,
+		transform var(--fast) ease,
+		box-shadow var(--fast) ease;
+}
+.card:hover {
+	border-color: var(--accent);
+	transform: translateY(-2px);
+	box-shadow: var(--shadow-pop);
+}
+.card-kind {
+	font-size: 11.5px;
+	font-weight: 700;
+	text-transform: uppercase;
+	letter-spacing: 0.09em;
+	color: var(--gold);
+}
+.card-title {
+	font-family: var(--font-display);
+	font-weight: 600;
+	font-size: 21px;
+	letter-spacing: -0.005em;
+	line-height: 1.25;
+	color: var(--text);
+}
+.card-summary {
+	color: var(--muted);
+	font-size: 15px;
+	line-height: 1.55;
+}
+.card-meta {
+	margin-top: auto;
+	padding-top: 6px;
+	font-size: 13px;
+	color: var(--muted);
+}
+
+/* A panel: a quiet surface for a block inside a page. */
+.panel {
+	padding: 24px 26px;
+	background: var(--surface);
+	border: 1px solid var(--line);
+	border-radius: var(--radius-card);
+}
+.panel-label {
+	font-family: var(--font-sans);
+	font-size: 12px;
+	font-weight: 700;
+	text-transform: uppercase;
+	letter-spacing: 0.08em;
+	color: var(--muted);
+	margin: 0 0 14px;
+}
+
+/* Reading text: Gentium, leaded generously, at a comfortable measure. */
+.reading {
+	max-width: 42rem;
+	font-family: var(--font-serif);
+	font-size: 1.18rem;
+	line-height: 1.7;
+}
+.reading p,
+.reading ul,
+.reading ol,
+.reading blockquote {
+	margin: 0 0 1.1rem;
+}
+.reading h2 {
+	font-size: 1.45rem;
+	line-height: 1.25;
+	margin: 2.2rem 0 0.75rem;
+}
+.reading h3 {
+	font-size: 1.2rem;
+	margin: 1.8rem 0 0.5rem;
+}
+.reading ul {
+	list-style: disc;
+	padding-inline-start: 1.5rem;
+}
+.reading ol {
+	list-style: decimal;
+	padding-inline-start: 1.5rem;
+}
+.reading blockquote {
+	border-inline-start: 3px solid var(--gold);
+	padding-inline-start: 1rem;
+	font-style: italic;
+	color: var(--muted);
+}
+.reading a {
+	color: var(--accent);
 	text-decoration: underline;
 }
 
+/* Scripture, as Open Word Bible sets it: verse numbers small and gold. */
+.passage {
+	margin: 0 0 18px;
+	font-family: var(--font-serif);
+	font-size: 1.12rem;
+	line-height: 1.7;
+}
+.passage sup {
+	font-family: var(--font-sans);
+	font-size: 0.62em;
+	font-weight: 700;
+	color: var(--gold);
+	margin-inline-end: 3px;
+}
+.passage cite {
+	display: block;
+	margin-top: 4px;
+	font-family: var(--font-sans);
+	font-size: 14px;
+	font-style: normal;
+	font-weight: 600;
+	color: var(--accent);
+}
+
+@media (prefers-reduced-motion: reduce) {
+	*,
+	*::before,
+	*::after {
+		transition: none !important;
+		animation: none !important;
+	}
+}
+
 @media print {
-	header,
-	footer,
+	header.site,
+	footer.site,
 	.no-print {
 		display: none !important;
+	}
+	body {
+		background: #fff;
+		color: #000;
+	}
+	.card,
+	.panel {
+		box-shadow: none;
 	}
 }

@@ -18,4 +18,4 @@
 </script>
 
 <svelte:head><meta name="robots" content="noindex" /></svelte:head>
-<p class="text-center text-lg">{failed ? m.sign_in_failed() : m.signing_in()}</p>
+<p class="py-24 text-center text-h3 text-muted">{failed ? m.sign_in_failed() : m.signing_in()}</p>
