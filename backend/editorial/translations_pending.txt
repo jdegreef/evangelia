@@ -4,7 +4,6 @@ pt apologetics/library/pt/questions/aliens.md
 pt apologetics/library/pt/questions/animal-suffering.md
 pt apologetics/library/pt/questions/apocrypha.md
 pt apologetics/library/pt/questions/are-the-gospels-reliable.md
-pt apologetics/library/pt/questions/baptism.md
 pt apologetics/library/pt/questions/bible-translations.md
 pt apologetics/library/pt/questions/born-a-christian.md
 pt apologetics/library/pt/questions/can-god-do-anything.md
@@ -14,7 +13,6 @@ pt apologetics/library/pt/questions/church-and-science.md
 pt apologetics/library/pt/questions/copycat-myths.md
 pt apologetics/library/pt/questions/crusades.md
 pt apologetics/library/pt/questions/crutch.md
-pt apologetics/library/pt/questions/denominations.md
 pt apologetics/library/pt/questions/did-jesus-get-it-wrong.md
 pt apologetics/library/pt/questions/evolution.md
 pt apologetics/library/pt/questions/exodus.md
@@ -26,7 +24,6 @@ pt apologetics/library/pt/questions/god-and-man.md
 pt apologetics/library/pt/questions/god-of-the-gaps.md
 pt apologetics/library/pt/questions/good-from-suffering.md
 pt apologetics/library/pt/questions/good-teacher.md
-pt apologetics/library/pt/questions/holy-spirit.md
 pt apologetics/library/pt/questions/how-to-read-the-bible.md
 pt apologetics/library/pt/questions/inspiration.md
 pt apologetics/library/pt/questions/interpretation.md
@@ -51,11 +48,8 @@ pt apologetics/library/pt/questions/virgin-birth.md
 pt apologetics/library/pt/questions/western-religion.md
 pt apologetics/library/pt/questions/what-caused-the-universe.md
 pt apologetics/library/pt/questions/what-is-god-like.md
-pt apologetics/library/pt/questions/what-is-sin.md
-pt apologetics/library/pt/questions/what-is-the-gospel.md
 pt apologetics/library/pt/questions/where-is-god-in-suffering.md
 pt apologetics/library/pt/questions/who-wrote-the-gospels.md
-pt apologetics/library/pt/questions/why-church.md
 pt apologetics/library/pt/questions/why-is-god-hidden.md
 pt apologetics/library/pt/questions/why-pray.md
 pt apologetics/library/pt/questions/why-worship.md
