@@ -16,5 +16,6 @@ urlpatterns = [
     path("api/share/", include("share.urls")),
     path("api/learn/", include("learn.urls")),
     path("api/feedback/", include("feedback.urls")),
+    path("api/prayer/", include("prayer.urls")),
     path("api/editorial/sign-in/", admin_sign_in),
 ]

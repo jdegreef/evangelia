@@ -1,0 +1,139 @@
+kind = "plan"
+slug = "gospel-of-john"
+language = "es"
+title = "El Evangelio de Juan en 21 días"
+summary = "Un capítulo al día por todo el Evangelio de Juan, con una nota breve y una pregunta, para quien quiera descubrir quién es Jesús."
+audience = "seekers"
+body = """
+Juan nos dice por qué escribió su Evangelio: para que los lectores crean que Jesús es el Cristo, el Hijo de Dios, y creyendo tengan vida en Su nombre ([Juan 20:31](owb:JHN.20.31)). Este plan te lleva por todo el libro en tres semanas, un capítulo al día.
+
+No necesitas creer nada para empezar. Lee cada capítulo como leerías el relato de una persona extraordinaria. Luego lee la nota y piensa en la pregunta. Si quieres, pide a Dios, si existe, que te muestre si esto es verdad.
+
+Si surge alguna pregunta en el camino, búscala en nuestra sección de [Preguntas](/questions/). Cuando termines, el curso sobre [la resurrección](/courses/) examina la evidencia del hecho al que conduce el Evangelio de Juan.
+"""
+
+[[days]]
+day = 1
+title = "La Palabra se hizo carne"
+passages = ["JHN.1"]
+note = "Juan comienza antes del principio, con el Verbo que estaba con Dios y era Dios, y que se hizo ser humano. Al leer todo el Evangelio, sigue preguntándote: ¿quién es este hombre?"
+
+[[days]]
+day = 2
+title = "El agua convertida en vino"
+passages = ["JHN.2"]
+note = "La primera señal de Jesús es en una boda: convierte el agua en el mejor vino. Luego limpia el templo. ¿Qué dicen estas dos escenas sobre lo que Jesús vino a traer?"
+
+[[days]]
+day = 3
+title = "Nacer de lo alto"
+passages = ["JHN.3"]
+note = "Un maestro respetado viene a Jesús de noche, y Jesús le dice que necesita un nacimiento completamente nuevo. Lee despacio el versículo 16. ¿Qué dice del amor de Dios, y de ti?"
+
+[[days]]
+day = 4
+title = "Agua viva"
+passages = ["JHN.4"]
+note = "Jesús habla con una mujer samaritana a quien otros evitaban. Conoce toda su vida, y le ofrece agua viva. ¿De qué tienes sed?"
+
+[[days]]
+day = 5
+title = "¿Quieres ser sanado?"
+passages = ["JHN.5"]
+note = "Jesús sana a un hombre enfermo desde hacía treinta y ocho años, y luego hace afirmaciones asombrosas sobre Su relación con el Padre. Fíjate en lo que dice sobre la vida y el juicio."
+
+[[days]]
+day = 6
+title = "El pan de vida"
+passages = ["JHN.6"]
+note = "Después de alimentar a cinco mil personas, Jesús dice que Él mismo es el pan de vida. Muchos se van. Pedro pregunta a quién más podrían ir. ¿Qué responderías tú?"
+
+[[days]]
+day = 7
+title = "¿Quién es Él?"
+passages = ["JHN.7"]
+note = "En una fiesta en Jerusalén, la gente discute sobre Jesús. Unos dicen que es bueno; otros, que engaña al pueblo. Jesús invita a todo el que tenga sed a venir a Él y beber."
+
+[[days]]
+day = 8
+title = "La luz del mundo"
+passages = ["JHN.8"]
+note = "Jesús protege a una mujer sorprendida en adulterio y luego se llama a Sí mismo la luz del mundo. Al final dice: antes de que Abraham existiera, yo soy. ¿Por qué crees que la multitud reaccionó con tanta fuerza?"
+
+[[days]]
+day = 9
+title = "Era ciego y ahora veo"
+passages = ["JHN.9"]
+note = "Jesús sana a un hombre ciego de nacimiento. El hombre no tiene todas las respuestas, pero sabe lo que le pasó. ¿Qué diferencia hay entre ver con los ojos y ver quién es Jesús?"
+
+[[days]]
+day = 10
+title = "El buen pastor"
+passages = ["JHN.10"]
+note = "Jesús se llama a Sí mismo el buen pastor que da la vida por las ovejas. Conoce a Sus ovejas, y ellas conocen Su voz. ¿Qué clase de líder es Jesús?"
+
+[[days]]
+day = 11
+title = "La resurrección y la vida"
+passages = ["JHN.11"]
+note = "Lázaro, el amigo de Jesús, muere. Jesús llora, y luego lo resucita. Le hace a Marta una pregunta que también hace a cada lector: ¿crees esto?"
+
+[[days]]
+day = 12
+title = "Ha llegado la hora"
+passages = ["JHN.12"]
+note = "Jesús entra en Jerusalén como rey, montado en un burrito. Dice que un grano de trigo tiene que morir para dar fruto. ¿Qué crees que quiere decir?"
+
+[[days]]
+day = 13
+title = "Les lavó los pies"
+passages = ["JHN.13"]
+note = "En Su última noche, Jesús hace el trabajo de un siervo y lava los pies de Sus discípulos, incluso los del que lo traicionará. ¿Qué muestra esto acerca de Dios?"
+
+[[days]]
+day = 14
+title = "El camino, la verdad y la vida"
+passages = ["JHN.14"]
+note = "Jesús consuela a Sus amigos angustiados: va a prepararles un lugar. Dice que Él es el camino, la verdad y la vida, y promete el Espíritu Santo. ¿Cuál de Sus palabras necesitas más hoy?"
+
+[[days]]
+day = 15
+title = "La vid y los sarmientos"
+passages = ["JHN.15"]
+note = "Jesús dice que Él es la vid y Sus seguidores los sarmientos. La vida y el fruto vienen de permanecer unidos a Él. Los llama amigos, no siervos."
+
+[[days]]
+day = 16
+title = "Yo he vencido al mundo"
+passages = ["JHN.16"]
+note = "Jesús es honesto: Sus seguidores enfrentarán problemas y tristeza. Pero promete que su tristeza se convertirá en alegría, y que Él ha vencido al mundo."
+
+[[days]]
+day = 17
+title = "Jesús ora por nosotros"
+passages = ["JHN.17"]
+note = "Antes de Su arresto, Jesús ora por Sus discípulos, y por todos los que creerían por medio de su mensaje. Eso incluye a quienes leen hoy. ¿Qué Le pide al Padre?"
+
+[[days]]
+day = 18
+title = "Arrestado y negado"
+passages = ["JHN.18"]
+note = "Jesús es arrestado e interrogado. Pedro, que prometió morir por Él, niega conocerlo tres veces. Pilato pregunta: ¿qué es la verdad? Fíjate en quién tiene realmente el control."
+
+[[days]]
+day = 19
+title = "Consumado es"
+passages = ["JHN.19"]
+note = "Jesús es crucificado. Su última palabra en Juan es que Su obra está terminada. ¿Por qué tuvo que morir? Lee despacio, y recuerda que lo hizo voluntariamente, por personas como nosotros."
+
+[[days]]
+day = 20
+title = "Ha resucitado"
+passages = ["JHN.20"]
+note = "María encuentra la tumba vacía, y luego se encuentra con Jesús mismo. Tomás duda hasta que ve, y entonces adora. Al final, Juan nos dice por qué escribió este libro. Lee el versículo 31 y pregúntate qué significa para ti."
+
+[[days]]
+day = 21
+title = "¿Me amas?"
+passages = ["JHN.21"]
+note = "Jesús resucitado prepara el desayuno para Sus amigos y restaura con ternura a Pedro, que lo había negado. Tres veces le pregunta: ¿me amas? Luego le dice: sígueme. Jesús te pregunta lo mismo."

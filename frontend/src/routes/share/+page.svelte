@@ -28,6 +28,18 @@
 	<span class="card-title">{m.prayer_link()}</span>
 	<span class="card-summary">{m.prayer_link_text()}</span>
 </a>
+<a class="card prayer-card" href={localizeHref('/prayer-wall/')}>
+	<span class="card-title">{m.wall_title()}</span>
+	<span class="card-summary">{m.wall_link_text()}</span>
+</a>
+<a class="card prayer-card" href={localizeHref('/share/daily/')}>
+	<span class="card-title">{m.daily_title()}</span>
+	<span class="card-summary">{m.daily_link_text()}</span>
+</a>
+<a class="card prayer-card" href={localizeHref('/share/verse-cards/')}>
+	<span class="card-title">{m.cards_title()}</span>
+	<span class="card-summary">{m.cards_link_text()}</span>
+</a>
 
 {#each groups as [kind, heading, intro] (kind)}
 	{@const rows = ofKind(kind)}

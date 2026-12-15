@@ -1,0 +1,53 @@
+kind = "plan"
+slug = "psalms-for-hard-days"
+language = "es"
+title = "Salmos para días difíciles: 7 días"
+summary = "Una semana en siete salmos para quien está ansioso, triste, con miedo o agotado: oraciones sinceras que llevan de vuelta a la esperanza."
+audience = "everyone"
+body = """
+Los Salmos son el libro de oración de la Biblia, y muchos se escribieron en tiempos difíciles. Nos dan palabras cuando no las tenemos, y muestran que podemos ser sinceros con Dios sobre el miedo, el dolor y el enojo.
+
+Cada día, lee el salmo despacio, quizá en voz alta. Luego lee la nota y ora con tus propias palabras. Si estás pasando por un momento difícil, nuestras respuestas sobre la [ansiedad](/questions/anxiety/), la [depresión](/questions/depression/) y el [duelo](/questions/grief/) también pueden ayudarte.
+"""
+
+[[days]]
+day = 1
+title = "El SEÑOR es mi pastor"
+passages = ["PSA.23"]
+note = "El salmo más querido presenta a Dios como un pastor que guía, alimenta y protege, incluso por el valle más oscuro. ¿Dónde necesitas hoy Su cuidado?"
+
+[[days]]
+day = 2
+title = "¿Por qué te doblegas tanto?"
+passages = ["PSA.42"]
+note = "El autor es honesto sobre su desánimo y le habla a su propia alma: espera en Dios con esperanza. Puedes llevar tu tristeza a Dios tal como es."
+
+[[days]]
+day = 3
+title = "Dios es nuestro refugio"
+passages = ["PSA.46"]
+note = "Aunque la tierra se mueva y las naciones se agiten, Dios es refugio y fortaleza. Cerca del final Dios dice: deténganse, y reconozcan que yo soy Dios. Toma hoy unos minutos de silencio."
+
+[[days]]
+day = 4
+title = "Cerca de los quebrantados"
+passages = ["PSA.34"]
+note = "David alaba a Dios, que le respondió en sus temores. Dice que el SEÑOR está cerca de los que tienen el corazón roto. Escribe algo que te da miedo y entrégaselo a Dios."
+
+[[days]]
+day = 5
+title = "Vacía tu corazón"
+passages = ["PSA.62"]
+note = "Solo ante Dios guardo silencio, dice el salmista. Invita a todos a confiar en Dios en todo tiempo y a vaciar su corazón delante de Él. ¿Qué le dirías a Dios si fueras completamente sincero?"
+
+[[days]]
+day = 6
+title = "Mi ayuda viene del SEÑOR"
+passages = ["PSA.121"]
+note = "Un canto para viajeros: el Dios que hizo los cielos y la tierra nunca duerme, y cuida tu salida y tu entrada. Ora este salmo por el día que tienes por delante."
+
+[[days]]
+day = 7
+title = "Tú me conoces"
+passages = ["PSA.139"]
+note = "Dios te conoce por completo, cada pensamiento y cada paso, y no hay lugar adonde puedas ir donde Él no esté. Fuiste hecho con cuidado. ¿Cómo se siente ser conocido del todo y aun así amado?"
