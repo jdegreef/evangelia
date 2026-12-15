@@ -111,7 +111,12 @@ class TestimonySubmissionSerializer(serializers.ModelSerializer):
             "language",
             "category",
             "title",
+            "before",
+            "turning_point",
+            "after",
             "story",
+            "key_verse",
+            "prefers_call",
             "media_url",
             "church",
             "consent_publish",
@@ -120,7 +125,12 @@ class TestimonySubmissionSerializer(serializers.ModelSerializer):
             "at_risk",
             "website",
         ]
-        extra_kwargs = {"story": {"max_length": 20000}}
+        extra_kwargs = {
+            "story": {"max_length": 20000},
+            "before": {"max_length": 8000},
+            "turning_point": {"max_length": 8000},
+            "after": {"max_length": 8000},
+        }
 
     def validate_consent_publish(self, value):
         if not value:
@@ -131,6 +141,19 @@ class TestimonySubmissionSerializer(serializers.ModelSerializer):
         if data.get("consent_contact") and not (data.get("email") or data.get("phone")):
             raise serializers.ValidationError(
                 {"email": "Give an email or phone so we can contact you."}
+            )
+        told = any(
+            data.get(f, "").strip()
+            for f in ("before", "turning_point", "after", "story")
+        )
+        # Someone who would rather talk needs only a line and a way to reach them.
+        if not told and not data.get("prefers_call"):
+            raise serializers.ValidationError(
+                {"turning_point": "Tell us what happened, or ask for a call."}
+            )
+        if data.get("prefers_call") and not (data.get("email") or data.get("phone")):
+            raise serializers.ValidationError(
+                {"phone": "Give a phone or email so we can call you."}
             )
         return data
 

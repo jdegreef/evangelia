@@ -207,3 +207,87 @@ class ApiTests(TestCase):
         self.assertEqual(
             grace["related"], [{"slug": "did-jesus-rise", "title": "Did Jesus rise?"}]
         )
+
+
+class AskTests(TestCase):
+    def setUp(self):
+        from django.core.cache import cache
+
+        cache.clear()
+        self.client = APIClient()
+
+    def post(self, **over):
+        body = {
+            "question": "If God is good, why did my mother die so young?",
+            "language": "en",
+            "may_publish": True,
+            **over,
+        }
+        return self.client.post("/api/apologetics/ask/", body, format="json")
+
+    def test_keeps_question_privately(self):
+        from .models import ReaderQuestion
+
+        self.assertEqual(self.post(email="r@example.com").status_code, 201)
+        rq = ReaderQuestion.objects.get()
+        self.assertEqual(rq.status, "new")
+        self.assertEqual(rq.email, "r@example.com")
+
+    def test_refuses_bad_input_and_ignores_bots(self):
+        from .models import ReaderQuestion
+
+        self.assertEqual(self.post(question="why").status_code, 400)
+        self.assertEqual(self.post(language="xx").status_code, 400)
+        self.assertEqual(self.post(website="spam").status_code, 201)
+        self.assertFalse(ReaderQuestion.objects.exists())
+
+
+class ReaderQuestionAdminTests(TestCase):
+    def setUp(self):
+        from django.contrib.auth import get_user_model
+
+        from .models import ReaderQuestion
+
+        self.admin = get_user_model().objects.create_superuser("ed", "ed@example.com")
+        self.client.force_login(self.admin)
+        self.rq = ReaderQuestion.objects.create(
+            question="Can I trust the Gospels?", email="r@example.com", language="es"
+        )
+
+    def act(self, action):
+        return self.client.post(
+            "/admin/apologetics/readerquestion/",
+            {"action": action, "_selected_action": [self.rq.pk]},
+        )
+
+    def test_start_answer_then_email_once_published(self):
+        from django.core import mail
+
+        self.act("start_answer")
+        self.rq.refresh_from_db()
+        draft = Question.objects.get(slug=self.rq.answer_slug, language="es")
+        self.assertTrue(draft.from_reader)
+        self.assertEqual(draft.status, "draft")
+        self.assertEqual(self.rq.status, "answering")
+
+        self.act("email_answer")
+        self.assertEqual(len(mail.outbox), 0)  # not published yet
+
+        draft.status = "published"
+        draft.save()
+        self.act("email_answer")
+        self.assertEqual(len(mail.outbox), 1)
+        self.assertIn(f"/es/questions/{draft.slug}/", mail.outbox[0].body)
+        self.rq.refresh_from_db()
+        self.assertEqual(self.rq.status, "answered")
+        self.act("email_answer")
+        self.assertEqual(len(mail.outbox), 1)  # never twice
+
+    def test_reserved_slug(self):
+        from django.core.exceptions import ValidationError
+
+        q = Question(
+            slug="ask", language="en", title="Ask", category="god", short_answer="x"
+        )
+        with self.assertRaises(ValidationError):
+            q.full_clean()

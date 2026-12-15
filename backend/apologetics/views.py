@@ -1,9 +1,12 @@
 from django.conf import settings
 from django.http import Http404
-from rest_framework.decorators import api_view
+from rest_framework import serializers
+from rest_framework import status as http
+from rest_framework.decorators import api_view, throttle_classes
 from rest_framework.response import Response
+from rest_framework.throttling import ScopedRateThrottle
 
-from .models import Question, Status, Study, Term
+from .models import Question, ReaderQuestion, Status, Study, Term
 
 SUMMARY = ["slug", "title", "summary", "order"]
 DETAIL = [*SUMMARY, "body", "passages", "updated_at"]
@@ -52,13 +55,20 @@ def question_list(request):
     rows = _published(Question, _language(request))
     if category := request.query_params.get("category"):
         rows = rows.filter(category=category)
-    return Response({"results": [_pick(q, [*SUMMARY, "category"]) for q in rows]})
+    return Response(
+        {"results": [_pick(q, [*SUMMARY, "category", "from_reader"]) for q in rows]}
+    )
 
 
 @api_view(["GET"])
 def question_detail(request, slug):
     return Response(
-        _detail(Question, request, slug, [*DETAIL, "category", "short_answer"])
+        _detail(
+            Question,
+            request,
+            slug,
+            [*DETAIL, "category", "short_answer", "from_reader"],
+        )
     )
 
 
@@ -102,3 +112,46 @@ def glossary(request):
             ]
         }
     )
+
+
+class AskSerializer(serializers.ModelSerializer):
+    # A field people never see; bots fill it in.
+    website = serializers.CharField(required=False, allow_blank=True, write_only=True)
+
+    class Meta:
+        model = ReaderQuestion
+        fields = (
+            "question",
+            "context",
+            "name",
+            "email",
+            "language",
+            "may_publish",
+            "website",
+        )
+
+    def validate_language(self, value):
+        if value not in settings.CONTENT_LANGUAGES:
+            raise serializers.ValidationError("Unknown language.")
+        return value
+
+    def validate_question(self, value):
+        value = value.strip()
+        if len(value) < 8:
+            raise serializers.ValidationError("Too short.")
+        return value
+
+
+@api_view(["POST"])
+@throttle_classes([ScopedRateThrottle])
+def ask(request):
+    """POST /api/apologetics/ask/ {question, context?, name?, email?, language,
+    may_publish}: kept privately for editors, who answer in the Questions hub."""
+    serializer = AskSerializer(data=request.data)
+    serializer.is_valid(raise_exception=True)
+    if not serializer.validated_data.pop("website", ""):
+        serializer.save()
+    return Response({"ok": True}, status=http.HTTP_201_CREATED)
+
+
+ask.cls.throttle_scope = "reader_questions"

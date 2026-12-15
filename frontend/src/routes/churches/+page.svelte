@@ -52,6 +52,7 @@
 			<li><a class="pill" href={localizeHref('/plans/')}>{m.nav_plans()}</a></li>
 			<li><a class="pill" href={localizeHref('/presentations/')}>{m.nav_presentations()}</a></li>
 			<li><a class="pill" href={localizeHref('/new/')}>{m.new_title()}</a></li>
+			<li><a class="pill" href={localizeHref('/testimonies/share/church/')}>{m.kit_cta_button()}</a></li>
 		</ul>
 	</section>
 </div>

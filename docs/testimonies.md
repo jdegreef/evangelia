@@ -62,13 +62,21 @@ marked "could put me in danger" arrive with protect identity already ticked.
 ## Readers' stories
 
 "Share your story" (`/testimonies/share/`) saves a private
-`TestimonySubmission`: the story, contact details, consent to publish and to
+`TestimonySubmission`: the story in three parts (before, what happened,
+since) and the reader's verse, or a request to tell it in a call ("prefers
+call"), with contact details, consent to publish and to
 be contacted, and whether to publish anonymously. Nothing a reader sends is
 published as is. In the admin, work through `new` submissions: contact the
 person, interview them (a 20-minute call gives a far better testimony than the
 form), then use the **Make a draft testimony** action, edit it into the shape
 above, set verification, and publish. Submissions are limited to 5 an hour per
 address and carry a hidden field that catches most bots.
+
+Churches and ministries gather stories with the printable kit at
+`/testimonies/share/church/`; the messages to send them, and the whole
+outreach process, are in [testimony-outreach.md](testimony-outreach.md).
+Published testimonies summarised from books wait as drafts in
+`backend/content/seed/testimonies/` (see its README).
 
 ## Featuring
 

@@ -1,0 +1,26 @@
+title = "Charles Spurgeon: una tormenta de nieve y una capilla pequeña"
+summary = "Un muchacho de quince años, angustiado, se refugió de una tormenta de nieve en una capilla metodista de Colchester en enero de 1850 y oyó a un predicador laico decir una sola cosa: mira a Cristo."
+category = "conversion"
+person_name = "Charles Haddon Spurgeon"
+country = "GB"
+place = "Colchester, Inglaterra"
+year = 1850
+key_verse = "ISA.45.22"
+verification = "published"
+verification_note = "El relato del propio Spurgeon, contado muchas veces en sus sermones y recogido en su Autobiografía."
+source = "C. H. Spurgeon's Autobiography, volumen 1 (1897–1900; dominio público). Resumido con palabras de Evangelia."
+source_url = "https://www.spurgeon.org/collection/the-autobiography-of-c-h-spurgeon-volume-i/"
+editor_notes = "Claude's summary of Spurgeon's account. The date usually given is Sunday 6 January 1850. Check against the Autobiography before publishing."
+before = '''
+Charles Spurgeon creció en Essex en una familia de pastores y conocía bien la Biblia. Aun así, de adolescente vivía muy angustiado por su pecado. Conocía el evangelio con la cabeza, diría después, pero no encontraba paz, e iba de iglesia en iglesia esperando que alguien le dijera cómo un pecador podía estar en paz con Dios.
+'''
+turning_point = '''
+Un domingo por la mañana de enero de 1850, una tormenta de nieve detuvo a Charles, de quince años, camino de la iglesia. Tomó una calle lateral de Colchester y entró en una pequeña capilla metodista primitiva de Artillery Street. Había apenas una docena de personas, y el pastor no había llegado a causa de la nieve.
+
+Un hombre de la congregación, zapatero o sastre según supuso Spurgeon, subió a predicar. Tomó como texto Isaías 45:22, donde Dios dice que lo miren y sean salvos todos los confines de la tierra. No era un gran orador y pronto se quedó sin ideas, así que volvía una y otra vez al texto: no hace falta ser sabio ni fuerte; solo hace falta mirar. Entonces miró directamente al joven forastero, dijo que parecía muy desdichado y le dijo que mirara a Jesucristo. Spurgeon escribió que miró, y que en ese momento la nube se levantó.
+'''
+after = '''
+Spurgeon fue bautizado aquella primavera y empezó a predicar al año siguiente, con dieciséis años. A los diecinueve era pastor de una iglesia de Londres; pocos años después su congregación construyó el Tabernáculo Metropolitano, con asientos para miles. Sus sermones se imprimieron cada semana durante décadas y se vendieron en todo el mundo, y fundó un colegio para pastores y un orfanato.
+
+Toda su vida volvió a aquella mañana y a su mensaje sencillo. Decía a menudo que el evangelio no es complicado: es apartar la vista de uno mismo y mirar a Cristo.
+'''

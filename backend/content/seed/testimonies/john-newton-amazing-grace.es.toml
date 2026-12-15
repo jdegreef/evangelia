@@ -1,0 +1,28 @@
+title = "John Newton: el traficante de esclavos que escribió Sublime gracia"
+summary = "Un marinero blasfemo del comercio de esclavos clamó a Dios en una tormenta en 1748. La gracia lo cambió despacio pero de verdad, hasta hacerlo pastor, autor de Sublime gracia y testigo contra ese comercio."
+category = "conversion"
+person_name = "John Newton"
+country = "GB"
+place = "En el mar, frente a la costa de Irlanda"
+year = 1748
+key_verse = "1TI.1.15"
+verification = "published"
+verification_note = "El relato del propio Newton, An Authentic Narrative (1764), y sus Thoughts upon the African Slave Trade (1788)."
+source = "John Newton, An Authentic Narrative (1764) y Thoughts upon the African Slave Trade (1788), ambos de dominio público. Resumido con palabras de Evangelia."
+source_url = "https://onlinebooks.library.upenn.edu/webbin/who/Newton%2c%20John%2c%201725%2d1807"
+editor_notes = "Claude's summary; dates follow Newton's account (the storm was 10 March 1748 in the old calendar, 21 March in ours). Check against An Authentic Narrative before publishing."
+before = '''
+John Newton nació en Londres en 1725. Su madre, cristiana, le enseñó las Escrituras de niño, pero murió cuando él tenía seis años. A los once se fue al mar con su padre, capitán de barco. En 1743 lo obligaron a entrar en la Marina Real; desertó, lo atraparon y lo azotaron.
+
+Más tarde se cambió a un barco que iba a África occidental y trabajó allí en el comercio de esclavos. Durante un tiempo él mismo fue maltratado y pasó hambre en manos del traficante para el que trabajaba. Según él mismo cuenta, se burlaba de Dios y disfrutaba apartando a otros de la fe.
+'''
+turning_point = '''
+En marzo de 1748, volviendo a casa en el barco mercante Greyhound, Newton se despertó en medio de una violenta tormenta frente a la costa de Irlanda. El barco quedó muy dañado y empezó a llenarse de agua, y un hombre cayó por la borda. Newton trabajó en las bombas durante horas y luego tomó el timón.
+
+En medio de todo se encontró pidiendo misericordia. No esperaba ser escuchado. Pero el barco sobrevivió y, en los días siguientes, mientras iban a la deriva casi sin comida, empezó a leer en serio el Nuevo Testamento. Llegó a creer que Dios le había perdonado la vida y que Cristo había muerto por pecadores como él. Recordó el aniversario de aquel día durante el resto de su vida.
+'''
+after = '''
+El cambio de Newton fue real pero lento, y él lo contó con honestidad. Siguió capitaneando barcos de esclavos varios años, hasta que una enfermedad repentina puso fin a su vida en el mar en 1754. Solo más tarde vio aquel comercio como el mal que era.
+
+Estudió, fue ordenado en 1764 y sirvió como cura en Olney, donde él y el poeta William Cowper escribieron los Himnos de Olney, entre ellos el que hoy conocemos como Sublime gracia. En 1788 publicó Thoughts upon the African Slave Trade, una confesión de lo que había visto y hecho, y animó al joven William Wilberforce en su campaña. Vivió para ver abolido el comercio británico de esclavos en 1807, el año en que murió. Al final de su vida dijo que recordaba dos cosas: que era un gran pecador y que Cristo era un gran Salvador.
+'''
