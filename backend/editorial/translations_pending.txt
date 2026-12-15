@@ -15,9 +15,6 @@ pt apologetics/library/pt/questions/fine-tuning.md
 pt apologetics/library/pt/questions/free-will.md
 pt apologetics/library/pt/questions/god-of-the-gaps.md
 pt apologetics/library/pt/questions/good-from-suffering.md
-pt apologetics/library/pt/questions/how-to-read-the-bible.md
-pt apologetics/library/pt/questions/inspiration.md
-pt apologetics/library/pt/questions/interpretation.md
 pt apologetics/library/pt/questions/is-evangelism-arrogant.md
 pt apologetics/library/pt/questions/is-suffering-punishment.md
 pt apologetics/library/pt/questions/karma-and-grace.md
