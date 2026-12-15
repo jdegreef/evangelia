@@ -4,13 +4,18 @@
 	import { m } from '$lib/paraglide/messages';
 	import { getLocale, localizeHref } from '$lib/paraglide/runtime';
 	import { formatRef } from '$lib/scripture';
-	import type { Entry, Passage } from '$lib/types';
+	import type { Entry, Kind, Passage } from '$lib/types';
 
-	let { entry, passages, printable = false }: { entry: Entry; passages: Passage[]; printable?: boolean } =
-		$props();
+	let {
+		kind,
+		entry,
+		passages,
+		printable = false
+	}: { kind: Exclude<Kind, 'testimonies'>; entry: Entry; passages: Passage[]; printable?: boolean } = $props();
 
 	// Bodies are written by the site's editors in the admin, so their Markdown is trusted.
 	const html = $derived(marked.parse(entry.body, { async: false }) as string);
+	const section = { articles: m.articles_title, guides: m.guides_title };
 </script>
 
 <svelte:head>
@@ -19,44 +24,46 @@
 </svelte:head>
 
 <article class="mx-auto max-w-2xl">
-	<h1 class="font-serif text-4xl font-semibold">{entry.title}</h1>
-	{#if entry.summary}<p class="mt-4 text-lg text-ink/80">{entry.summary}</p>{/if}
-	{#if printable}
-		<button class="no-print mt-4 text-accent underline" onclick={() => window.print()}>{m.print()}</button>
-	{/if}
+	<header class="page-head">
+		<p class="eyebrow"><a href={localizeHref(`/${kind}/`)}>{section[kind]()}</a></p>
+		<h1>{entry.title}</h1>
+		{#if entry.summary}<p class="dek">{entry.summary}</p>{/if}
+		{#if printable}
+			<button class="button ghost no-print mt-6" onclick={() => window.print()}>{m.print()}</button>
+		{/if}
+	</header>
 
-	<div class="prose-body mt-8 font-serif text-lg">{@html html}</div>
+	<div class="reading">{@html html}</div>
 
 	{#if passages.length}
-		<section class="mt-10 rounded-lg bg-white p-6">
-			<h2 class="mb-4 text-lg font-semibold">{m.scripture_heading()}</h2>
+		<section class="panel mt-10" aria-labelledby="scripture">
+			<h2 id="scripture" class="panel-label">{m.scripture_heading()}</h2>
 			{#each passages as passage (passage.ref)}
-				<blockquote class="mb-4 font-serif">
-					{#each passage.verses as v (v.verse)}<sup class="text-ink/50">{v.verse}</sup>&nbsp;{v.text}
-					{/each}
-					<cite class="mt-1 block text-sm not-italic text-ink/60">{formatRef(passage.ref, getLocale())}</cite>
+				<blockquote class="passage">
+					{#each passage.verses as v (v.verse)}<sup>{v.verse}</sup>{v.text}{' '}{/each}
+					<cite>{formatRef(passage.ref, getLocale())}</cite>
 				</blockquote>
 			{/each}
-			<p class="text-xs text-ink/50">{m.scripture_credit()}</p>
+			<p class="text-small text-muted">{m.scripture_credit()}</p>
 		</section>
 	{/if}
 
 	{#if entry.ochorus_links.length}
-		<section class="mt-8">
-			<h2 class="mb-2 text-lg font-semibold">{m.ochorus_heading()}</h2>
-			<ul class="list-disc pl-6">
+		<section class="panel mt-6" aria-labelledby="ochorus">
+			<h2 id="ochorus" class="panel-label">{m.ochorus_heading()}</h2>
+			<ul class="flex flex-wrap gap-2">
 				{#each entry.ochorus_links as slug (slug)}
-					<li><a class="text-accent underline" href={`${OCHORUS_URL}/books/${slug}/`}>{slug}</a></li>
+					<li><a class="pill" href={`${OCHORUS_URL}/books/${slug}/`}>{slug}</a></li>
 				{/each}
 			</ul>
 		</section>
 	{/if}
 
 	{#if entry.topics.length}
-		<p class="mt-8 flex flex-wrap gap-2">
+		<ul class="mt-8 flex flex-wrap gap-2">
 			{#each entry.topics as topic (topic)}
-				<a class="rounded-full bg-ink/5 px-3 py-1 text-sm" href={localizeHref(`/questions/${topic}/`)}>{topic}</a>
+				<li><a class="pill" href={localizeHref(`/questions/${topic}/`)}>{topic}</a></li>
 			{/each}
-		</p>
+		</ul>
 	{/if}
 </article>

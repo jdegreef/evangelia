@@ -38,15 +38,12 @@
 <div class="no-print mt-10 flex flex-wrap gap-3">
 	{#each buttons as [kind, icon, label] (kind)}
 		<button
-			class="flex items-center gap-2 rounded-full border border-ink/20 bg-white px-4 py-2"
-			class:border-accent={done[kind]}
-			class:text-accent={done[kind]}
+			class="pill"
 			aria-pressed={done[kind]}
 			onclick={() => respond(kind)}
 		>
-			<span aria-hidden="true">{icon}</span>
-			{done[kind] ? m.testimony_thanks() : label()}
-			{#if counts[kind]}<span class="text-sm text-ink/60">{counts[kind]}</span>{/if}
+			<span aria-hidden="true">{icon}</span>&nbsp;{done[kind] ? m.testimony_thanks() : label()}
+			{#if counts[kind]}&nbsp;<span class="text-muted">{counts[kind]}</span>{/if}
 		</button>
 	{/each}
 </div>

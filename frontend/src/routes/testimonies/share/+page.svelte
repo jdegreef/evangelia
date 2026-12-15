@@ -1,4 +1,5 @@
 <script lang="ts">
+	import PageHead from '$lib/components/PageHead.svelte';
 	import { submitTestimony } from '$lib/api';
 	import { m } from '$lib/paraglide/messages';
 	import { getLocale } from '$lib/paraglide/runtime';
@@ -33,8 +34,8 @@
 		}
 	}
 
-	const input = 'mt-1 w-full rounded border border-ink/20 bg-white px-3 py-2';
-	const label = 'block text-sm font-medium';
+	const input = 'mt-1 w-full rounded-sm border border-line bg-surface px-3 py-2 text-text';
+	const label = 'block text-small font-semibold';
 </script>
 
 <svelte:head>
@@ -43,13 +44,12 @@
 </svelte:head>
 
 <div class="mx-auto max-w-2xl">
-	<h1 class="font-serif text-4xl font-semibold">{m.share_story_title()}</h1>
-	<p class="mt-3 text-lg text-ink/80">{m.share_story_intro()}</p>
+	<PageHead title={m.share_story_title()} dek={m.share_story_intro()} />
 
 	{#if phase === 'sent'}
-		<p class="mt-8 rounded-lg bg-white p-6 text-lg" role="status">{m.form_thanks()}</p>
+		<p class="panel" role="status">{m.form_thanks()}</p>
 	{:else}
-		<form class="mt-8 space-y-5" onsubmit={send}>
+		<form class="space-y-5" onsubmit={send}>
 			<label class={label}>{m.form_name()} <input class={input} bind:value={form.name} required maxlength="120" /></label>
 			<div class="grid gap-5 sm:grid-cols-2">
 				<label class={label}
@@ -57,7 +57,7 @@
 				>
 				<label class={label}>{m.form_phone()} <input class={input} bind:value={form.phone} maxlength="40" /></label>
 			</div>
-			<p class="-mt-3 text-xs text-ink/60">{m.form_contact_help()}</p>
+			<p class="-mt-3 text-small text-muted">{m.form_contact_help()}</p>
 			<div class="grid gap-5 sm:grid-cols-2">
 				<label class={label}>{m.form_country()} <input class={input} bind:value={form.country} maxlength="80" /></label>
 				<label class={label}
@@ -71,7 +71,7 @@
 			<label class={label}>{m.form_title()} <input class={input} bind:value={form.title} maxlength="200" /></label>
 			<label class={label}
 				>{m.form_story()}
-				<span class="block text-xs font-normal text-ink/60">{m.form_story_help()}</span>
+				<span class="block text-small font-normal text-muted">{m.form_story_help()}</span>
 				<textarea class="{input} min-h-64" bind:value={form.story} required maxlength="20000"></textarea>
 			</label>
 			<label class={label}
@@ -89,10 +89,10 @@
 				<label class="flex gap-2"><input type="checkbox" bind:checked={form.anonymous} /> {m.form_anonymous()}</label>
 				<label class="flex gap-2"><input type="checkbox" bind:checked={form.at_risk} /> {m.form_at_risk()}</label>
 			</fieldset>
-			<p class="text-sm text-ink/60">{m.form_privacy()}</p>
+			<p class="text-small text-muted">{m.form_privacy()}</p>
 
 			{#if phase === 'error'}<p class="text-accent" role="alert">{m.form_error()}</p>{/if}
-			<button class="rounded-lg bg-accent px-5 py-3 text-white disabled:opacity-60" disabled={phase === 'sending'}
+			<button class="button disabled:opacity-60" disabled={phase === 'sending'}
 				>{phase === 'sending' ? m.form_sending() : m.form_submit()}</button
 			>
 		</form>

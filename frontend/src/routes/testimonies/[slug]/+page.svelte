@@ -44,26 +44,28 @@
 </svelte:head>
 
 <article class="mx-auto max-w-2xl">
-	<p class="text-sm">
-		<a class="text-accent underline" href={localizeHref(`/testimonies/category/${t.category}/`)}
-			>{categoryLabel(t.category)}</a
-		>
-		{#if t.background}<span class="text-ink/60"> · {backgroundLabel(t.background)}</span>{/if}
-	</p>
-	<h1 class="mt-2 font-serif text-4xl font-semibold">{t.title}</h1>
-	{#if where}<p class="mt-2 text-ink/60">{where}</p>{/if}
-	{#if t.summary}<p class="mt-4 text-lg text-ink/80">{t.summary}</p>{/if}
-	{#if t.protect_identity}
-		<p class="mt-4 rounded bg-ink/5 px-4 py-2 text-sm text-ink/70">{m.testimony_protected()}</p>
-	{/if}
+	<header class="page-head">
+		<p class="eyebrow">
+			<a href={localizeHref(`/testimonies/category/${t.category}/`)}>{categoryLabel(t.category)}</a>
+			{#if t.background}· {backgroundLabel(t.background)}{/if}
+		</p>
+		<h1>{t.title}</h1>
+		{#if t.summary}<p class="dek">{t.summary}</p>{/if}
+		{#if where}<p class="mt-4 text-small text-muted">{where}</p>{/if}
+		{#if t.protect_identity}
+			<p class="mt-4 rounded-sm border border-accent-soft-border bg-accent-soft px-4 py-2 text-small">
+				{m.testimony_protected()}
+			</p>
+		{/if}
+	</header>
 
-	{#if image}<img src={image} alt="" class="mt-6 w-full rounded-lg" />{/if}
+	{#if image}<img src={image} alt="" class="mb-8 w-full rounded-card" />{/if}
 
 	{#if t.video_url}
-		<section class="mt-8">
+		<section class="mb-8">
 			{#if embed}
 				<iframe
-					class="aspect-video w-full rounded-lg"
+					class="aspect-video w-full rounded-card"
 					src={embed}
 					title={t.title}
 					loading="lazy"
@@ -71,56 +73,56 @@
 					allowfullscreen
 				></iframe>
 			{:else}
-				<a class="text-accent underline" href={t.video_url} rel="noopener">{m.testimony_watch()} →</a>
+				<a class="button ghost" href={t.video_url} rel="noopener">{m.testimony_watch()} →</a>
 			{/if}
 		</section>
 	{/if}
 	{#if t.audio_url}
-		<section class="mt-6">
-			<h2 class="mb-2 text-sm font-semibold text-ink/60">{m.testimony_listen()}</h2>
+		<section class="mb-8">
+			<h2 class="panel-label">{m.testimony_listen()}</h2>
 			<audio class="w-full" controls preload="none" src={t.audio_url}></audio>
 		</section>
 	{/if}
 
 	{#each parts as [heading, html] (heading)}
 		<section class="mt-8">
-			<h2 class="mb-3 text-sm font-semibold tracking-wide text-accent uppercase">{heading()}</h2>
-			<div class="prose-body font-serif text-lg">{@html html}</div>
+			<h2 class="eyebrow font-sans">{heading()}</h2>
+			<div class="reading mt-2">{@html html}</div>
 		</section>
 	{/each}
-	{#if t.body}<div class="prose-body mt-8 font-serif text-lg">{@html md(t.body)}</div>{/if}
+	{#if t.body}<div class="reading mt-8">{@html md(t.body)}</div>{/if}
 
 	{#if keyVerse}
-		<figure class="mt-10 border-l-4 border-accent bg-white p-6">
-			<figcaption class="mb-2 text-sm font-semibold text-ink/60">{m.testimony_key_verse()}</figcaption>
-			<blockquote class="font-serif text-xl">
-				{#each keyVerse.verses as v (v.verse)}{v.text} {/each}
+		<figure class="panel mt-10 border-s-4 border-s-gold">
+			<figcaption class="panel-label">{m.testimony_key_verse()}</figcaption>
+			<blockquote class="passage">
+				{#each keyVerse.verses as v (v.verse)}{v.text}{' '}{/each}
+				<cite>{formatRef(keyVerse.ref, getLocale())}</cite>
 			</blockquote>
-			<p class="mt-2 text-sm text-ink/60">{formatRef(keyVerse.ref, getLocale())} · {m.scripture_credit()}</p>
+			<p class="text-small text-muted">{m.scripture_credit()}</p>
 		</figure>
 	{/if}
 
 	<TestimonyResponses slug={t.slug} initial={{ prayed: t.prayed_count, encouraged: t.encouraged_count }} />
 
-	<section class="mt-10 rounded-lg border border-ink/10 p-5 text-sm text-ink/80">
-		<h2 class="mb-2 font-semibold">{m.testimony_how_we_know()}</h2>
+	<section class="panel mt-10 text-small">
+		<h2 class="panel-label">{m.testimony_how_we_know()}</h2>
 		<p><strong>{verificationLabel(t.verification)}</strong>{#if t.verification_note}. {t.verification_note}{/if}</p>
 		{#if t.source}
 			<p class="mt-2">
 				{m.story_source()}:
-				{#if t.source_url}<a class="underline" href={t.source_url} rel="noopener">{t.source}</a>{:else}{t.source}{/if}
+				{#if t.source_url}<a href={t.source_url} rel="noopener">{t.source}</a>{:else}{t.source}{/if}
 			</p>
 		{/if}
 	</section>
 
 	{#if otherPassages.length}
-		<section class="mt-10 rounded-lg bg-white p-6">
-			<h2 class="mb-4 text-lg font-semibold">{m.scripture_heading()}</h2>
+		<section class="panel mt-6">
+			<h2 class="panel-label">{m.scripture_heading()}</h2>
 			{#each otherPassages as passage (passage.ref)}
-				<blockquote class="mb-4 font-serif">
-					{#each passage.verses as v (v.verse)}<sup class="text-ink/50">{v.verse}</sup>&nbsp;{v.text}
-					{/each}
-					<cite class="mt-1 block text-sm text-ink/60 not-italic">{formatRef(passage.ref, getLocale())}</cite>
+				<blockquote class="passage">
+					{#each passage.verses as v (v.verse)}<sup>{v.verse}</sup>{v.text}{' '}{/each}
+					<cite>{formatRef(passage.ref, getLocale())}</cite>
 				</blockquote>
 			{/each}
 		</section>
@@ -129,11 +131,11 @@
 	<ShareBar {url} title={t.title} />
 
 	{#if t.ochorus_links.length}
-		<section class="mt-8">
-			<h2 class="mb-2 text-lg font-semibold">{m.ochorus_heading()}</h2>
-			<ul class="list-disc pl-6">
+		<section class="panel mt-6">
+			<h2 class="panel-label">{m.ochorus_heading()}</h2>
+			<ul class="flex flex-wrap gap-2">
 				{#each t.ochorus_links as slug (slug)}
-					<li><a class="text-accent underline" href={`${OCHORUS_URL}/books/${slug}/`}>{slug}</a></li>
+					<li><a class="pill" href={`${OCHORUS_URL}/books/${slug}/`}>{slug}</a></li>
 				{/each}
 			</ul>
 		</section>
@@ -141,15 +143,15 @@
 </article>
 
 {#if t.related_articles.length || t.related_guides.length}
-	<section class="mt-12">
-		<h2 class="mb-4 text-2xl font-semibold">{m.testimony_go_deeper()}</h2>
+	<section class="block">
+		<div class="block-head"><h2>{m.testimony_go_deeper()}</h2></div>
 		{#if t.related_articles.length}<EntryList kind="articles" entries={t.related_articles} />{/if}
 		{#if t.related_guides.length}<div class="mt-4"><EntryList kind="guides" entries={t.related_guides} /></div>{/if}
 	</section>
 {/if}
 {#if t.related.length}
-	<section class="mt-12">
-		<h2 class="mb-4 text-2xl font-semibold">{m.testimony_related()}</h2>
+	<section class="block">
+		<div class="block-head"><h2>{m.testimony_related()}</h2></div>
 		<TestimonyGrid testimonies={t.related} />
 	</section>
 {/if}

@@ -13,13 +13,13 @@
 	const shown = $derived(applyFilters(testimonies, filters));
 	const active = $derived(Object.values(filters).some(Boolean));
 	const mediaLabel = { video: m.media_video, audio: m.media_audio, written: m.media_written };
-	const select = 'rounded border border-ink/20 bg-white px-2 py-1 text-sm';
+	const select = 'rounded-sm border border-line bg-surface px-2 py-1 text-small text-text';
 </script>
 
 {#if testimonies.length > 1}
 	<div class="mb-6 flex flex-wrap items-end gap-4">
 		{#if options.backgrounds.length}
-			<label class="flex flex-col gap-1 text-xs text-ink/60"
+			<label class="flex flex-col gap-1 text-eyebrow text-muted"
 				>{m.filter_background()}
 				<select class={select} bind:value={filters.background}>
 					<option value="">{m.filter_any()}</option>
@@ -28,7 +28,7 @@
 			</label>
 		{/if}
 		{#if options.countries.length > 1}
-			<label class="flex flex-col gap-1 text-xs text-ink/60"
+			<label class="flex flex-col gap-1 text-eyebrow text-muted"
 				>{m.filter_country()}
 				<select class={select} bind:value={filters.country}>
 					<option value="">{m.filter_any()}</option>
@@ -37,7 +37,7 @@
 			</label>
 		{/if}
 		{#if options.decades.length > 1}
-			<label class="flex flex-col gap-1 text-xs text-ink/60"
+			<label class="flex flex-col gap-1 text-eyebrow text-muted"
 				>{m.filter_decade()}
 				<select class={select} bind:value={filters.decade}>
 					<option value="">{m.filter_any()}</option>
@@ -46,7 +46,7 @@
 			</label>
 		{/if}
 		{#if options.media.length > 1}
-			<label class="flex flex-col gap-1 text-xs text-ink/60"
+			<label class="flex flex-col gap-1 text-eyebrow text-muted"
 				>{m.filter_media()}
 				<select class={select} bind:value={filters.media}>
 					<option value="">{m.filter_any()}</option>
@@ -55,7 +55,7 @@
 			</label>
 		{/if}
 		{#if active}
-			<button class="text-sm text-accent underline" onclick={() => (filters = { ...NO_FILTERS })}
+			<button class="more" onclick={() => (filters = { ...NO_FILTERS })}
 				>{m.filter_clear()}</button
 			>
 		{/if}

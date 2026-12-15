@@ -1,5 +1,6 @@
 <script lang="ts">
 	import CategoryTabs from '$lib/components/CategoryTabs.svelte';
+	import PageHead from '$lib/components/PageHead.svelte';
 	import ShareStoryCta from '$lib/components/ShareStoryCta.svelte';
 	import TestimonyBrowser from '$lib/components/TestimonyBrowser.svelte';
 	import { m } from '$lib/paraglide/messages';
@@ -10,8 +11,7 @@
 </script>
 
 <svelte:head><title>{label} · {m.testimonies_title()} · {m.site_name()}</title></svelte:head>
-<h1 class="font-serif text-4xl font-semibold">{m.testimonies_title()}: {label}</h1>
-<p class="mt-2 mb-8 max-w-2xl text-lg text-ink/70">{m.testimonies_intro()}</p>
+<PageHead eyebrow={m.testimonies_title()} title={label} dek={m.testimonies_intro()} />
 <CategoryTabs current={data.category} />
 <TestimonyBrowser testimonies={data.testimonies} />
 <ShareStoryCta />

@@ -6,6 +6,11 @@
 	import { localizeHref } from '$lib/paraglide/runtime';
 
 	let { data } = $props();
+
+	const blocks = $derived([
+		['articles', m.home_latest_articles, data.articles],
+		['guides', m.home_guides, data.guides]
+	] as const);
 </script>
 
 <svelte:head>
@@ -13,43 +18,47 @@
 	<meta name="description" content={m.site_tagline()} />
 </svelte:head>
 
-<section class="py-8">
-	<h1 class="max-w-3xl font-serif text-4xl font-semibold sm:text-5xl">{m.site_tagline()}</h1>
+<section class="hero">
+	<p class="eyebrow">{m.home_eyebrow()}</p>
+	<h1>{m.site_tagline()}</h1>
+	<p class="hero-sub">{m.home_sub()}</p>
+	<div class="actions">
+		<a class="button" href={localizeHref('/questions/')}>{m.home_cta_questions()}</a>
+		<a class="button ghost" href={localizeHref('/testimonies/')}>{m.home_cta_stories()}</a>
+	</div>
+	{#if data.topics.length}
+		<div class="hero-try">
+			<span id="start-here">{m.home_start_here()}:</span>
+			<ul aria-labelledby="start-here">
+				{#each data.topics as topic (topic.slug)}
+					<li><a class="pill" href={localizeHref(`/questions/${topic.slug}/`)}>{topic.question || topic.name}</a></li>
+				{/each}
+			</ul>
+		</div>
+	{/if}
 </section>
 
 {#if data.featured}
-	<section class="mt-6">
-		<h2 class="mb-4 text-2xl font-semibold">{m.home_featured_testimony()}</h2>
+	<section class="block" aria-labelledby="home-featured">
+		<div class="block-head"><h2 id="home-featured">{m.home_featured_testimony()}</h2></div>
 		<TestimonyCard testimony={data.featured} large />
 	</section>
 {/if}
 
-{#if data.topics.length}
-	<section class="mt-6">
-		<h2 class="mb-4 text-2xl font-semibold">{m.home_start_here()}</h2>
-		<ul class="flex flex-wrap gap-3">
-			{#each data.topics as topic (topic.slug)}
-				<li>
-					<a class="rounded-full bg-white px-4 py-2 shadow-sm" href={localizeHref(`/questions/${topic.slug}/`)}
-						>{topic.question || topic.name}</a
-					>
-				</li>
-			{/each}
-		</ul>
-	</section>
-{/if}
-
-<section class="mt-12">
-	<h2 class="mb-4 text-2xl font-semibold">
-		<a href={localizeHref('/testimonies/')}>{m.home_latest_testimonies()} →</a>
-	</h2>
+<section class="block" aria-labelledby="home-testimonies">
+	<div class="block-head">
+		<h2 id="home-testimonies">{m.home_latest_testimonies()}</h2>
+		<a class="more" href={localizeHref('/testimonies/')}>{m.see_all()} →</a>
+	</div>
 	<TestimonyGrid testimonies={data.testimonies} />
 </section>
-<section class="mt-12">
-	<h2 class="mb-4 text-2xl font-semibold">{m.home_latest_articles()}</h2>
-	<EntryList kind="articles" entries={data.articles} />
-</section>
-<section class="mt-12">
-	<h2 class="mb-4 text-2xl font-semibold">{m.home_guides()}</h2>
-	<EntryList kind="guides" entries={data.guides} />
-</section>
+
+{#each blocks as [kind, title, entries] (kind)}
+	<section class="block" aria-labelledby="home-{kind}">
+		<div class="block-head">
+			<h2 id="home-{kind}">{title()}</h2>
+			<a class="more" href={localizeHref(`/${kind}/`)}>{m.see_all()} →</a>
+		</div>
+		<EntryList {kind} {entries} />
+	</section>
+{/each}

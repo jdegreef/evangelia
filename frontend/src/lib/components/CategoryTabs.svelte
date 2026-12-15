@@ -7,14 +7,13 @@
 	const tabs = [['', m.testimony_category_all] as const, ...CATEGORIES];
 </script>
 
-<nav class="mb-8 flex flex-wrap gap-2 border-b border-ink/10 pb-3">
+<nav class="mb-8 flex flex-wrap gap-2 border-b border-line pb-4" aria-label={m.testimonies_title()}>
 	{#each tabs as [value, label] (value)}
 		<a
+			class="pill"
 			href={localizeHref(value ? `/testimonies/category/${value}/` : '/testimonies/')}
 			aria-current={current === value ? 'page' : undefined}
-			class="rounded-full border border-ink/20 px-3 py-1 text-sm"
-			class:bg-ink={current === value}
-			class:text-white={current === value}>{label()}</a
+			>{label()}</a
 		>
 	{/each}
 </nav>

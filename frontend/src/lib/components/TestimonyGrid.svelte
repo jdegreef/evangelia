@@ -7,9 +7,9 @@
 </script>
 
 {#if testimonies.length === 0}
-	<p class="text-ink/70 italic">{m.empty_list()}</p>
+	<p class="empty">{m.empty_list()}</p>
 {:else}
-	<ul class="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+	<ul class="cards">
 		{#each testimonies as t (t.slug)}<li><TestimonyCard testimony={t} /></li>{/each}
 	</ul>
 {/if}
