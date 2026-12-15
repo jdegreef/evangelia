@@ -2,7 +2,6 @@
 pt apologetics/library/pt/questions/age-of-the-earth.md
 pt apologetics/library/pt/questions/aliens.md
 pt apologetics/library/pt/questions/animal-suffering.md
-pt apologetics/library/pt/questions/anxiety.md
 pt apologetics/library/pt/questions/apocrypha.md
 pt apologetics/library/pt/questions/are-the-gospels-reliable.md
 pt apologetics/library/pt/questions/baptism.md
@@ -16,13 +15,11 @@ pt apologetics/library/pt/questions/copycat-myths.md
 pt apologetics/library/pt/questions/crusades.md
 pt apologetics/library/pt/questions/crutch.md
 pt apologetics/library/pt/questions/denominations.md
-pt apologetics/library/pt/questions/depression.md
 pt apologetics/library/pt/questions/did-jesus-get-it-wrong.md
 pt apologetics/library/pt/questions/evolution.md
 pt apologetics/library/pt/questions/exodus.md
 pt apologetics/library/pt/questions/fairies-and-gods.md
 pt apologetics/library/pt/questions/fine-tuning.md
-pt apologetics/library/pt/questions/forgiveness.md
 pt apologetics/library/pt/questions/four-gospels.md
 pt apologetics/library/pt/questions/free-will.md
 pt apologetics/library/pt/questions/god-and-man.md
@@ -31,7 +28,6 @@ pt apologetics/library/pt/questions/good-from-suffering.md
 pt apologetics/library/pt/questions/good-teacher.md
 pt apologetics/library/pt/questions/holy-spirit.md
 pt apologetics/library/pt/questions/how-to-read-the-bible.md
-pt apologetics/library/pt/questions/hurt-by-church.md
 pt apologetics/library/pt/questions/inspiration.md
 pt apologetics/library/pt/questions/interpretation.md
 pt apologetics/library/pt/questions/is-evangelism-arrogant.md
@@ -39,7 +35,6 @@ pt apologetics/library/pt/questions/is-hell-fair.md
 pt apologetics/library/pt/questions/is-suffering-punishment.md
 pt apologetics/library/pt/questions/jesus-in-the-old-testament.md
 pt apologetics/library/pt/questions/karma-and-grace.md
-pt apologetics/library/pt/questions/loneliness.md
 pt apologetics/library/pt/questions/lost-gospels.md
 pt apologetics/library/pt/questions/meaning-of-life.md
 pt apologetics/library/pt/questions/natural-disasters.md
@@ -50,7 +45,6 @@ pt apologetics/library/pt/questions/religion-and-war.md
 pt apologetics/library/pt/questions/same-god.md
 pt apologetics/library/pt/questions/second-coming.md
 pt apologetics/library/pt/questions/sex-and-marriage.md
-pt apologetics/library/pt/questions/shame.md
 pt apologetics/library/pt/questions/slavery.md
 pt apologetics/library/pt/questions/spiritual-not-religious.md
 pt apologetics/library/pt/questions/virgin-birth.md
