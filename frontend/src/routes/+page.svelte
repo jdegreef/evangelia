@@ -1,6 +1,6 @@
 <script lang="ts">
 	import Seo from '$lib/components/Seo.svelte';
-	import EntryList from '$lib/components/EntryList.svelte';
+	import Empty from '$lib/components/Empty.svelte';
 	import TestimonyCard from '$lib/components/TestimonyCard.svelte';
 	import TestimonyGrid from '$lib/components/TestimonyGrid.svelte';
 	import HeroArt from '$lib/components/art/HeroArt.svelte';
@@ -11,13 +11,20 @@
 	import { getLocale, localizeHref } from '$lib/paraglide/runtime';
 	import { SITE_URL } from '$lib/config';
 	import { websiteLd } from '$lib/seo';
+	import { resourcePath } from '$lib/share';
 
 	let { data } = $props();
 
-	const blocks = $derived([
-		['articles', m.home_latest_articles, data.articles],
-		['guides', m.home_guides, data.guides]
-	] as const);
+	type Item = { slug: string; title: string; summary?: string; href: string };
+	const blocks = $derived<[string, () => string, string, Item[]][]>([
+		[
+			'questions',
+			m.home_latest_articles,
+			'/questions/',
+			data.questions.map((q) => ({ ...q, href: `/questions/${q.slug}/` }))
+		],
+		['share', m.home_guides, '/share/', data.resources.map((r) => ({ ...r, href: resourcePath(r) }))]
+	]);
 
 	// The hero's line in two beats; the second set in italic oxblood.
 	const [lead, ...rest] = $derived(m.home_hero_title().split(/(?<=\.)\s+/));
@@ -80,24 +87,39 @@
 	</section>
 {/if}
 
-<section class="block" aria-labelledby="home-testimonies">
-	<div class="block-head">
-		<h2 id="home-testimonies">{m.home_latest_testimonies()}</h2>
-		<a class="more" href={localizeHref('/testimonies/')}>{m.see_all()} →</a>
-	</div>
-	<TestimonyGrid testimonies={data.testimonies} />
-</section>
+{#if data.testimonies.length > 0}
+	<section class="block" aria-labelledby="home-testimonies">
+		<div class="block-head">
+			<h2 id="home-testimonies">{m.home_latest_testimonies()}</h2>
+			<a class="more" href={localizeHref('/testimonies/')}>{m.see_all()} →</a>
+		</div>
+		<TestimonyGrid testimonies={data.testimonies} />
+	</section>
+{/if}
 
 {#if data.verse}
 	<section aria-label={m.home_verse_heading()}><VerseArt passage={data.verse} /></section>
 {/if}
 
-{#each blocks as [kind, title, entries] (kind)}
+{#each blocks as [kind, title, more, items] (kind)}
 	<section class="block" aria-labelledby="home-{kind}">
 		<div class="block-head">
 			<h2 id="home-{kind}">{title()}</h2>
-			<a class="more" href={localizeHref(`/${kind}/`)}>{m.see_all()} →</a>
+			<a class="more" href={localizeHref(more)}>{m.see_all()} →</a>
 		</div>
-		<EntryList {kind} {entries} />
+		{#if items.length === 0}
+			<Empty />
+		{:else}
+			<ul class="cards">
+				{#each items as item (item.slug)}
+					<li>
+						<a href={localizeHref(item.href)} class="card">
+							<span class="card-title">{item.title}</span>
+							{#if item.summary}<span class="card-summary">{item.summary}</span>{/if}
+						</a>
+					</li>
+				{/each}
+			</ul>
+		{/if}
 	</section>
 {/each}
