@@ -37,4 +37,4 @@ refs: MRK.5.19
 Tell a friend or family member what has happened to you, simply and honestly. You don't need all the answers. Your story is one of the best ways God uses to reach others.
 
 ## Closing
-**Keep going.** Look at the [Stories](/stories/) on this site to be encouraged by others who have walked this road, and when you are ready, the [gospel presentations](/share/) will help you share what you have found.
+**Keep going.** Look at the [Testimonies](/testimonies/) on this site to be encouraged by others who have walked this road, and when you are ready, the [gospel presentations](/share/) will help you share what you have found.

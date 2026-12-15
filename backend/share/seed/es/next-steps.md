@@ -37,4 +37,4 @@ refs: MRK.5.19
 Cuéntale a un amigo o familiar lo que te ha pasado, con sencillez y sinceridad. No necesitas tener todas las respuestas. Tu historia es una de las mejores formas en que Dios alcanza a otros.
 
 ## Closing
-**Sigue adelante.** Lee las [Historias](/es/stories/) de este sitio para animarte con otros que han recorrido este camino y, cuando estés listo, las [presentaciones del evangelio](/es/share/) te ayudarán a compartir lo que has encontrado.
+**Sigue adelante.** Lee los [Testimonios](/es/testimonies/) de este sitio para animarte con otros que han recorrido este camino y, cuando estés listo, las [presentaciones del evangelio](/es/share/) te ayudarán a compartir lo que has encontrado.

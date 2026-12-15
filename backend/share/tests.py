@@ -45,7 +45,7 @@ class SeedFileTests(TestCase):
                 text = s.intro + s.closing + "".join(x.body for x in s.sections)
                 self.assertNotIn("](/share", text, s.slug)
                 self.assertNotIn("](/next-steps", text, s.slug)
-                self.assertNotIn("](/stories", text, s.slug)
+                self.assertNotIn("](/testimonies", text, s.slug)
 
     def test_parse(self):
         found = seed.parse(

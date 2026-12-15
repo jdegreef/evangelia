@@ -130,6 +130,11 @@ REST_FRAMEWORK = {
     "DEFAULT_PERMISSION_CLASSES": ["rest_framework.permissions.AllowAny"],
     "DEFAULT_RENDERER_CLASSES": ["rest_framework.renderers.JSONRenderer"],
     "UNAUTHENTICATED_USER": "django.contrib.auth.models.AnonymousUser",
+    # Per reader (by address): testimony submissions and "I prayed" presses.
+    "DEFAULT_THROTTLE_RATES": {
+        "testimony_submissions": "5/hour",
+        "testimony_responses": "60/hour",
+    },
 }
 
 # Sign-in belongs to Open Word Bible (accounts/authentication.py).
