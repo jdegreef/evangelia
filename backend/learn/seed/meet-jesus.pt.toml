@@ -1,0 +1,53 @@
+kind = "plan"
+slug = "meet-jesus"
+language = "pt"
+title = "Conheça Jesus: 7 dias em João"
+summary = "Uma semana de leituras curtas do Evangelho de João para quem quer saber quem Jesus é."
+audience = "seekers"
+body = """
+João escreveu o seu Evangelho "para que vocês creiam que Jesus é o Cristo, o Filho de Deus, e para que, crendo, tenham vida no Seu nome" (João 20:31). Este plano percorre sete dos seus momentos-chave em uma semana. A cada dia, leia a passagem, depois a nota curta, e faça a si mesmo uma pergunta: *quem Jesus diz que é?*
+
+Você não precisa crer em nada para começar. Apenas leia com honestidade e peça a Deus, se ele estiver aí, que se mostre a você.
+"""
+
+[[days]]
+day = 1
+title = "O Verbo se tornou carne"
+passages = ["JHN.1.1-18"]
+note = "João começa antes do começo. O Verbo, que estava com Deus e era Deus, tornou-se um ser humano e viveu entre nós. Repare no que João diz que podemos receber por meio dele."
+
+[[days]]
+day = 2
+title = "Nascer de novo"
+passages = ["JHN.3.1-21"]
+note = "Nicodemos era um mestre religioso respeitado, e Jesus lhe disse que ele precisava de um começo totalmente novo. Segundo esta passagem, por que você acha que Deus enviou o seu Filho?"
+
+[[days]]
+day = 3
+title = "Água viva"
+passages = ["JHN.4.1-30"]
+note = "Jesus conversa com uma mulher que os outros evitavam, e conhece toda a vida dela. Mesmo assim, ele não lhe oferece condenação, mas água viva. Do que você tem sede?"
+
+[[days]]
+day = 4
+title = "O homem que nasceu cego"
+passages = ["JHN.9.1-41"]
+note = "Jesus cura um homem que nunca tinha enxergado, e os líderes religiosos se recusam a crer. A resposta do homem é simples: eu era cego e agora enxergo. Quem é realmente cego nesta história?"
+
+[[days]]
+day = 5
+title = "A ressurreição e a vida"
+passages = ["JHN.11.1-44"]
+note = "Jesus chora no túmulo do amigo e depois o chama para fora dele. Ele faz a Marta a pergunta que faz a cada leitor: você crê nisso?"
+
+[[days]]
+day = 6
+title = "Está consumado"
+passages = ["JHN.19.16-42"]
+note = "Jesus é crucificado. João estava lá e nos diz que dá um testemunho verdadeiro para que nós creiamos. O que Jesus quer dizer quando diz que a sua obra está consumada?"
+
+[[days]]
+day = 7
+title = "Ressuscitado"
+passages = ["JHN.20.1-31"]
+note = "O túmulo está vazio. Maria, os discípulos e por fim Tomé, o que duvidava, encontram Jesus ressuscitado. Tomé responde: \"Meu Senhor e meu Deus!\" O que significaria para você dizer o mesmo?"
