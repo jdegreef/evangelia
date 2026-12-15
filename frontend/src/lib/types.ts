@@ -43,3 +43,24 @@ export interface Passage {
 	chapter: number;
 	verses: { verse: number; text: string }[];
 }
+
+export interface SearchResult {
+	kind: string;
+	title: string;
+	summary: string;
+	/** Path on the site without the language prefix, e.g. "/articles/empty-tomb/". */
+	path: string;
+	theme?: string;
+}
+
+export interface SearchResponse {
+	query: string;
+	results: SearchResult[];
+	scripture: { passage: Passage | null; verses: { ref: string; text: string }[] };
+}
+
+export interface SitemapPage {
+	path: string;
+	/** Language code → last modified date (YYYY-MM-DD) or null. */
+	languages: Record<string, string | null>;
+}

@@ -1,2 +1,7 @@
 User-agent: *
 Allow: /
+Disallow: /signed-in/
+Disallow: /newsletter/confirm/
+Disallow: /newsletter/unsubscribe/
+
+Sitemap: https://evangelia.life/sitemap.xml

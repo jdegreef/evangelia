@@ -24,6 +24,9 @@ plan is James's "Evangelia product plan" doc.
   shows only what exists in it. Topics are one row plus `TopicTranslation`.
 - **Books and sermons are not kept here.** They live on Ochorus; a piece
   recommends them by Ochorus slug (`ochorus_links`).
+- Every public content type **registers in `search/registry.py`** (from its
+  app's `AppConfig.ready()`) so search and the sitemap include it (docs/seo.md).
+  Pages set titles with `$lib/components/Seo.svelte`.
 - A **story** must be true and must say where it comes from (`source`).
   Never invent a story, a person, a quotation or a miracle. Claude may draft
   wording only from a source James or an editor supplies.

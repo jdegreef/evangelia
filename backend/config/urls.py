@@ -9,4 +9,6 @@ urlpatterns = [
     path("api/me/", include("accounts.urls")),
     path("api/content/", include("content.urls")),
     path("api/scripture/", include("scripture.urls")),
+    path("api/search/", include("search.urls")),
+    path("api/newsletter/", include("newsletter.urls")),
 ]

@@ -1,15 +1,15 @@
 <script lang="ts">
+	import Seo from '$lib/components/Seo.svelte';
 	import EntryList from '$lib/components/EntryList.svelte';
 	import { m } from '$lib/paraglide/messages';
-	import { localizeHref } from '$lib/paraglide/runtime';
+	import { getLocale, localizeHref } from '$lib/paraglide/runtime';
+	import { SITE_URL } from '$lib/config';
+	import { websiteLd } from '$lib/seo';
 
 	let { data } = $props();
 </script>
 
-<svelte:head>
-	<title>{m.site_name()}: {m.site_tagline()}</title>
-	<meta name="description" content={m.site_tagline()} />
-</svelte:head>
+<Seo description={m.site_tagline()} jsonLd={websiteLd(SITE_URL, getLocale())} />
 
 <section class="py-8">
 	<h1 class="max-w-3xl font-serif text-4xl font-semibold sm:text-5xl">{m.site_tagline()}</h1>

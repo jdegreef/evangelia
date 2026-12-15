@@ -1,0 +1,138 @@
+from django.core.cache import cache
+from django.test import TestCase
+from django.utils import timezone
+from rest_framework.test import APIClient
+
+from content.models import Article, Story, Topic, TopicTranslation
+from scripture import lookup
+
+
+def publish(model, **fields):
+    defaults = {"body": "Text", "status": "published", "published_at": timezone.now()}
+    return model.objects.create(**{**defaults, **fields})
+
+
+class SearchApiTests(TestCase):
+    def setUp(self):
+        cache.clear()
+        self.client = APIClient()
+        topic = Topic.objects.create(slug="resurrection")
+        TopicTranslation.objects.create(
+            topic=topic,
+            language="en",
+            name="Resurrection",
+            question="Did Jesus rise from the dead?",
+        )
+        publish(
+            Article,
+            slug="empty-tomb",
+            language="en",
+            title="The empty tomb",
+            summary="Why the tomb was empty on the third day.",
+            body="The women found the tomb empty.",
+        )
+        publish(
+            Article,
+            slug="empty-tomb",
+            language="es",
+            title="La tumba vacía",
+            body="Las mujeres encontraron la tumba vacía.",
+        )
+        publish(
+            Story,
+            slug="wales",
+            language="en",
+            title="Revival in Wales",
+            body="In 1904 thousands came to faith; the tomb of sin was empty.",
+            theme="conversion",
+            place="Wales",
+        )
+        Article.objects.create(
+            slug="draft", language="en", title="Empty draft", body="tomb"
+        )
+
+    def search(self, q, language="en", **params):
+        return self.client.get(
+            "/api/search/", {"q": q, "language": language, **params}
+        ).json()
+
+    def test_finds_published_rows_in_the_language_title_first(self):
+        found = self.search("tomb")["results"]
+        self.assertEqual(
+            [(r["kind"], r["path"]) for r in found],
+            [("articles", "/articles/empty-tomb/"), ("stories", "/stories/wales/")],
+        )
+        self.assertEqual(
+            found[0]["summary"], "Why the tomb was empty on the third day."
+        )
+        self.assertEqual(found[1]["theme"], "conversion")
+
+    def test_no_other_language_and_no_drafts(self):
+        found = self.search("tumba", language="es")["results"]
+        self.assertEqual([r["title"] for r in found], ["La tumba vacía"])
+        self.assertEqual(self.search("tumba")["results"], [])
+        self.assertNotIn(
+            "Empty draft", [r["title"] for r in self.search("empty")["results"]]
+        )
+
+    def test_questions_are_searched(self):
+        found = self.search("rise dead")["results"]
+        self.assertEqual(found[0]["path"], "/questions/resurrection/")
+        self.assertEqual(found[0]["title"], "Did Jesus rise from the dead?")
+
+    def test_kind_filter(self):
+        found = self.search("tomb", kind="stories")["results"]
+        self.assertEqual([r["kind"] for r in found], ["stories"])
+
+    def test_empty_query_and_unknown_language(self):
+        self.assertEqual(self.search("  ")["results"], [])
+        self.assertEqual(
+            self.client.get("/api/search/?q=x&language=xx").status_code, 404
+        )
+
+    def test_a_reference_finds_the_passage(self):
+        passage = self.search("John 3:16")["scripture"]["passage"]
+        self.assertEqual(passage["ref"], "JHN.3.16")
+        self.assertTrue(passage["verses"][0]["text"])
+
+    def test_words_find_verses(self):
+        verses = self.search("love your enemies")["scripture"]["verses"]
+        self.assertTrue(verses)
+        self.assertIn("enemies", verses[0]["text"].lower())
+
+    def test_one_word_shows_verses_only_when_the_site_has_nothing(self):
+        self.assertEqual(self.search("tomb")["scripture"]["verses"], [])
+        self.assertTrue(self.search("enemies")["scripture"]["verses"])
+
+    def test_sitemap_lists_every_page_with_its_languages(self):
+        pages = {
+            p["path"]: p["languages"]
+            for p in self.client.get("/api/search/sitemap/").json()["results"]
+        }
+        self.assertEqual(set(pages["/articles/empty-tomb/"]), {"en", "es"})
+        self.assertEqual(set(pages["/stories/wales/"]), {"en"})
+        self.assertEqual(set(pages["/questions/resurrection/"]), {"en"})
+        self.assertNotIn("/articles/draft/", pages)
+
+
+class ReferenceTests(TestCase):
+    def test_spoken_references(self):
+        cases = {
+            "John 3:16": "JHN.3.16",
+            "juan 3:16-18": "JHN.3.16-18",
+            "1 Corinthians 15": "1CO.15",
+            "1 corintios 15:3": "1CO.15.3",
+            "Génesis 1:1": "GEN.1.1",
+            "genesis 1.1": "GEN.1.1",
+            "Psalms 23": "PSA.23",
+            "JHN.3.16": "JHN.3.16",
+            "jhn.3.16": "JHN.3.16",
+        }
+        for text, ref in cases.items():
+            with self.subTest(text):
+                self.assertEqual(lookup.reference(text), ref)
+
+    def test_not_references(self):
+        for text in ["love", "is god real", "3:16", "Hezekiah 1:1"]:
+            with self.subTest(text):
+                self.assertIsNone(lookup.reference(text))

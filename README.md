@@ -13,10 +13,10 @@ and its accounts), [Logia](https://logia.faith) and Ochorus (its stack).
 
 | Path | Holds |
 |---|---|
-| `backend/` | Django + DRF API on Render Postgres. Apps: `content` (topics, articles, guides, stories), `scripture` (the bundled Open Word Bible), `accounts` (sign-in through Open Word Bible), `common` (health, deploy) |
+| `backend/` | Django + DRF API on Render Postgres. Apps: `content` (topics, articles, guides, stories), `scripture` (the bundled Open Word Bible), `search` (site search and sitemap), `newsletter` (the weekly email), `accounts` (sign-in through Open Word Bible), `common` (health, deploy) |
 | `frontend/` | SvelteKit static site, prerendered for search; Paraglide interface text in `messages/<locale>.json` |
 | `render.yaml` | Render blueprint: database, API, site |
-| `docs/` | `deploy.md` (Render + Cloudflare), `accounts.md` (sign-in) |
+| `docs/` | `deploy.md` (Render + Cloudflare), `accounts.md` (sign-in), `seo.md` (search, sitemap, social cards), `email.md` (weekly email), `analytics.md` |
 
 ## Local development
 
@@ -53,6 +53,8 @@ All reads take `?language=en|es`.
 - `GET /api/content/topics/`, `/api/content/topics/<slug>/` (the topic with its articles, guides and stories)
 - `GET /api/content/{articles,guides,stories}/`, `.../<slug>/` (stories also take `?theme=`)
 - `GET /api/scripture/passage/?ref=JHN.3.16-18`
+- `GET /api/search/?q=` (every registered content type, plus Scripture), `/api/search/sitemap/`
+- `POST /api/newsletter/{subscribe,confirm,unsubscribe}/`
 - `GET /api/me/` (signed in)
 - `GET /api/health/`
 

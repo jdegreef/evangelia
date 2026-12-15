@@ -1,4 +1,5 @@
 <script lang="ts">
+	import Seo from '$lib/components/Seo.svelte';
 	import EntryList from '$lib/components/EntryList.svelte';
 	import { m } from '$lib/paraglide/messages';
 
@@ -14,7 +15,7 @@
 	const shown = $derived(theme ? data.entries.filter((e) => e.theme === theme) : data.entries);
 </script>
 
-<svelte:head><title>{m.stories_title()} · {m.site_name()}</title></svelte:head>
+<Seo title={m.stories_title()} description={m.stories_intro()} />
 <h1 class="font-serif text-4xl font-semibold">{m.stories_title()}</h1>
 <p class="mt-2 mb-6 text-ink/70">{m.stories_intro()}</p>
 <div class="mb-8 flex flex-wrap gap-2">

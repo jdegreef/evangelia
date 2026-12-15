@@ -1,6 +1,9 @@
 <script lang="ts">
+	import Seo from '$lib/components/Seo.svelte';
 	import { marked } from 'marked';
-	import { OCHORUS_URL } from '$lib/config';
+	import { page } from '$app/state';
+	import { OCHORUS_URL, SITE_URL } from '$lib/config';
+	import { articleLd } from '$lib/seo';
 	import { m } from '$lib/paraglide/messages';
 	import { getLocale, localizeHref } from '$lib/paraglide/runtime';
 	import { formatRef } from '$lib/scripture';
@@ -13,10 +16,20 @@
 	const html = $derived(marked.parse(entry.body, { async: false }) as string);
 </script>
 
-<svelte:head>
-	<title>{entry.title} · {m.site_name()}</title>
-	{#if entry.summary}<meta name="description" content={entry.summary} />{/if}
-</svelte:head>
+<Seo
+	title={entry.title}
+	description={entry.summary}
+	type="article"
+	jsonLd={articleLd({
+		url: SITE_URL + page.url.pathname,
+		siteUrl: SITE_URL,
+		title: entry.title,
+		summary: entry.summary,
+		language: entry.language,
+		published: entry.published_at,
+		updated: entry.updated_at
+	})}
+/>
 
 <article class="mx-auto max-w-2xl">
 	<h1 class="font-serif text-4xl font-semibold">{entry.title}</h1>

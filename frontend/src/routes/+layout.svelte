@@ -3,6 +3,9 @@
 	import { onMount } from 'svelte';
 	import { page } from '$app/state';
 	import { auth, restore, signInUrl, signOut } from '$lib/auth.svelte';
+	import NewsletterSignup from '$lib/components/NewsletterSignup.svelte';
+	import { CF_ANALYTICS_TOKEN, SITE_URL } from '$lib/config';
+	import { alternates, analyticsTag } from '$lib/seo';
 	import { m } from '$lib/paraglide/messages';
 	import { deLocalizeHref, getLocale, localizeHref, locales } from '$lib/paraglide/runtime';
 
@@ -15,7 +18,8 @@
 		['/articles/', m.nav_articles],
 		['/guides/', m.nav_guides],
 		['/library/', m.nav_library],
-		['/about/', m.nav_about]
+		['/about/', m.nav_about],
+		['/search/', m.nav_search]
 	] as const;
 	const names: Record<string, string> = { en: 'English', es: 'Español' };
 	const here = $derived(deLocalizeHref(page.url.pathname));
@@ -24,7 +28,26 @@
 	const languages = $derived((page.data as { languages?: string[] }).languages);
 	const switchTo = (locale: string) =>
 		!languages || languages.includes(locale) ? here : here.replace(/[^/]+\/$/, '');
+	const ogLocales: Record<string, string> = { en: 'en_US', es: 'es_LA' };
 </script>
+
+<svelte:head>
+	<link rel="canonical" href={SITE_URL + page.url.pathname} />
+	{#each alternates(SITE_URL, here, languages ?? locales) as link (link.hreflang)}
+		<link rel="alternate" hreflang={link.hreflang} href={link.href} />
+	{/each}
+	<meta property="og:site_name" content={m.site_name()} />
+	<meta property="og:url" content={SITE_URL + page.url.pathname} />
+	<meta property="og:locale" content={ogLocales[getLocale()] ?? getLocale()} />
+	<meta property="og:image" content={`${SITE_URL}/og.png`} />
+	<meta property="og:image:width" content="1200" />
+	<meta property="og:image:height" content="630" />
+	<meta name="twitter:card" content="summary_large_image" />
+	{#if CF_ANALYTICS_TOKEN}
+		<!-- Cloudflare Web Analytics: no cookies, no personal data (docs/analytics.md). -->
+		{@html analyticsTag(CF_ANALYTICS_TOKEN)}
+	{/if}
+</svelte:head>
 
 <header class="border-b border-ink/10 bg-white">
 	<div class="mx-auto flex max-w-5xl flex-wrap items-center gap-x-6 gap-y-2 px-4 py-4">
@@ -57,6 +80,7 @@
 </main>
 
 <footer class="border-t border-ink/10 py-8 text-center text-sm text-ink/60">
-	<p>{m.site_tagline()}</p>
+	{#if !here.startsWith('/newsletter/')}<NewsletterSignup compact />{/if}
+	<p class="mt-8">{m.site_tagline()}</p>
 	<p class="mt-1">{m.scripture_credit()}</p>
 </footer>
