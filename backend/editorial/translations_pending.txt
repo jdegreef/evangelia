@@ -21,13 +21,11 @@ pt apologetics/library/pt/questions/four-gospels.md
 pt apologetics/library/pt/questions/free-will.md
 pt apologetics/library/pt/questions/god-of-the-gaps.md
 pt apologetics/library/pt/questions/good-from-suffering.md
-pt apologetics/library/pt/questions/good-teacher.md
 pt apologetics/library/pt/questions/how-to-read-the-bible.md
 pt apologetics/library/pt/questions/inspiration.md
 pt apologetics/library/pt/questions/interpretation.md
 pt apologetics/library/pt/questions/is-evangelism-arrogant.md
 pt apologetics/library/pt/questions/is-suffering-punishment.md
-pt apologetics/library/pt/questions/jesus-in-the-old-testament.md
 pt apologetics/library/pt/questions/karma-and-grace.md
 pt apologetics/library/pt/questions/lost-gospels.md
 pt apologetics/library/pt/questions/meaning-of-life.md
@@ -41,7 +39,6 @@ pt apologetics/library/pt/questions/second-coming.md
 pt apologetics/library/pt/questions/sex-and-marriage.md
 pt apologetics/library/pt/questions/slavery.md
 pt apologetics/library/pt/questions/spiritual-not-religious.md
-pt apologetics/library/pt/questions/virgin-birth.md
 pt apologetics/library/pt/questions/western-religion.md
 pt apologetics/library/pt/questions/what-caused-the-universe.md
 pt apologetics/library/pt/questions/where-is-god-in-suffering.md
