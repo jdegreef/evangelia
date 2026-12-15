@@ -102,6 +102,11 @@
 	const ogLocales: Record<string, string> = { en: 'en_US', es: 'es_LA' };
 
 	function onKeydown(event: KeyboardEvent) {
+		if (event.key === 'Escape' && menuOpen) {
+			menuOpen = false;
+			document.querySelector<HTMLElement>('.menu-btn')?.focus();
+			return;
+		}
 		if (!searchUi.open && isSearchShortcut(event)) {
 			event.preventDefault();
 			openSearch();
@@ -129,6 +134,8 @@
 	<!-- The church widget's frame ($lib/embed): the card alone. -->
 	{@render children()}
 {:else}
+<a class="skip-link" href="#main">{m.skip_to_content()}</a>
+
 <header class="site" class:compact>
 	<div class="wrap bar" bind:this={bar}>
 		<a class="brand" href={localizeHref('/')} aria-current={here === '/' ? 'page' : undefined}>
@@ -167,8 +174,8 @@
 				hreflang={other}
 				lang={other}
 				data-sveltekit-reload
-				aria-label={names[other] ?? other}
-				title={names[other] ?? other}><span class="lang-code">{other.toUpperCase()}</span></a
+				title={names[other] ?? other}
+				><span class="lang-code">{other.toUpperCase()}</span><span class="sr-only"> · {names[other] ?? other}</span></a
 			>
 			{#if auth.user}
 				<button class="tool-btn signin" onclick={signOut}>{m.nav_sign_out()}</button>
@@ -190,7 +197,7 @@
 	</div>
 </header>
 
-<main class="wrap">
+<main class="wrap" id="main" tabindex="-1">
 	{@render children()}
 	<FeedbackLink />
 </main>
