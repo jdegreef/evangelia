@@ -113,6 +113,11 @@ class Question(Piece):
         help_text='A reader asked it ("Ask a question"). The page says so and the '
         "hub lists it under Readers asked.",
     )
+    video_url = models.URLField(
+        blank=True,
+        help_text="Optional short video (YouTube or Vimeo link), shown above the "
+        "short answer. Set here in the admin; the library files never change it.",
+    )
 
     # from_reader is set in the admin, not by the library loader.
     LOADED_FIELDS = [*Piece.LOADED_FIELDS, "category", "short_answer"]

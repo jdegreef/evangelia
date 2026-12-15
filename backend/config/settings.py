@@ -130,7 +130,7 @@ STORAGES = {
 
 # Languages content can be written in. Each article, guide or story is one row
 # per language sharing a slug; there is no fallback to English.
-CONTENT_LANGUAGES = ["en", "es"]
+CONTENT_LANGUAGES = ["en", "es", "pt"]
 
 # The site's build prerenders pages by calling the API from SvelteKit, whose
 # fetch applies browser CORS rules from this made-up origin.

@@ -67,7 +67,7 @@ def question_detail(request, slug):
             Question,
             request,
             slug,
-            [*DETAIL, "category", "short_answer", "from_reader"],
+            [*DETAIL, "category", "short_answer", "from_reader", "video_url"],
         )
     )
 

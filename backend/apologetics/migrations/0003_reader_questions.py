@@ -7,7 +7,7 @@ from django.db import migrations, models
 class Migration(migrations.Migration):
 
     dependencies = [
-        ("apologetics", "0001_initial"),
+        ("apologetics", "0002_question_video_url"),
     ]
 
     operations = [

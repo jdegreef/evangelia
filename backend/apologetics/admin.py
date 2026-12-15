@@ -50,6 +50,13 @@ ANSWERED_EMAIL = {
         "Si te deja más preguntas, responde a este correo.\n\n"
         "Evangelia",
     ),
+    "pt": (
+        "Sua pergunta tem resposta",
+        "Olá{name},\n\nObrigado por perguntar ao Evangelia:\n\n“{question}”\n\n"
+        "Escrevemos uma resposta e esperamos que ajude você:\n{url}\n\n"
+        "Se ela deixar você com mais perguntas, é só responder a este e-mail.\n\n"
+        "Evangelia",
+    ),
 }
 
 

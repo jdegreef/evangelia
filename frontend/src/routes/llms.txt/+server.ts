@@ -6,7 +6,7 @@ import { locales } from '$lib/paraglide/runtime';
 // Written once at build time, like the sitemap.
 export const prerender = true;
 
-const NAMES: Record<string, string> = { en: 'English', es: 'Español' };
+const NAMES: Record<string, string> = { en: 'English', es: 'Español', pt: 'Português' };
 
 export const GET = async ({ fetch }) => {
 	const byLanguage = await Promise.all(

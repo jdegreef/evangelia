@@ -126,6 +126,7 @@ export interface QuestionSummary {
 
 export interface Question extends QuestionSummary {
   short_answer: string;
+  video_url?: string;
   body: string;
   passages: string[];
   updated_at: string;

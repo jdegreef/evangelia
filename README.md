@@ -33,7 +33,7 @@ uv run python manage.py runserver
 cd frontend
 cp .env.example .env
 npm install
-npm run dev        # http://localhost:5173, Spanish at /es/
+npm run dev        # http://localhost:5173, Spanish at /es/, Portuguese at /pt/
 ```
 
 Write content in the Django admin (http://localhost:8000/admin/). Each article,
@@ -52,7 +52,7 @@ cd frontend && npm run check && npm test && npm run build
 
 ## API
 
-All reads take `?language=en|es`.
+All reads take `?language=en|es|pt`.
 
 - `GET /api/content/topics/`, `/api/content/topics/<slug>/` (the topic with its articles, guides and stories)
 - `GET /api/content/{articles,guides,testimonies}/`, `.../<slug>/`

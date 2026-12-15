@@ -1,6 +1,7 @@
 from unittest import mock
 
 from django.apps import apps
+from django.conf import settings
 from django.contrib.admin.sites import site
 from django.contrib.auth import get_user_model
 from django.contrib.auth.models import Group
@@ -254,7 +255,10 @@ class SeedTests(TestCase):
             },
             set(ReadingPlan.objects.values_list("slug", "language")),
         )
-        self.assertEqual(Presentation.objects.count(), 2)
+        self.assertEqual(
+            set(Presentation.objects.values_list("language", flat=True)),
+            set(settings.CONTENT_LANGUAGES),
+        )
 
     def test_loading_again_changes_nothing(self):
         course = Course.objects.filter(slug="sharing-your-faith", language="en")
