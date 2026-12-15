@@ -1,5 +1,6 @@
 <script lang="ts">
 	import EntryList from '$lib/components/EntryList.svelte';
+	import TestimonyGrid from '$lib/components/TestimonyGrid.svelte';
 	import { m } from '$lib/paraglide/messages';
 
 	let { data } = $props();
@@ -21,7 +22,7 @@
 	<h2 class="mt-10 mb-4 text-2xl font-semibold">{m.topic_guides()}</h2>
 	<EntryList kind="guides" entries={topic.guides} />
 {/if}
-{#if topic.stories.length}
-	<h2 class="mt-10 mb-4 text-2xl font-semibold">{m.topic_stories()}</h2>
-	<EntryList kind="stories" entries={topic.stories} />
+{#if topic.testimonies.length}
+	<h2 class="mt-10 mb-4 text-2xl font-semibold">{m.topic_testimonies()}</h2>
+	<TestimonyGrid testimonies={topic.testimonies} />
 {/if}

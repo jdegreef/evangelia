@@ -1,6 +1,6 @@
 from rest_framework import serializers
 
-from .models import Article, Guide, Story, Topic
+from .models import Article, Guide, Story, TestimonySubmission, Topic
 
 ENTRY_LIST = ["slug", "language", "title", "summary", "published_at"]
 ENTRY_DETAIL = [
@@ -43,21 +43,100 @@ class GuideSerializer(ArticleSerializer):
         model = Guide
 
 
-STORY_EXTRA = ["theme", "place", "year"]
+STORY_LIST = [
+    *ENTRY_LIST,
+    "category",
+    "background",
+    "person_name",
+    "protect_identity",
+    "country",
+    "place",
+    "year",
+    "verification",
+    "image_url",
+    "has_video",
+    "has_audio",
+    "featured_from",
+]
 
 
 class StoryListSerializer(serializers.ModelSerializer):
+    has_video = serializers.SerializerMethodField()
+    has_audio = serializers.SerializerMethodField()
+
     class Meta:
         model = Story
-        fields = [*ENTRY_LIST, *STORY_EXTRA]
+        fields = STORY_LIST
+
+    def get_has_video(self, story):
+        return bool(story.video_url)
+
+    def get_has_audio(self, story):
+        return bool(story.audio_url)
 
 
-class StorySerializer(serializers.ModelSerializer):
+class StorySerializer(StoryListSerializer):
     topics = TopicRefField(many=True, read_only=True)
 
     class Meta:
         model = Story
-        fields = [*ENTRY_DETAIL, *STORY_EXTRA, "source", "source_url"]
+        fields = [
+            *ENTRY_DETAIL,
+            *STORY_LIST,
+            "before",
+            "turning_point",
+            "after",
+            "key_verse",
+            "video_url",
+            "audio_url",
+            "verification_note",
+            "source",
+            "source_url",
+            "prayed_count",
+            "encouraged_count",
+        ]
+
+
+class TestimonySubmissionSerializer(serializers.ModelSerializer):
+    # A hidden form field people never fill in; bots often do.
+    website = serializers.CharField(required=False, allow_blank=True, write_only=True)
+
+    class Meta:
+        model = TestimonySubmission
+        fields = [
+            "name",
+            "email",
+            "phone",
+            "country",
+            "language",
+            "category",
+            "title",
+            "story",
+            "media_url",
+            "church",
+            "consent_publish",
+            "consent_contact",
+            "anonymous",
+            "at_risk",
+            "website",
+        ]
+        extra_kwargs = {"story": {"max_length": 20000}}
+
+    def validate_consent_publish(self, value):
+        if not value:
+            raise serializers.ValidationError("Consent is needed to send a story.")
+        return value
+
+    def validate(self, data):
+        if data.get("consent_contact") and not (data.get("email") or data.get("phone")):
+            raise serializers.ValidationError(
+                {"email": "Give an email or phone so we can contact you."}
+            )
+        return data
+
+    def create(self, validated_data):
+        validated_data.pop("website", None)
+        return super().create(validated_data)
 
 
 def topic_json(topic: Topic, language: str) -> dict | None:

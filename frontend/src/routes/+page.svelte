@@ -1,5 +1,7 @@
 <script lang="ts">
 	import EntryList from '$lib/components/EntryList.svelte';
+	import TestimonyCard from '$lib/components/TestimonyCard.svelte';
+	import TestimonyGrid from '$lib/components/TestimonyGrid.svelte';
 	import { m } from '$lib/paraglide/messages';
 	import { localizeHref } from '$lib/paraglide/runtime';
 
@@ -14,6 +16,13 @@
 <section class="py-8">
 	<h1 class="max-w-3xl font-serif text-4xl font-semibold sm:text-5xl">{m.site_tagline()}</h1>
 </section>
+
+{#if data.featured}
+	<section class="mt-6">
+		<h2 class="mb-4 text-2xl font-semibold">{m.home_featured_testimony()}</h2>
+		<TestimonyCard testimony={data.featured} large />
+	</section>
+{/if}
 
 {#if data.topics.length}
 	<section class="mt-6">
@@ -31,8 +40,10 @@
 {/if}
 
 <section class="mt-12">
-	<h2 class="mb-4 text-2xl font-semibold">{m.home_latest_stories()}</h2>
-	<EntryList kind="stories" entries={data.stories} />
+	<h2 class="mb-4 text-2xl font-semibold">
+		<a href={localizeHref('/testimonies/')}>{m.home_latest_testimonies()} →</a>
+	</h2>
+	<TestimonyGrid testimonies={data.testimonies} />
 </section>
 <section class="mt-12">
 	<h2 class="mb-4 text-2xl font-semibold">{m.home_latest_articles()}</h2>

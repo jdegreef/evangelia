@@ -2,6 +2,8 @@ import { env } from '$env/dynamic/public';
 
 const trim = (v: string | undefined, fallback: string) => (v || fallback).replace(/\/+$/, '');
 
+/** The public site, for share links and canonical URLs. */
+export const SITE_URL = trim(env.PUBLIC_SITE_URL, 'https://evangelia.life');
 /** The Django API. */
 export const API_BASE_URL = trim(env.PUBLIC_API_BASE_URL, 'http://localhost:8000');
 /** Open Word Bible owns sign-in (docs/accounts.md). */

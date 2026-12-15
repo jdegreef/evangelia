@@ -20,23 +20,12 @@
 
 <article class="mx-auto max-w-2xl">
 	<h1 class="font-serif text-4xl font-semibold">{entry.title}</h1>
-	{#if entry.place || entry.year}
-		<p class="mt-2 text-ink/60">{[entry.place, entry.year].filter(Boolean).join(' · ')}</p>
-	{/if}
 	{#if entry.summary}<p class="mt-4 text-lg text-ink/80">{entry.summary}</p>{/if}
 	{#if printable}
 		<button class="no-print mt-4 text-accent underline" onclick={() => window.print()}>{m.print()}</button>
 	{/if}
 
 	<div class="prose-body mt-8 font-serif text-lg">{@html html}</div>
-
-	{#if entry.source}
-		<p class="mt-8 text-sm text-ink/70">
-			<strong>{m.story_source()}:</strong>
-			{#if entry.source_url}<a class="underline" href={entry.source_url} rel="noopener">{entry.source}</a
-				>{:else}{entry.source}{/if}
-		</p>
-	{/if}
 
 	{#if passages.length}
 		<section class="mt-10 rounded-lg bg-white p-6">
