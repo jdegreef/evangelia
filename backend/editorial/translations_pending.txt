@@ -2,9 +2,6 @@
 
 
 # Swahili, being translated (claude/add-swahili)
-sw apologetics/library/sw/questions/what-is-sin.md
-sw apologetics/library/sw/questions/what-is-the-gospel.md
-sw apologetics/library/sw/questions/where-is-god-in-suffering.md
 sw apologetics/library/sw/questions/who-chose-the-books.md
 sw apologetics/library/sw/questions/who-made-god.md
 sw apologetics/library/sw/questions/who-wrote-the-gospels.md
