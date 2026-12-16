@@ -20,7 +20,16 @@
 		plans: 'M4.5 6.5h15v13h-15zM4.5 10.5h15M8.5 4v4M15.5 4v4M9 15l2 2 4-4',
 		presentations: 'M3.5 5h17M5 5v9.5h14V5M12 14.5v3M8.5 20.5l3.5-3 3.5 3M8.5 11l2.5-2.5 2 2 2.5-3',
 		library: 'M5 4.5v15M9 4.5v15M5 7.5h4M5 16.5h4M13 6l3.5-1 3.5 13.5-3.5 1zM3.5 19.5h17',
-		about: 'M12 3.5v17M7 8.5h10'
+		about: 'M12 3.5v17M7 8.5h10',
+		// The phone menu's and the tab bar's own icons.
+		prayer: 'M12 20s-7-4.4-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.6-7 10-7 10z',
+		friends: 'M9 11a3 3 0 1 0 0-6 3 3 0 0 0 0 6zM3.5 19.5c.5-3 2.7-5 5.5-5s5 2 5.5 5M16 11a2.5 2.5 0 1 0 0-5M17.5 14.6c1.7.6 2.8 2.4 3 4.9',
+		saved: 'M7 3.5h10v17l-5-3.6-5 3.6z',
+		mail: 'M3.5 6h17v12h-17zM3.5 6.5l8.5 6.5 8.5-6.5',
+		church: 'M12 3v4M10 5h4M6.5 20.5V11l5.5-4 5.5 4v9.5M3.5 20.5h17M10 20.5v-4a2 2 0 0 1 4 0v4',
+		home: 'M4 10.5L12 4l8 6.5v9.5h-5.5v-6h-5v6H4z',
+		search: 'M11 17.5a6.5 6.5 0 1 0 0-13 6.5 6.5 0 0 0 0 13zM16 16l4.5 4.5',
+		more: 'M4 7h16M4 12h16M4 17h16'
 	} as const;
 	export type IconName = keyof typeof ICONS;
 </script>
