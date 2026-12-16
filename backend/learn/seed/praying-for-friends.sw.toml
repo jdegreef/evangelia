@@ -1,0 +1,53 @@
+kind = "plan"
+slug = "praying-for-friends"
+language = "sw"
+title = "Kuwaombea marafiki walio mbali na Mungu: siku 7"
+summary = "Wiki moja ya kuomba kwa kutumia Biblia kwa ajili ya watu unaotamani wamjue Yesu, pamoja na sehemu fupi ya Biblia, maelezo na sala ya kuwaombea marafiki zako kwa majina."
+audience = "everyone"
+body = """
+Wiki moja ya kuomba kwa kutumia Biblia kwa ajili ya watu unaotamani wamjue Yesu. Kila siku ina sehemu fupi ya Biblia, maelezo na sala ya kuwaombea marafiki zako kwa majina: weka jina lao mahali palipo wazi.
+
+Hifadhi orodha yako katika [Waombee marafiki watatu](/sw/prayer/) na urudi kwenye sala hizi wakati wowote. Omba kabla ya kukutana na marafiki zako, na Mungu anapojibu, [tusimulie hadithi yako](/sw/testimonies/share/). Kisha jaribu [changamoto ya siku 30 ya kushiriki imani](/sw/plans/30-day-sharing-challenge/) au [Uinjilisti katika Matendo](/sw/plans/evangelism-in-acts/).
+"""
+
+[[days]]
+day = 1
+title = "Mungu anataka wamjue"
+passages = ["1TI.2.1-6"]
+note = "Mungu \"anayetaka watu wote waokolewe na waijue kweli\" (2:4). Tunapowaombea marafiki zetu, tunaomba kulingana na moyo wa Mungu mwenyewe. Yeye anawapenda kuliko sisi. Omba: Baba, asante kwamba unampenda ___ hata kuliko ninavyompenda. Tafadhali mvute kwako."
+
+[[days]]
+day = 2
+title = "Fungua macho yao"
+passages = ["2CO.4.3-6"]
+note = "Paulo anasema wengi bado hawawezi kuiona \"nuru inayoangaza kutoka katika Injili, Injili ya utukufu wa Kristo\" (4:4). Mungu peke yake anaweza kuifanya nuru iangaze ndani ya moyo, kama alivyoiita nuru iwepo wakati wa uumbaji. Omba: Mungu, fungua macho ya ___ ili aone Yesu ni nani hasa. Ondoa chochote kinachompofusha."
+
+[[days]]
+day = 3
+title = "Lainisha mioyo yao"
+passages = ["EZK.36.25-27"]
+note = "Mungu anaahidi kuuondoa moyo wa jiwe na kutoa moyo wa nyama (36:26). Hakuna moyo ulio mgumu mno kwa Mungu. Omba: Bwana, ulainishe moyo wa ___. Pale ulipo mgumu, umeumizwa au umefungwa, mpe moyo mpya ulio wazi kwako."
+
+[[days]]
+day = 4
+title = "Tuma watu katika maisha yao"
+passages = ["MAT.9.35-38"]
+note = "Yesu alituambia tumwombe Bwana wa mavuno awatume wafanyakazi. Omba kwamba Mungu awazungushie marafiki zako waumini, na uwe tayari kuwa mmoja wao. Omba: Bwana wa mavuno, tuma watu katika maisha ya ___ watakaompenda na kumwelekeza kwa Yesu. Nitumie mimi pia."
+
+[[days]]
+day = 5
+title = "Nipe maneno na ujasiri"
+passages = ["COL.4.2-6", "EPH.6.19-20"]
+note = "Hata Paulo aliomba aombewe ili aseme kwa ujasiri na kwa uwazi. Omba milango ifunguke, na wewe mwenyewe uwe tayari. Omba: Mungu, nifungulie mlango wa kuzungumza na ___ kuhusu wewe. Nipe ujasiri, maneno sahihi na wakati unaofaa."
+
+[[days]]
+day = 6
+title = "Kutana nao katika hitaji lao"
+passages = ["MRK.2.1-12"]
+note = "Marafiki wanne walimbeba mtu aliyepooza kwa Yesu, hata wakatoboa paa, na Yesu akaiona imani waliyokuwa nayo (2:5). Mungu huwaheshimu marafiki wanaowaleta wengine kwake. Omba: Yesu, ninamleta ___ kwako. Unajua anachokabiliana nacho sasa hivi. Kutana naye katika hitaji hilo na umwonyeshe upendo wako."
+
+[[days]]
+day = 7
+title = "Endelea kuomba, endelea kutumaini"
+passages = ["LUK.18.1-8", "LUK.15.11-24"]
+note = "Yesu alifundisha kwamba tunapaswa kuomba wakati wote bila kukata tamaa (18:1). Watu wengine huamini haraka; wengine huchukua miaka. Baba katika Luka 15 aliendelea kuitazama njia na akamwona mwanawe akiwa bado mbali (15:20). Omba: Baba, sitaacha kumwombea ___. Nidumishe katika tumaini. Mlete nyumbani kwako, kwa wakati wako."

@@ -1,0 +1,191 @@
+kind = "plan"
+slug = "30-day-sharing-challenge"
+language = "sw"
+title = "Changamoto ya siku 30 ya kushiriki imani"
+summary = "Hatua moja ndogo kila siku kwa siku thelathini: somo fupi na tendo la dakika tano. Waombee marafiki, andika hadithi yako, fanya mazungumzo ya kweli, na umkaribishe mtu akutane na Yesu."
+audience = "everyone"
+body = """
+Hatua moja ndogo kila siku kwa siku thelathini. Kila siku ina somo fupi la Biblia na tendo moja rahisi linalochukua kama dakika tano. Mwishoni utakuwa umewaombea marafiki kila siku, umeandika hadithi yako, umefanya mazungumzo ya kweli kuhusu imani, na labda umemkaribisha mtu akutane na Yesu. Ifanye peke yako au pamoja na kikundi: shirikini hatua ya kila siku kwenye kikundi chenu cha WhatsApp na mwombeane kwa majina.
+
+Wiki ya 1 ni kuomba na kujiandaa, wiki ya 2 kutambua na kuunganika, wiki ya 3 kusema, na wiki ya 4 kualika. Vifaa utakavyotumia: [Waombee marafiki watatu](/sw/prayer/), [Njia ya Warumi](/sw/share/romans-road/), [Andika hadithi yako ya dakika 3](/sw/guides/write-your-3-minute-story/), [Maswali 10 yanayofungua mazungumzo ya kiroho](/sw/guides/conversation-questions/), [Ujumbe wa kila siku kwa WhatsApp](/sw/share/daily/), [Jinsi ya kumwalika rafiki kanisani](/sw/guides/invite-to-church/) na [Rafiki anaposema "Nataka kumfuata Yesu"](/sw/guides/i-want-to-follow-jesus/).
+"""
+
+[[days]]
+day = 1
+title = "Mwombe Mungu upendo"
+passages = ["MAT.9.35-38"]
+note = "Yesu aliuona umati na akawaonea huruma. Hatua: mwombe Mungu akupe moyo wake kwa watu walio karibu nawe."
+
+[[days]]
+day = 2
+title = "Chagua majina matatu"
+passages = ["1TI.2.1-4"]
+note = "Mungu anataka watu wote waokolewe. Hatua: andika watu watatu ambao ungetamani wamjue Yesu, na uwaongeze kwenye Waombee marafiki watatu."
+
+[[days]]
+day = 3
+title = "Omba mioyo ifunguke"
+passages = ["ACT.16.11-15"]
+note = "Bwana aliufungua moyo wa Lidia. Hatua: mwombee kila mmoja wa wale watatu kwa jina, ili Mungu aifungue mioyo yao."
+
+[[days]]
+day = 4
+title = "Omba milango ifunguke"
+passages = ["COL.4.2-4"]
+note = "Paulo aliomba mlango ufunguliwe kwa ajili ya ujumbe. Hatua: mwombe Mungu nafasi ya kuzungumza kuhusu Yesu, na uweze kuitambua inapokuja."
+
+[[days]]
+day = 5
+title = "Jifunze ujumbe"
+passages = ["1CO.15.1-4"]
+note = "Hiki ndicho kiini cha injili. Hatua: soma Njia ya Warumi na ujizoeze kuieleza kwa maneno yako mwenyewe."
+
+[[days]]
+day = 6
+title = "Kumbuka hadithi yako"
+passages = ["MRK.5.18-20"]
+note = "Yesu alimtuma mtu yule nyumbani akasimulie yale Bwana aliyomtendea. Hatua: andika maelezo kuhusu maisha yako kabla ya Yesu, jinsi ulivyokutana naye, na kilichobadilika."
+
+[[days]]
+day = 7
+title = "Pumzika na tafakari"
+passages = ["PSA.96"]
+note = "Mwimbieni Bwana na kutangaza wokovu wake. Hatua: mshukuru Mungu kwa kukuokoa, na uandike sentensi moja kuhusu kwa nini unataka wengine wamjue."
+
+[[days]]
+day = 8
+title = "Kuwa pamoja nao kweli"
+passages = ["JHN.4.1-10"]
+note = "Yesu alitumia muda na mwanamke mmoja kisimani. Hatua: weka simu yako kando katika mazungumzo moja leo na usikilize kweli."
+
+[[days]]
+day = 9
+title = "Uliza swali"
+passages = ["MRK.8.27-29"]
+note = "Yesu aliuliza, \"Ninyi mnasema mimi ni nani?\" Hatua: muulize mtu, \"Ni nini kilikuwa kizuri zaidi na kigumu zaidi wiki hii?\""
+
+[[days]]
+day = 10
+title = "Mhudumie mtu"
+passages = ["MAT.5.14-16"]
+note = "Nuru yenu iangaze ili watu waone matendo yenu mema. Hatua: mfanyie mmoja wa wale watatu jambo moja jema asilolitarajia."
+
+[[days]]
+day = 11
+title = "Jitolee kuomba"
+passages = ["JAS.5.13-16"]
+note = "Ombeaneni. Hatua: mtu anaposhiriki wasiwasi, sema, \"Naweza kukuombea kuhusu jambo hilo?\""
+
+[[days]]
+day = 12
+title = "Kuleni pamoja"
+passages = ["LUK.19.1-10"]
+note = "Yesu alijikaribisha nyumbani kwa Zakayo. Hatua: mkaribishe mmoja wa wale watatu mnywe chai au mle pamoja wiki hii."
+
+[[days]]
+day = 13
+title = "Maliza hadithi yako"
+passages = ["ACT.26.12-23"]
+note = "Paulo alimsimulia mfalme hadithi yake. Hatua: kamilisha Andika hadithi yako ya dakika 3 na uisome kwa sauti mara moja."
+
+[[days]]
+day = 14
+title = "Pumzika na tafakari"
+passages = ["PSA.67"]
+note = "Mataifa yote na yakusifu. Hatua: yaombee tena yale majina matatu. Mungu amekuonyesha nini wiki hii?"
+
+[[days]]
+day = 15
+title = "Taja imani yako kwa kawaida"
+passages = ["1PE.3.13-16"]
+note = "Mwe tayari kutoa sababu ya tumaini lenu. Hatua: katika mazungumzo moja, taja kanisa, maombi au jambo kutoka katika Biblia kama sehemu ya kawaida ya maisha yako."
+
+[[days]]
+day = 16
+title = "Uliza swali la kiroho"
+passages = ["ACT.17.22-28"]
+note = "Paulo alianzia kwenye kile ambacho Waathene walikijua tayari. Hatua: uliza, \"Je, ulikua katika imani yoyote?\" au \"Uko wapi na Mungu siku hizi?\""
+
+[[days]]
+day = 17
+title = "Shiriki kitu mtandaoni"
+passages = ["COL.4.5-6"]
+note = "Mazungumzo yenu yawe ya upole. Hatua: weka Ujumbe wa kila siku kwa WhatsApp au kadi ya mstari kwenye status yako."
+
+[[days]]
+day = 18
+title = "Tuma jibu"
+passages = ["PRO.15.23"]
+note = "Neno kwa wakati wake ni furaha. Hatua: mtumie rafiki jibu kutoka kwenye maswali linalohusiana na jambo analolijali."
+
+[[days]]
+day = 19
+title = "Simulia hadithi yako"
+passages = ["JHN.9.24-25"]
+note = "\"Nilikuwa kipofu, na sasa naona.\" Hatua: muulize rafiki, \"Naweza kukusimulia jinsi nilivyomwamini Yesu?\" na uisimulie kwa dakika tatu."
+
+[[days]]
+day = 20
+title = "Kabili swali gumu"
+passages = ["2TI.2.24-25"]
+note = "Mtumishi wa Bwana anapaswa kuwa mpole na mvumilivu. Hatua: soma somo kuhusu kujibu maswali magumu, na ujizoeze kusema, \"Sijui, lakini hebu tutafute jibu pamoja.\""
+
+[[days]]
+day = 21
+title = "Pumzika na tafakari"
+passages = ["ROM.1.16-17"]
+note = "Injili ni nguvu ya Mungu ya kuokoa. Hatua: andika mazungumzo uliyoyafanya, na umshukuru Mungu kwa kila moja, hata kama ni dogo."
+
+[[days]]
+day = 22
+title = "Alika kusoma"
+passages = ["JHN.1.43-46"]
+note = "Filipo alisema, \"Njoo uone.\" Hatua: mkaribishe mtu asome Kutana na Yesu: siku 7 katika Yohana pamoja nawe."
+
+[[days]]
+day = 23
+title = "Alika kanisani"
+passages = ["LUK.14.16-23"]
+note = "Bwana alisema, nendeni barabarani mkawasihi watu waingie. Hatua: mkaribishe mtu binafsi kwenye ibada au tukio la kanisa."
+
+[[days]]
+day = 24
+title = "Eleza injili"
+passages = ["ROM.10.9-15"]
+note = "Watasikiaje bila mtu wa kutangaza? Hatua: kama mtu yuko wazi, mpitishe katika Daraja au Njia ya Warumi."
+
+[[days]]
+day = 25
+title = "Kuwa tayari kwa jibu la ndiyo"
+passages = ["ACT.8.35-39"]
+note = "Filipo alimweleza afisa yule habari njema kuhusu Yesu. Hatua: soma Rafiki anaposema \"Nataka kumfuata Yesu\"."
+
+[[days]]
+day = 26
+title = "Fuatilia"
+passages = ["1TH.2.7-8"]
+note = "Paulo hakushiriki injili tu bali pia maisha yake mwenyewe. Hatua: wasiliana na mtu uliyezungumza naye mapema mwezi huu."
+
+[[days]]
+day = 27
+title = "Mlete rafiki"
+passages = ["ECC.4.9-10"]
+note = "Wawili ni bora kuliko mmoja. Hatua: mkaribishe rafiki Mkristo afanye changamoto hii pamoja nawe mwezi ujao."
+
+[[days]]
+day = 28
+title = "Endelea kuomba"
+passages = ["LUK.18.1-8"]
+note = "Ombeni siku zote bila kukata tamaa. Hatua: waombee tena wale watatu wako, na umwongeze wa nne kama Mungu ameweka mtu moyoni mwako."
+
+[[days]]
+day = 29
+title = "Panga hatua yako inayofuata"
+passages = ["PHP.1.3-6"]
+note = "Yeye aliyeanza kazi njema ataikamilisha. Hatua: chagua tabia moja ya kudumisha: kuwaombea marafiki kila siku, swali moja la kiroho kila wiki, au mwaliko mmoja kila mwezi."
+
+[[days]]
+day = 30
+title = "Sherehekea kazi ya Mungu"
+passages = ["ACT.14.26-27"]
+note = "Waliwaeleza yote ambayo Mungu alikuwa amefanya. Hatua: andika yale ambayo Mungu alifanya mwezi huu na umshukuru. Ukipenda, shiriki hadithi yako na Evangelia."

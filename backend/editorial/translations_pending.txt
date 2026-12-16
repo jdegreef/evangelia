@@ -127,10 +127,7 @@ sw apologetics/library/sw/questions/why-worship.md
 sw apologetics/library/sw/questions/wishful-thinking.md
 sw apologetics/library/sw/questions/women.md
 sw apologetics/library/sw/questions/wrath.md
-sw learn/seed/30-day-sharing-challenge.sw.toml
-sw learn/seed/evangelism-in-acts.sw.toml
 sw learn/seed/gospel-of-john.sw.toml
-sw learn/seed/praying-for-friends.sw.toml
 sw learn/seed/presentation-sharing-your-faith.sw.toml
 sw learn/seed/sharing-your-faith.sw.toml
 sw learn/seed/the-resurrection.sw.toml
