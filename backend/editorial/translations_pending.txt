@@ -2,9 +2,6 @@
 
 
 # Swahili, being translated (claude/add-swahili)
-sw apologetics/library/sw/questions/did-jesus-really-die.md
-sw apologetics/library/sw/questions/did-jesus-rise.md
-sw apologetics/library/sw/questions/does-god-exist.md
 sw apologetics/library/sw/questions/doubt.md
 sw apologetics/library/sw/questions/empty-tomb.md
 sw apologetics/library/sw/questions/evolution.md
