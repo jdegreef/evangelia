@@ -31,6 +31,7 @@ SCRIPTURE_CREDIT = {
     "en": "Scripture: the Open Word Bible (public domain), openwordbible.org",
     "es": "Escritura: la Open Word Bible (dominio público), openwordbible.org",
     "pt": "Escrituras: a Open Word Bible (domínio público), openwordbible.org",
+    "sw": "Maandiko: Open Word Bible (mali ya umma), openwordbible.org",
     "id": "Kitab Suci: Open Word Bible (domain publik), openwordbible.org",
     "fr": "Écritures : la Open Word Bible (domaine public), openwordbible.org",
 }

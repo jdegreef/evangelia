@@ -90,6 +90,21 @@ TEXT = {
         "unsubscribe": "Berhenti berlangganan",
         "credit": "Kitab Suci dari Open Word Bible (domain publik).",
     },
+    "sw": {
+        "confirm_subject": "Thibitisha barua pepe yako ya kila wiki ya Evangelia",
+        "confirm_intro": "Thibitisha kwamba unataka kupokea barua pepe ya kila wiki ya Evangelia: swali moja, hadithi moja ya kweli, na mstari mmoja wa Maandiko, mara moja kwa wiki.",
+        "confirm_button": "Ndiyo, nitumie",
+        "confirm_ignore": "Kama hukuomba hili, puuza tu barua pepe hii na hutapokea ujumbe mwingine kutoka kwetu.",
+        "subject": "Evangelia wiki hii",
+        "question": "Swali la wiki hii",
+        "read_answer": "Soma jibu",
+        "story": "Hadithi ya kweli",
+        "read_story": "Soma hadithi",
+        "verse": "Mstari wa kukumbuka",
+        "why": "Unapokea barua pepe hii kwa sababu ulijiandikisha kwenye evangelia.life.",
+        "unsubscribe": "Jiondoe",
+        "credit": "Maandiko kutoka Open Word Bible (mali ya umma).",
+    },
 }
 
 

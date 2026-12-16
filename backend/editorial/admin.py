@@ -14,6 +14,7 @@ LANGUAGE_NAMES = {
     "pt": "Portuguese",
     "fr": "French",
     "id": "Indonesian",
+    "sw": "Swahili",
 }
 
 
