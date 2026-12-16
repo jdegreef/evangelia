@@ -2,9 +2,6 @@
 
 
 # Swahili, being translated (claude/add-swahili)
-sw apologetics/library/sw/questions/trinity.md
-sw apologetics/library/sw/questions/unanswered-prayer.md
-sw apologetics/library/sw/questions/virgin-birth.md
 sw apologetics/library/sw/questions/western-religion.md
 sw apologetics/library/sw/questions/what-caused-the-universe.md
 sw apologetics/library/sw/questions/what-is-god-like.md
