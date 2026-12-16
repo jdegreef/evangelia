@@ -10,7 +10,6 @@ id apologetics/library/id/compare/judaism.md
 id apologetics/library/id/compare/latter-day-saints.md
 id apologetics/library/id/compare/new-age.md
 id apologetics/library/id/compare/sikhism.md
-id apologetics/library/id/glossary.md
 id apologetics/library/id/questions/age-of-the-earth.md
 id apologetics/library/id/questions/aliens.md
 id apologetics/library/id/questions/all-religions-same.md
