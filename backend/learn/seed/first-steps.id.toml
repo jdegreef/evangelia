@@ -1,0 +1,71 @@
+kind = "plan"
+slug = "first-steps"
+language = "id"
+title = "Langkah pertama: 10 hari bagi orang percaya baru"
+summary = "Sepuluh bacaan bagi siapa saja yang baru mulai mengikut Yesus: kepastian, doa, Alkitab, gereja, baptisan dan membagikan iman."
+audience = "new_believers"
+body = """
+Jika Anda baru saja menaruh kepercayaan kepada Yesus, selamat datang di keluarga Allah. Rencana ini mengajak Anda melewati sepuluh dasar kehidupan Kristen, satu setiap hari.
+
+Bacalah setiap perikop perlahan. Lalu berdoalah tentang apa yang Anda baca, dengan kata-kata Anda sendiri. Jika bisa, bacalah bersama orang Kristen lain dan bicarakan bersama.
+"""
+
+[[days]]
+day = 1
+title = "Anda sudah diampuni"
+passages = ["ROM.5.1-11"]
+note = "Melalui Yesus kita hidup dalam damai sejahtera dengan Allah. Damai ini tidak bergantung pada perasaan Anda hari ini, melainkan pada apa yang telah Kristus lakukan saat Ia mati untuk kita ketika kita masih berdosa."
+
+[[days]]
+day = 2
+title = "Anda adalah ciptaan baru"
+passages = ["2CO.5.14-21"]
+note = "Siapa pun yang ada di dalam Kristus adalah ciptaan baru. Yang lama sudah berlalu. Bersyukurlah kepada Allah untuk hidup baru yang Ia berikan kepada Anda, dan untuk berita pendamaian yang kini Ia percayakan kepada Anda untuk dibagikan."
+
+[[days]]
+day = 3
+title = "Tidak ada yang dapat memisahkan Anda"
+passages = ["ROM.8.28-39"]
+note = "Keselamatan Anda dipegang oleh Allah, bukan oleh kekuatan Anda. Bacalah lagi ayat 38 dan 39, lalu tuliskan hal-hal yang menurut Paulus tidak dapat memisahkan Anda dari kasih Allah."
+
+[[days]]
+day = 4
+title = "Belajar berdoa"
+passages = ["MAT.6.5-15"]
+note = "Yesus mengajar kita berdoa kepada Allah sebagai Bapa kita, dengan sederhana dan jujur. Doakanlah Doa Bapa Kami perlahan hari ini, satu baris setiap kali, dengan kata-kata Anda sendiri."
+
+[[days]]
+day = 5
+title = "Firman Allah"
+passages = ["PSA.119.1-16", "2TI.3.14-17"]
+note = "Kitab Suci diilhamkan Allah dan bermanfaat untuk mengajar dan mendidik. Tentukan waktu dan tempat untuk membaca Alkitab setiap hari. Mulailah dengan salah satu Injil."
+
+[[days]]
+day = 6
+title = "Hidup bersama"
+passages = ["ACT.2.36-47"]
+note = "Orang-orang percaya yang pertama berkumpul bersama, belajar dari para rasul, makan bersama dan berdoa. Mengikut Yesus tidak dimaksudkan untuk dijalani sendirian. Carilah gereja yang mengajarkan Alkitab, dan datanglah minggu ini."
+
+[[days]]
+day = 7
+title = "Baptisan"
+passages = ["ROM.6.1-11", "ACT.8.26-40"]
+note = "Baptisan adalah gambaran mati dan bangkit bersama Kristus, dan tanda di depan umum bahwa kita milik-Nya. Jika Anda belum dibaptis sebagai orang percaya, bicarakanlah dengan seorang pendeta."
+
+[[days]]
+day = 8
+title = "Saat Anda jatuh"
+passages = ["1JN.1.5-10", "1JN.2.1-2"]
+note = "Orang Kristen masih berbuat dosa. Saat Anda jatuh, jangan bersembunyi: akuilah kepada Allah, yang setia untuk mengampuni. Yesus sendiri berbicara kepada Bapa untuk membela kita."
+
+[[days]]
+day = 9
+title = "Roh Kudus"
+passages = ["GAL.5.13-26"]
+note = "Roh Allah tinggal di dalam setiap orang percaya, dan menumbuhkan buah-Nya di dalam kita: kasih, sukacita, damai sejahtera dan banyak lagi. Buah mana yang ingin Anda lihat bertumbuh dalam hidup Anda? Mintalah kepada Allah."
+
+[[days]]
+day = 10
+title = "Ceritakan kepada seseorang"
+passages = ["MRK.5.1-20"]
+note = "Yesus menyuruh orang yang disembuhkan itu pulang untuk menceritakan kepada orang-orangnya apa yang telah Tuhan lakukan baginya. Kepada siapa Anda bisa menceritakan iman baru Anda minggu ini? Kursus Evangelia \"Membagikan iman Anda\" bisa membantu."

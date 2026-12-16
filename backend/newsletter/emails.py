@@ -75,6 +75,21 @@ TEXT = {
         "unsubscribe": "Se désabonner",
         "credit": "Écritures tirées de la Open Word Bible (domaine public).",
     },
+    "id": {
+        "confirm_subject": "Konfirmasi email mingguan Evangelia Anda",
+        "confirm_intro": "Konfirmasikan bahwa Anda ingin menerima email mingguan Evangelia: satu pertanyaan, satu kisah nyata, dan satu ayat Kitab Suci, seminggu sekali.",
+        "confirm_button": "Ya, kirimkan kepada saya",
+        "confirm_ignore": "Jika Anda tidak memintanya, abaikan saja email ini dan Anda tidak akan menerima kabar lagi dari kami.",
+        "subject": "Evangelia minggu ini",
+        "question": "Pertanyaan minggu ini",
+        "read_answer": "Baca jawabannya",
+        "story": "Sebuah kisah nyata",
+        "read_story": "Baca kisahnya",
+        "verse": "Ayat untuk diingat",
+        "why": "Anda menerima email ini karena Anda mendaftar di evangelia.life.",
+        "unsubscribe": "Berhenti berlangganan",
+        "credit": "Kitab Suci dari Open Word Bible (domain publik).",
+    },
 }
 
 

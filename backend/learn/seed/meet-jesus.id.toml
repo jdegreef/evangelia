@@ -1,0 +1,53 @@
+kind = "plan"
+slug = "meet-jesus"
+language = "id"
+title = "Mengenal Yesus: 7 hari dalam Yohanes"
+summary = "Seminggu bacaan pendek dari Injil Yohanes untuk siapa saja yang ingin tahu siapa Yesus."
+audience = "seekers"
+body = """
+Yohanes menulis Injilnya "supaya kalian percaya bahwa Yesus adalah Kristus, Anak Allah, dan supaya dengan percaya kalian memperoleh hidup dalam nama-nya" (Yohanes 20:31). Rencana ini mengajak Anda menelusuri tujuh peristiwa pentingnya dalam seminggu. Setiap hari, bacalah perikopnya, lalu catatan singkatnya, dan tanyakan satu hal kepada diri sendiri: *Yesus berkata bahwa Ia siapa?*
+
+Anda tidak perlu percaya apa pun untuk memulai. Bacalah saja dengan jujur, dan mintalah Allah, jika Ia ada, untuk menunjukkannya kepada Anda.
+"""
+
+[[days]]
+day = 1
+title = "Firman itu menjadi manusia"
+passages = ["JHN.1.1-18"]
+note = "Yohanes memulai sebelum permulaan. Firman yang bersama-sama dengan Allah, dan adalah Allah, menjadi manusia dan tinggal di antara kita. Perhatikan apa yang menurut Yohanes bisa kita terima melalui Dia."
+
+[[days]]
+day = 2
+title = "Lahir baru"
+passages = ["JHN.3.1-21"]
+note = "Nikodemus adalah guru agama yang dihormati, dan Yesus berkata kepadanya bahwa ia membutuhkan awal yang sama sekali baru. Menurut perikop ini, mengapa Allah mengutus Anak-Nya?"
+
+[[days]]
+day = 3
+title = "Air hidup"
+passages = ["JHN.4.1-30"]
+note = "Yesus berbicara dengan seorang perempuan yang dihindari orang lain, dan Ia mengenal hidupnya sepenuhnya. Namun Ia tidak menawarkan hukuman kepadanya, melainkan air hidup. Apa yang Anda dahagakan?"
+
+[[days]]
+day = 4
+title = "Orang yang buta sejak lahir"
+passages = ["JHN.9.1-41"]
+note = "Yesus menyembuhkan seorang yang tidak pernah melihat, dan para pemimpin agama menolak memercayainya. Jawaban orang itu sederhana: dulu aku buta, sekarang aku melihat. Siapa yang sebenarnya buta dalam kisah ini?"
+
+[[days]]
+day = 5
+title = "Kebangkitan dan hidup"
+passages = ["JHN.11.1-44"]
+note = "Yesus menangis di kubur sahabat-Nya, lalu memanggilnya keluar dari sana. Ia mengajukan kepada Marta pertanyaan yang Ia ajukan kepada setiap pembaca: percayakah engkau akan hal ini?"
+
+[[days]]
+day = 6
+title = "Sudah selesai"
+passages = ["JHN.19.16-42"]
+note = "Yesus disalibkan. Yohanes ada di sana, dan ia berkata bahwa ia memberikan kesaksian yang benar supaya kita percaya. Apa maksud Yesus saat Ia berkata bahwa pekerjaan-Nya sudah selesai?"
+
+[[days]]
+day = 7
+title = "Bangkit"
+passages = ["JHN.20.1-31"]
+note = "Kubur itu kosong. Maria, para murid dan akhirnya Tomas yang ragu bertemu dengan Yesus yang telah bangkit. Tomas menjawab, \"Tuhanku dan Allahku!\" Apa artinya bagi Anda untuk mengatakan hal yang sama?"

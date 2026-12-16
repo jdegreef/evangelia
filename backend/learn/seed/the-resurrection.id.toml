@@ -1,0 +1,304 @@
+kind = "course"
+slug = "the-resurrection"
+language = "id"
+title = "Kebangkitan Yesus"
+summary = "Enam pelajaran tentang peristiwa yang menjadi dasar segalanya: mengapa itu penting, kematian-Nya, kubur yang kosong, penampakan-penampakan-Nya, murid-murid yang diubahkan, dan artinya bagi Anda."
+level = "beginner"
+passages = ["1CO.15.3-8", "1CO.15.12-20"]
+body = """
+Kekristenan berdiri atau runtuh karena satu klaim: bahwa Yesus dari Nazaret, yang disalibkan pada zaman Pontius Pilatus, bangkit secara jasmani dari antara orang mati. Paulus berkata bahwa jika hal itu tidak terjadi, iman Kristen itu kosong.
+
+Kursus ini menelaah klaim itu dengan cermat. Dalam enam pelajaran Anda akan melihat mengapa kebangkitan begitu penting, lalu menimbang bukti-buktinya: kematian dan penguburan Yesus, kubur yang kosong, penampakan-penampakan-Nya, dan perubahan para pengikut-Nya. Anda akan melihat penjelasan-penjelasan alternatif yang utama, dan akhirnya apa arti kebangkitan bagi hidup Anda.
+
+Setiap pelajaran memakan waktu sekitar lima belas menit. Bacalah perikopnya, pelajari isinya, lalu jawablah beberapa pertanyaan. Masuklah dengan akun Open Word Bible Anda untuk menyimpan kemajuan dan menerima sertifikat setelah selesai.
+
+Entah Anda orang percaya yang ingin siap memberi alasan tentang pengharapan Anda, atau seseorang yang belum yakin, Anda disambut di sini. Ikutilah ke mana bukti-bukti itu menuntun.
+"""
+
+[[lessons]]
+slug = "why-it-matters"
+title = "Mengapa ini begitu penting"
+summary = "Paulus mempertaruhkan seluruh iman Kristen pada satu peristiwa."
+minutes = 12
+passages = ["1CO.15.12-20"]
+body = """
+## Segalanya bergantung padanya
+
+Kebanyakan agama tetap bisa bertahan jika kisah hidup pendirinya ternyata sebagian legenda, karena agama-agama itu bertumpu pada ajaran. Kekristenan berbeda. Kekristenan bertumpu pada sebuah peristiwa.
+
+Paulus mengatakannya terus terang: "jika Kristus tidak dibangkitkan, pemberitaan kami kosong, dan iman kalian pun kosong" ([1 Korintus 15:14](owb:1CO.15.14)). Dan lagi: "jika Kristus tidak dibangkitkan, iman kalian tidak berguna, dan kalian masih berada dalam dosa-dosa kalian" ([1 Korintus 15:17](owb:1CO.15.17-20)).
+
+Itu hal yang luar biasa untuk ditulis. Paulus mengajak orang untuk memeriksa. Jika kebangkitan itu tidak benar, katanya, tinggalkanlah iman ini.
+
+## Apa yang ditunjukkan kebangkitan
+
+Jika Yesus memang bangkit, segalanya berubah:
+
+- **Kebangkitan menegaskan siapa Yesus.** Ia mengaku berkuasa mengampuni dosa dan berbicara tentang diri-Nya sebagai Anak dari Bapa. Kebangkitan adalah pembenaran Allah atas klaim-klaim itu.
+- **Kebangkitan menunjukkan bahwa kematian-Nya menghasilkan sesuatu.** Mesias yang mati adalah Mesias yang gagal. Mesias yang bangkit telah mengalahkan dosa dan maut.
+- **Kebangkitan memberi pengharapan yang nyata.** "Kristus telah dibangkitkan dari antara orang mati: dia adalah buah sulung dari mereka yang telah meninggal" ([1 Korintus 15:20](owb:1CO.15.17-20)). Kebangkitan-Nya adalah berkas pertama dari tuaian yang mencakup semua orang yang menjadi milik-Nya.
+
+## Sebuah pertanyaan sejarah
+
+Karena kebangkitan diklaim sebagai peristiwa dalam sejarah, kita bisa mengajukan pertanyaan sejarah tentangnya. Apa kata sumber-sumbernya? Fakta apa yang diterima oleh kebanyakan sejarawan, Kristen maupun bukan? Penjelasan apa yang paling cocok dengan fakta-fakta itu?
+
+Itulah yang akan dilakukan bagian selanjutnya dari kursus ini. Anda tidak perlu mematikan akal untuk percaya. Anda diajak untuk berpikir.
+
+**Minggu ini:** bacalah 1 Korintus 15 sekaligus. Perhatikan berapa kali Paulus menyebut "dibangkitkan".
+"""
+
+[[lessons.questions]]
+prompt = "Menurut Paulus dalam 1 Korintus 15, apa akibatnya jika Kristus tidak dibangkitkan?"
+choices = ["Orang Kristen cukup mengikuti ajaran-Nya saja", "Iman Kristen kosong dan tidak berguna", "Tidak ada hal penting yang berubah"]
+answer = 1
+explanation = "Paulus mempertaruhkan segalanya pada kebangkitan: tanpa kebangkitan, iman itu kosong dan kita masih berada dalam dosa-dosa kita."
+
+[[lessons.questions]]
+prompt = "Apa sebutan Paulus bagi Kristus yang bangkit dalam 1 Korintus 15:20?"
+choices = ["Buah sulung dari mereka yang telah meninggal", "Roh yang menampakkan diri", "Seorang guru besar"]
+answer = 0
+explanation = "Buah sulung adalah bagian pertama dari tuaian, janji bahwa masih ada lagi yang akan datang. Kebangkitan Yesus menjanjikan kebangkitan kita."
+
+[[lessons.questions]]
+prompt = "Mengapa kita bisa mengajukan pertanyaan sejarah tentang kebangkitan?"
+choices = ["Karena kebangkitan hanya sebuah simbol", "Karena kebangkitan diklaim sebagai peristiwa nyata dalam sejarah", "Karena Alkitab menghindari rincian"]
+answer = 1
+explanation = "Kekristenan mengklaim bahwa sesuatu terjadi di tempat dan waktu yang nyata, sehingga buktinya bisa diperiksa."
+
+[[lessons]]
+slug = "he-really-died"
+title = "Ia sungguh-sungguh mati"
+summary = "Penyaliban Romawi, tombak, dan penguburan."
+minutes = 14
+passages = ["JHN.19.28-42", "MRK.15.42-47"]
+body = """
+## Hukuman mati di depan umum
+
+Sebelum ada kebangkitan, harus ada kematian. Bahwa Yesus disalibkan adalah salah satu fakta yang paling kokoh dalam sejarah kuno. Keempat Injil melaporkannya, Paulus terus-menerus menyebutnya, dan penulis bukan Kristen seperti sejarawan Romawi Tacitus menyebut bahwa Kristus "menjalani hukuman yang paling berat" pada zaman Pontius Pilatus.
+
+Prajurit Romawi adalah algojo profesional. Penyaliban dirancang untuk membunuh secara perlahan dan di depan umum, dan nyawa para prajurit itu sendiri bisa bergantung pada kepastian bahwa orang yang dihukum sudah mati.
+
+## Tombak itu
+
+Yohanes mencatat bahwa para prajurit mematahkan kaki kedua orang yang disalibkan bersama Yesus, untuk mempercepat kematian mereka, tetapi mendapati Yesus sudah mati. "Namun salah seorang prajurit menikam lambung-nya dengan tombak, dan seketika itu juga mengalirlah darah dan air." Yohanes menambahkan bahwa ia melihatnya sendiri: "Orang yang melihat hal itu telah memberi kesaksian tentangnya, dan kesaksiannya benar" ([Yohanes 19:34-35](owb:JHN.19.34-35)).
+
+## Dipastikan dan dikuburkan
+
+Markus memberi tahu kita bahwa saat Yusuf dari Arimatea, seorang anggota Mahkamah Agama, meminta jenazah itu, "Pilatus heran bahwa dia sudah mati. Dia memanggil perwira itu dan bertanya kepadanya apakah dia sudah lama mati. Setelah mendengar keterangan perwira itu, dia memberikan jenazah itu kepada Yusuf" ([Markus 15:44-45](owb:MRK.15.44-45)). Jenazah itu dibungkus dengan kain lenan dan dibaringkan di dalam kubur yang dipahat di bukit batu, dan sebuah batu digulingkan menutup pintunya.
+
+## Gagasan "pingsan"
+
+Ada yang berpendapat bahwa Yesus hanya pingsan di kayu salib dan siuman di dalam kubur. Hampir tidak ada sejarawan yang menerima hal ini sekarang. Seseorang yang telah dicambuk, disalibkan dan ditikam, lalu ditinggalkan di kubur yang dingin tanpa perawatan, tidak akan mampu menggeser batu yang berat dan menampakkan diri kepada para pengikutnya sebagai penakluk maut. Paling-paling ia akan menimbulkan rasa kasihan, bukan penyembahan. (Lihat [Apakah Yesus benar-benar mati di kayu salib?](/id/questions/did-jesus-really-die/))
+
+**Minggu ini:** bacalah Yohanes 19:28-42 perlahan. Catatlah setiap rincian yang menunjukkan bahwa Yesus sungguh-sungguh mati dan dikuburkan.
+"""
+
+[[lessons.questions]]
+prompt = "Sejarawan Romawi bukan Kristen manakah yang menyebut hukuman mati Kristus pada zaman Pontius Pilatus?"
+choices = ["Tacitus", "Homerus", "Plato"]
+answer = 0
+explanation = "Tacitus, yang menulis pada awal abad kedua, menyebut hukuman mati Kristus pada zaman Pilatus."
+
+[[lessons.questions]]
+prompt = "Apa yang dilakukan Pilatus saat Yusuf meminta jenazah itu?"
+choices = ["Ia menolak", "Ia memastikan kepada perwira bahwa Yesus sudah mati", "Ia mengirim tabibnya sendiri"]
+answer = 1
+explanation = "Pilatus heran dan memastikan kematian itu kepada perwira sebelum menyerahkan jenazahnya (Markus 15:44-45)."
+
+[[lessons.questions]]
+prompt = "Mengapa para sejarawan menolak gagasan bahwa Yesus hanya pingsan?"
+choices = ["Karena Injil tidak pernah menyebut salib", "Karena orang yang setengah mati tidak mungkin meyakinkan siapa pun bahwa ia telah mengalahkan maut", "Karena kubur tidak punya pintu"]
+answer = 1
+explanation = "Orang yang selamat dengan luka parah akan menimbulkan rasa kasihan, bukan keyakinan bahwa ia telah bangkit dengan kuasa."
+
+[[lessons]]
+slug = "the-empty-tomb"
+title = "Kubur yang kosong"
+summary = "Mengapa kubur itu didapati kosong, dan mengapa bahkan lawan-lawan Yesus mengakuinya."
+minutes = 15
+passages = ["MRK.16.1-8", "MAT.28.11-15"]
+body = """
+## Para perempuan pada waktu fajar
+
+Pagi-pagi pada hari Minggu setelah penyaliban, beberapa perempuan yang telah mengikut Yesus pergi ke kubur untuk menyelesaikan pengurapan jenazah-Nya. Mereka mendapati batunya sudah terguling. Seorang muda berpakaian putih berkata kepada mereka, "Jangan takut. Kalian datang mencari Yesus dari Nazaret, yang telah disalibkan itu. Dia telah dibangkitkan; dia tidak ada di sini. Lihat, inilah tempat mereka membaringkan dia" ([Markus 16:6](owb:MRK.16.6)).
+
+## Alasan untuk menanggapinya dengan serius
+
+Banyak sejarawan, termasuk sebagian yang bukan Kristen, menerima bahwa kubur itu didapati kosong. Inilah beberapa alasannya:
+
+- **Hal itu diberitakan di Yerusalem.** Orang Kristen pertama memberitakan kebangkitan di kota tempat Yesus dikuburkan. Jika jenazah-Nya masih di dalam kubur, akan mudah untuk menunjukkannya.
+- **Saksi-saksi pertama adalah perempuan.** Dalam budaya itu, kesaksian perempuan sering kurang dihargai. Jika kisah itu dikarang, kecil kemungkinan para pengarangnya menjadikan perempuan sebagai saksi pertama. Injil mencantumkannya karena memang begitulah yang terjadi. Bahkan para rasul pada mulanya menganggap laporan para perempuan itu "seperti omong kosong" ([Lukas 24:11](owb:LUK.24.11)).
+- **Para lawan mengakuinya.** Matius mencatat bahwa para pemimpin membayar para penjaga untuk berkata, "Murid-murid-nya datang malam-malam ketika kami sedang tidur, lalu mencuri jenazah-nya" ([Matius 28:13](owb:MAT.28.12-15)). Penjelasan itu hanya masuk akal jika kubur itu memang kosong.
+
+## Bukan bukti jika berdiri sendiri
+
+Kubur yang kosong saja tidak membuktikan kebangkitan. Para murid tidak percaya hanya karena kubur itu kosong. Mereka percaya karena mereka bertemu dengan Yesus yang bangkit, yang menjadi pokok pelajaran berikutnya. Tetapi kubur yang kosong adalah fakta kokoh yang harus dijelaskan oleh penjelasan apa pun. (Lihat [Apakah kubur itu kosong karena jasad-Nya dicuri?](/id/questions/empty-tomb/))
+
+**Minggu ini:** bacalah Markus 16:1-8 dan Matius 28:11-15. Penjelasan apa tentang kubur yang kosong yang Anda temukan di sana?
+"""
+
+[[lessons.questions]]
+prompt = "Siapa orang-orang pertama yang mendapati kubur itu kosong?"
+choices = ["Para imam kepala", "Beberapa perempuan yang telah mengikut Yesus", "Pejabat-pejabat Romawi"]
+answer = 1
+explanation = "Keempat Injil menyebut perempuan sebagai saksi pertama, rincian yang kecil kemungkinannya dikarang dalam budaya itu."
+
+[[lessons.questions]]
+prompt = "Menurut Matius 28, cerita apa yang disebarkan para pemimpin?"
+choices = ["Bahwa Yesus tidak pernah mati", "Bahwa para murid mencuri jenazah itu saat para penjaga tidur", "Bahwa mereka telah memindahkan jenazah itu"]
+answer = 1
+explanation = "Cerita mereka mengandaikan bahwa kubur itu kosong; yang mereka persoalkan hanya mengapa."
+
+[[lessons.questions]]
+prompt = "Mengapa penting bahwa kebangkitan pertama kali diberitakan di Yerusalem?"
+choices = ["Karena tidak ada orang di sana yang pernah mendengar tentang Yesus", "Karena kuburnya dekat dan klaim itu mudah diperiksa", "Karena di Yerusalem tidak ada kubur"]
+answer = 1
+explanation = "Memberitakannya di dekat kubur berarti mengundang pemeriksaan; menunjukkan jenazah-Nya akan mengakhiri gerakan itu."
+
+[[lessons]]
+slug = "he-appeared"
+title = "Ia menampakkan diri kepada banyak orang"
+summary = "Daftar saksi yang sangat awal, dan penampakan kepada kelompok, orang yang skeptis dan musuh."
+minutes = 15
+passages = ["1CO.15.1-11", "LUK.24.36-49", "JHN.20.24-29"]
+body = """
+## Pengakuan iman yang sangat awal
+
+Dalam 1 Korintus 15, Paulus meneruskan ringkasan iman yang katanya telah ia "terima": "bahwa Kristus mati untuk dosa-dosa kita, sesuai dengan Kitab Suci; bahwa dia dikuburkan; bahwa dia telah dibangkitkan pada hari ketiga, sesuai dengan Kitab Suci; dan bahwa dia menampakkan diri kepada Kefas, lalu kepada kedua belas murid. Sesudah itu dia menampakkan diri kepada lebih dari lima ratus saudara pada satu kesempatan. Kebanyakan dari mereka masih hidup sampai sekarang, tetapi beberapa sudah meninggal. Kemudian dia menampakkan diri kepada Yakobus, dan sesudah itu kepada semua rasul. Yang paling akhir dari semuanya... dia menampakkan diri juga kepadaku" ([1 Korintus 15:3-8](owb:1CO.15.3-8)).
+
+Kebanyakan ahli, termasuk yang skeptis, menetapkan pengakuan iman ini dalam beberapa tahun setelah kematian Yesus. Itu luar biasa awal untuk sebuah sumber kuno. Ini bukan legenda yang tumbuh selama berabad-abad.
+
+Perhatikan juga catatan Paulus bahwa kebanyakan dari lima ratus orang itu masih hidup. Pada dasarnya ia berkata: pergilah dan tanyakan kepada mereka.
+
+## Orang yang berbeda, tempat yang berbeda
+
+Penampakan-penampakan itu bukan kepada satu orang dalam mimpi. Penampakan itu terjadi kepada perorangan dan kelompok, di dalam dan di luar ruangan, selama beberapa minggu. Yesus makan bersama murid-murid-Nya, dan mengajak mereka menyentuh-Nya: "Lihatlah tangan-ku dan kaki-ku. Ini benar-benar aku sendiri. Rabalah aku dan lihatlah! Hantu tidak mempunyai daging dan tulang seperti yang kalian lihat ada pada-ku" ([Lukas 24:39](owb:LUK.24.39)).
+
+## Orang yang skeptis dan musuh
+
+Sebagian saksi bukanlah orang yang mudah percaya. Tomas menolak percaya tanpa bukti; saat ia melihat Yesus ia berkata, "Tuhanku dan Allahku!" ([Yohanes 20:28](owb:JHN.20.27-29)). Yakobus, saudara Yesus, tidak percaya kepada-Nya selama pelayanan-Nya, tetapi kemudian menjadi pemimpin jemaat di Yerusalem. Paulus adalah penganiaya orang Kristen sampai ia bertemu dengan Yesus yang bangkit.
+
+## Halusinasi?
+
+Ada yang berpendapat bahwa para murid berhalusinasi. Tetapi halusinasi adalah pengalaman pribadi; sekelompok orang tidak mengalami halusinasi yang sama. Halusinasi juga tidak menjelaskan kubur yang kosong, dan tidak akan meyakinkan orang skeptis seperti Yakobus atau musuh seperti Paulus. (Lihat [Mungkinkah para murid berhalusinasi?](/id/questions/hallucinations/))
+
+**Minggu ini:** bacalah 1 Korintus 15:1-11. Buatlah daftar semua orang yang menurut Paulus melihat Yesus yang bangkit.
+"""
+
+[[lessons.questions]]
+prompt = "Kira-kira seberapa awal kebanyakan ahli menetapkan pengakuan iman dalam 1 Korintus 15:3-8?"
+choices = ["Dalam beberapa tahun setelah kematian Yesus", "Sekitar 300 tahun kemudian", "Pada Abad Pertengahan"]
+answer = 0
+explanation = "Bahkan banyak ahli yang skeptis menetapkan pengakuan iman ini dalam beberapa tahun setelah penyaliban."
+
+[[lessons.questions]]
+prompt = "Menurut Paulus, berapa banyak orang yang melihat Yesus yang bangkit pada satu kesempatan?"
+choices = ["Dua belas", "Lebih dari 500", "Tiga"]
+answer = 1
+explanation = "Paulus menambahkan bahwa kebanyakan dari mereka masih hidup, mengajak para pembacanya untuk memeriksa."
+
+[[lessons.questions]]
+prompt = "Siapa di antara saksi-saksi ini yang dulu menganiaya orang Kristen?"
+choices = ["Petrus", "Paulus", "Maria Magdalena"]
+answer = 1
+explanation = "Paulus adalah musuh jemaat sampai Yesus yang bangkit menampakkan diri kepadanya."
+
+[[lessons]]
+slug = "changed-lives"
+title = "Orang-orang penakut menjadi berani"
+summary = "Apa yang mengubah murid-murid yang ketakutan menjadi saksi-saksi yang tak gentar, dan melahirkan gereja."
+minutes = 13
+passages = ["ACT.2.22-36", "ACT.4.1-22"]
+body = """
+## Dari bersembunyi menjadi berkhotbah
+
+Saat Yesus ditangkap, murid-murid-Nya melarikan diri. Petrus tiga kali menyangkal mengenal Dia. Setelah penyaliban mereka berkumpul di balik pintu yang terkunci, ketakutan. Namun dalam beberapa minggu, orang-orang yang sama berkhotbah secara terbuka di Yerusalem: "Yesus inilah yang telah dibangkitkan Allah, dan kami semua adalah saksi tentang hal itu" ([Kisah Para Rasul 2:32](owb:ACT.2.32)).
+
+Ada sesuatu yang mengubah mereka. Kata mereka, itu adalah perjumpaan dengan Yesus yang bangkit.
+
+## Rela menderita
+
+Para pemimpin menangkap Petrus dan Yohanes dan memerintahkan mereka berhenti berbicara tentang Yesus. Mereka menjawab, "Kami tidak dapat berdiam diri tentang hal-hal yang telah kami lihat dan dengar" ([Kisah Para Rasul 4:20](owb:ACT.4.20)). Banyak rasul kemudian mengalami penjara, pemukulan dan, menurut tradisi awal, kematian karena kesaksian mereka.
+
+Orang kadang mati demi hal yang mereka yakini benar, meskipun keliru. Tetapi para rasul berada dalam posisi untuk mengetahui apakah mereka sungguh-sungguh melihat Yesus hidup. Orang biasanya tidak menderita dan mati demi sesuatu yang mereka tahu adalah kebohongan. (Lihat [Maukah para rasul mati demi sebuah kebohongan?](/id/questions/apostles-martyrs/))
+
+## Gerakan yang baru
+
+Kebangkitan juga menjelaskan fakta-fakta mencolok lainnya:
+
+- **Ibadah hari Minggu.** Orang percaya Yahudi mulai berkumpul pada hari pertama minggu itu, hari kebangkitan, di samping hari Sabat.
+- **Mesias yang disalibkan.** Mesias yang mati di kayu salib adalah hal yang bertentangan bagi kebanyakan orang Yahudi pada masa itu. Hanya kebangkitan yang bisa membuat orang-orang percaya pertama memberitakan seorang yang disalibkan sebagai Tuhan.
+- **Pertumbuhan yang pesat.** Gereja menyebar ke seluruh dunia Romawi dalam satu generasi, meskipun tidak punya kekuasaan, kekayaan atau tentara.
+
+## Penjelasan yang terbaik
+
+Saat kita menyatukan fakta-fakta itu, kematian, kubur yang kosong, penampakan-penampakan dan perubahan para murid, penjelasan yang diberikan para murid sendiri paling cocok: Allah membangkitkan Yesus dari antara orang mati. Penjelasan-penjelasan lain kesulitan menerangkan semua fakta itu sekaligus.
+
+**Minggu ini:** bacalah Kisah Para Rasul 4:1-22. Apa yang memberi Petrus dan Yohanes keberanian?
+"""
+
+[[lessons.questions]]
+prompt = "Apa kata Petrus dan Yohanes saat diperintahkan berhenti berbicara tentang Yesus?"
+choices = ["Kami akan diam", "Kami tidak dapat berdiam diri tentang apa yang telah kami lihat dan dengar", "Kami akan bertanya kepada orang Romawi"]
+answer = 1
+explanation = "Keberanian mereka datang dari apa yang telah mereka lihat dan dengar (Kisah Para Rasul 4:20)."
+
+[[lessons.questions]]
+prompt = "Mengapa kerelaan para rasul untuk menderita itu penting?"
+choices = ["Mereka berada dalam posisi untuk mengetahui apakah mereka telah melihat Yesus hidup", "Mereka ingin menjadi kaya", "Mereka tidak punya pekerjaan lain"]
+answer = 0
+explanation = "Orang mungkin mati demi keyakinan yang keliru, tetapi jarang demi sesuatu yang mereka tahu mereka karang sendiri."
+
+[[lessons.questions]]
+prompt = "Perubahan kebiasaan manakah yang menunjuk kepada kebangkitan?"
+choices = ["Ibadah pada hari pertama minggu itu", "Membangun bait suci yang baru", "Berhenti berdoa sama sekali"]
+answer = 0
+explanation = "Hari pertama minggu itu, hari Minggu, menjadi hari ibadah Kristen karena Yesus bangkit pada hari itu."
+
+[[lessons]]
+slug = "what-it-means"
+title = "Artinya bagi Anda"
+summary = "Kelahiran baru, pengharapan yang hidup, dan ajakan untuk percaya."
+minutes = 12
+passages = ["JHN.11.17-27", "1PE.1.3-9", "JHN.20.24-31"]
+body = """
+## Pengharapan yang hidup
+
+Jika Yesus telah bangkit, ini bukan sekadar sejarah yang menarik. Ini mengubah cara kita hidup dan cara kita menghadapi kematian. Petrus menulis: "Karena belas kasihan-nya yang besar, dia telah melahirkan kita kembali kepada suatu pengharapan yang hidup melalui kebangkitan Yesus Kristus dari antara orang mati" ([1 Petrus 1:3](owb:1PE.1.3)).
+
+## Kematian bukan akhir
+
+Berdiri di dekat kubur sahabat-Nya Lazarus, Yesus berkata: "Akulah kebangkitan dan hidup. Siapa yang percaya kepada-ku akan hidup, walaupun ia mati, dan setiap orang yang hidup dan percaya kepada-ku tidak akan mati untuk selama-lamanya. Percayakah engkau akan hal ini?" ([Yohanes 11:25-26](owb:JHN.11.25-26)). Karena Ia bangkit, mereka yang menjadi milik-Nya juga akan bangkit. (Lihat [Adakah kehidupan setelah kematian?](/id/questions/life-after-death/))
+
+## Yesus adalah Tuhan
+
+Kebangkitan berarti bahwa klaim-klaim Yesus itu benar. Ia bukan sekadar guru yang bijak; Ia adalah Tuhan. Itu menuntut tanggapan. Tomas, si peragu, menanggapinya dengan bersujud di kaki Yesus: "Tuhanku dan Allahku!" Yesus menjawab, "Apakah engkau percaya karena engkau telah melihat aku? Berbahagialah mereka yang percaya walaupun tidak melihat" ([Yohanes 20:28-29](owb:JHN.20.27-29)).
+
+Kita tidak dapat melihat Yesus seperti Tomas melihat-Nya. Tetapi kita memiliki kesaksian orang-orang yang melihat-Nya, yang ditulis "supaya kalian percaya".
+
+## Tanggapan Anda
+
+Jika Anda mengikuti kursus ini sebagai seseorang yang sedang mencari, Anda telah melihat bukti-buktinya. Langkah berikutnya bukan sekadar menyetujui sebuah kesimpulan, melainkan mempercayakan diri kepada Yesus yang hidup. Anda bisa berbicara kepada-Nya sekarang. (Lihat [Bagaimana caranya menjadi orang Kristen?](/id/questions/become-a-christian/))
+
+Jika Anda sudah mengikut Yesus, biarlah kebangkitan memberi Anda keberanian. Iman Anda tidak kosong. Jerih payah Anda bagi-Nya tidak sia-sia. Dan bersiaplah membagikan alasan pengharapan Anda kepada orang lain, dengan lemah lembut dan hormat.
+
+**Minggu ini:** ceritakan kepada satu orang apa yang telah Anda pelajari dalam kursus ini, dan mengapa itu penting bagi Anda.
+"""
+
+[[lessons.questions]]
+prompt = "Menurut 1 Petrus 1:3, kebangkitan telah membawa kita kepada apa?"
+choices = ["Suatu pengharapan yang hidup", "Seperangkat aturan", "Agama baru yang berdasarkan perbuatan"]
+answer = 0
+explanation = "Petrus berbicara tentang kelahiran baru dan pengharapan yang hidup melalui kebangkitan Yesus."
+
+[[lessons.questions]]
+prompt = "Apa yang Yesus katakan kepada Marta sebelum membangkitkan Lazarus?"
+choices = ["Akulah kebangkitan dan hidup", "Aku seorang nabi", "Kematian adalah akhir"]
+answer = 0
+explanation = "Yesus berjanji bahwa mereka yang percaya kepada-Nya akan hidup, walaupun mereka mati (Yohanes 11:25-26)."
+
+[[lessons.questions]]
+prompt = "Apa yang Tomas katakan saat ia melihat Yesus yang bangkit?"
+choices = ["Aku masih ragu", "Tuhanku dan Allahku!", "Tunjukkan lebih banyak tanda"]
+answer = 1
+explanation = "Tomas beralih dari keraguan kepada penyembahan, mengakui Yesus sebagai Tuhan dan Allah."

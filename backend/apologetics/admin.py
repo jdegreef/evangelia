@@ -61,6 +61,10 @@ ANSWERED_EMAIL = {
         "Votre question a une réponse",
         "Bonjour{name},\n\nMerci d’avoir posé votre question à Evangelia :\n\n« {question} »\n\nNous avons écrit une réponse et nous espérons qu’elle vous aidera :\n{url}\n\nSi elle vous laisse d’autres questions, répondez simplement à ce courriel.\n\nEvangelia",
     ),
+    "id": (
+        "Pertanyaan Anda sudah dijawab",
+        'Halo{name},\n\nTerima kasih telah mengirim pertanyaan Anda ke Evangelia:\n\n"{question}"\n\nKami sudah menulis jawabannya dan berharap jawaban ini menolong Anda:\n{url}\n\nJika masih ada pertanyaan lain, cukup balas email ini.\n\nEvangelia',
+    ),
 }
 
 

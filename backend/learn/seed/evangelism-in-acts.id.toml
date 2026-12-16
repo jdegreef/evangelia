@@ -1,0 +1,83 @@
+kind = "plan"
+slug = "evangelism-in-acts"
+language = "id"
+title = "Penginjilan dalam Kisah Para Rasul: 12 hari"
+summary = "Dua belas hari, dua belas percakapan nyata dari Kisah Para Rasul. Lihatlah bagaimana orang Kristen pertama membagikan kabar baik, dan temukan pola yang bisa Anda ikuti minggu ini."
+audience = "everyone"
+body = """
+Dua belas hari, dua belas percakapan nyata dari Kitab Kisah Para Rasul. Lihatlah bagaimana orang Kristen pertama membagikan kabar baik kepada orang banyak dan perorangan, sahabat dan orang asing, orang yang skeptis dan orang yang mencari. Setiap hari, bacalah perikop dan catatannya, lalu jawablah pertanyaan di akhirnya.
+
+Pola-pola yang akan Anda lihat: bergantung pada Roh, berdoa memohon keberanian, mulai dari keadaan orang itu, mengajukan pertanyaan, menceritakan apa yang telah Anda lihat, berpusat pada Yesus yang bangkit, mengajak orang menanggapi, dan menyambut orang ke dalam persekutuan. Setelah selesai, cobalah [Tantangan berbagi 30 hari](/id/plans/30-day-sharing-challenge/) atau [tulis kisah 3 menit Anda](/id/guides/write-your-3-minute-story/).
+"""
+
+[[days]]
+day = 1
+title = "Janji akan kuasa"
+passages = ["ACT.1.1-11"]
+note = "Sebelum Yesus kembali ke surga, Ia tidak memberi para pengikut-Nya strategi, melainkan janji: \"Ketika Roh Kudus turun ke atas kalian, kalian akan menerima kuasa, dan kalian akan bersaksi tentang aku\" (1:8). Seorang saksi tidak perlu menjadi ahli, cukup menceritakan apa yang telah ia lihat. Perhatikan lingkarannya: Yerusalem, Yudea, Samaria, ujung bumi. Semuanya dimulai dari rumah. Siapa yang ada di Yerusalem Anda, orang-orang yang paling dekat dengan Anda?"
+
+[[days]]
+day = 2
+title = "Petrus berkhotbah kepada orang banyak"
+passages = ["ACT.2.14-41"]
+note = "Beberapa minggu setelah menyangkal Yesus, Petrus berbicara dengan berani. Pesannya berpusat pada satu fakta: \"Yesus inilah yang telah dibangkitkan Allah, dan kami semua adalah saksi tentang hal itu\" (2:32). Ia mengajak orang menanggapi, dan sekitar tiga ribu orang percaya. Apa yang telah berubah dalam hidup Anda sejak Anda mengenal Yesus?"
+
+[[days]]
+day = 3
+title = "Persekutuan yang menarik orang"
+passages = ["ACT.2.42-47"]
+note = "Jemaat pertama makan bersama, berdoa, memperhatikan orang yang berkekurangan dan berkumpul di rumah-rumah, dan setiap hari Tuhan menambahkan jumlah mereka (2:47). Hidup bersama mereka membuat pesan itu dapat dipercaya. Bagaimana Anda bisa mengajak seseorang masuk ke dalam persekutuan Kristen Anda bulan ini?"
+
+[[days]]
+day = 4
+title = "Berani di bawah tekanan"
+passages = ["ACT.4.1-31"]
+note = "Saat diperintahkan berhenti berbicara tentang Yesus, Petrus dan Yohanes menjawab, \"Kami tidak dapat berdiam diri tentang hal-hal yang telah kami lihat dan dengar\" (4:20). Lalu mereka berdoa, bukan memohon keamanan, melainkan keberanian. Doakanlah doa di 4:29 untuk diri Anda sendiri hari ini."
+
+[[days]]
+day = 5
+title = "Orang percaya biasa, yang tersebar"
+passages = ["ACT.8.1-8"]
+note = "Penganiayaan menceraiberaikan orang-orang percaya, dan mereka yang tersebar itu pergi dari tempat ke tempat sambil memberitakan kabar baik (8:4). Para rasul tetap tinggal. Injil menyebar melalui orang Kristen biasa. Ke mana Allah telah menyebarkan Anda: tempat kerja, sekolah, lingkungan rumah Anda?"
+
+[[days]]
+day = 6
+title = "Filipus dan pejabat dari Etiopia"
+passages = ["ACT.8.26-40"]
+note = "Filipus mengikuti tuntunan Roh, berlari menghampiri sebuah kereta dan mengajukan pertanyaan sederhana: \"Apakah Tuan mengerti apa yang Tuan baca itu?\" (8:30). Ia mulai dari tempat orang itu berada, di Yesaya 53, dan memberitakan kabar baik tentang Yesus kepadanya. Pertanyaan sederhana apa yang bisa Anda ajukan kepada seseorang minggu ini?"
+
+[[days]]
+day = 7
+title = "Saulus bertemu Yesus"
+passages = ["ACT.9.1-22"]
+note = "Musuh terbesar jemaat menjadi pembawa pesannya yang terbesar. Allah juga memakai Ananias, seorang percaya biasa yang takut tetapi taat, dan yang memanggil Saulus \"saudara\". Adakah seseorang yang sudah Anda anggap terlalu jauh dari Allah?"
+
+[[days]]
+day = 8
+title = "Petrus dan Kornelius"
+passages = ["ACT.10.1-48"]
+note = "Allah harus mengubah prasangka Petrus sebelum ia bisa menjangkau Kornelius, seorang perwira Romawi. Petrus belajar bahwa Allah tidak membeda-bedakan orang, tetapi dari setiap bangsa Ia menerima orang yang takut akan Dia (10:34-35). Adakah jenis orang tertentu yang sulit bagi Anda untuk diajak berbagi iman?"
+
+[[days]]
+day = 9
+title = "Lidia di tepi sungai"
+passages = ["ACT.16.11-15"]
+note = "Paulus duduk bersama sekelompok perempuan di tempat berdoa dan berbicara dengan sederhana. \"Tuhan membuka hatinya untuk memperhatikan apa yang dikatakan Paulus\" (16:14), dan Lidia membuka rumahnya. Bersyukurlah kepada Allah bahwa Dialah yang membuka hati, dan doakanlah satu orang dengan menyebut namanya."
+
+[[days]]
+day = 10
+title = "Kepala penjara pada tengah malam"
+passages = ["ACT.16.22-34"]
+note = "Setelah dipukuli dan dipenjarakan, Paulus dan Silas bernyanyi. Cara mereka menghadapi penderitaan membuka hati kepala penjara: \"Apa yang harus saya lakukan supaya saya diselamatkan?\" \"Percayalah kepada Tuhan Yesus, dan engkau akan diselamatkan\" (16:30-31). Bagaimana cara Anda menghadapi kesulitan bisa berbicara kepada orang lain?"
+
+[[days]]
+day = 11
+title = "Paulus di Atena"
+passages = ["ACT.17.16-34"]
+note = "Paulus mulai dari apa yang sudah diketahui orang Atena, mezbah mereka untuk allah yang tidak dikenal dan para penyair mereka sendiri, lalu beralih kepada Sang Pencipta, kepada Yesus dan kepada kebangkitan. Ada yang mengejek, ada yang ingin mendengar lebih banyak, dan ada yang percaya. Hal apa yang sudah dipedulikan teman-teman Anda yang bisa menjadi titik awal?"
+
+[[days]]
+day = 12
+title = "Menceritakan kisahnya sendiri"
+passages = ["ACT.26.1-29"]
+note = "Di hadapan Raja Agripa, Paulus menceritakan hidupnya dulu, bagaimana ia bertemu Yesus dan apa yang terjadi sesudahnya. Lalu ia mengajak orang menanggapi: doanya ialah supaya semua orang yang mendengarkan menjadi seperti dia (26:29). Bisakah Anda menceritakan kisah Anda dalam tiga menit?"
