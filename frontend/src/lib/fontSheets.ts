@@ -1,3 +1,4 @@
+import ar from './fonts/ar.css?url';
 import hi from './fonts/hi.css?url';
 
 /**
@@ -8,4 +9,4 @@ import hi from './fonts/hi.css?url';
  * stacks in app.css name every family: where a sheet isn't linked, the
  * browser skips the family. A language written in Latin letters needs none.
  */
-export const SCRIPT_FONTS: Readonly<Record<string, string>> = { hi };
+export const SCRIPT_FONTS: Readonly<Record<string, string>> = { hi, ar, fa: ar };

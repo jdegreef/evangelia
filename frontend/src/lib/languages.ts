@@ -7,5 +7,13 @@ export const LANGUAGE_NAMES: Record<string, string> = {
 	id: 'Bahasa Indonesia',
 	sw: 'Kiswahili',
 	hi: 'हिन्दी',
-	zh: '简体中文'
+	zh: '简体中文',
+	ar: 'العربية'
 };
+
+/** Languages written right to left: the page gets dir="rtl". */
+export const RTL_LANGUAGES: ReadonlySet<string> = new Set(['ar', 'fa']);
+
+export function textDirection(locale: string): 'rtl' | 'ltr' {
+	return RTL_LANGUAGES.has(locale) ? 'rtl' : 'ltr';
+}
