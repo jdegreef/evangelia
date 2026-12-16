@@ -2,9 +2,6 @@
 
 
 # Swahili, being translated (claude/add-swahili)
-sw apologetics/library/sw/questions/church-and-science.md
-sw apologetics/library/sw/questions/copycat-myths.md
-sw apologetics/library/sw/questions/crusades.md
 sw apologetics/library/sw/questions/crutch.md
 sw apologetics/library/sw/questions/denominations.md
 sw apologetics/library/sw/questions/depression.md
