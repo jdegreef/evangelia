@@ -1,0 +1,139 @@
+kind = "plan"
+slug = "gospel-of-john"
+language = "fr"
+title = "L’Évangile de Jean en 21 jours"
+summary = "Un chapitre par jour à travers tout l’Évangile de Jean, avec une courte note et une question, pour tous ceux qui veulent découvrir qui est Jésus."
+audience = "seekers"
+body = """
+Jean nous dit pourquoi il a écrit son Évangile : pour que ses lecteurs croient que Jésus est le Christ, le Fils de Dieu, et qu’en croyant ils aient la vie en son nom ([Jean 20.31](owb:JHN.20.31)). Ce plan vous fait parcourir tout le livre en trois semaines, un chapitre par jour.
+
+Pas besoin de croire quoi que ce soit pour commencer. Lisez chaque chapitre comme vous liriez le récit de la vie d’une personne remarquable. Puis lisez la note et réfléchissez à la question. Si vous le voulez, demandez à Dieu, s’il existe, de vous montrer si c’est vrai.
+
+Si une question surgit en chemin, cherchez-la dans notre rubrique [Questions](/fr/questions/). À la fin, le cours sur [la résurrection](/fr/courses/) examine les preuves de l’événement vers lequel tout l’Évangile de Jean conduit.
+"""
+
+[[days]]
+day = 1
+title = "La Parole devenue chair"
+passages = ["JHN.1"]
+note = "Jean commence avant le commencement, avec la Parole qui était avec Dieu et qui était Dieu, et qui est devenue un être humain. Tout au long de l’Évangile, continuez à vous demander : qui est cet homme ?"
+
+[[days]]
+day = 2
+title = "L’eau changée en vin"
+passages = ["JHN.2"]
+note = "Le premier signe de Jésus a lieu à un mariage : il change l’eau en un vin excellent. Puis il chasse les marchands du temple. Que disent ces deux scènes de ce que Jésus est venu apporter ?"
+
+[[days]]
+day = 3
+title = "Naître d’en haut"
+passages = ["JHN.3"]
+note = "Un maître respecté vient voir Jésus de nuit, et Jésus lui dit qu’il a besoin d’une naissance entièrement nouvelle. Lisez lentement le verset 16. Que dit-il de l’amour de Dieu, et de vous ?"
+
+[[days]]
+day = 4
+title = "L’eau vive"
+passages = ["JHN.4"]
+note = "Jésus parle avec une Samaritaine que les autres évitaient. Il connaît toute sa vie, et il lui offre l’eau vive. De quoi avez-vous soif ?"
+
+[[days]]
+day = 5
+title = "Veux-tu être guéri ?"
+passages = ["JHN.5"]
+note = "Jésus guérit un homme malade depuis trente-huit ans, puis il fait des déclarations étonnantes sur sa relation avec le Père. Remarquez ce qu’il dit de la vie et du jugement."
+
+[[days]]
+day = 6
+title = "Le pain de vie"
+passages = ["JHN.6"]
+note = "Après avoir nourri cinq mille personnes, Jésus dit qu’il est lui-même le pain de vie. Beaucoup s’en vont. Pierre demande vers qui d’autre ils pourraient aller. Que répondriez-vous ?"
+
+[[days]]
+day = 7
+title = "Qui est-il ?"
+passages = ["JHN.7"]
+note = "Pendant une fête à Jérusalem, les gens se disputent au sujet de Jésus. Certains disent qu’il est bon, d’autres qu’il trompe le peuple. Jésus invite quiconque a soif à venir à lui et à boire."
+
+[[days]]
+day = 8
+title = "La lumière du monde"
+passages = ["JHN.8"]
+note = "Jésus protège une femme surprise en adultère, puis il se présente comme la lumière du monde. À la fin, il dit : avant qu’Abraham soit, je suis. Pourquoi, d’après vous, la foule a-t-elle réagi si violemment ?"
+
+[[days]]
+day = 9
+title = "J’étais aveugle, maintenant je vois"
+passages = ["JHN.9"]
+note = "Jésus guérit un aveugle de naissance. L’homme n’a pas toutes les réponses, mais il sait ce qui lui est arrivé. Quelle différence y a-t-il entre voir avec ses yeux et voir qui est Jésus ?"
+
+[[days]]
+day = 10
+title = "Le bon berger"
+passages = ["JHN.10"]
+note = "Jésus se présente comme le bon berger qui donne sa vie pour ses brebis. Il connaît ses brebis, et elles connaissent sa voix. Quel genre de chef est Jésus ?"
+
+[[days]]
+day = 11
+title = "La résurrection et la vie"
+passages = ["JHN.11"]
+note = "Lazare, l’ami de Jésus, meurt. Jésus pleure, puis il le ressuscite. Il pose à Marthe une question qu’il pose aussi à chaque lecteur : crois-tu cela ?"
+
+[[days]]
+day = 12
+title = "L’heure est venue"
+passages = ["JHN.12"]
+note = "Jésus entre à Jérusalem en roi, monté sur un ânon. Il dit qu’un grain de blé doit mourir pour porter du fruit. Que veut-il dire, à votre avis ?"
+
+[[days]]
+day = 13
+title = "Il leur lava les pieds"
+passages = ["JHN.13"]
+note = "Lors de sa dernière soirée, Jésus fait le travail d’un serviteur et lave les pieds de ses disciples, même de celui qui va le trahir. Qu’est-ce que cela montre de Dieu ?"
+
+[[days]]
+day = 14
+title = "Le chemin, la vérité et la vie"
+passages = ["JHN.14"]
+note = "Jésus réconforte ses amis troublés : il va leur préparer une place. Il dit qu’il est le chemin, la vérité et la vie, et il promet le Saint-Esprit. Laquelle de ses paroles vous est la plus nécessaire aujourd’hui ?"
+
+[[days]]
+day = 15
+title = "La vigne et les sarments"
+passages = ["JHN.15"]
+note = "Jésus dit qu’il est la vigne et que ses disciples sont les sarments. La vie et le fruit viennent du fait de rester attaché à lui. Il les appelle amis, et non serviteurs."
+
+[[days]]
+day = 16
+title = "J’ai vaincu le monde"
+passages = ["JHN.16"]
+note = "Jésus ne cache pas que ses disciples connaîtront les difficultés et le chagrin. Mais il promet que leur chagrin se changera en joie, et qu’il a vaincu le monde."
+
+[[days]]
+day = 17
+title = "Jésus prie pour nous"
+passages = ["JHN.17"]
+note = "Avant son arrestation, Jésus prie pour ses disciples, et pour tous ceux qui croiraient grâce à leur message. Cela inclut ceux qui lisent aujourd’hui. Que demande-t-il au Père ?"
+
+[[days]]
+day = 18
+title = "Arrêté et renié"
+passages = ["JHN.18"]
+note = "Jésus est arrêté et interrogé. Pierre, qui avait promis de mourir pour lui, nie trois fois le connaître. Pilate demande : qu’est-ce que la vérité ? Remarquez qui est vraiment maître de la situation."
+
+[[days]]
+day = 19
+title = "Tout est accompli"
+passages = ["JHN.19"]
+note = "Jésus est crucifié. Sa dernière parole dans Jean dit que son œuvre est accomplie. Pourquoi devait-il mourir ? Lisez lentement, et souvenez-vous qu’il l’a fait volontairement, pour des gens comme nous."
+
+[[days]]
+day = 20
+title = "Il est ressuscité"
+passages = ["JHN.20"]
+note = "Marie trouve le tombeau vide, puis elle rencontre Jésus lui-même. Thomas doute jusqu’à ce qu’il voie, puis il adore. À la fin, Jean nous dit pourquoi il a écrit ce livre. Lisez le verset 31 et demandez-vous ce qu’il signifie pour vous."
+
+[[days]]
+day = 21
+title = "M’aimes-tu ?"
+passages = ["JHN.21"]
+note = "Jésus ressuscité prépare le petit-déjeuner pour ses amis, et il relève avec douceur Pierre, qui l’avait renié. Trois fois, il demande : m’aimes-tu ? Puis il dit : suis-moi. Jésus vous pose la même question."

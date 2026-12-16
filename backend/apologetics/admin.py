@@ -57,6 +57,10 @@ ANSWERED_EMAIL = {
         "Se ela deixar você com mais perguntas, é só responder a este e-mail.\n\n"
         "Evangelia",
     ),
+    "fr": (
+        "Votre question a une réponse",
+        "Bonjour{name},\n\nMerci d’avoir posé votre question à Evangelia :\n\n« {question} »\n\nNous avons écrit une réponse et nous espérons qu’elle vous aidera :\n{url}\n\nSi elle vous laisse d’autres questions, répondez simplement à ce courriel.\n\nEvangelia",
+    ),
 }
 
 

@@ -1,0 +1,191 @@
+kind = "plan"
+slug = "30-day-sharing-challenge"
+language = "fr"
+title = "Le défi de 30 jours pour partager votre foi"
+summary = "Un petit pas par jour pendant trente jours : une courte lecture et une action de cinq minutes. Priez pour des amis, écrivez votre histoire, ayez de vraies conversations, et invitez quelqu’un à rencontrer Jésus."
+audience = "everyone"
+body = """
+Un petit pas par jour pendant trente jours. Chaque jour comporte une courte lecture biblique et une action simple qui prend environ cinq minutes. À la fin, vous aurez prié chaque jour pour des amis, écrit votre histoire, eu de vraies conversations sur la foi, et peut-être invité quelqu’un à rencontrer Jésus. Faites-le seul ou en groupe : partagez l’étape de chaque jour dans votre groupe de discussion et priez pour les noms des uns et des autres.
+
+La semaine 1, c’est prier et se préparer ; la semaine 2, remarquer et créer des liens ; la semaine 3, parler ; et la semaine 4, inviter. Les outils que vous utiliserez : [Prier pour trois amis](/fr/prayer/), [Le chemin des Romains](/fr/share/romans-road/), [Écrire votre histoire en 3 minutes](/fr/guides/write-your-3-minute-story/), [10 questions pour ouvrir des conversations spirituelles](/fr/guides/conversation-questions/), la [publication du jour pour WhatsApp](/fr/share/daily/), [Comment inviter un ami à l’Église](/fr/guides/invite-to-church/) et [Quand un ami dit « Je veux suivre Jésus »](/fr/guides/i-want-to-follow-jesus/).
+"""
+
+[[days]]
+day = 1
+title = "Demandez à Dieu de l’amour"
+passages = ["MAT.9.35-38"]
+note = "Jésus a vu les foules et il a été rempli de compassion pour elles. Action : demandez à Dieu de vous donner son cœur pour les gens qui vous entourent."
+
+[[days]]
+day = 2
+title = "Choisissez trois noms"
+passages = ["1TI.2.1-4"]
+note = "Dieu veut que tous soient sauvés. Action : notez trois personnes dont vous aimeriez qu’elles connaissent Jésus, et ajoutez-les à Prier pour trois amis."
+
+[[days]]
+day = 3
+title = "Priez pour des cœurs ouverts"
+passages = ["ACT.16.11-15"]
+note = "Le Seigneur a ouvert le cœur de Lydie. Action : priez pour chacune de vos trois personnes en la nommant, pour que Dieu ouvre son cœur."
+
+[[days]]
+day = 4
+title = "Priez pour des portes ouvertes"
+passages = ["COL.4.2-4"]
+note = "Paul demandait qu’une porte s’ouvre pour le message. Action : demandez à Dieu une occasion de parler de Jésus, et de la remarquer quand elle viendra."
+
+[[days]]
+day = 5
+title = "Apprenez le message"
+passages = ["1CO.15.1-4"]
+note = "Voici le cœur de l’Évangile. Action : lisez Le chemin des Romains et entraînez-vous à l’expliquer avec vos propres mots."
+
+[[days]]
+day = 6
+title = "Souvenez-vous de votre histoire"
+passages = ["MRK.5.18-20"]
+note = "Jésus a renvoyé l’homme chez lui pour raconter ce que le Seigneur avait fait. Action : prenez des notes sur votre vie avant Jésus, sur la façon dont vous l’avez rencontré, et sur ce qui a changé."
+
+[[days]]
+day = 7
+title = "Repos et réflexion"
+passages = ["PSA.96"]
+note = "Chantez pour le Seigneur et annoncez son salut. Action : remerciez Dieu de vous avoir sauvé, et écrivez une phrase sur la raison pour laquelle vous voulez que d’autres le connaissent."
+
+[[days]]
+day = 8
+title = "Soyez présent"
+passages = ["JHN.4.1-10"]
+note = "Jésus a pris du temps avec une femme au bord d’un puits. Action : rangez votre téléphone pendant une conversation aujourd’hui et écoutez vraiment."
+
+[[days]]
+day = 9
+title = "Posez une question"
+passages = ["MRK.8.27-29"]
+note = "Jésus a demandé : « Et vous, qui dites-vous que je suis ? » Action : demandez à quelqu’un : « Qu’est-ce qui a été le meilleur moment de votre semaine, et le plus difficile ? »"
+
+[[days]]
+day = 10
+title = "Rendez service"
+passages = ["MAT.5.14-16"]
+note = "Que votre lumière brille, pour que les gens voient vos œuvres bonnes. Action : faites un geste de bonté inattendu pour l’une de vos trois personnes."
+
+[[days]]
+day = 11
+title = "Proposez de prier"
+passages = ["JAS.5.13-16"]
+note = "Priez les uns pour les autres. Action : quand quelqu’un vous confie un souci, dites : « Est-ce que je peux prier pour vous à ce sujet ? »"
+
+[[days]]
+day = 12
+title = "Partagez un repas"
+passages = ["LUK.19.1-10"]
+note = "Jésus s’est invité chez Zachée. Action : invitez l’une de vos trois personnes à prendre un café ou un repas cette semaine."
+
+[[days]]
+day = 13
+title = "Terminez votre histoire"
+passages = ["ACT.26.12-23"]
+note = "Paul a raconté son histoire à un roi. Action : terminez Écrire votre histoire en 3 minutes et lisez-la une fois à voix haute."
+
+[[days]]
+day = 14
+title = "Repos et réflexion"
+passages = ["PSA.67"]
+note = "Que tous les peuples te louent. Action : priez de nouveau pour vos trois noms. Qu’est-ce que Dieu vous a montré cette semaine ?"
+
+[[days]]
+day = 15
+title = "Parlez de votre foi naturellement"
+passages = ["1PE.3.13-16"]
+note = "Soyez prêts à donner la raison de votre espérance. Action : dans une conversation, mentionnez l’Église, la prière ou quelque chose de la Bible comme une partie normale de votre vie."
+
+[[days]]
+day = 16
+title = "Posez une question spirituelle"
+passages = ["ACT.17.22-28"]
+note = "Paul est parti de ce que les Athéniens savaient déjà. Action : demandez « Avez-vous grandi avec une forme de foi ? » ou « Où en êtes-vous avec Dieu en ce moment ? »"
+
+[[days]]
+day = 17
+title = "Partagez quelque chose en ligne"
+passages = ["COL.4.5-6"]
+note = "Que votre conversation soit aimable. Action : publiez la publication du jour pour WhatsApp ou une carte de verset dans votre statut."
+
+[[days]]
+day = 18
+title = "Envoyez une réponse"
+passages = ["PRO.15.23"]
+note = "Une parole dite au bon moment, quelle joie ! Action : envoyez à un ami une réponse tirée des questions, en lien avec quelque chose qui compte pour lui."
+
+[[days]]
+day = 19
+title = "Racontez votre histoire"
+passages = ["JHN.9.24-25"]
+note = "« Moi qui étais aveugle, maintenant je vois. » Action : demandez à un ami « Je peux te raconter comment je suis venu à la foi ? » et racontez-le en trois minutes."
+
+[[days]]
+day = 20
+title = "Faites face à une question difficile"
+passages = ["2TI.2.24-25"]
+note = "Le serviteur du Seigneur doit être bienveillant et patient. Action : lisez la leçon sur les questions difficiles, et entraînez-vous à dire : « Je ne sais pas, mais cherchons ensemble. »"
+
+[[days]]
+day = 21
+title = "Repos et réflexion"
+passages = ["ROM.1.16-17"]
+note = "L’Évangile est la puissance de Dieu pour sauver. Action : notez les conversations que vous avez eues, et remerciez Dieu pour chacune, même la plus petite."
+
+[[days]]
+day = 22
+title = "Invitez à lire"
+passages = ["JHN.1.43-46"]
+note = "Philippe a dit : « Viens voir. » Action : invitez quelqu’un à lire avec vous Rencontrer Jésus : 7 jours dans Jean."
+
+[[days]]
+day = 23
+title = "Invitez à l’Église"
+passages = ["LUK.14.16-23"]
+note = "Le maître a dit : va sur les chemins et insiste pour que les gens entrent. Action : invitez personnellement quelqu’un à un culte ou à un événement de votre Église."
+
+[[days]]
+day = 24
+title = "Expliquez l’Évangile"
+passages = ["ROM.10.9-15"]
+note = "Comment entendraient-ils si personne ne leur annonce le message ? Action : si quelqu’un est ouvert, parcourez avec lui Le pont ou Le chemin des Romains."
+
+[[days]]
+day = 25
+title = "Soyez prêt pour un oui"
+passages = ["ACT.8.35-39"]
+note = "Philippe a annoncé au haut fonctionnaire la bonne nouvelle de Jésus. Action : lisez Quand un ami dit « Je veux suivre Jésus »."
+
+[[days]]
+day = 26
+title = "Reprenez contact"
+passages = ["1TH.2.7-8"]
+note = "Paul a partagé non seulement l’Évangile, mais aussi sa propre vie. Action : prenez des nouvelles de quelqu’un avec qui vous avez parlé plus tôt ce mois-ci."
+
+[[days]]
+day = 27
+title = "Entraînez un ami"
+passages = ["ECC.4.9-10"]
+note = "Deux valent mieux qu’un. Action : invitez un ami chrétien à relever ce défi avec vous le mois prochain."
+
+[[days]]
+day = 28
+title = "Continuez à prier"
+passages = ["LUK.18.1-8"]
+note = "Priez toujours sans vous décourager. Action : priez de nouveau pour vos trois personnes, et ajoutez-en une quatrième si Dieu met quelqu’un sur votre cœur."
+
+[[days]]
+day = 29
+title = "Prévoyez la suite"
+passages = ["PHP.1.3-6"]
+note = "Celui qui a commencé une œuvre bonne la mènera à son terme. Action : choisissez une habitude à garder : prier chaque jour pour des amis, poser une question spirituelle par semaine, ou faire une invitation par mois."
+
+[[days]]
+day = 30
+title = "Célébrez l’œuvre de Dieu"
+passages = ["ACT.14.26-27"]
+note = "Ils racontèrent tout ce que Dieu avait fait. Action : notez ce que Dieu a fait ce mois-ci et remerciez-le. Si vous le voulez, racontez votre histoire à Evangelia."

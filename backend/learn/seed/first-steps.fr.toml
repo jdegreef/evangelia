@@ -1,0 +1,71 @@
+kind = "plan"
+slug = "first-steps"
+language = "fr"
+title = "Premiers pas : 10 jours pour les nouveaux croyants"
+summary = "Dix lectures pour ceux qui viennent de commencer à suivre Jésus : l’assurance, la prière, la Bible, l’Église, le baptême et le partage de la foi."
+audience = "new_believers"
+body = """
+Si vous avez récemment mis votre confiance en Jésus, bienvenue dans la famille de Dieu. Ce plan vous fait découvrir dix fondements de la vie chrétienne, un par jour.
+
+Lisez chaque passage lentement. Puis priez à propos de ce que vous avez lu, avec vos propres mots. Si vous le pouvez, lisez-le avec un autre chrétien et parlez-en ensemble.
+"""
+
+[[days]]
+day = 1
+title = "Vous êtes pardonné"
+passages = ["ROM.5.1-11"]
+note = "Par Jésus, nous sommes en paix avec Dieu. Cette paix ne repose pas sur ce que vous ressentez aujourd’hui, mais sur ce que le Christ a fait quand il est mort pour nous alors que nous étions encore pécheurs."
+
+[[days]]
+day = 2
+title = "Vous êtes une création nouvelle"
+passages = ["2CO.5.14-21"]
+note = "Si quelqu’un est en Christ, il fait partie d’une création nouvelle. Les choses anciennes sont passées. Remerciez Dieu pour la vie nouvelle qu’il vous a donnée, et pour le message de réconciliation qu’il vous confie maintenant à partager."
+
+[[days]]
+day = 3
+title = "Rien ne peut vous séparer"
+passages = ["ROM.8.28-39"]
+note = "Votre salut est tenu par Dieu, pas par votre force. Relisez les versets 38 et 39 et faites la liste de ce qui, selon Paul, ne peut pas vous séparer de l’amour de Dieu."
+
+[[days]]
+day = 4
+title = "Apprendre à prier"
+passages = ["MAT.6.5-15"]
+note = "Jésus nous apprend à prier Dieu comme notre Père, simplement et sincèrement. Priez lentement le Notre Père aujourd’hui, une ligne à la fois, avec vos propres mots."
+
+[[days]]
+day = 5
+title = "La parole de Dieu"
+passages = ["PSA.119.1-16", "2TI.3.14-17"]
+note = "Les Écritures sont inspirées par Dieu et utiles pour enseigner et former. Choisissez un moment et un lieu pour lire la Bible chaque jour. Commencez par l’un des Évangiles."
+
+[[days]]
+day = 6
+title = "La vie ensemble"
+passages = ["ACT.2.36-47"]
+note = "Les premiers croyants se réunissaient, apprenaient des apôtres, partageaient leurs repas et priaient. Suivre Jésus ne se fait pas seul. Trouvez une Église où la Bible est enseignée, et allez-y cette semaine."
+
+[[days]]
+day = 7
+title = "Le baptême"
+passages = ["ROM.6.1-11", "ACT.8.26-40"]
+note = "Le baptême est une image de la mort et de la résurrection avec le Christ, et un signe public d’appartenance à lui. Si vous n’avez pas été baptisé en tant que croyant, parlez-en avec un pasteur."
+
+[[days]]
+day = 8
+title = "Quand vous tombez"
+passages = ["1JN.1.5-10", "1JN.2.1-2"]
+note = "Les chrétiens pèchent encore. Quand cela vous arrive, ne vous cachez pas : confessez-le à Dieu, qui est fidèle pour pardonner. Jésus lui-même parle au Père en notre faveur."
+
+[[days]]
+day = 9
+title = "Le Saint-Esprit"
+passages = ["GAL.5.13-26"]
+note = "L’Esprit de Dieu habite en chaque croyant, et il fait grandir son fruit en nous : l’amour, la joie, la paix et bien plus. Lequel de ces fruits aimeriez-vous voir grandir dans votre vie ? Demandez-le à Dieu."
+
+[[days]]
+day = 10
+title = "Dites-le à quelqu’un"
+passages = ["MRK.5.1-20"]
+note = "Jésus a renvoyé chez lui l’homme guéri pour qu’il raconte aux siens ce que le Seigneur avait fait pour lui. À qui pourriez-vous parler de votre nouvelle foi cette semaine ? Le cours d’Evangelia « Partager votre foi » peut vous aider."

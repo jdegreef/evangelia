@@ -1,0 +1,53 @@
+kind = "plan"
+slug = "meet-jesus"
+language = "fr"
+title = "Rencontrer Jésus : 7 jours dans Jean"
+summary = "Une semaine de courtes lectures de l’Évangile de Jean pour tous ceux qui veulent savoir qui est Jésus."
+audience = "seekers"
+body = """
+Jean a écrit son Évangile « pour que vous croyiez que Jésus est le Christ, le Fils de Dieu, et qu’en croyant vous ayez la vie en son nom » (Jean 20.31). Ce plan vous fait parcourir sept de ses moments clés en une semaine. Chaque jour, lisez le passage, puis la courte note, et posez-vous une question : *qui Jésus dit-il être ?*
+
+Pas besoin de croire quoi que ce soit pour commencer. Lisez simplement avec honnêteté, et demandez à Dieu, s’il existe, de vous le montrer.
+"""
+
+[[days]]
+day = 1
+title = "La Parole devenue chair"
+passages = ["JHN.1.1-18"]
+note = "Jean commence avant le commencement. La Parole qui était avec Dieu, et qui était Dieu, est devenue un être humain et a vécu parmi nous. Remarquez ce que Jean dit que nous pouvons recevoir par lui."
+
+[[days]]
+day = 2
+title = "Naître de nouveau"
+passages = ["JHN.3.1-21"]
+note = "Nicodème était un maître religieux respecté, et Jésus lui a dit qu’il avait besoin d’un tout nouveau départ. D’après ce passage, pourquoi Dieu a-t-il envoyé son Fils ?"
+
+[[days]]
+day = 3
+title = "L’eau vive"
+passages = ["JHN.4.1-30"]
+note = "Jésus parle avec une femme que les autres évitaient, et il connaît toute sa vie. Pourtant, il ne lui offre pas la condamnation, mais l’eau vive. De quoi avez-vous soif ?"
+
+[[days]]
+day = 4
+title = "L’aveugle de naissance"
+passages = ["JHN.9.1-41"]
+note = "Jésus guérit un homme qui n’avait jamais vu, et les chefs religieux refusent d’y croire. La réponse de l’homme est simple : j’étais aveugle, et maintenant je vois. Qui, dans cette histoire, est vraiment aveugle ?"
+
+[[days]]
+day = 5
+title = "La résurrection et la vie"
+passages = ["JHN.11.1-44"]
+note = "Jésus pleure devant la tombe de son ami, puis l’en fait sortir. Il pose à Marthe la question qu’il pose à chaque lecteur : crois-tu cela ?"
+
+[[days]]
+day = 6
+title = "Tout est accompli"
+passages = ["JHN.19.16-42"]
+note = "Jésus est crucifié. Jean était là, et il nous dit qu’il rend un témoignage vrai pour que nous croyions. Que veut dire Jésus quand il dit que son œuvre est accomplie ?"
+
+[[days]]
+day = 7
+title = "Ressuscité"
+passages = ["JHN.20.1-31"]
+note = "Le tombeau est vide. Marie, les disciples et enfin Thomas, qui doutait, rencontrent Jésus ressuscité. Thomas répond : « Mon Seigneur et mon Dieu ! » Que signifierait pour vous de dire la même chose ?"
