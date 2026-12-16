@@ -13,3 +13,47 @@ export function renderMarkdown(source: string, locale: string, localize: (href: 
 		.replace(/\]\((\/[^)\s]*)\)/g, (_, path) => `](${localize(path)})`);
 	return marked.parse(linked, { async: false }) as string;
 }
+
+/** A heading's anchor: its words, lower case, joined by hyphens. */
+export function slugify(text: string): string {
+	return text
+		.replace(/<[^>]+>/g, '')
+		.replace(/&[a-z#0-9]+;/gi, '')
+		.normalize('NFD')
+		.replace(/[̀-ͯ]/g, '')
+		.toLowerCase()
+		.replace(/[^a-z0-9]+/g, '-')
+		.replace(/^-|-$/g, '');
+}
+
+/**
+ * Sections within an answer: its headings move down one level, so they sit
+ * under the page's own "The longer answer", and each gets an anchor for the
+ * page's "On this page" links.
+ */
+export function nestHeadings(html: string): string {
+	const used = new Set<string>();
+	return html.replace(/<h([1-5])>([\s\S]*?)<\/h\1>/g, (_, level: string, inner: string) => {
+		const next = Number(level) + 1;
+		let id = slugify(inner) || 'section';
+		for (let n = 2; used.has(id); n++) id = `${slugify(inner) || 'section'}-${n}`;
+		used.add(id);
+		return `<h${next} id="${id}">${inner}</h${next}>`;
+	});
+}
+
+/** The anchored sections of HTML from nestHeadings, top level only. */
+export function sectionsOf(html: string): { id: string; title: string }[] {
+	const top = html.match(/<h(\d) id="/)?.[1];
+	if (!top) return [];
+	const re = new RegExp(`<h${top} id="([^"]+)">([\\s\\S]*?)</h${top}>`, 'g');
+	return [...html.matchAll(re)].map(([, id, inner]) => ({
+		id,
+		title: inner
+			.replace(/<[^>]+>/g, '')
+			.replace(/&amp;/g, '&')
+			.replace(/&quot;/g, '"')
+			.replace(/&#39;/g, "'")
+			.trim()
+	}));
+}

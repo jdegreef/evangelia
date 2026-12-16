@@ -33,7 +33,7 @@
 		<p class="eyebrow">{m.season_eyebrow()}</p>
 		<h2 id="season-h">{words[season][0]()}</h2>
 		<p class="season-text">{words[season][1]()}</p>
-		<ul class="flex flex-wrap gap-2">
+		<ul class="flex flex-wrap gap-2 pill-row">
 			{#each links.questions.filter((s) => questions[s]) as slug (slug)}
 				<li><a class="pill" href={localizeHref(`/questions/${slug}/`)}>{questions[slug]}</a></li>
 			{/each}
@@ -57,6 +57,11 @@
 		font-family: var(--font-display);
 		font-size: var(--text-h2);
 		font-weight: 600;
+	}
+	@media (max-width: 767.98px) {
+		.season {
+			padding: 1.1rem 1.25rem;
+		}
 	}
 	.season-text {
 		max-width: 46rem;

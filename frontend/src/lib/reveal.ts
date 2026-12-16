@@ -19,7 +19,9 @@ export function watchReveals(root: ParentNode = document): void {
 				observer?.unobserve(entry.target);
 			}
 		},
-		{ rootMargin: '0px 0px -40px 0px' }
+		// Start a little before a block scrolls into view, so it has finished
+		// arriving by the time it is read and never sits blank on screen.
+		{ rootMargin: '0px 0px 25% 0px' }
 	);
 	const fold = window.innerHeight;
 	for (const el of root.querySelectorAll<HTMLElement>(SELECTOR)) {

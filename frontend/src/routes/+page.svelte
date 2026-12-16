@@ -12,6 +12,8 @@
 	import { SITE_URL } from '$lib/config';
 	import { websiteLd } from '$lib/seo';
 	import { resourcePath } from '$lib/share';
+	import { onMount } from 'svelte';
+	import { loadSaved, saved } from '$lib/saved.svelte';
 
 	let { data } = $props();
 
@@ -29,12 +31,27 @@
 	// The hero's line in two beats; the second set in italic oxblood.
 	const [lead, ...rest] = $derived(m.home_hero_title().split(/(?<=\.)\s+/));
 
-	const tiles: [IconName, string, () => string, () => string][] = [
+	// Sections with nothing in this language yet are left out ($lib/menu).
+	const storiesOn = $derived(!(data.empty ?? []).includes('testimonies'));
+	const tiles = $derived<[IconName, string, () => string, () => string][]>([
 		['questions', '/questions/', m.nav_questions, m.home_tile_questions],
-		['testimonies', '/testimonies/', m.nav_testimonies, m.home_tile_testimonies],
+		storiesOn
+			? ['testimonies', '/testimonies/', m.nav_testimonies, m.home_tile_testimonies]
+			: ['plans', '/plans/', m.nav_plans, m.menu_text_plans],
 		['courses', '/courses/', m.nav_courses, m.home_tile_courses],
 		['share', '/share/', m.nav_share, m.home_tile_share]
+	]);
+
+	// Three front doors, by where the reader is.
+	const paths: [IconName, string, () => string, () => string][] = [
+		['questions', '/why-i-believe/', m.home_path_questions, m.home_path_questions_text],
+		['share', '/share/', m.home_path_share, m.home_path_share_text],
+		['about', '/new/', m.home_path_new, m.home_path_new_text]
 	];
+
+	// The last page saved on this device, to come back to.
+	onMount(loadSaved);
+	const lastSaved = $derived(saved.items[0]);
 </script>
 
 <Seo description={m.site_tagline()} jsonLd={websiteLd(SITE_URL, getLocale())} />
@@ -46,7 +63,11 @@
 		<p class="hero-sub">{m.home_sub()}</p>
 		<div class="actions">
 			<a class="button" href={localizeHref('/questions/')}>{m.home_cta_questions()}</a>
-			<a class="button ghost" href={localizeHref('/testimonies/')}>{m.home_cta_stories()}</a>
+			{#if storiesOn}
+				<a class="button ghost" href={localizeHref('/testimonies/')}>{m.home_cta_stories()}</a>
+			{:else}
+				<a class="button ghost" href={localizeHref('/share/')}>{m.home_cta_share()}</a>
+			{/if}
 		</div>
 		{#if data.topics.length}
 			<div class="hero-try">
@@ -62,11 +83,37 @@
 	<HeroArt />
 </section>
 
+<section class="block paths-block" aria-labelledby="home-paths">
+	<div class="block-head"><h2 id="home-paths">{m.home_paths_title()}</h2></div>
+	<ul class="paths">
+		{#each paths as [icon, href, title, text] (href)}
+			<li>
+				<a class="path" href={localizeHref(href)}>
+					<span class="icon-badge"><Icon name={icon} size={20} /></span>
+					<span class="path-text">
+						<span class="path-title">{title()}</span>
+						<span class="path-line">{text()}</span>
+					</span>
+					<span class="path-go" aria-hidden="true">→</span>
+				</a>
+			</li>
+		{/each}
+	</ul>
+</section>
+
+{#if lastSaved}
+	<section class="continue" aria-labelledby="home-continue">
+		<h2 id="home-continue">{m.home_continue_title()}</h2>
+		<a class="continue-item" href={lastSaved.path}>{lastSaved.title}</a>
+		{#if saved.items.length > 1}<a class="more" href={localizeHref('/saved/')}>{m.home_continue_all()} ({saved.items.length}) →</a>{/if}
+	</section>
+{/if}
+
 <SeasonBand questions={data.questionTitles} />
 
 <section class="block" aria-labelledby="home-sections">
 	<div class="block-head"><h2 id="home-sections">{m.home_sections()}</h2></div>
-	<ul class="tiles">
+	<ul class="tiles tiles-home">
 		{#each tiles as [icon, href, title, text] (href)}
 			<li>
 				<a class="tile" href={localizeHref(href)}>
@@ -110,7 +157,7 @@
 		{#if items.length === 0}
 			<Empty />
 		{:else}
-			<ul class="cards">
+			<ul class="cards cards-tight">
 				{#each items as item (item.slug)}
 					<li>
 						<a href={localizeHref(item.href)} class="card">

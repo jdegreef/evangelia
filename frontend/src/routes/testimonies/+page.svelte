@@ -38,9 +38,20 @@
 	</section>
 {/if}
 
-<section class="block" aria-labelledby="all">
-	<div class="block-head"><h2 id="all">{m.testimony_all()}</h2></div>
-	<CategoryTabs />
-	<TestimonyBrowser testimonies={data.testimonies} />
-</section>
-<ShareStoryCta />
+{#if data.testimonies.length}
+	<section class="block" aria-labelledby="all">
+		<div class="block-head"><h2 id="all">{m.testimony_all()}</h2></div>
+		<CategoryTabs />
+		<TestimonyBrowser testimonies={data.testimonies} />
+	</section>
+	<ShareStoryCta />
+{:else}
+	<section class="panel block text-center" aria-labelledby="none-yet">
+		<h2 id="none-yet" class="text-h2">{m.testimonies_empty_title()}</h2>
+		<p class="mx-auto mt-2 max-w-xl text-muted">{m.testimonies_empty_body()}</p>
+		<div class="mt-5 flex flex-wrap justify-center gap-2">
+			<a class="button" href={localizeHref('/testimonies/share/')}>{m.story_cta_button()}</a>
+			<a class="button ghost" href={localizeHref('/questions/')}>{m.testimonies_empty_questions()}</a>
+		</div>
+	</section>
+{/if}
