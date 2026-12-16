@@ -16,6 +16,7 @@
 	import VersePreview from '$lib/components/VersePreview.svelte';
 	import FeedbackLink from '$lib/components/FeedbackLink.svelte';
 	import AppearanceMenu from '$lib/components/AppearanceMenu.svelte';
+	import LanguageMenu from '$lib/components/LanguageMenu.svelte';
 	import { initAppearance } from '$lib/appearance.svelte';
 	import { isSearchShortcut, openSearch, searchUi } from '$lib/searchUi.svelte';
 	import { CF_ANALYTICS_TOKEN, LOGIA_URL, OCHORUS_URL, OWB_SITE_URL, SITE_URL } from '$lib/config';
@@ -84,7 +85,6 @@
 	const empty = $derived<string[]>(data.empty ?? []);
 	const nav = $derived(visibleSections(empty).filter((s) => s.primary));
 	const groups = $derived(groupSections(empty));
-	const names: Record<string, string> = { en: 'English', es: 'Español', pt: 'Português', fr: 'Français', id: 'Bahasa Indonesia', sw: 'Kiswahili' };
 	const here = $derived(deLocalizeHref(page.url.pathname));
 	const embedded = $derived(here.startsWith('/embed/'));
 	const current = (href: string) => (here.startsWith(href) ? 'page' : undefined);
@@ -111,6 +111,23 @@
 		menuOpen = false;
 		openSearch();
 	}
+	// Tapping the tab you are already on goes back to the top, as phone apps do.
+	function tabTap(event: MouseEvent, href: string) {
+		if (here !== href) return;
+		event.preventDefault();
+		window.scrollTo({ top: 0, behavior: document.documentElement.dataset.motion === 'reduce' ? 'auto' : 'smooth' });
+	}
+	const testimoniesOn = $derived(!empty.includes('testimonies'));
+	// On a phone the footer's groups fold into rows you open one at a time;
+	// a wider screen shows them all. Prerendered open, so they read without script.
+	let footOpen = $state(true);
+	onMount(() => {
+		const phone = window.matchMedia('(max-width: 559.98px)');
+		const set = () => (footOpen = !phone.matches);
+		set();
+		phone.addEventListener('change', set);
+		return () => phone.removeEventListener('change', set);
+	});
 
 	// On a phone the header slims once the page scrolls, to give the reading room.
 	// Reading down the page, the tab bar steps aside (a reading page's own
@@ -220,21 +237,7 @@
 				onclick={search}><Icon name="search" size={20} /></button
 			>
 			<AppearanceMenu />
-			<ul class="lang-switch" aria-label={m.nav_language()}>
-				{#each locales as locale (locale)}
-					<li>
-						<a
-							href={localizeHref(switchTo(locale), { locale })}
-							hreflang={locale}
-							lang={locale}
-							data-sveltekit-reload
-							aria-current={locale === getLocale() ? 'true' : undefined}
-							aria-label={names[locale] ?? locale}
-							title={names[locale] ?? locale}>{locale.toUpperCase()}</a
-						>
-					</li>
-				{/each}
-			</ul>
+			<LanguageMenu path={switchTo} />
 			{#if auth.user}
 				<button class="tool-btn signin" onclick={signOut}>{m.nav_sign_out()}</button>
 			{:else}
@@ -270,7 +273,10 @@
 				></button
 			>
 		</div>
-		{#each groups as { group, sections } (group)}
+			<button type="button" class="menu-search" onclick={search}
+				><Icon name="search" size={18} /><span>{m.menu_search()}</span></button
+			>
+			{#each groups as { group, sections } (group)}
 			<section class="menu-group" aria-labelledby="menu-{group}">
 				<h3 id="menu-{group}">{groupNames[group]()}</h3>
 				<ul>
@@ -288,8 +294,10 @@
 				</ul>
 			</section>
 		{/each}
-		<div class="menu-foot">
-			{#if auth.user}
+			<div class="menu-foot">
+				<AppearanceMenu up />
+				<LanguageMenu path={switchTo} up label id="menu-language-list" />
+				{#if auth.user}
 				<button type="button" class="button ghost" onclick={signOut}>{m.nav_sign_out()}</button>
 			{:else}
 				<a class="button" href={signInUrl(page.url.pathname)}>{m.nav_sign_in()}</a>
@@ -317,46 +325,38 @@
 				<a class="brand" href={localizeHref('/')}><Mark /><span class="brand-name">{m.site_name()}</span></a>
 				<p>{m.site_tagline()}</p>
 			</div>
-			{#each groups as { group, sections } (group)}
-				<nav aria-labelledby="foot-{group}">
-					<h2 id="foot-{group}">{groupNames[group]()}</h2>
-					<ul>
-						{#each sections as section (section.href)}<li><a href={localizeHref(section.href)}>{words[section.key][0]()}</a></li>{/each}
-						{#if group === 'yours'}
-							<li><button type="button" class="foot-link" onclick={() => openSearch()}>{m.nav_search()}</button></li>
-							{#if askOn}<li><a href={localizeHref('/ask/')}>{m.assistant_title()}</a></li>{/if}
-							<li><a href={localizeHref('/settings/')}>{m.appearance_title()}</a></li>
-							<li><a href={localizeHref('/style-guide/')}>{m.style_guide_title()}</a></li>
-							{#if install.prompt}<li><button type="button" class="foot-link" onclick={installApp}>{m.install_app()}</button></li>{/if}
-						{/if}
-					</ul>
-				</nav>
-			{/each}
-			<nav aria-labelledby="foot-family">
-				<h2 id="foot-family">{m.footer_family()}</h2>
-				<ul>
-					<li><a href={OWB_SITE_URL}>Open Word Bible</a></li>
-					<li><a href={LOGIA_URL}>Logia</a></li>
-					<li><a href={ochorus}>Ochorus</a></li>
-				</ul>
-			</nav>
-			<nav aria-labelledby="foot-lang">
-				<h2 id="foot-lang">{m.footer_language()}</h2>
-				<ul>
-					{#each locales as locale (locale)}
-						<li>
-							<a
-								href={localizeHref(switchTo(locale), { locale })}
-								hreflang={locale}
-								lang={locale}
-								data-sveltekit-reload
-								aria-current={locale === getLocale() ? 'true' : undefined}>{names[locale] ?? locale}</a
-							>
-						</li>
-					{/each}
-				</ul>
-			</nav>
-		</div>
+				{#each groups as { group, sections } (group)}
+					<details class="foot-col" bind:open={footOpen}>
+						<summary><h2 id="foot-{group}">{groupNames[group]()}</h2></summary>
+						<nav aria-labelledby="foot-{group}">
+							<ul>
+								{#each sections as section (section.href)}<li><a href={localizeHref(section.href)}>{words[section.key][0]()}</a></li>{/each}
+								{#if group === 'yours'}
+									<li><button type="button" class="foot-link" onclick={() => openSearch()}>{m.nav_search()}</button></li>
+									{#if askOn}<li><a href={localizeHref('/ask/')}>{m.assistant_title()}</a></li>{/if}
+									<li><a href={localizeHref('/settings/')}>{m.appearance_title()}</a></li>
+									<li><a href={localizeHref('/style-guide/')}>{m.style_guide_title()}</a></li>
+									{#if install.prompt}<li><button type="button" class="foot-link" onclick={installApp}>{m.install_app()}</button></li>{/if}
+								{/if}
+							</ul>
+						</nav>
+					</details>
+				{/each}
+				<details class="foot-col" bind:open={footOpen}>
+					<summary><h2 id="foot-family">{m.footer_family()}</h2></summary>
+					<nav aria-labelledby="foot-family">
+						<ul>
+							<li><a href={OWB_SITE_URL}>Open Word Bible</a></li>
+							<li><a href={LOGIA_URL}>Logia</a></li>
+							<li><a href={ochorus}>Ochorus</a></li>
+						</ul>
+					</nav>
+				</details>
+			</div>
+			<div class="foot-tools">
+				<LanguageMenu path={switchTo} up label id="foot-language-list" />
+				<a class="foot-top" href="#main">↑ {m.footer_top()}</a>
+			</div>
 		<div class="foot-base">
 			<p>{m.scripture_credit()}</p>
 			<p>© {new Date().getFullYear()} {m.site_name()}</p>
@@ -365,15 +365,29 @@
 </footer>
 
 <!-- On a phone the main sections sit at the bottom, in reach of a thumb. -->
-<nav class="tabbar" aria-label={m.nav_tabs()}>
-	<a href={localizeHref('/')} aria-current={here === '/' ? 'page' : undefined}><Icon name="home" size={22} /><span>{m.nav_home()}</span></a>
-	<a href={localizeHref('/questions/')} aria-current={current('/questions/')}><Icon name="questions" size={22} /><span>{m.nav_questions()}</span></a>
-	<a href={localizeHref('/share/')} aria-current={current('/share/')}><Icon name="share" size={22} /><span>{m.nav_share()}</span></a>
-	<button type="button" aria-haspopup="dialog" onclick={search}><Icon name="search" size={22} /><span>{m.nav_search()}</span></button>
-	<button type="button" aria-haspopup="dialog" aria-expanded={menuOpen} aria-controls="site-menu" onclick={() => (menuOpen = !menuOpen)}
-		><Icon name="more" size={22} /><span>{m.nav_more()}</span></button
-	>
-</nav>
+	<nav class="tabbar" aria-label={m.nav_tabs()}>
+		<a href={localizeHref('/')} aria-current={here === '/' ? 'page' : undefined} onclick={(e) => tabTap(e, '/')}
+			><span class="tab-icon"><Icon name="home" size={22} /></span><span class="tab-label">{m.nav_home()}</span></a
+		>
+		<a href={localizeHref('/questions/')} aria-current={current('/questions/')} onclick={(e) => tabTap(e, '/questions/')}
+			><span class="tab-icon"><Icon name="questions" size={22} /></span><span class="tab-label">{m.nav_questions()}</span></a
+		>
+		{#if testimoniesOn}
+		<a href={localizeHref('/testimonies/')} aria-current={current('/testimonies/')} onclick={(e) => tabTap(e, '/testimonies/')}
+			><span class="tab-icon"><Icon name="testimonies" size={22} /></span><span class="tab-label">{m.nav_testimonies()}</span></a
+		>
+		{:else}
+		<a href={localizeHref('/courses/')} aria-current={current('/courses/')} onclick={(e) => tabTap(e, '/courses/')}
+			><span class="tab-icon"><Icon name="courses" size={22} /></span><span class="tab-label">{m.nav_courses()}</span></a
+		>
+		{/if}
+		<a href={localizeHref('/share/')} aria-current={current('/share/')} onclick={(e) => tabTap(e, '/share/')}
+			><span class="tab-icon"><Icon name="share" size={22} /></span><span class="tab-label">{m.nav_share()}</span></a
+		>
+		<button type="button" aria-haspopup="dialog" aria-expanded={menuOpen} aria-controls="site-menu" onclick={() => (menuOpen = !menuOpen)}
+			><span class="tab-icon"><Icon name="more" size={22} /></span><span class="tab-label">{m.nav_more()}</span></button
+		>
+	</nav>
 
 <SearchDialog />
 <VersePreview />

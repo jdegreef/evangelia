@@ -791,5 +791,7 @@
 	"friend_mode_close": "Fechar",
 	"verse_copied": "Versículo copiado",
 	"verse_share": "Compartilhar este versículo",
-	"reading_left": "Faltam {minutes} min"
+	"reading_left": "Faltam {minutes} min",
+	"menu_search": "Pesquise ou pergunte…",
+	"footer_top": "Voltar ao topo"
 }

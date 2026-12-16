@@ -791,5 +791,7 @@
 	"friend_mode_close": "Close",
 	"verse_copied": "Verse copied",
 	"verse_share": "Share this verse",
-	"reading_left": "{minutes} min left"
+	"reading_left": "{minutes} min left",
+	"menu_search": "Search or ask…",
+	"footer_top": "Back to top"
 }

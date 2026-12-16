@@ -791,5 +791,7 @@
 	"friend_mode_close": "Fermer",
 	"verse_copied": "Verset copié",
 	"verse_share": "Partager ce verset",
-	"reading_left": "{minutes} min restantes"
+	"reading_left": "{minutes} min restantes",
+	"menu_search": "Chercher ou demander…",
+	"footer_top": "Haut de page"
 }

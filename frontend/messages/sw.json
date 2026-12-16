@@ -791,5 +791,7 @@
 	"friend_mode_close": "Funga",
 	"verse_copied": "Mstari umenakiliwa",
 	"verse_share": "Shiriki mstari huu",
-	"reading_left": "Zimebaki dakika {minutes}"
+	"reading_left": "Zimebaki dakika {minutes}",
+	"menu_search": "Tafuta au uliza…",
+	"footer_top": "Rudi juu"
 }

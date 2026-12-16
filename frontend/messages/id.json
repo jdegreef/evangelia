@@ -791,5 +791,7 @@
 	"friend_mode_close": "Tutup",
 	"verse_copied": "Ayat disalin",
 	"verse_share": "Bagikan ayat ini",
-	"reading_left": "{minutes} menit lagi"
+	"reading_left": "{minutes} menit lagi",
+	"menu_search": "Cari atau tanya…",
+	"footer_top": "Kembali ke atas"
 }
