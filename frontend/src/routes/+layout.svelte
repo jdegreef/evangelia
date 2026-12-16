@@ -156,6 +156,11 @@
 	const ogLocales: Record<string, string> = { en: 'en_US', es: 'es_LA', pt: 'pt_BR' };
 
 	function onKeydown(event: KeyboardEvent) {
+		if (event.key === 'Escape' && menuOpen) {
+			menuOpen = false;
+			document.querySelector<HTMLElement>('.menu-btn')?.focus();
+			return;
+		}
 		if (!searchUi.open && isSearchShortcut(event)) {
 			event.preventDefault();
 			openSearch();
@@ -183,6 +188,8 @@
 	<!-- The church widget's frame ($lib/embed): the card alone. -->
 	{@render children()}
 {:else}
+<a class="skip-link" href="#main">{m.skip_to_content()}</a>
+
 <header class="site" class:compact class:scrolled>
 	<div class="wrap bar" bind:this={bar}>
 		<a class="brand" href={localizeHref('/')} aria-current={here === '/' ? 'page' : undefined}>
@@ -288,7 +295,7 @@
 	</div>
 </dialog>
 
-<main class="wrap">
+<main class="wrap" id="main" tabindex="-1">
 	{@render children()}
 	<FeedbackLink />
 </main>

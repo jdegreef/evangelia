@@ -4,6 +4,7 @@
 	import TestimonyCard from '$lib/components/TestimonyCard.svelte';
 	import TestimonyGrid from '$lib/components/TestimonyGrid.svelte';
 	import HeroArt from '$lib/components/art/HeroArt.svelte';
+	import { PHOTOS } from '$lib/photos';
 	import Icon, { type IconName } from '$lib/components/Icon.svelte';
 	import VerseArt from '$lib/components/VerseArt.svelte';
 	import SeasonBand from '$lib/components/SeasonBand.svelte';
@@ -56,7 +57,17 @@
 
 <Seo description={m.site_tagline()} jsonLd={websiteLd(SITE_URL, getLocale())} />
 
-<section class="hero-full">
+<section class="hero-full" class:has-photo={PHOTOS.hero}>
+	{#if PHOTOS.hero}
+		<img
+			class="hero-photo"
+			src={PHOTOS.hero.src}
+			width={PHOTOS.hero.width}
+			height={PHOTOS.hero.height}
+			alt={PHOTOS.hero.alt}
+			fetchpriority="high"
+		/>
+	{/if}
 	<div class="hero-inner">
 		<p class="eyebrow">{m.home_eyebrow()}</p>
 		<h1>{lead}{#if rest.length}{' '}<em>{rest.join(' ')}</em>{/if}</h1>
@@ -81,6 +92,11 @@
 		{/if}
 	</div>
 	<HeroArt />
+	{#if PHOTOS.hero}
+		<p class="photo-credit">
+			{m.photo_credit()} <a href={PHOTOS.hero.creditUrl} rel="noopener">{PHOTOS.hero.credit}</a>
+		</p>
+	{/if}
 </section>
 
 <section class="block paths-block" aria-labelledby="home-paths">
