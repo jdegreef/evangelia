@@ -809,5 +809,9 @@
 	"home_path_hope_text": "Salmos para dias difíceis, e outros para orar com você",
 	"home_search_placeholder": "Pergunte qualquer coisa: Jesus ressuscitou mesmo?",
 	"home_shelf_title": "Cursos e planos de leitura",
-	"home_trust": "Grátis, sempre. Sem anúncios. Escritura da Open Word Bible. Cada testemunho diz de onde vem."
+	"home_trust": "Grátis, sempre. Sem anúncios. Escritura da Open Word Bible. Cada testemunho diz de onde vem.",
+	"questions_count": "{count} perguntas",
+	"questions_read_of": "{done} de {total} lidas",
+	"questions_most_asked": "Comece por estas dez",
+	"questions_read": "Lida"
 }

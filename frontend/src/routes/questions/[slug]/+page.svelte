@@ -15,12 +15,15 @@
 	import { getLocale, localizeHref } from '$lib/paraglide/runtime';
 	import { faqLd, plainText } from '$lib/seo';
 	import { videoEmbedUrl } from '$lib/learnHelpers';
+	import { markQuestionRead } from '$lib/readQuestions';
 
 	let { data } = $props();
 	const q = $derived(data.question);
 	const minutes = $derived(readingMinutes(q.short_answer, q.body ?? ''));
 	const category = $derived(CATEGORIES.find(([c]) => c === q.category)?.[1]);
 	const video = $derived(q.video_url ? videoEmbedUrl(q.video_url) : null);
+	// Ticked on the Questions hub, on this device only ($lib/readQuestions).
+	$effect(() => markQuestionRead(q.slug));
 	const sections = $derived(
 		q.body ? sectionsOf(nestHeadings(renderMarkdown(q.body, getLocale(), localizeHref))) : []
 	);

@@ -9,13 +9,30 @@
 	import { localizeHref } from '$lib/paraglide/runtime';
 	import type { StudySection } from '$lib/types';
 	import { matchesAll, openSearch } from '$lib/searchUi.svelte';
+	import Icon, { type IconName } from '$lib/components/Icon.svelte';
+	import { readQuestions } from '$lib/readQuestions';
+	import type { QuestionCategory } from '$lib/types';
 
 	let { data } = $props();
 
 	let askOn = $state(false);
+	// Answers opened on this device, ticked in the lists ($lib/readQuestions).
+	let read = $state(new Set<string>());
 	onMount(() => {
 		askEnabled().then((on) => (askOn = on));
+		read = readQuestions();
 	});
+	const topicIcons: Record<QuestionCategory, IconName> = {
+		god: 'about',
+		jesus: 'testimonies',
+		bible: 'courses',
+		suffering: 'prayer',
+		science: 'guides',
+		religions: 'share',
+		life: 'plans'
+	};
+	// The ten to start with: the editors' own order.
+	const mostAsked = $derived([...data.questions].sort((a, b) => a.order - b.order).slice(0, 10));
 
 	let filter = $state('');
 	const shown = $derived(
@@ -52,21 +69,47 @@
 			<span class="sr-only">{m.questions_filter()}</span>
 			<input type="search" bind:value={filter} placeholder={m.questions_filter()} autocomplete="off" />
 		</label>
-		{#if !filter.trim()}
-			<nav aria-label={m.questions_topics()}>
-				<ul class="pill-row topic-chips">
-					{#if paths.length}<li><a class="pill" href="#go-deeper">{m.hub_go_deeper()}</a></li>{/if}
-					{#each groups as group (group.category)}
-						<li>
-							<a class="pill" href="#cat-{group.category}"
-								>{group.label()} <span class="search-chip-n">{group.questions.length}</span></a
-							>
-						</li>
-					{/each}
-				</ul>
-			</nav>
-		{/if}
 	</div>
+{/if}
+
+{#if data.questions.length && !filter.trim()}
+	<nav class="block" aria-label={m.questions_topics()}>
+		<ul class="topic-tiles">
+			{#each groups as group (group.category)}
+				{@const done = group.questions.filter((q) => read.has(q.slug)).length}
+				<li>
+					<a class="topic-tile" href="#cat-{group.category}">
+						<span class="icon-badge"><Icon name={topicIcons[group.category]} size={20} /></span>
+						<span class="topic-tile-name">{group.label()}</span>
+						<span class="topic-tile-count">{m.questions_count({ count: group.questions.length })}</span>
+						{#if done}
+							<span class="topic-progress" aria-label={m.questions_read_of({ done, total: group.questions.length })}
+								><i style="width: {(100 * done) / group.questions.length}%"></i></span
+							>
+						{/if}
+					</a>
+				</li>
+			{/each}
+		</ul>
+	</nav>
+
+	<section class="block" aria-labelledby="most-asked">
+		<div class="block-head"><h2 id="most-asked">{m.questions_most_asked()}</h2></div>
+		<ol class="most-asked">
+			{#each mostAsked as q, i (q.slug)}
+				<li>
+					<a href={localizeHref(`/questions/${q.slug}/`)}>
+						<span class="most-asked-n" aria-hidden="true">{i + 1}</span>
+						<span class="most-asked-text">
+							<span class="card-title">{q.title}</span>
+							{#if q.summary}<span class="card-summary">{q.summary}</span>{/if}
+						</span>
+						{#if read.has(q.slug)}<span class="read-tick" title={m.questions_read()}>✓<span class="sr-only">{m.questions_read()}</span></span>{/if}
+					</a>
+				</li>
+			{/each}
+		</ol>
+	</section>
 {/if}
 
 {#if filter.trim() && !shown.length}
@@ -122,8 +165,12 @@
 		<ul class="cards question-list">
 			{#each group.questions as q (q.slug)}
 				<li>
-					<a class="card" href={localizeHref(`/questions/${q.slug}/`)}>
-						<span class="card-title">{q.title}</span>
+					<a class="card" class:is-read={read.has(q.slug)} href={localizeHref(`/questions/${q.slug}/`)}>
+						<span class="card-title"
+							>{q.title}{#if read.has(q.slug)}<span class="read-tick" title={m.questions_read()}
+									>✓<span class="sr-only">{m.questions_read()}</span></span
+								>{/if}</span
+						>
 						{#if q.summary}<span class="card-summary">{q.summary}</span>{/if}
 					</a>
 				</li>

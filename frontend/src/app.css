@@ -2920,8 +2920,9 @@ main > .block ~ .block {
 .questions-filter input {
 	box-sizing: border-box;
 	width: 100%;
-	min-height: 44px;
-	padding: 0 16px;
+	min-height: 52px;
+	padding: 0 20px;
+	font-size: 16px;
 	border: 1px solid var(--line);
 	border-radius: 999px;
 	background: var(--surface);
@@ -2931,6 +2932,120 @@ main > .block ~ .block {
 .questions-filter input:focus-visible {
 	outline: 2px solid var(--accent);
 	outline-offset: 1px;
+}
+/* Topic tiles: each topic with how many answers it holds and, once some
+   are read on this device, a thin progress bar. */
+.topic-tiles {
+	display: grid;
+	grid-template-columns: repeat(auto-fill, minmax(140px, 1fr));
+	gap: 12px;
+	list-style: none;
+	margin: 0;
+	padding: 0;
+}
+@media (max-width: 639.98px) {
+	.topic-tiles {
+		grid-template-columns: repeat(2, minmax(0, 1fr));
+		gap: 8px;
+	}
+	.topic-tile {
+		padding: 12px 14px;
+	}
+	.topic-tile .icon-badge {
+		display: none;
+	}
+	.topic-tile-name {
+		font-size: 16px !important;
+	}
+}
+.topic-tile {
+	display: grid;
+	gap: 4px;
+	height: 100%;
+	box-sizing: border-box;
+	padding: 16px;
+	border: 1px solid var(--line);
+	border-radius: var(--radius-card);
+	background: var(--surface);
+	box-shadow: var(--shadow);
+	color: var(--text);
+	text-decoration: none;
+}
+.topic-tile:hover {
+	border-color: var(--accent);
+}
+.topic-tile .icon-badge {
+	margin-bottom: 6px;
+}
+.topic-tile-name {
+	font-family: var(--font-display);
+	font-size: 18px;
+	font-weight: 600;
+}
+.topic-tile-count {
+	color: var(--muted);
+	font-size: 13.5px;
+}
+.topic-progress {
+	display: block;
+	height: 4px;
+	margin-top: 6px;
+	border-radius: 2px;
+	background: var(--line);
+	overflow: hidden;
+}
+.topic-progress i {
+	display: block;
+	height: 100%;
+	background: var(--accent);
+}
+/* The ten to start with: a numbered list. */
+.most-asked {
+	display: grid;
+	grid-template-columns: repeat(auto-fill, minmax(min(100%, 420px), 1fr));
+	gap: 0 28px;
+	list-style: none;
+	margin: 0;
+	padding: 0;
+}
+.most-asked a {
+	display: flex;
+	align-items: flex-start;
+	gap: 14px;
+	padding: 14px 0;
+	border-bottom: 1px solid var(--line);
+	color: var(--text);
+	text-decoration: none;
+}
+.most-asked a:hover .card-title {
+	color: var(--accent);
+}
+.most-asked-n {
+	flex: none;
+	width: 28px;
+	font-family: var(--font-display);
+	font-size: 24px;
+	font-weight: 600;
+	line-height: 1.1;
+	color: var(--accent);
+}
+.most-asked-text {
+	display: grid;
+	gap: 3px;
+	flex: 1;
+}
+.most-asked .card-summary {
+	display: -webkit-box;
+	-webkit-line-clamp: 2;
+	-webkit-box-orient: vertical;
+	overflow: hidden;
+	color: var(--muted);
+	font-size: 14px;
+}
+.read-tick {
+	margin-inline-start: 8px;
+	color: var(--gold);
+	font-weight: 700;
 }
 .topic-chips {
 	display: flex;

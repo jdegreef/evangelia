@@ -809,5 +809,9 @@
 	"home_path_hope_text": "Salmos para días difíciles, y otros que oren contigo",
 	"home_search_placeholder": "Pregunta lo que sea: ¿Jesús resucitó de verdad?",
 	"home_shelf_title": "Cursos y planes de lectura",
-	"home_trust": "Gratis, siempre. Sin anuncios. Escritura de la Open Word Bible. Cada testimonio dice de dónde viene."
+	"home_trust": "Gratis, siempre. Sin anuncios. Escritura de la Open Word Bible. Cada testimonio dice de dónde viene.",
+	"questions_count": "{count} preguntas",
+	"questions_read_of": "{done} de {total} leídas",
+	"questions_most_asked": "Empieza por estas diez",
+	"questions_read": "Leída"
 }

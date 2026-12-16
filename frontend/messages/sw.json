@@ -809,5 +809,9 @@
 	"home_path_hope_text": "Zaburi kwa siku ngumu, na wengine wa kuomba pamoja nawe",
 	"home_search_placeholder": "Uliza lolote: Je, Yesu alifufuka kweli?",
 	"home_shelf_title": "Kozi na mipango ya kusoma",
-	"home_trust": "Bure, daima. Bila matangazo. Maandiko kutoka Open Word Bible. Kila ushuhuda unasema unatoka wapi."
+	"home_trust": "Bure, daima. Bila matangazo. Maandiko kutoka Open Word Bible. Kila ushuhuda unasema unatoka wapi.",
+	"questions_count": "Maswali {count}",
+	"questions_read_of": "{done} kati ya {total} yamesomwa",
+	"questions_most_asked": "Anza na haya kumi",
+	"questions_read": "Umesoma"
 }

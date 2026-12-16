@@ -809,5 +809,9 @@
 	"home_path_hope_text": "Mazmur untuk hari-hari berat, dan orang lain yang berdoa bersamamu",
 	"home_search_placeholder": "Tanyakan apa saja: Apakah Yesus sungguh bangkit?",
 	"home_shelf_title": "Kursus dan rencana bacaan",
-	"home_trust": "Gratis, selalu. Tanpa iklan. Firman dari Open Word Bible. Setiap kesaksian menyebutkan sumbernya."
+	"home_trust": "Gratis, selalu. Tanpa iklan. Firman dari Open Word Bible. Setiap kesaksian menyebutkan sumbernya.",
+	"questions_count": "{count} pertanyaan",
+	"questions_read_of": "{done} dari {total} dibaca",
+	"questions_most_asked": "Mulailah dengan sepuluh ini",
+	"questions_read": "Sudah dibaca"
 }

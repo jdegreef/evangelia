@@ -809,5 +809,9 @@
 	"home_path_hope_text": "Psalms for hard days, and others to pray with you",
 	"home_search_placeholder": "Ask anything: Did Jesus really rise?",
 	"home_shelf_title": "Courses and reading plans",
-	"home_trust": "Free, always. No adverts. Scripture from the Open Word Bible. Every testimony says where it comes from."
+	"home_trust": "Free, always. No adverts. Scripture from the Open Word Bible. Every testimony says where it comes from.",
+	"questions_count": "{count} questions",
+	"questions_read_of": "{done} of {total} read",
+	"questions_most_asked": "Start with these ten",
+	"questions_read": "Read"
 }
