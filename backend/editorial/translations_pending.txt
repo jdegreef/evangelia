@@ -2,9 +2,6 @@
 
 
 # Swahili, being translated (claude/add-swahili)
-sw apologetics/library/sw/questions/other-holy-books.md
-sw apologetics/library/sw/questions/problem-of-evil.md
-sw apologetics/library/sw/questions/reincarnation.md
 sw apologetics/library/sw/questions/religion-and-war.md
 sw apologetics/library/sw/questions/same-god.md
 sw apologetics/library/sw/questions/science-and-faith.md
