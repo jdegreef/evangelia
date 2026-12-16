@@ -145,7 +145,6 @@ hi learn/seed/first-steps.hi.toml
 hi learn/seed/gospel-of-john.hi.toml
 hi learn/seed/meet-jesus.hi.toml
 hi learn/seed/praying-for-friends.hi.toml
-hi learn/seed/presentation-sharing-your-faith.hi.toml
 hi learn/seed/psalms-for-hard-days.hi.toml
 hi learn/seed/sharing-your-faith.hi.toml
 hi learn/seed/the-resurrection.hi.toml
