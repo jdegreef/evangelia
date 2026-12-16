@@ -3,7 +3,7 @@ title: ¿Cómo puedo confiar en Dios cuando tengo ansiedad?
 summary: Jesús entiende nuestras preocupaciones y nos invita a llevárselas. Nos recuerda que nuestro Padre sabe y cuida de nosotros. Confiar en Dios no significa no sentir ansiedad nunca; significa llevarle cada preocupación, un día a la vez. La ayuda práctica y médica puede ser parte de cómo Dios ayuda.
 category: suffering
 order: 150
-passages: MAT.6.25-27, MAT.6.34, PHP.4.6-7, 1PE.5.7, PSA.62.8, JHN.16.33
+passages: MAT.6.25-27, MAT.6.34, PHP.4.6-7, 1PE.5.7, PSA.62.9, JHN.16.33
 related: depression, why-pray, where-is-god-in-suffering, doubt
 ---
 Preocupación por el dinero, la salud, la familia, el futuro: la ansiedad es una de las luchas más comunes de nuestro tiempo. ¿Qué dice la fe?
@@ -26,7 +26,7 @@ Jesús no dice que nuestras necesidades no importen. Dice que tenemos un Padre q
 
 ## Llévaselo a Él
 
-Pedro escribió: «Háganlo echando sobre Él toda preocupación que tengan, porque ustedes Le importan» ([1 Pedro 5:7](owb:1PE.5.7)). La imagen es la de lanzar una carga pesada sobre alguien más fuerte. Los Salmos dicen lo mismo: «Pueblo, apóyense en Él en toda circunstancia; vacíen sus corazones delante de Él. Dios es nuestro amparo» ([Salmo 62:8](owb:PSA.62.8)).
+Pedro escribió: «Háganlo echando sobre Él toda preocupación que tengan, porque ustedes Le importan» ([1 Pedro 5:7](owb:1PE.5.7)). La imagen es la de lanzar una carga pesada sobre alguien más fuerte. Los Salmos dicen lo mismo: «Pueblo, apóyense en Él en toda circunstancia; vacíen sus corazones delante de Él. Dios es nuestro amparo» ([Salmo 62:8](owb:PSA.62.9)).
 
 Pablo da un modelo práctico: «No se angustien por nada. Al contrario, en todo, con oración y súplica y con acción de gracias, presenten sus peticiones a Dios. Y la paz de Dios, que está por encima de todo entendimiento, montará guardia sobre sus corazones y sus pensamientos en Cristo Jesús» ([Filipenses 4:6-7](owb:PHP.4.6-7)). Nombra la preocupación concreta. Pide ayuda a Dios. Dale gracias por lo que ya ha hecho. Y deja que Su paz monte guardia.
 

@@ -3,12 +3,12 @@ title: Onde está Deus quando estou sofrendo?
 summary: Deus não está distante da sua dor. Jesus chorou, sofreu e morreu, e promete estar com o seu povo em cada provação. Ele pode não explicar todos os motivos, mas não deixa você sozinho.
 category: suffering
 order: 70
-passages: PSA.34.18, JHN.11.35, ISA.43.2, PSA.23.4, HEB.13.5
+passages: PSA.34.19, JHN.11.35, ISA.43.2, PSA.23.4, HEB.13.5
 related: problem-of-evil, unanswered-prayer, grief, good-from-suffering
 ---
 Quando estamos sofrendo, os argumentos podem parecer frios. A Bíblia faz mais do que argumentar; ela apresenta um Deus que se aproxima.
 
-- **Ele está perto dos quebrantados.** "O SENHOR fica perto dos que têm o coração partido e salva os que têm o espírito esmagado" ([Salmo 34:18](owb:PSA.34.18)).
+- **Ele está perto dos quebrantados.** "O SENHOR fica perto dos que têm o coração partido e salva os que têm o espírito esmagado" ([Salmo 34:18](owb:PSA.34.19)).
 - **Ele conhece o sofrimento por dentro.** Diante do túmulo do seu amigo, "Jesus chorou" ([João 11:35](owb:JHN.11.35)). Na cruz ele suportou dor, traição e abandono.
 - **Ele passa por isso com você.** "Quando passares pelo meio das águas, estarei ao teu lado" ([Isaías 43:2](owb:ISA.43.2)). Ele nem sempre tira o vale, mas atravessa o vale conosco ([Salmo 23:4](owb:PSA.23.4)).
 - **Ele nunca vai embora.** "De modo algum te soltarei, e nunca, jamais te abandonarei" ([Hebreus 13:5](owb:HEB.13.5)).
@@ -37,6 +37,6 @@ Deus não promete que o seu povo vai escapar de toda provação. Ele promete est
 
 ## Um Deus que vai pôr fim a isso
 
-O sofrimento não tem a última palavra. Jesus ressuscitado é a promessa de que Deus um dia vai enxugar toda lágrima. Até lá, "o SENHOR fica perto dos que têm o coração partido" ([Salmo 34:18](owb:PSA.34.18)).
+O sofrimento não tem a última palavra. Jesus ressuscitado é a promessa de que Deus um dia vai enxugar toda lágrima. Até lá, "o SENHOR fica perto dos que têm o coração partido" ([Salmo 34:18](owb:PSA.34.19)).
 
 Se você está sofrendo, pense em conversar com um pastor, com um amigo cristão de confiança ou com um terapeuta. Você não precisa carregar isso sozinho. (Para a pergunta mais ampla, veja [Se Deus é bom, por que existem o mal e o sofrimento?](/questions/problem-of-evil/))

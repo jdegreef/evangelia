@@ -3,7 +3,7 @@ title: Hasn't science disproved God?
 summary: Science explains how nature works; it cannot tell us why there is a nature at all. Many of the founders of modern science were Christians, and many scientists believe today.
 category: science
 order: 10
-passages: GEN.1.1, PSA.19.1-4, PSA.104.24, ROM.1.20
+passages: GEN.1.1, PSA.19.2-5, PSA.104.24, ROM.1.20
 related: does-god-exist, genesis-and-science, miracles, who-made-god
 ---
 No. Science and Christian faith answer different kinds of questions, and they have a long, friendly history together.

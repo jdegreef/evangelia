@@ -2,7 +2,7 @@
 title: Existe um Deus?
 summary: A existência do universo, sua aptidão para a vida e o nosso conhecimento do certo e do errado apontam para um Criador.
 order: 2
-passages: ROM.1.20, PSA.19.1-4
+passages: ROM.1.20, PSA.19.2-5
 related: does-god-exist, who-made-god, science-and-faith, good-without-god
 ---
 Antes de perguntar sobre Jesus, precisamos perguntar se existe mesmo um Deus. Aqui estão três pistas que muitas pessoas acharam convincentes. Nenhuma é uma prova matemática, mas juntas formam um argumento forte.

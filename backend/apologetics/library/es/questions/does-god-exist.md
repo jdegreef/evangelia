@@ -3,7 +3,7 @@ title: ¿Existe Dios?
 summary: El universo tuvo un comienzo, está ajustado con precisión para la vida y contiene mentes que distinguen el bien del mal. La mejor explicación de las tres cosas es Dios.
 category: god
 order: 10
-passages: ROM.1.20, PSA.19.1-4, ACT.17.24-28
+passages: ROM.1.20, PSA.19.2-5, ACT.17.24-28
 related: who-made-god, is-faith-blind, science-and-faith, good-without-god
 ---
 Los cristianos creen que Dios existe, no por un salto en el vacío, sino porque el mundo señala más allá de sí mismo.
@@ -17,7 +17,7 @@ Nada de esto obliga a creer, pero en conjunto hace de Dios la explicación más 
 
 <!-- essay -->
 
-A veces se habla de la fe en Dios como si fuera una cuestión de gusto, como preferir el café al té. Pero la pregunta por Dios es una pregunta sobre lo que es real, y merece el mismo pensamiento honesto que damos a cualquier otra cosa importante. La Biblia misma dice que el mundo no calla acerca de su Creador: «los cielos dicen una y otra vez lo glorioso que es Dios» ([Salmo 19:1](owb:PSA.19.1)), y el «poder sempiterno» y la «naturaleza divina» de Dios han estado «a la vista, y se entiende por las cosas que Él hizo» ([Romanos 1:20](owb:ROM.1.20)).
+A veces se habla de la fe en Dios como si fuera una cuestión de gusto, como preferir el café al té. Pero la pregunta por Dios es una pregunta sobre lo que es real, y merece el mismo pensamiento honesto que damos a cualquier otra cosa importante. La Biblia misma dice que el mundo no calla acerca de su Creador: «los cielos dicen una y otra vez lo glorioso que es Dios» ([Salmo 19:1](owb:PSA.19.2)), y el «poder sempiterno» y la «naturaleza divina» de Dios han estado «a la vista, y se entiende por las cosas que Él hizo» ([Romanos 1:20](owb:ROM.1.20)).
 
 ## ¿Por qué existe algo en lugar de nada?
 

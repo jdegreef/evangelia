@@ -3,7 +3,7 @@ title: Is the universe fine-tuned for life?
 summary: Many physical constants fall within a very narrow range that allows life to exist. Chance seems hopelessly unlikely, and a "multiverse" raises its own questions. A designer is a reasonable explanation.
 category: science
 order: 40
-passages: ISA.45.18, PSA.19.1, PSA.104.24, COL.1.16-17
+passages: ISA.45.18, PSA.19.2, PSA.104.24, COL.1.16-17
 related: what-caused-the-universe, does-god-exist, science-and-faith, god-of-the-gaps
 ---
 Physicists have discovered that the basic numbers of nature, such as the strength of gravity, the cosmological constant and the ratio of masses of particles, are balanced on a knife-edge. If they were slightly different, there would be no stars, no chemistry, and no life.
@@ -43,6 +43,6 @@ Scientists debate the exact figures, but the general picture is widely accepted:
 
 ## Design
 
-The simplest explanation is that the universe was made by a mind that intended life. That is what the Bible teaches. "The heavens tell over and over how glorious God is" ([Psalm 19:1](owb:PSA.19.1)). God "formed it for people to live on" ([Isaiah 45:18](owb:ISA.45.18)). Paul says of Christ, "in him everything in heaven and on earth was created... and all things are held together in him" ([Colossians 1:16-17](owb:COL.1.16-17)).
+The simplest explanation is that the universe was made by a mind that intended life. That is what the Bible teaches. "The heavens tell over and over how glorious God is" ([Psalm 19:1](owb:PSA.19.2)). God "formed it for people to live on" ([Isaiah 45:18](owb:ISA.45.18)). Paul says of Christ, "in him everything in heaven and on earth was created... and all things are held together in him" ([Colossians 1:16-17](owb:COL.1.16-17)).
 
 Fine-tuning does not prove the God of the Bible on its own. But together with the beginning of the universe and other evidence, it is a strong pointer toward a Creator (see [What caused the universe?](/questions/what-caused-the-universe/)). It is not a "gap" in knowledge but a discovery of modern physics (see [Isn't God just a "God of the gaps"?](/questions/god-of-the-gaps/)).
