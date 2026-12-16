@@ -17,6 +17,7 @@
 	import FeedbackLink from '$lib/components/FeedbackLink.svelte';
 	import AppearanceMenu from '$lib/components/AppearanceMenu.svelte';
 	import LanguageMenu from '$lib/components/LanguageMenu.svelte';
+	import NavMenu from '$lib/components/NavMenu.svelte';
 	import { initAppearance } from '$lib/appearance.svelte';
 	import { isSearchShortcut, openSearch, searchUi } from '$lib/searchUi.svelte';
 	import { CF_ANALYTICS_TOKEN, LOGIA_URL, OCHORUS_URL, OWB_SITE_URL, SITE_URL } from '$lib/config';
@@ -83,7 +84,13 @@
 		about: m.menu_group_about
 	};
 	const empty = $derived<string[]>(data.empty ?? []);
-	const nav = $derived(visibleSections(empty).filter((s) => s.primary));
+	// The wide header's five doors: Questions, Testimonies, Learn and Share
+	// (each a panel of its sections) and About.
+	const shown = $derived(visibleSections(empty));
+	const has = (key: string) => shown.some((s) => s.key === key);
+	const item = (s: (typeof shown)[number]) => ({ href: s.href, icon: s.icon, title: words[s.key][0](), line: words[s.key][1]() });
+	const learnItems = $derived(shown.filter((s) => s.group === 'learn' && s.key !== 'questions').map(item));
+	const shareItems = $derived(shown.filter((s) => s.group === 'share' && s.key !== 'testimonies').map(item));
 	const groups = $derived(groupSections(empty));
 	const here = $derived(deLocalizeHref(page.url.pathname));
 	const embedded = $derived(here.startsWith('/embed/'));
@@ -150,7 +157,7 @@
 	let bar = $state<HTMLElement>();
 	let compact = $state(false);
 	async function fit() {
-		if (!bar || window.innerWidth < 1240) return void (compact = false);
+		if (!bar || window.innerWidth < 960) return void (compact = false);
 		compact = false;
 		await tick();
 		compact = bar.scrollWidth > bar.clientWidth + 1;
@@ -217,13 +224,13 @@
 		</a>
 		<nav class="primary" aria-label={m.nav_main()}>
 			<ul class="nav-list">
-				{#each nav as section (section.href)}
-					<li>
-						<a class="nav-link" href={localizeHref(section.href)} aria-current={current(section.href)}
-							>{words[section.key][0]()}</a
-						>
-					</li>
-				{/each}
+				<li><a class="nav-link" href={localizeHref('/questions/')} aria-current={current('/questions/')}>{m.nav_questions()}</a></li>
+				{#if has('testimonies')}
+					<li><a class="nav-link" href={localizeHref('/testimonies/')} aria-current={current('/testimonies/')}>{m.nav_testimonies()}</a></li>
+				{/if}
+				<li><NavMenu label={m.menu_group_learn()} items={learnItems} id="nav-learn" {current} /></li>
+				<li><NavMenu label={m.nav_share()} items={shareItems} id="nav-share" {current} /></li>
+				<li><a class="nav-link" href={localizeHref('/about/')} aria-current={current('/about/')}>{m.nav_about()}</a></li>
 			</ul>
 		</nav>
 		<div class="tools">
@@ -234,7 +241,7 @@
 				aria-keyshortcuts="Control+K Meta+K /"
 				aria-label={m.nav_search()}
 				title={`${m.nav_search()} (Ctrl K)`}
-				onclick={search}><Icon name="search" size={20} /></button
+				onclick={search}><Icon name="search" size={20} /><span class="search-label">{m.menu_search()}</span><kbd class="search-key">/</kbd></button
 			>
 			<AppearanceMenu />
 			<LanguageMenu path={switchTo} />

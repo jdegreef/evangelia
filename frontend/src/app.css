@@ -532,10 +532,48 @@ header.site .tools {
 	display: none;
 	padding: 0;
 }
-/* The sections need the width of a large screen. Below 1240px they fold into
-   the menu; above it the layout folds them too whenever they do not fit (a
-   longer language, a larger text setting), by setting .compact on the header. */
-@media (max-width: 1239.98px) {
+/* Search reads as a box on a wide screen ("Search or ask…", with its / key);
+   elsewhere it is the round icon button. */
+.search-btn {
+	padding: 0;
+}
+.search-label,
+.search-key {
+	display: none;
+}
+@media (min-width: 1180px) {
+	header.site:not(.compact) .search-btn {
+		display: inline-flex;
+		align-items: center;
+		gap: 8px;
+		width: 210px;
+		padding: 0 8px 0 14px;
+		color: var(--muted);
+		font-weight: 400;
+	}
+	header.site:not(.compact) .search-label {
+		display: inline;
+		flex: 1;
+		text-align: start;
+		white-space: nowrap;
+		overflow: hidden;
+		text-overflow: ellipsis;
+	}
+	header.site:not(.compact) .search-key {
+		display: inline-grid;
+		place-items: center;
+		min-width: 22px;
+		height: 22px;
+		border: 1px solid var(--line);
+		border-radius: 6px;
+		font: inherit;
+		font-size: 12px;
+	}
+}
+/* Five doors fit a laptop. Below 960px they fold into the menu; above it the
+   layout folds them too whenever they do not fit (a longer language, a larger
+   text setting), by setting .compact on the header. */
+@media (max-width: 959.98px) {
 	.menu-btn {
 		display: inline-grid;
 	}
