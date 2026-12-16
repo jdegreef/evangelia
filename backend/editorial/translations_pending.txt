@@ -2,9 +2,6 @@
 
 
 # Swahili, being translated (claude/add-swahili)
-sw apologetics/library/sw/questions/can-science-explain-everything.md
-sw apologetics/library/sw/questions/children-who-die.md
-sw apologetics/library/sw/questions/christian-hypocrites.md
 sw apologetics/library/sw/questions/church-and-science.md
 sw apologetics/library/sw/questions/copycat-myths.md
 sw apologetics/library/sw/questions/crusades.md
