@@ -776,5 +776,14 @@
 	"sg_display": "Fraunces · títulos",
 	"sg_interface": "Hanken Grotesk · interfaz",
 	"sg_reading": "Gentium Book Plus · lectura y Escritura",
-	"sg_selected": "Seleccionado"
+	"sg_selected": "Seleccionado",
+	"friend_mode_open": "Mostrar a un amigo",
+	"friend_mode_label": "Mostrar a un amigo: un paso por pantalla",
+	"friend_mode_hint": "Desliza o usa las flechas",
+	"friend_mode_prev": "Paso anterior",
+	"friend_mode_next": "Paso siguiente",
+	"friend_mode_close": "Cerrar",
+	"verse_copied": "Versículo copiado",
+	"verse_share": "Compartir este versículo",
+	"reading_left": "Quedan {minutes} min"
 }

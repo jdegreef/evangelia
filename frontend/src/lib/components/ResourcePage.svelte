@@ -4,6 +4,7 @@
 	import ShareTools from '$lib/components/ShareTools.svelte';
 	import SendToFriend from '$lib/components/SendToFriend.svelte';
 	import ActionBar from '$lib/components/ActionBar.svelte';
+	import ShowAFriend from '$lib/components/ShowAFriend.svelte';
 	import { page } from '$app/state';
 	import { SITE_URL } from '$lib/config';
 	import { m } from '$lib/paraglide/messages';
@@ -12,6 +13,9 @@
 	import type { Resource } from '$lib/share';
 
 	let { resource }: { resource: Resource } = $props();
+
+	let friend = $state<ShowAFriend>();
+	const friendMode = $derived(resource.kind === 'presentation' && resource.sections.length > 1);
 
 	// The step in view, marked in the step links.
 	let current = $state(1);
@@ -39,7 +43,13 @@
 		<h1>{resource.title}</h1>
 		{#if resource.summary}<p class="dek">{resource.summary}</p>{/if}
 		<ShareTools {resource} />
+		{#if friendMode}
+			<p class="no-print mt-3">
+				<button type="button" class="button ghost friend-open" onclick={() => friend?.open()}>{m.friend_mode_open()}</button>
+			</p>
+		{/if}
 	</header>
+	{#if friendMode}<ShowAFriend {resource} bind:this={friend} />{/if}
 
 	{#if resource.sections.length > 2}
 		<nav class="steps no-print" aria-label={m.steps_title()}>

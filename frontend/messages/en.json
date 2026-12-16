@@ -776,5 +776,14 @@
 	"sg_display": "Fraunces · headings",
 	"sg_interface": "Hanken Grotesk · interface",
 	"sg_reading": "Gentium Book Plus · reading and Scripture",
-	"sg_selected": "Selected"
+	"sg_selected": "Selected",
+	"friend_mode_open": "Show a friend",
+	"friend_mode_label": "Show a friend: one step per screen",
+	"friend_mode_hint": "Swipe or use the arrows",
+	"friend_mode_prev": "Previous step",
+	"friend_mode_next": "Next step",
+	"friend_mode_close": "Close",
+	"verse_copied": "Verse copied",
+	"verse_share": "Share this verse",
+	"reading_left": "{minutes} min left"
 }

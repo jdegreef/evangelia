@@ -1,6 +1,7 @@
 <script lang="ts">
 	import Seo from '$lib/components/Seo.svelte';
 	import ReadingProgress from '$lib/components/ReadingProgress.svelte';
+	import { readingMinutes } from '$lib/reading';
 	import { marked } from 'marked';
 	import { auth } from '$lib/auth.svelte';
 	import Passages from '$lib/components/Passages.svelte';
@@ -16,6 +17,7 @@
 	const course = $derived(lesson.course.slug);
 	// Written by the site's editors in the admin, so the Markdown is trusted.
 	const html = $derived(marked.parse(lesson.body, { async: false }) as string);
+	const minutes = $derived(readingMinutes(lesson.body));
 	const embed = $derived(lesson.video_url ? videoEmbedUrl(lesson.video_url) : null);
 
 	let progress = $state<CourseProgress | null>(null);
@@ -36,7 +38,7 @@
 
 <Seo title={`${lesson.title} · ${lesson.course.title}`} description={lesson.summary} type="article" />
 
-<ReadingProgress />
+<ReadingProgress {minutes} />
 
 <article class="reading-layout">
 	<header class="page-head">

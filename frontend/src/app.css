@@ -1489,6 +1489,7 @@ footer.site [aria-current] {
 	box-shadow: inset 0 0 0 1.5px var(--accent);
 }
 .search-chip-n {
+	margin-inline-start: 4px;
 	color: var(--muted);
 	font-weight: 400;
 }
@@ -2222,6 +2223,24 @@ main > .block ~ .block {
 	height: 2px;
 	pointer-events: none;
 }
+.reading-left {
+	position: absolute;
+	top: 8px;
+	right: 12px;
+	padding: 3px 10px;
+	border: 1px solid var(--line);
+	border-radius: 999px;
+	background: var(--surface);
+	box-shadow: var(--shadow-card);
+	color: var(--muted);
+	font-size: 12px;
+	font-weight: 600;
+	opacity: 0;
+	transition: opacity 200ms ease;
+}
+.reading-left.on {
+	opacity: 1;
+}
 .reading-progress span {
 	display: block;
 	height: 100%;
@@ -2559,6 +2578,8 @@ main > .block ~ .block {
 	top: var(--header-h);
 	z-index: 5;
 	display: grid;
+	/* Keep the sideways chip row from widening the page. */
+	grid-template-columns: minmax(0, 1fr);
 	gap: 10px;
 	margin: -8px 0 24px;
 	padding: 10px 0;
@@ -2617,4 +2638,75 @@ main > .block ~ .block {
 	.question-list .card-summary {
 		display: none;
 	}
+}
+
+/* Courses: each one a row on a phone, with its summary and a Start button. */
+.cover-item-text {
+	display: flex;
+	flex-direction: column;
+	gap: 6px;
+}
+.course-go {
+	align-self: flex-start;
+	margin-top: 6px;
+}
+@media (max-width: 559.98px) {
+	.shelf.shelf-courses {
+		grid-template-columns: 1fr;
+		gap: 20px;
+	}
+	.shelf-courses .cover-item {
+		display: grid;
+		grid-template-columns: 112px 1fr;
+		gap: 16px;
+		align-items: start;
+	}
+	.shelf-courses .cover-item .cover {
+		margin: 0;
+	}
+	.shelf-courses .cover-title {
+		font-size: 13px;
+	}
+	.shelf-courses .card-summary {
+		display: -webkit-box;
+		-webkit-line-clamp: 3;
+		line-clamp: 3;
+		-webkit-box-orient: vertical;
+		overflow: hidden;
+	}
+	.shelf-courses .course-go {
+		min-height: 40px;
+		padding-block: 0;
+	}
+}
+
+/* Search: a typed reference shows the verse itself first. */
+.search-verse {
+	margin: 4px 4px 14px;
+	padding: 16px 18px;
+	border: 1px solid var(--line);
+	border-left: 3px solid var(--accent);
+	border-radius: var(--radius-sm);
+	background: var(--surface);
+}
+.search-verse blockquote {
+	margin: 0;
+	font-family: var(--font-serif);
+	font-size: 1.15rem;
+	line-height: 1.55;
+}
+.search-verse cite {
+	display: block;
+	font-family: var(--font-sans);
+	font-size: 0.95rem;
+	font-style: normal;
+	margin-top: 6px;
+	font-weight: 600;
+	color: var(--accent);
+}
+.search-verse-actions {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 8px;
+	margin-top: 12px;
 }

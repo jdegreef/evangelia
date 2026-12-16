@@ -57,7 +57,11 @@
 				<ul class="pill-row topic-chips">
 					{#if paths.length}<li><a class="pill" href="#go-deeper">{m.hub_go_deeper()}</a></li>{/if}
 					{#each groups as group (group.category)}
-						<li><a class="pill" href="#cat-{group.category}">{group.label()}</a></li>
+						<li>
+							<a class="pill" href="#cat-{group.category}"
+								>{group.label()} <span class="search-chip-n">{group.questions.length}</span></a
+							>
+						</li>
 					{/each}
 				</ul>
 			</nav>

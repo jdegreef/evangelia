@@ -16,9 +16,15 @@
 		slug,
 		title,
 		label = '',
-		size = 'md'
-	}: { slug: string; title: string; label?: string; size?: 'sm' | 'md' | 'lg' } = $props();
-	const style = $derived(coverStyle(slug));
+		size = 'md',
+		offset = 0
+	}: { slug: string; title: string; label?: string; size?: 'sm' | 'md' | 'lg'; offset?: number } = $props();
+	// offset moves a cover to the next colour and pattern, so covers side by
+	// side on one shelf never look alike.
+	const style = $derived.by(() => {
+		const { tone, pattern } = coverStyle(slug);
+		return { tone: (tone + offset) % 6, pattern: (pattern + offset) % 4 };
+	});
 </script>
 
 <div class="cover cover-{size} cover-tone-{style.tone}" aria-hidden="true">

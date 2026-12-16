@@ -33,7 +33,7 @@
 	jsonLd={faqLd(q.title, plainText(q.short_answer), getLocale())}
 />
 
-<ReadingProgress />
+<ReadingProgress {minutes} />
 
 <article class="reading-layout">
 	<header class="page-head">

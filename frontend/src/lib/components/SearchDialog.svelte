@@ -57,17 +57,8 @@
 			summary: r.summary,
 			href: localizeHref(r.path)
 		}));
+		// A typed reference shows as the verse card above the list instead.
 		const bible: Hit[] = [];
-		const passage = results.scripture.passage;
-		if (passage) {
-			bible.push({
-				kind: 'bible',
-				title: formatRef(passage.ref, getLocale()),
-				summary: passage.verses.map((v) => v.text).join(' '),
-				href: owbUrl(passage.ref, getLocale()),
-				external: true
-			});
-		}
 		for (const v of results.scripture.verses) {
 			bible.push({
 				kind: 'bible',
@@ -77,9 +68,25 @@
 				external: true
 			});
 		}
-		// A reference typed on purpose ("John 3:16") comes first.
-		return passage ? [...bible, ...site] : [...site, ...bible];
+		return [...site, ...bible];
 	});
+	// A reference typed on purpose ("John 3:16"): its text at once, to share.
+	const verse = $derived.by(() => {
+		const passage = results?.scripture.passage;
+		if (!passage) return null;
+		const ref = formatRef(passage.ref, getLocale());
+		return { ref, text: passage.verses.map((v) => v.text).join(' '), href: owbUrl(passage.ref, getLocale()) };
+	});
+	let verseCopied = $state(false);
+	async function shareVerse() {
+		if (!verse) return;
+		const text = `“${verse.text}” ${verse.ref}`;
+		if (typeof navigator.share === 'function') return navigator.share({ text, url: verse.href }).catch(() => {});
+		await navigator.clipboard.writeText(`${text}\n${verse.href}`).catch(() => {});
+		verseCopied = true;
+		setTimeout(() => (verseCopied = false), 2000);
+	}
+
 	// A kind picked from the chips over the results narrows them to that kind.
 	let only = $state('all');
 	const allGroups = $derived(groupHits(hits));
@@ -292,9 +299,21 @@
 				</div>
 			{:else if failed}
 				<p class="search-hint">{m.search_failed()}</p>
-			{:else if empty}
+			{:else if empty && !verse}
 				<p class="search-hint">{m.search_none({ query: searchUi.query.trim() })}</p>
 			{:else if results}
+				{#if verse}
+					<div class="search-verse">
+						<blockquote>{verse.text}<cite>{verse.ref}</cite></blockquote>
+						<div class="search-verse-actions">
+							<button type="button" class="button" onclick={shareVerse}
+								>{verseCopied ? m.verse_copied() : m.verse_share()}</button
+							>
+							<a class="button ghost" href={verse.href} target="_blank" rel="noopener">{m.verse_sheet_open()}</a>
+						</div>
+					</div>
+				{/if}
+				{#if hits.length}
 				<div class="search-filters">
 					<p class="search-count">{m.search_count({ count: hits.length })}</p>
 					{#if allGroups.length > 1}
@@ -310,6 +329,7 @@
 						</ul>
 					{/if}
 				</div>
+				{/if}
 				<div id="search-hits" role="listbox" aria-label={m.search_title()} class:stale={loading}>
 					{#each groups as group (group.kind)}
 						<div role="group" aria-labelledby={`search-group-${group.kind}`} class="search-group">
