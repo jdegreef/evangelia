@@ -2,9 +2,6 @@
 
 
 # Swahili, being translated (claude/add-swahili)
-sw apologetics/library/sw/questions/holy-spirit.md
-sw apologetics/library/sw/questions/how-to-read-the-bible.md
-sw apologetics/library/sw/questions/hurt-by-church.md
 sw apologetics/library/sw/questions/inspiration.md
 sw apologetics/library/sw/questions/interpretation.md
 sw apologetics/library/sw/questions/is-evangelism-arrogant.md
