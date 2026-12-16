@@ -1,0 +1,456 @@
+kind = "course"
+slug = "sharing-your-faith"
+language = "id"
+title = "Membagikan iman Anda"
+summary = "Delapan pelajaran singkat tentang memberitakan Yesus kepada orang lain: pesannya, kisah Anda, doa, pertanyaan yang baik, pertanyaan sulit, orang yang berbeda-beda dan mengajak orang menanggapi."
+level = "beginner"
+passages = ["MAT.28.18-20", "1PE.3.15-16"]
+body = """
+Kebanyakan orang Kristen ingin memberitakan Yesus kepada orang lain, dan kebanyakan dari kita merasa tidak tahu caranya. Kursus ini untuk Anda jika Anda pernah berpikir, *saya tidak tahu harus berkata apa.*
+
+Dalam delapan pelajaran Anda akan belajar pesan Injil dengan kata-kata sederhana, cara menceritakan kisah Anda sendiri, cara mendoakan orang dengan menyebut namanya, cara memulai percakapan, cara menjawab pertanyaan sulit dengan lemah lembut, cara berbicara dengan keluarga, rekan kerja dan teman yang berbeda keyakinan, dan cara mengajak seseorang menanggapi.
+
+Setiap pelajaran memakan waktu sekitar lima belas menit. Bacalah perikopnya, pelajari isinya, lalu jawablah beberapa pertanyaan. Masuklah dengan akun Open Word Bible Anda untuk menyimpan kemajuan dan menerima sertifikat setelah selesai.
+
+Anda tidak perlu menjadi ahli. Murid-murid pertama adalah nelayan. Yang mereka miliki adalah Yesus, dan sebuah kisah untuk diceritakan.
+"""
+
+[[lessons]]
+slug = "why-share"
+title = "Mengapa membagikan iman?"
+summary = "Yesus mengutus umat-Nya, dan kasih kepada sesama mendorong kita untuk berbicara."
+minutes = 12
+passages = ["MAT.28.18-20", "2CO.5.14-20", "ROM.10.13-15"]
+body = """
+## Yesus mengutus kita
+
+Setelah kebangkitan-Nya, Yesus mengumpulkan murid-murid-Nya dan berkata bahwa segala kuasa di surga dan di bumi telah diberikan kepada-Nya. Berdasarkan kuasa itu Ia mengutus mereka: pergilah dan jadikanlah semua bangsa murid, baptislah mereka dan ajarlah mereka menaati segala sesuatu yang telah Ia perintahkan. Dan Ia berjanji menyertai mereka senantiasa (Matius 28:18–20).
+
+Perintah itu bukan hanya untuk kesebelas murid. Perintah itu berlaku bagi setiap generasi pengikut-Nya. Jika Anda milik Yesus, Anda diutus.
+
+## Kasih mendorong kita
+
+Paulus menulis, "Kasih Kristus-lah yang mendorong kami" (2 Korintus 5:14). Ia dulu adalah musuh jemaat, dan Allah mendamaikannya dengan diri-Nya. Kini ia menyebut dirinya utusan: seseorang yang membawa pesan dari seorang raja.
+
+Kita membagikan Injil karena kita telah menerimanya. Jika Anda menemukan obat untuk penyakit yang sedang merenggut nyawa teman-teman Anda, Anda tidak akan menyimpannya sendiri.
+
+## Harus ada yang berbicara
+
+Paulus mengajukan serangkaian pertanyaan sederhana dalam Roma 10: bagaimana orang dapat berseru kepada seseorang yang belum mereka percayai? Bagaimana mereka dapat percaya kepada seseorang yang belum pernah mereka dengar? Bagaimana mereka dapat mendengar tanpa ada yang memberitakan?
+
+Allah bisa memilih cara apa saja untuk menyebarkan kabar itu. Ia memilih manusia. Ada seseorang yang memberi tahu Anda, atau menulis apa yang Anda baca. Sekarang giliran Anda.
+
+## Tidak sendirian, tidak dengan kekuatan sendiri
+
+Membagikan iman bukan pekerjaan menjual, dan hasilnya tidak bergantung pada Anda. Allah yang membuka hati. Bagian kita adalah setia: hidup, berdoa dan berbicara. Bagian selanjutnya dari kursus ini akan menolong Anda dalam setiap hal itu.
+
+**Minggu ini:** tuliskan nama tiga sampai lima orang dalam hidup Anda yang belum mengikut Yesus. Anda akan memakai daftar ini dalam pelajaran-pelajaran berikutnya.
+"""
+
+[[lessons.questions]]
+prompt = "Dalam Matius 28, atas dasar apa Yesus mengutus murid-murid-Nya?"
+choices = ["Pelatihan dan pengalaman mereka", "Segala kuasa di surga dan di bumi yang diberikan kepada-Nya", "Persetujuan para pemimpin agama"]
+answer = 1
+explanation = "Yesus memulai dengan kuasa-Nya sendiri, dan mengakhiri dengan janji untuk menyertai mereka senantiasa."
+
+[[lessons.questions]]
+prompt = "Apa sebutan Paulus bagi dirinya dan orang percaya lainnya dalam 2 Korintus 5?"
+choices = ["Hakim", "Utusan Kristus", "Filsuf"]
+answer = 1
+explanation = "Seorang utusan membawa pesan dari seorang raja. Pesannya: berdamailah dengan Allah."
+
+[[lessons.questions]]
+prompt = "Siapa yang membuat seseorang menjadi percaya?"
+choices = ["Allah, yang membuka hati; kita setia berbicara", "Kita, jika argumen kita cukup baik", "Tidak ada: itu soal kebetulan"]
+answer = 0
+explanation = "Kita menanam dan menyiram; Allah yang memberi pertumbuhan (1 Korintus 3:6–7). Itu membebaskan kita dari tekanan."
+
+[[lessons]]
+slug = "the-message"
+title = "Pesannya dalam empat kata"
+summary = "Allah, dosa, Yesus, tanggapan: Injil yang bisa Anda jelaskan di selembar tisu."
+minutes = 15
+passages = ["1CO.15.1-8", "ROM.3.21-26", "ROM.6.23", "EPH.2.8-10"]
+body = """
+Sebelum Anda bisa membagikan Injil, Anda perlu bisa mengatakan apa Injil itu. Paulus merangkumnya sebagai "hal yang pertama dan utama": Kristus mati untuk dosa-dosa kita sesuai dengan Kitab Suci, Ia dikuburkan, Ia dibangkitkan pada hari ketiga, dan Ia menampakkan diri kepada banyak saksi (1 Korintus 15:3–8).
+
+Satu cara sederhana untuk mengingat seluruh kisahnya adalah dengan empat kata.
+
+## 1. Allah
+
+Allah menciptakan kita dan segala sesuatu yang ada. Ia baik, kudus dan adil, dan Ia menciptakan kita untuk mengenal-Nya dan hidup dalam kasih-Nya. Kita adalah milik-Nya.
+
+## 2. Dosa
+
+Kita telah berpaling dari Allah. Setiap kita telah menempuh jalannya sendiri. Seperti kata Paulus, "Semua orang telah berdosa, dan semuanya tidak mencapai kemuliaan Allah" (Roma 3:23). Dosa bukan hanya perilaku buruk; dosa adalah hubungan yang rusak. Akibatnya adalah maut dan keterpisahan dari Allah (Roma 6:23).
+
+## 3. Yesus
+
+Allah tidak membiarkan kita di sana. Ia mengutus Anak-Nya. Yesus menjalani hidup yang seharusnya kita jalani, mati di kayu salib menggantikan kita, menanggung dosa kita, dan bangkit kembali dari antara orang mati. Karena Dia, Allah dapat tetap adil sekaligus mengampuni (Roma 3:26).
+
+## 4. Tanggapan
+
+Keselamatan adalah karunia, diterima oleh anugerah melalui iman, bukan diperoleh dengan perbuatan baik (Efesus 2:8–9). Allah memanggil setiap orang untuk berbalik dari dosa (bertobat) dan percaya kepada Yesus sebagai Juruselamat dan Tuhan. Siapa pun yang melakukannya diampuni, dijadikan baru dan dibawa masuk ke dalam keluarga Allah.
+
+## Latihan
+
+Cobalah mengucapkan keempat pokok itu dengan suara keras dalam dua menit, dengan kata-kata Anda sendiri. Gambarlah sebagai empat gambar sederhana jika membantu: sebuah mahkota atau matahari (Allah), sebuah jurang (dosa), salib yang menjembatani jurang itu (Yesus), dan seseorang yang menyeberang (tanggapan).
+
+Tetaplah berpusat pada Yesus. Orang bisa memperdebatkan banyak hal; inti pesan kita adalah seorang Pribadi, yang mati dan bangkit.
+
+Saat Anda siap menuntun seseorang melaluinya, pakailah salah satu penyajian sederhana Evangelia: [Jalan Roma](/id/share/romans-road/), [kisah besar](/id/share/the-big-story/) atau [Yohanes 3:16](/id/share/john-3-16/). Masing-masing bisa dikirim sebagai kartu di WhatsApp.
+"""
+
+[[lessons.questions]]
+prompt = "Menurut 1 Korintus 15, apakah \"hal yang pertama dan utama\" itu?"
+choices = ["Bahwa Kristus mati untuk dosa-dosa kita, dikuburkan, bangkit pada hari ketiga dan menampakkan diri kepada para saksi", "Bahwa kita memelihara hari Sabat", "Bahwa kita bergabung dengan gereja sebelum percaya"]
+answer = 0
+explanation = "Ringkasan Paulus berpusat pada kematian dan kebangkitan Yesus."
+
+[[lessons.questions]]
+prompt = "Menurut Roma 6:23, apakah karunia Allah itu?"
+choices = ["Kekayaan dan kesehatan", "Hidup kekal dalam Kristus Yesus, Tuhan kita", "Umur panjang di bumi"]
+answer = 1
+explanation = "Upah dosa adalah maut, tetapi karunia Allah adalah hidup kekal dalam Kristus Yesus."
+
+[[lessons.questions]]
+prompt = "Menurut Efesus 2:8–9, bagaimana seseorang diselamatkan?"
+choices = ["Dengan melakukan lebih banyak perbuatan baik daripada yang buruk", "Oleh anugerah melalui iman, sebagai karunia Allah", "Dengan lahir dalam keluarga Kristen"]
+answer = 1
+explanation = "Keselamatan bukan dari diri kita atau perbuatan kita, supaya tidak ada yang bermegah. Perbuatan baik menyusul sebagai buahnya (ayat 10)."
+
+[[lessons]]
+slug = "your-story"
+title = "Menceritakan kisah Anda sendiri"
+summary = "Cara menceritakan apa yang telah Yesus lakukan bagi Anda dalam tiga menit."
+minutes = 15
+passages = ["ACT.26.1-29", "MRK.5.18-20", "1PE.3.15-16"]
+body = """
+Saat Yesus menyembuhkan orang dari daerah Gerasa, orang itu memohon untuk ikut dengan-Nya. Yesus menolak: "Pulanglah kepada keluargamu, dan beritahukanlah kepada mereka segala sesuatu yang telah dilakukan Tuhan bagimu" (Markus 5:19). Ia tidak memerlukan gelar teologi. Ia punya sebuah kisah.
+
+Kisah Anda adalah salah satu cara paling wajar untuk berbicara tentang Yesus. Orang bisa membantah sebuah gagasan; lebih sulit membantah apa yang terjadi pada Anda.
+
+## Bentuk yang sederhana
+
+Saat Paulus berdiri di hadapan Raja Agripa (Kisah Para Rasul 26), ia menceritakan kisahnya dalam tiga bagian. Anda bisa memakai bentuk yang sama:
+
+1. **Sebelum:** seperti apa hidup Anda dulu, apa yang Anda cari atau andalkan.
+2. **Bagaimana:** bagaimana Anda mulai percaya kepada Yesus. Siapa atau apa yang Allah pakai.
+3. **Sesudah:** apa yang berbeda sekarang. Jujurlah: bukan "semua masalah saya lenyap", melainkan apa arti Yesus bagi Anda hari ini.
+
+Jika Anda menjadi percaya sejak kecil, bagian "sebelum" Anda mungkin pendek. Tidak apa-apa. Ceritakanlah saat iman Anda menjadi milik Anda sendiri, atau saat Yesus menopang Anda melewati sesuatu yang berat.
+
+## Beberapa kiat
+
+- **Batasi sekitar tiga menit.** Anda selalu bisa bercerita lebih banyak jika mereka bertanya.
+- **Jadikan Yesus tokoh utamanya.** Kisah Anda mengarah kepada-Nya, bukan kepada Anda.
+- **Hindari istilah gerejawi.** Kata-kata seperti "diselamatkan", "lahir baru" atau "dikuduskan" mungkin tidak berarti apa-apa bagi teman Anda. Katakan maksud Anda dengan kata-kata sehari-hari.
+- **Jujurlah.** Jangan melebih-lebihkan. Kisah biasa yang benar lebih baik daripada kisah dramatis yang tidak sepenuhnya benar.
+- **Akhiri dengan jembatan.** Misalnya: "Pernahkah kamu mengalami hal seperti itu?" atau "Bagaimana pandanganmu tentang semua ini?"
+
+## Latihan
+
+Tuliskan kisah Anda dalam sekitar 300 kata, dengan bagian sebelum, bagaimana dan sesudah. Lalu ceritakan kepada seorang teman Kristen dan tanyakan apa yang jelas dan apa yang membingungkan.
+
+Petrus meminta kita untuk siap memberi alasan tentang pengharapan yang ada pada kita, dengan lemah lembut dan hormat (1 Petrus 3:15–16). Kisah Anda adalah bagian dari alasan itu.
+"""
+
+[[lessons.questions]]
+prompt = "Apa yang Yesus suruh dilakukan orang yang disembuhkan dalam Markus 5?"
+choices = ["Mengikuti-Nya ke kota berikutnya", "Pulang dan memberi tahu keluarganya segala sesuatu yang telah dilakukan Tuhan baginya", "Merahasiakannya dari semua orang"]
+answer = 1
+explanation = "Yesus menyuruhnya pulang dengan sebuah kisah untuk diceritakan, dan orang itu menceritakannya di seluruh Dekapolis."
+
+[[lessons.questions]]
+prompt = "Apa bentuk tiga bagian yang sederhana untuk kisah Anda?"
+choices = ["Sebelum, bagaimana, sesudah", "Masalah, argumen, kesimpulan", "Masa lalu, masa kini, masa depan gereja"]
+answer = 0
+explanation = "Sebelum Anda percaya kepada Yesus, bagaimana Anda mulai percaya kepada-Nya, dan apa yang berbeda sesudahnya."
+
+[[lessons.questions]]
+prompt = "Siapa yang seharusnya menjadi tokoh utama kisah Anda?"
+choices = ["Anda", "Orang yang membawa Anda ke gereja", "Yesus"]
+answer = 2
+explanation = "Kisah Anda adalah penunjuk jalan kepada Yesus."
+
+[[lessons]]
+slug = "prayer-and-the-spirit"
+title = "Doa dan Roh Kudus"
+summary = "Doakan orang dengan menyebut namanya, dan andalkan Roh yang mendahului Anda."
+minutes = 12
+passages = ["COL.4.2-6", "JHN.16.7-11", "ACT.1.8", "1TI.2.1-6"]
+body = """
+## Bicaralah kepada Allah tentang orang-orang sebelum Anda berbicara kepada orang-orang tentang Allah
+
+Paulus meminta jemaat Kolose berdoa supaya Allah membuka pintu bagi pemberitaan, dan supaya ia dapat menyampaikannya dengan jelas (Kolose 4:3–4). Penginjilan dimulai dengan doa.
+
+Ambillah daftar nama yang Anda tulis di pelajaran 1. Doakan setiap orang, dengan menyebut namanya, setiap hari minggu ini. Beberapa hal untuk didoakan:
+
+- Supaya Allah menarik mereka kepada diri-Nya (Yohanes 6:44).
+- Supaya mereka melihat kebutuhan mereka, dan melihat Yesus dengan jelas.
+- Supaya Allah memberi Anda kesempatan, dan keberanian untuk memakainya.
+- Untuk kebutuhan sehari-hari mereka: pekerjaan, kesehatan, keluarga. Lalu tanyakan kepada mereka bagaimana keadaan hal-hal itu.
+
+## Roh mendahului Anda
+
+Yesus berkata kepada murid-murid-Nya bahwa saat Roh Kudus datang, Ia akan menginsafkan dunia akan dosa, kebenaran dan penghakiman (Yohanes 16:8). Itu bukan tugas kita. Kita tidak dapat membuat siapa pun merasakan kebutuhannya akan Allah; Roh dapat.
+
+Sebelum naik ke surga, Yesus berjanji: "ketika Roh Kudus turun ke atas kalian, kalian akan menerima kuasa, dan kalian akan bersaksi tentang aku" (Kisah Para Rasul 1:8). Roh yang sama yang membangkitkan Yesus tinggal di dalam setiap orang percaya. Anda tidak pergi sendirian.
+
+## Mendengarkan sambil berjalan
+
+Sepanjang hari, mintalah Allah menunjukkan kepada Anda di dalam diri siapa Ia sudah bekerja. Sering kali itu adalah teman yang bertanya tentang akhir pekan Anda, rekan kerja yang sedang mengalami masa sulit, atau tetangga yang menyebut tentang pemakaman. Perhatikanlah mereka.
+
+## Berdoa bersama orang lain
+
+Salah satu hal paling sederhana dan paling berdampak yang bisa Anda lakukan adalah menawarkan untuk mendoakan seseorang, saat itu juga. "Saya ikut sedih kamu mengalami itu. Boleh saya doakan?" Sedikit orang yang menolak, dan banyak yang tersentuh karena ada yang peduli. Buatlah singkat dan sederhana, dan tindak lanjuti kemudian: "Bagaimana keadaan ibumu?"
+
+**Minggu ini:** doakan nama-nama di daftar Anda setiap hari, dan tawarkan untuk mendoakan satu orang secara langsung.
+"""
+
+[[lessons.questions]]
+prompt = "Apa yang Paulus minta didoakan oleh jemaat Kolose?"
+choices = ["Supaya Allah membuka pintu bagi pemberitaan dan membuatnya jelas", "Supaya ia memenangkan setiap perdebatan", "Supaya penganiayaan berakhir"]
+answer = 0
+explanation = "Kolose 4:3–4. Paulus bergantung pada doa, bukan pada teknik."
+
+[[lessons.questions]]
+prompt = "Menurut Yohanes 16, siapa yang menginsafkan dunia akan dosa?"
+choices = ["Pengkhotbah", "Roh Kudus", "Pemerintah"]
+answer = 1
+explanation = "Pekerjaan itu milik Roh. Bagian kita adalah berbicara dan mengasihi."
+
+[[lessons.questions]]
+prompt = "Apa cara sederhana untuk mulai berdoa bersama seseorang?"
+choices = ["Menunggu sampai mereka datang ke gereja", "Menawarkan untuk langsung mendoakan mereka saat mereka menceritakan kebutuhannya", "Hanya mendoakan orang secara pribadi"]
+answer = 1
+explanation = "Doa singkat saat itu juga menunjukkan kepedulian, dan membuka pintu untuk lebih banyak lagi."
+
+[[lessons]]
+slug = "starting-conversations"
+title = "Memulai percakapan"
+summary = "Belajar dari cara Yesus berbicara dengan perempuan di sumur: memperhatikan, bertanya, mendengarkan."
+minutes = 15
+passages = ["JHN.4.1-42", "COL.4.5-6"]
+body = """
+Banyak orang Kristen terpaku bukan karena tidak tahu apa yang harus dikatakan tentang Yesus, melainkan karena tidak tahu bagaimana sampai ke sana. Percakapan Yesus dengan seorang perempuan Samaria dalam Yohanes 4 adalah teladannya.
+
+## Yesus mulai dari hal yang biasa
+
+Ia lelah dan haus, dan Ia meminta minum (Yohanes 4:7). Untuk itu Ia melintasi batas-batas sosial: orang Yahudi menghindari orang Samaria, dan laki-laki biasanya tidak berbicara di depan umum dengan perempuan yang tidak mereka kenal. Ia mulai dari saat yang mereka alami bersama.
+
+Anda bisa melakukan hal yang sama. Tanyakan tentang hari seseorang, pekerjaannya, keluarganya, apa yang sedang ia baca atau tonton. Tertariklah kepada orangnya, bukan hanya ingin cepat sampai ke "intinya".
+
+## Ia beralih dari yang biasa ke yang rohani
+
+Dari air, Yesus beralih ke "air hidup" (ayat 10). Ia memakai apa yang ada di depan mereka untuk menunjuk kepada sesuatu yang lebih dalam. Carilah jembatan yang wajar:
+
+- Setelah mendengar tentang minggu yang berat: "Bagaimana kamu tetap bertahan kalau keadaannya seperti itu?"
+- Saat seseorang menyebut tentang kehilangan: "Menurutmu, apa yang terjadi setelah kita meninggal?"
+- Saat mereka bertanya tentang akhir pekan Anda: sebutkan gereja, dan apa yang Anda dengar di sana.
+
+## Ia bertanya dan mendengarkan
+
+Yesus membiarkan perempuan itu berbicara, dan menjawab keberatan-keberatannya. Pertanyaan yang baik membuat orang terbuka. Beberapa untuk dicoba:
+
+- "Apakah kamu punya keyakinan rohani?"
+- "Menurutmu, siapa Yesus itu?"
+- "Kalau kamu bisa menanyakan satu hal kepada Allah, apa yang akan kamu tanyakan?"
+- "Apa yang harus benar supaya kamu mau mempertimbangkan untuk mengikut Yesus?"
+
+Lalu dengarkan. Sungguh-sungguh dengarkan. Anda akan mengetahui apa yang penting bagi mereka, dan mendapatkan kepercayaan untuk berbicara.
+
+## Ia berbicara jujur tentang hidupnya, dan tentang diri-Nya
+
+Yesus dengan lembut menyinggung hidup perempuan itu (ayat 16–18), lalu memberitahunya dengan terus terang siapa Dia: Mesias (ayat 26). Pada waktunya, percakapan perlu sampai kepada Yesus sendiri.
+
+## Biarlah perkataan Anda ramah
+
+Paulus berkata untuk memanfaatkan setiap kesempatan, dan supaya percakapan kita selalu "ramah dan dibumbui dengan garam" (Kolose 4:5–6). Ramah, menarik, jujur.
+
+**Minggu ini:** ajukan salah satu pertanyaan di atas kepada seseorang di daftar Anda, dan dengarkan.
+"""
+
+[[lessons.questions]]
+prompt = "Bagaimana Yesus memulai percakapan-Nya dengan perempuan Samaria itu?"
+choices = ["Dengan mengatakan bahwa ia orang berdosa", "Dengan meminta minum kepadanya", "Dengan mengutip hukum Musa"]
+answer = 1
+explanation = "Ia mulai dari saat biasa yang mereka alami bersama, dan melintasi batas-batas sosial untuk itu."
+
+[[lessons.questions]]
+prompt = "Apa yang Yesus pakai sebagai jembatan ke hal-hal rohani?"
+choices = ["Air, yang menjadi \"air hidup\"", "Cuaca", "Mukjizat roti"]
+answer = 0
+explanation = "Ia beralih dari air di sumur ke air hidup yang Ia berikan."
+
+[[lessons.questions]]
+prompt = "Menurut Kolose 4:6, seperti apa seharusnya percakapan kita?"
+choices = ["Cerdik dan selalu memenangkan perdebatan", "Ramah dan dibumbui dengan garam", "Singkat dan langsung ke pokoknya"]
+answer = 1
+explanation = "Ramah dan menarik, supaya kita tahu bagaimana menjawab setiap orang."
+
+[[lessons]]
+slug = "hard-questions"
+title = "Menjawab pertanyaan sulit"
+summary = "Kelembutan, hormat, kejujuran, dan mengarahkan kembali kepada Yesus."
+minutes = 15
+passages = ["1PE.3.15-16", "2TI.2.24-26", "ACT.17.16-34", "JUD.1.22"]
+body = """
+Cepat atau lambat, seseorang akan mengajukan pertanyaan sulit. Bagaimana dengan penderitaan? Bagaimana dengan agama-agama lain? Bukankah Alkitab penuh kesalahan? Bagaimana kamu tahu Yesus bangkit dari antara orang mati?
+
+## Bersiaplah, dan bersikaplah lembut
+
+Petrus menulis: siap sedialah selalu untuk memberi alasan tentang pengharapan yang ada pada kalian, tetapi lakukanlah dengan lemah lembut dan hormat (1 Petrus 3:15–16). Kedua bagian itu penting. Jawaban yang benar tetapi disampaikan dengan meremehkan bukanlah jawaban Kristen.
+
+Paulus berkata kepada Timotius bahwa hamba Tuhan tidak boleh suka bertengkar, tetapi harus ramah kepada semua orang, dengan sabar dan lemah lembut menuntun mereka yang menentang (2 Timotius 2:24–25). Tujuannya bukan memenangkan perdebatan, melainkan memenangkan seseorang.
+
+## Tanyakan apa yang ada di balik pertanyaan itu
+
+Sebagian pertanyaan bersifat intelektual; sebagian datang dari rasa sakit. "Bagaimana Allah yang baik membiarkan penderitaan?" mungkin berarti "Mengapa anak saya meninggal?" Tanyakan: "Itu pertanyaan besar. Apa yang membuatmu menanyakannya?" Lalu dengarkan. Jawabannya mungkin membentuk semua yang akan Anda katakan.
+
+## Boleh saja berkata "Saya tidak tahu"
+
+Anda tidak perlu punya semua jawaban. Katakan: "Pertanyaan bagus. Saya tidak tahu, tapi saya ingin mencari tahu. Minggu depan kita bahas lagi, ya?" Lalu kerjakan pekerjaan rumah Anda. Bagian Pertanyaan di Evangelia adalah tempat untuk memulai.
+
+## Arahkan kembali kepada Yesus
+
+Banyak pertanyaan pada akhirnya kembali kepada satu hal: siapa Yesus, dan apakah Ia bangkit dari antara orang mati? Jika Yesus bangkit, Ia adalah seperti yang Ia katakan, dan itu mengubah cara kita menghadapi setiap pertanyaan lain. Di Atena, Paulus berdialog dengan para filsuf menurut cara berpikir mereka, tetapi mengakhirinya dengan kebangkitan (Kisah Para Rasul 17:31).
+
+## Tiga pertanyaan umum, secara singkat
+
+- **"Bukankah semua agama sama?"** Agama-agama membuat klaim yang sangat berbeda tentang Allah, dosa dan keselamatan. Klaim Yesus itu unik: bahwa Allah sendiri datang untuk menyelamatkan kita, oleh anugerah, bukan oleh usaha kita.
+- **"Mengapa ada penderitaan?"** Alkitab tidak menyembunyikannya. Allah masuk ke dalam penderitaan kita di dalam Yesus dan berjanji untuk mengakhirinya. Salib menunjukkan bahwa Ia tidak jauh.
+- **"Dapatkah saya memercayai Alkitab?"** Kita memiliki jauh lebih banyak naskah awal Perjanjian Baru daripada karya kuno lainnya, dan kisah-kisahnya tentang Yesus ditulis selagi orang-orang yang menyaksikan peristiwanya masih hidup.
+
+Tunjukkanlah belas kasihan kepada mereka yang ragu-ragu (Yudas 22). Keraguan bukanlah akhir iman; sering kali keraguan adalah jalan menuju iman.
+"""
+
+[[lessons.questions]]
+prompt = "Dalam 1 Petrus 3:15–16, bagaimana kita seharusnya memberi alasan tentang pengharapan kita?"
+choices = ["Dengan suara keras dan yakin", "Dengan lemah lembut dan hormat", "Hanya jika kita pendeta"]
+answer = 1
+explanation = "Petrus memasangkan kesiapan dengan kelembutan dan hormat."
+
+[[lessons.questions]]
+prompt = "Apa tanggapan pertama yang baik terhadap pertanyaan sulit?"
+choices = ["Langsung memberi jawaban panjang", "Menanyakan apa yang ada di balik pertanyaan itu, dan mendengarkan", "Mengganti topik"]
+answer = 1
+explanation = "Banyak pertanyaan membawa rasa sakit atau kisah pribadi. Memahami datang sebelum menjawab."
+
+[[lessons.questions]]
+prompt = "Apa yang harus Anda lakukan jika Anda tidak tahu jawabannya?"
+choices = ["Mengarang jawaban", "Mengakuinya, dan menawarkan untuk mencari tahu dan membahasnya lagi", "Mengakhiri persahabatan"]
+answer = 1
+explanation = "Kejujuran membangun kepercayaan, dan percakapan lanjutan membuat pintu tetap terbuka."
+
+[[lessons]]
+slug = "different-people"
+title = "Orang berbeda, percakapan berbeda"
+summary = "Keluarga, rekan kerja dan teman yang berbeda keyakinan: Injil yang sama, titik awal yang berbeda."
+minutes = 15
+passages = ["1CO.9.19-23", "ACT.17.22-31"]
+body = """
+Paulus menulis, "Bagi semua orang aku telah menjadi segala-galanya, supaya dengan cara apa pun aku dapat menyelamatkan beberapa orang" (1 Korintus 9:22). Ia tidak pernah mengubah pesannya. Ia mengubah titik awalnya, supaya orang bisa mendengarnya.
+
+## Keluarga
+
+Keluarga sering melihat kita dalam keadaan terburuk, jadi hidup kita paling lantang berbicara di sini. Bersabarlah. Mintalah maaf saat Anda salah. Layanilah tanpa maksud tersembunyi. Carilah saat-saat yang jujur, bukannya memaksakan percakapan saat makan bersama di hari raya. Doakan mereka untuk jangka panjang. Lihat panduan [Berbicara tentang iman dengan keluarga Anda](/id/share/talking-with-family/).
+
+## Rekan kerja
+
+Di tempat kerja, kepercayaan dibangun perlahan melalui pekerjaan yang baik, kebaikan hati dan kejujuran. Hormatilah aturan tempat kerja Anda dan waktu rekan-rekan Anda. Bersikaplah terbuka saat ditanya tentang akhir pekan Anda atau bagaimana Anda menghadapi stres, dan bersiaplah menceritakan kisah Anda secara singkat. Lihat [Berbicara tentang iman dengan rekan kerja](/id/share/talking-with-a-coworker/).
+
+## Teman yang berbeda keyakinan
+
+Mulailah dengan belajar. Tanyakan kepada teman Anda apa yang ia percayai dan apa artinya baginya, dan dengarkan baik-baik. Tunjukkan hormat kepadanya sebagai pribadi meskipun Anda tidak sependapat. Temukan titik temu, lalu berbicaralah dengan jelas tentang Yesus: siapa Dia, kematian-Nya dan kebangkitan-Nya. Di Atena, Paulus mulai dari sebuah mezbah "Kepada allah yang tidak dikenal" dan mengakhirinya dengan Yesus yang bangkit (Kisah Para Rasul 17:23, 31). Lihat [Berbicara tentang Yesus dengan sahabat Muslim](/id/share/talking-with-a-muslim-friend/) sebagai contoh.
+
+## Teman yang tidak beriman
+
+Banyak orang belum pernah memikirkan Allah dengan serius. Pertanyaan adalah sahabat Anda di sini: "Menurutmu, apa yang memberi makna pada hidup?" "Menurutmu, siapa Yesus itu?" Ajaklah mereka membaca salah satu Injil bersama Anda. Rencana Evangelia [Mengenal Yesus: 7 hari dalam Yohanes](/id/plans/meet-jesus/) adalah awal yang baik.
+
+## Satu pesan, banyak pintu
+
+Dengan siapa pun Anda berbicara, inti pesannya tetap sama: Allah, dosa, Yesus, tanggapan. Kasihilah orang yang ada di depan Anda, dan biarlah percakapannya sesuai dengan dirinya.
+
+**Minggu ini:** pilihlah satu panduan yang cocok untuk seseorang di daftar Anda, dan bacalah dua kali.
+"""
+
+[[lessons.questions]]
+prompt = "Apa yang Paulus ubah saat berbicara dengan orang yang berbeda-beda?"
+choices = ["Pesannya sendiri", "Titik awalnya, supaya orang bisa mendengar pesan yang sama", "Tidak ada: ia mengatakan kata-kata yang sama kepada semua orang"]
+answer = 1
+explanation = "Ia menjadi segala-galanya bagi semua orang, tetapi Injil yang ia beritakan tetap sama."
+
+[[lessons.questions]]
+prompt = "Bagaimana Paulus mulai berbicara kepada orang-orang Atena?"
+choices = ["Dengan mengejek berhala-berhala mereka", "Dengan sebuah mezbah yang ia lihat, bertuliskan \"Kepada allah yang tidak dikenal\"", "Dengan mengutip hukum Musa"]
+answer = 1
+explanation = "Ia mulai dari sesuatu yang mereka kenal dan mengakhirinya dengan kebangkitan Yesus (Kisah Para Rasul 17:23, 31)."
+
+[[lessons.questions]]
+prompt = "Apa langkah pertama yang baik dengan teman yang berbeda keyakinan?"
+choices = ["Menanyakan apa yang mereka percayai dan mendengarkan baik-baik", "Mengatakan bahwa mereka salah", "Menghindari topik itu sama sekali"]
+answer = 0
+explanation = "Mendengarkan menunjukkan hormat dan menolong Anda berbicara dengan jelas tentang Yesus kemudian."
+
+[[lessons]]
+slug = "inviting-a-response"
+title = "Mengundang tanggapan"
+summary = "Cara menanyakan kepada seseorang apakah ia ingin mengikut Yesus, dan apa selanjutnya."
+minutes = 15
+passages = ["ROM.10.9-13", "ACT.2.36-42", "MAT.28.19-20", "LUK.15.1-10"]
+body = """
+## Jangan takut bertanya
+
+Pada suatu saat, hal yang paling penuh kasih yang bisa Anda lakukan adalah bertanya: "Adakah yang menghalangimu untuk percaya kepada Yesus hari ini?" Banyak orang belum pernah ditanya.
+
+Saat Petrus berkhotbah pada hari Pentakosta, orang banyak bertanya, "Apa yang harus kami lakukan?" Ia menjawab dengan jelas: bertobatlah dan berilah dirimu dibaptis dalam nama Yesus Kristus untuk pengampunan dosa (Kisah Para Rasul 2:37–38).
+
+## Apa artinya menanggapi
+
+Paulus menulis bahwa jika engkau mengaku dengan mulutmu bahwa Yesus adalah Tuhan dan percaya dalam hatimu bahwa Allah telah membangkitkan Dia dari antara orang mati, engkau akan diselamatkan (Roma 10:9). Menanggapi Yesus berarti:
+
+- **Mengakui** bahwa kita telah berdosa dan membutuhkan pengampunan.
+- **Percaya** bahwa Yesus mati untuk dosa-dosa kita dan bangkit kembali.
+- **Berbalik** dari jalan kita sendiri dan percaya kepada Yesus sebagai Tuhan.
+
+Tidak ada kata-kata ajaib. Tetapi sering kali berdoa bersama itu menolong. Anda bisa berkata: "Maukah kamu berdoa sekarang dan mengatakan ini kepada Allah? Kamu bisa memakai kata-katamu sendiri, atau saya mengucapkan doa dan kamu mengikutinya kalau itu sesuai dengan maksudmu."
+
+## Jika mereka berkata "belum"
+
+Tidak apa-apa. Berterima kasihlah atas kejujuran mereka. Tanyakan apa yang menahan mereka, teruslah berdoa, tetaplah menjadi teman. Banyak orang butuh bertahun-tahun. Jangan pernah membuat persahabatan Anda bergantung pada jawaban mereka.
+
+## Jika mereka berkata ya
+
+Surga bersukacita (Lukas 15:7, 10), dan Anda pun seharusnya demikian. Lalu tolonglah mereka mengambil langkah-langkah berikutnya yang Yesus berikan dalam Matius 28: menjadi murid, dibaptis, dan belajar menaati-Nya. Dalam praktiknya:
+
+- **Bacalah Alkitab bersama.** Mulailah dengan Injil Yohanes. Rencana baca Evangelia bisa membantu.
+- **Kenalkan mereka dengan sebuah gereja**, dan datanglah bersama mereka untuk pertama kalinya.
+- **Bicarakan tentang baptisan** dengan seorang pendeta.
+- **Ajari mereka berdoa**, dengan sederhana dan jujur.
+- **Tolonglah mereka bercerita kepada orang lain.** Orang percaya baru sering menjadi pemberita Injil yang terbaik.
+
+Halaman [Langkah selanjutnya](/id/next-steps/) dan rencana [Langkah pertama: 10 hari bagi orang percaya baru](/id/plans/first-steps/) di Evangelia dibuat untuk ini.
+
+## Teruslah melangkah
+
+Anda telah menyelesaikan kursus ini, tetapi ini baru permulaan. Teruslah mendoakan nama-nama di daftar Anda. Siapkan selalu kisah Anda. Teruslah mengajukan pertanyaan yang baik. Dan ingatlah janji Yesus: "aku sendiri menyertai kalian setiap hari sampai akhir zaman" (Matius 28:20).
+"""
+
+[[lessons.questions]]
+prompt = "Apa yang Petrus suruh dilakukan orang banyak pada hari Pentakosta?"
+choices = ["Bertobat dan memberi diri dibaptis dalam nama Yesus Kristus", "Pulang dan memikirkannya selama setahun", "Mempersembahkan korban di Bait Allah"]
+answer = 0
+explanation = "Kisah Para Rasul 2:38. Tanggapan terhadap Injil adalah pertobatan dan iman, yang dinyatakan dalam baptisan."
+
+[[lessons.questions]]
+prompt = "Menurut Roma 10:9, apa yang harus dipercayai seseorang dalam hatinya?"
+choices = ["Bahwa ia orang baik", "Bahwa Allah telah membangkitkan Yesus dari antara orang mati", "Bahwa semua agama menuju kepada Allah"]
+answer = 1
+explanation = "Mengaku Yesus sebagai Tuhan dan percaya bahwa Allah telah membangkitkan Dia dari antara orang mati."
+
+[[lessons.questions]]
+prompt = "Bagaimana Anda seharusnya menanggapi jika teman Anda berkata \"belum\"?"
+choices = ["Berhenti berteman dengannya", "Menekannya sampai ia setuju", "Berterima kasih, terus berdoa dan tetap menjadi temannya"]
+answer = 2
+explanation = "Persahabatan kita bukan strategi. Allah bekerja pada waktu-Nya."
