@@ -11,7 +11,8 @@ export const LANGUAGE_NAMES: Record<string, string> = {
 	ar: 'العربية',
 	fa: 'فارسی',
 	tl: 'Tagalog',
-	ko: '한국어'
+	ko: '한국어',
+	ru: 'Русский'
 };
 
 /** Languages written right to left: the page gets dir="rtl". */

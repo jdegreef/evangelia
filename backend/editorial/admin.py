@@ -21,6 +21,7 @@ LANGUAGE_NAMES = {
     "fa": "Farsi",
     "tl": "Tagalog",
     "ko": "Korean",
+    "ru": "Russian",
 }
 
 
