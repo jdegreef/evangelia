@@ -3,8 +3,52 @@
 	<head>
 		<meta charset="utf-8" />
 		<meta name="viewport" content="width=device-width, initial-scale=1" />
-		<meta name="theme-color" content="#f4eee3" media="(prefers-color-scheme: light)" />
-		<meta name="theme-color" content="#2a241c" media="(prefers-color-scheme: dark)" />
+		<meta name="theme-color" content="#faf6ef" media="(prefers-color-scheme: light)" />
+		<meta name="theme-color" content="#16130f" media="(prefers-color-scheme: dark)" />
+		<script>
+			// The reader's appearance choices, applied before first paint so the
+			// page never flashes the default look. A copy of $lib/appearance.ts
+			// (resolveTheme, attributes, chromeColour); appearance.test.ts runs
+			// this script against it.
+			(function () {
+				try {
+					var a = JSON.parse(localStorage.getItem('evangelia.appearance') || '{}') || {};
+					var pick = function (v, list, d) {
+						return list.indexOf(v) >= 0 ? v : d;
+					};
+					var theme = pick(a.theme, ['auto', 'light', 'sepia', 'dark', 'night', 'contrast'], 'auto');
+					var dark = window.matchMedia('(prefers-color-scheme: dark)').matches;
+					var applied = theme === 'auto' ? (dark ? 'dark' : 'light') : theme;
+					var palette = pick(a.palette, ['oxblood', 'cathedral', 'olive', 'hearth', 'dawn', 'monastery'], 'oxblood');
+					var root = document.documentElement;
+					root.setAttribute('data-theme', applied);
+					var set = function (name, v, d) {
+						if (v !== d) root.setAttribute(name, v);
+					};
+					set('data-palette', palette, 'oxblood');
+					set('data-font', pick(a.font, ['book', 'modern', 'readable'], 'book'), 'book');
+					set('data-size', pick(a.size, ['s', 'm', 'l', 'xl', 'xxl'], 'm'), 'm');
+					set('data-leading', pick(a.leading, ['compact', 'normal', 'roomy'], 'normal'), 'normal');
+					set('data-motion', pick(a.motion, ['full', 'reduce'], 'full'), 'full');
+					if (theme === 'auto' && palette === 'oxblood') return;
+					var chrome = {
+						oxblood: ['#faf6ef', '#16130f'],
+						cathedral: ['#f5f6f8', '#10141c'],
+						olive: ['#f6f5ee', '#121510'],
+						hearth: ['#fbf4ec', '#1a120e'],
+						dawn: ['#fbf6f6', '#17121a'],
+						monastery: ['#f6f6f4', '#141414']
+					};
+					var fixed = { sepia: '#f4ecd8', night: '#000000', contrast: '#ffffff' };
+					var colour = fixed[applied] || chrome[palette][applied === 'dark' ? 1 : 0];
+					var metas = document.querySelectorAll('meta[name="theme-color"]');
+					for (var i = 0; i < metas.length; i++) {
+						metas[i].removeAttribute('media');
+						metas[i].setAttribute('content', colour);
+					}
+				} catch (e) {}
+			})();
+		</script>
 		<link rel="icon" href="/favicon.svg" type="image/svg+xml" />
 		<link rel="icon" href="/favicon-32.png" sizes="32x32" type="image/png" />
 		<link rel="apple-touch-icon" href="/apple-touch-icon.png" />
