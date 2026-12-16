@@ -2,9 +2,6 @@
 
 
 # Swahili, being translated (claude/add-swahili)
-sw apologetics/library/sw/questions/doubt.md
-sw apologetics/library/sw/questions/empty-tomb.md
-sw apologetics/library/sw/questions/evolution.md
 sw apologetics/library/sw/questions/exodus.md
 sw apologetics/library/sw/questions/fairies-and-gods.md
 sw apologetics/library/sw/questions/fine-tuning.md
