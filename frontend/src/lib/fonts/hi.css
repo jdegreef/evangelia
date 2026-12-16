@@ -1,0 +1,9 @@
+/* Hindi's Devanagari script (देवनागरी), which none of the house faces has:
+   Noto Serif Devanagari beside Gentium and Fraunces, Noto Sans Devanagari
+   beside Hanken Grotesk, as on Open Word Bible. Linked only on Hindi pages
+   ($lib/fontSheets.ts); the Devanagari subset files alone, so no Latin
+   duplicate of the house faces comes with them. */
+@import '@fontsource/noto-serif-devanagari/devanagari-400.css';
+@import '@fontsource/noto-serif-devanagari/devanagari-700.css';
+@import '@fontsource/noto-sans-devanagari/devanagari-400.css';
+@import '@fontsource/noto-sans-devanagari/devanagari-700.css';

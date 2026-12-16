@@ -83,6 +83,7 @@ LANGUAGE_NAMES = {
     "fr": "French",
     "id": "Indonesian",
     "sw": "Swahili",
+    "hi": "Hindi",
 }
 
 

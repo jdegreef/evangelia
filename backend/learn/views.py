@@ -34,6 +34,7 @@ SCRIPTURE_CREDIT = {
     "sw": "Maandiko: Open Word Bible (mali ya umma), openwordbible.org",
     "id": "Kitab Suci: Open Word Bible (domain publik), openwordbible.org",
     "fr": "Écritures : la Open Word Bible (domaine public), openwordbible.org",
+    "hi": "पवित्रशास्त्र: ओपन वर्ड बाइबल (सार्वजनिक डोमेन), openwordbible.org",
 }
 
 

@@ -22,9 +22,9 @@
 @import '@fontsource-variable/atkinson-hyperlegible-next';
 
 @theme {
-	--font-display: 'Fraunces Variable', 'Gentium Book Plus', Georgia, 'Times New Roman', serif;
-	--font-serif: 'Gentium Book Plus', Georgia, 'Times New Roman', serif;
-	--font-sans: 'Hanken Grotesk Variable', ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+	--font-display: 'Fraunces Variable', 'Gentium Book Plus', 'Noto Serif Devanagari', Georgia, 'Times New Roman', serif;
+	--font-serif: 'Gentium Book Plus', 'Noto Serif Devanagari', Georgia, 'Times New Roman', serif;
+	--font-sans: 'Hanken Grotesk Variable', 'Noto Sans Devanagari', ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
 }
 
 /* Semantic tokens as Tailwind utilities (bg-surface, text-muted, border-line…). */
@@ -336,7 +336,7 @@
 	--font-serif: var(--font-sans);
 }
 :root[data-font='readable'] body {
-	--font-serif: 'Atkinson Hyperlegible Next Variable', 'Hanken Grotesk Variable', ui-sans-serif, system-ui, sans-serif;
+	--font-serif: 'Atkinson Hyperlegible Next Variable', 'Hanken Grotesk Variable', 'Noto Sans Devanagari', ui-sans-serif, system-ui, sans-serif;
 	--font-sans: var(--font-serif);
 	--font-display: var(--font-serif);
 }
@@ -1371,6 +1371,13 @@ footer.site [aria-current] {
 	font-family: var(--font-serif);
 	font-size: 1.18rem;
 	line-height: calc(1.7 * var(--leading));
+}
+/* Devanagari's headstroke and stacked vowel signs are denser per character
+   than Latin at the same size, so Hindi reads one step larger with more
+   leading (as on Ochorus). */
+.reading:lang(hi) {
+	font-size: calc(1.18rem * 1.08);
+	line-height: calc(1.7 * 1.1 * var(--leading));
 }
 .reading p,
 .reading ul,

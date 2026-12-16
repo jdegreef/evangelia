@@ -23,6 +23,7 @@
 	import { isSearchShortcut, openSearch, searchUi } from '$lib/searchUi.svelte';
 	import { CF_ANALYTICS_TOKEN, LOGIA_URL, OCHORUS_URL, OWB_SITE_URL, SITE_URL } from '$lib/config';
 	import { alternates, analyticsTag } from '$lib/seo';
+	import { SCRIPT_FONTS } from '$lib/fontSheets';
 	import { m } from '$lib/paraglide/messages';
 	import { deLocalizeHref, getLocale, localizeHref, locales } from '$lib/paraglide/runtime';
 
@@ -201,7 +202,7 @@
 		};
 	});
 	const ochorus = $derived(getLocale() === 'en' ? `${OCHORUS_URL}/` : `${OCHORUS_URL}/${getLocale()}/`);
-	const ogLocales: Record<string, string> = { en: 'en_US', es: 'es_LA', pt: 'pt_BR', fr: 'fr_FR', id: 'id_ID', sw: 'sw_KE' };
+	const ogLocales: Record<string, string> = { en: 'en_US', es: 'es_LA', pt: 'pt_BR', fr: 'fr_FR', id: 'id_ID', sw: 'sw_KE', hi: 'hi_IN' };
 
 	function onKeydown(event: KeyboardEvent) {
 		if (event.key === 'Escape' && menuOpen) {
@@ -219,6 +220,9 @@
 <svelte:window onkeydown={onKeydown} />
 
 <svelte:head>
+	{#if SCRIPT_FONTS[getLocale()]}
+		<link rel="stylesheet" href={SCRIPT_FONTS[getLocale()]} />
+	{/if}
 	<link rel="canonical" href={SITE_URL + page.url.pathname} />
 	{#each alternates(SITE_URL, here, languages ?? locales) as link (link.hreflang)}
 		<link rel="alternate" hreflang={link.hreflang} href={link.href} />

@@ -69,6 +69,10 @@ ANSWERED_EMAIL = {
         "Swali lako limejibiwa",
         'Habari{name},\n\nAsante kwa kutuma swali lako kwa Evangelia:\n\n"{question}"\n\nTumeandika jibu na tunatumaini litakusaidia:\n{url}\n\nUkiwa na swali lingine, jibu barua pepe hii tu.\n\nEvangelia',
     ),
+    "hi": (
+        "आपके प्रश्न का उत्तर तैयार है",
+        "नमस्ते{name},\n\nEvangelia से प्रश्न पूछने के लिए धन्यवाद:\n\n“{question}”\n\nहमने इसका उत्तर लिखा है, और आशा करते हैं कि यह आपकी सहायता करेगा:\n{url}\n\nयदि आपके मन में और प्रश्न हों, तो बस इस ईमेल का उत्तर दें।\n\nEvangelia",
+    ),
 }
 
 
