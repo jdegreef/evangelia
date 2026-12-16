@@ -13,11 +13,11 @@ Les lettres de Paul ont été écrites 20 à 30 ans environ après la mort de J�
 
 ## Écrit par des témoins et leurs proches
 
-Les auteurs des Évangiles étaient soit des témoins oculaires, soit des écrivains qui s’appuyaient sur des témoignages oculaires. Luc nous dit qu’il avait suivi de près tout le déroulement des faits « depuis le début », pour que son lecteur puisse « être sûr de ce qui t’a été enseigné » ([Luc 1.3-4](owb:LUK.1.3-4)). Les Évangiles sont remplis de noms, de lieux et de détails vérifiables, et l’archéologie les a souvent confirmés. (Voir [Les preuves](/fr/evidence/).)
+Les auteurs des Évangiles étaient soit des témoins oculaires, soit des écrivains qui s’appuyaient sur des témoignages oculaires. Luc nous dit qu’il avait suivi de près tout le déroulement des faits « depuis le début », pour que son lecteur puisse « être sûr de ce qui t’a été enseigné » ([Luc 1.3-4](owb:LUK.1.3-4)). Les Évangiles sont remplis de noms, de lieux et de détails vérifiables, et l’archéologie les a souvent confirmés. (Voir [Les preuves](/evidence/).)
 
 ## Transmis fidèlement
 
-Nous possédons plus de 5 800 manuscrits grecs du Nouveau Testament, certains du IIe siècle, bien plus que pour n’importe quel autre livre antique. Leur comparaison permet aux spécialistes de retrouver avec une grande assurance ce qui a été écrit à l’origine. Les différences entre les copies sont pour la plupart minimes, et aucune croyance chrétienne ne dépend d’une leçon douteuse. (Voir [La Bible n’a-t-elle pas été modifiée au fil des siècles ?](/fr/questions/has-the-bible-changed/).)
+Nous possédons plus de 5 800 manuscrits grecs du Nouveau Testament, certains du IIe siècle, bien plus que pour n’importe quel autre livre antique. Leur comparaison permet aux spécialistes de retrouver avec une grande assurance ce qui a été écrit à l’origine. Les différences entre les copies sont pour la plupart minimes, et aucune croyance chrétienne ne dépend d’une leçon douteuse. (Voir [La Bible n’a-t-elle pas été modifiée au fil des siècles ?](/questions/has-the-bible-changed/).)
 
 ## Plus qu’un livre d’histoire
 

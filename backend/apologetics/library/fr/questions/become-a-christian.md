@@ -1,6 +1,6 @@
 ---
 title: Comment devenir chrétien ?
-summary: On ne devient pas chrétien en le méritant, mais en le recevant. Détournez-vous de votre péché pour vous tourner vers Dieu, faites confiance à Jésus, mort et ressuscité pour vous, et suivez-le comme Seigneur. Vous pouvez en parler à Dieu dès maintenant, avec vos propres mots. Puis faites vos premiers pas : le baptême, une famille d’Église et la Bible.
+summary: On ne devient pas chrétien en le méritant, mais en le recevant. Détournez-vous du péché vers Dieu, faites confiance à Jésus, mort et ressuscité pour vous, et suivez-le comme Seigneur. Dites-le à Dieu dès maintenant avec vos mots, puis faites les premiers pas.
 category: life
 order: 80
 passages: JHN.1.12, ROM.10.9-10, MRK.1.15, LUK.18.13-14, ACT.2.38, 2CO.5.17
@@ -33,10 +33,10 @@ Vous pouvez le dire à Dieu dès maintenant, avec vos propres mots. Il n’y a p
 
 *« Dieu, je sais que j’ai péché et que je me suis détourné de toi. Merci de m’aimer et d’avoir envoyé Jésus mourir pour moi et ressusciter. Je me détourne de mon péché et je mets ma confiance en lui. Pardonne-moi, s’il te plaît, donne-moi ton Saint-Esprit, et aide-moi à suivre Jésus comme mon Seigneur. Amen. »*
 
-Si vous avez fait cette prière sincèrement, Dieu vous a entendu. Vous êtes pardonné, et vous êtes son enfant. « Si quelqu’un est en Christ, il fait partie d’une création nouvelle » ([2 Corinthiens 5.17](owb:2CO.5.17)). (Voir [Comment être sûr que Dieu m’a accepté ?](/fr/questions/assurance/))
+Si vous avez fait cette prière sincèrement, Dieu vous a entendu. Vous êtes pardonné, et vous êtes son enfant. « Si quelqu’un est en Christ, il fait partie d’une création nouvelle » ([2 Corinthiens 5.17](owb:2CO.5.17)). (Voir [Comment être sûr que Dieu m’a accepté ?](/questions/assurance/))
 
 ## Les premiers pas
 
 Quand des gens ont cru en Jésus pour la première fois, à la Pentecôte, Pierre leur a dit : « Repentez-vous, et que chacun de vous soit baptisé au nom de Jésus Christ, pour que vos péchés soient pardonnés ; et vous recevrez l’Esprit Saint en don » ([Actes 2.38](owb:ACT.2.38)). Le baptême est le signe public qu’on devient disciple de Jésus.
 
-Racontez ce qui s’est passé à un ami chrétien ou à un pasteur. Trouvez une Église où Jésus est honoré et où la Bible est enseignée (voir [Pourquoi aller à l’église ?](/fr/questions/why-church/)). Commencez à lire l’un des Évangiles, peut-être Marc ou Jean, et parlez à Dieu chaque jour. Nos [plans de lecture](/fr/plans/) peuvent vous aider à commencer. Vous ne deviendrez pas parfait du jour au lendemain, mais Dieu a commencé en vous une œuvre bonne, et il la mènera à son terme.
+Racontez ce qui s’est passé à un ami chrétien ou à un pasteur. Trouvez une Église où Jésus est honoré et où la Bible est enseignée (voir [Pourquoi aller à l’église ?](/questions/why-church/)). Commencez à lire l’un des Évangiles, peut-être Marc ou Jean, et parlez à Dieu chaque jour. Nos [plans de lecture](/plans/) peuvent vous aider à commencer. Vous ne deviendrez pas parfait du jour au lendemain, mais Dieu a commencé en vous une œuvre bonne, et il la mènera à son terme.

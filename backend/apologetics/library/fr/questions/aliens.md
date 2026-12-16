@@ -37,4 +37,4 @@ Certains chrétiens se demandent : d’autres créatures seraient-elles déchues
 
 ## Les données actuelles
 
-Pour l’instant, il n’y a aucune preuve de vie au-delà de la Terre. Plus nous découvrons les conditions nécessaires à une vie complexe, plus elles paraissent rares (voir [L’univers est-il réglé avec précision pour la vie ?](/fr/questions/fine-tuning/)). Quoi que l’avenir nous réserve, les cieux continueront de redire « combien Dieu est glorieux » ([Psaume 19.2](owb:PSA.19.2)).
+Pour l’instant, il n’y a aucune preuve de vie au-delà de la Terre. Plus nous découvrons les conditions nécessaires à une vie complexe, plus elles paraissent rares (voir [L’univers est-il réglé avec précision pour la vie ?](/questions/fine-tuning/)). Quoi que l’avenir nous réserve, les cieux continueront de redire « combien Dieu est glorieux » ([Psaume 19.2](owb:PSA.19.2)).

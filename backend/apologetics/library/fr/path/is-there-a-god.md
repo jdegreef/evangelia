@@ -11,7 +11,7 @@ Avant de parler de Jésus, il faut se demander s’il y a seulement un Dieu. Voi
 
 Les scientifiques nous disent que l’univers a eu un commencement, il y a environ 13,8 milliards d’années. Tout ce qui commence à exister a une cause. Alors, qu’est-ce qui a causé l’univers ? Cela ne peut pas être quelque chose à l’intérieur de l’univers. Ce doit être quelque chose au-delà de l’espace, du temps et de la matière : hors du temps, immensément puissant et capable de choisir. Cela ressemble beaucoup à Dieu.
 
-On demande parfois : « Mais alors, qui a créé Dieu ? » Or Dieu, par définition, n’a pas commencé. Seules les choses qui commencent ont besoin d’une cause. (Voir [Si Dieu a tout créé, qui a créé Dieu ?](/fr/questions/who-made-god/).)
+On demande parfois : « Mais alors, qui a créé Dieu ? » Or Dieu, par définition, n’a pas commencé. Seules les choses qui commencent ont besoin d’une cause. (Voir [Si Dieu a tout créé, qui a créé Dieu ?](/questions/who-made-god/).)
 
 ## 2. L’univers est fait pour la vie
 
@@ -19,7 +19,7 @@ Les lois et les constantes de la physique se situent dans des fourchettes très 
 
 ## 3. Le bien et le mal sont réels
 
-Nous savons tous que certaines choses sont vraiment mauvaises, et pas seulement impopulaires. Torturer des enfants pour s’amuser est mal, quoi qu’on en dise. Mais s’il n’y a pas de Dieu, d’où vient une telle vérité morale qui s’impose à nous ? L’évolution peut expliquer pourquoi nous avons des sentiments moraux, mais pas pourquoi ces sentiments sont vrais. Un Dieu bon, dont le caractère est la mesure du bien, l’explique. (Voir [Ne peut-on pas être bon sans Dieu ?](/fr/questions/good-without-god/).)
+Nous savons tous que certaines choses sont vraiment mauvaises, et pas seulement impopulaires. Torturer des enfants pour s’amuser est mal, quoi qu’on en dise. Mais s’il n’y a pas de Dieu, d’où vient une telle vérité morale qui s’impose à nous ? L’évolution peut expliquer pourquoi nous avons des sentiments moraux, mais pas pourquoi ces sentiments sont vrais. Un Dieu bon, dont le caractère est la mesure du bien, l’explique. (Voir [Ne peut-on pas être bon sans Dieu ?](/questions/good-without-god/).)
 
 ## Ce que nous disent ces indices
 

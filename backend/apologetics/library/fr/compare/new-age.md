@@ -28,7 +28,7 @@ related: all-religions-same, only-one-way, good-enough
 
 **Dieu est personnel.** Dans le christianisme, Dieu n’est pas une énergie, mais une personne qui connaît, aime, parle et agit. Paul a dit aux chercheurs spirituels d’Athènes que Dieu « a fait le monde et tout ce qu’il contient », et qu’il « n’est loin d’aucun de nous » ; en effet, « c’est en lui que nous vivons, que nous bougeons et que nous existons » ([Actes 17.24-28](owb:ACT.17.24-28)). Dieu est proche, mais il n’est pas nous.
 
-**Le problème est le péché, non l’ignorance.** Nous n’avons pas seulement besoin de nous éveiller à notre bonté intérieure. Nous avons besoin de pardon et d’un cœur nouveau. (Voir [Dieu ne m’acceptera-t-il pas si je suis quelqu’un de bien ?](/fr/questions/good-enough/).)
+**Le problème est le péché, non l’ignorance.** Nous n’avons pas seulement besoin de nous éveiller à notre bonté intérieure. Nous avons besoin de pardon et d’un cœur nouveau. (Voir [Dieu ne m’acceptera-t-il pas si je suis quelqu’un de bien ?](/questions/good-enough/).)
 
 **Le salut est un don, pas une technique.** Le christianisme n’est pas un ensemble de pratiques pour élever notre niveau spirituel. C’est Dieu qui descend jusqu’à nous en Jésus et qui nous offre sa grâce ([Éphésiens 2.8-9](owb:EPH.2.8-9)).
 

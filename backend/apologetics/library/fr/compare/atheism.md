@@ -27,11 +27,11 @@ Les athées arrivent à leurs convictions pour bien des raisons : des arguments,
 
 ## Là où nous différons
 
-**Ce qui est ultime.** Pour l’athée, la matière et l’énergie sont la réalité dernière ; pour le chrétien, c’est un Dieu personnel. Les chrétiens soutiennent que le commencement de l’univers et son réglage fin renvoient au-delà de la nature (voir [Dieu existe-t-il ?](/fr/questions/does-god-exist/)).
+**Ce qui est ultime.** Pour l’athée, la matière et l’énergie sont la réalité dernière ; pour le chrétien, c’est un Dieu personnel. Les chrétiens soutiennent que le commencement de l’univers et son réglage fin renvoient au-delà de la nature (voir [Dieu existe-t-il ?](/questions/does-god-exist/)).
 
 **La raison.** Si notre esprit est le produit de processus orientés vers la survie, et non vers la vérité, pourquoi lui faire confiance pour atteindre des conclusions vraies sur les questions profondes ? Les chrétiens croient que nous pouvons raisonner parce que nous sommes faits à l’image d’un Dieu rationnel.
 
-**La morale.** La plupart des athées ont de fortes convictions morales. Mais s’il n’y a pas de Dieu, il est difficile de dire pourquoi une chose serait objectivement bonne ou mauvaise plutôt que simplement préférée (voir [Ne peut-on pas être bon sans Dieu ?](/fr/questions/good-without-god/)).
+**La morale.** La plupart des athées ont de fortes convictions morales. Mais s’il n’y a pas de Dieu, il est difficile de dire pourquoi une chose serait objectivement bonne ou mauvaise plutôt que simplement préférée (voir [Ne peut-on pas être bon sans Dieu ?](/questions/good-without-god/)).
 
 **Le sens.** Sans Dieu, l’univers n’a pas de but ; tout sens est fabriqué par nous et provisoire. La Bible dit que Dieu « a aussi mis dans leur cœur le sens de l’éternité » ([Ecclésiaste 3.11](owb:ECC.3.11)) : voilà pourquoi nous aspirons à un sens qui dure.
 

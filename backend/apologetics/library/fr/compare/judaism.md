@@ -25,13 +25,13 @@ Le judaïsme d’aujourd’hui est varié. Les Juifs orthodoxes observent en dé
 
 ## Là où nous différons
 
-**Jésus le Messie.** La question centrale est de savoir si Jésus est le Messie promis dans les Écritures. Les chrétiens croient qu’il l’est, et que, « commençant par Moïse et parcourant tous les prophètes, il leur expliqua ce qui était écrit à son sujet dans toutes les Écritures » ([Luc 24.27](owb:LUK.24.27)). La plupart des Juifs croient que le Messie n’est pas encore venu, parce que le monde n’a pas encore été mené à la paix (voir [Jésus est-il présent dans l’Ancien Testament ?](/fr/questions/jesus-in-the-old-testament/)).
+**Jésus le Messie.** La question centrale est de savoir si Jésus est le Messie promis dans les Écritures. Les chrétiens croient qu’il l’est, et que, « commençant par Moïse et parcourant tous les prophètes, il leur expliqua ce qui était écrit à son sujet dans toutes les Écritures » ([Luc 24.27](owb:LUK.24.27)). La plupart des Juifs croient que le Messie n’est pas encore venu, parce que le monde n’a pas encore été mené à la paix (voir [Jésus est-il présent dans l’Ancien Testament ?](/questions/jesus-in-the-old-testament/)).
 
-**Qui est Jésus.** Les chrétiens croient que Jésus est Dieu le Fils fait chair, et que le Dieu unique existe comme Père, Fils et Saint-Esprit. Pour la plupart des Juifs, cela semble contredire le *Shema*. Les chrétiens répondent qu’ils affirment le *Shema* de tout leur cœur : il n’y a qu’un seul Dieu, qui s’est révélé en Jésus (voir [Comment Dieu peut-il être trois et un ?](/fr/questions/trinity/)).
+**Qui est Jésus.** Les chrétiens croient que Jésus est Dieu le Fils fait chair, et que le Dieu unique existe comme Père, Fils et Saint-Esprit. Pour la plupart des Juifs, cela semble contredire le *Shema*. Les chrétiens répondent qu’ils affirment le *Shema* de tout leur cœur : il n’y a qu’un seul Dieu, qui s’est révélé en Jésus (voir [Comment Dieu peut-il être trois et un ?](/questions/trinity/)).
 
 **L’expiation.** Depuis la destruction du Temple en 70 apr. J.-C., le judaïsme n’a plus de sacrifices. On recherche le pardon par la repentance, la prière et les bonnes actions, en particulier à Yom Kippour. Les chrétiens croient que la mort de Jésus a accompli le sens des sacrifices, et ils lisent le serviteur souffrant d’Ésaïe comme une annonce de Jésus : « c’est pour nos révoltes qu’il a été transpercé, pour nos fautes qu’il a été broyé » ([Ésaïe 53.5](owb:ISA.53.5-6)). Les lecteurs juifs voient généralement dans le serviteur Israël.
 
-**La loi.** Jésus a dit qu’il n’était pas venu supprimer la Loi et les Prophètes, « mais les accomplir » ([Matthieu 5.17](owb:MAT.5.17)). Les chrétiens croient qu’en Christ, les lois cérémonielles qui distinguaient Israël ont accompli leur œuvre, tandis que la loi morale demeure (voir [Les chrétiens doivent-ils suivre les lois de l’Ancien Testament ?](/fr/questions/old-testament-laws/)).
+**La loi.** Jésus a dit qu’il n’était pas venu supprimer la Loi et les Prophètes, « mais les accomplir » ([Matthieu 5.17](owb:MAT.5.17)). Les chrétiens croient qu’en Christ, les lois cérémonielles qui distinguaient Israël ont accompli leur œuvre, tandis que la loi morale demeure (voir [Les chrétiens doivent-ils suivre les lois de l’Ancien Testament ?](/questions/old-testament-laws/)).
 
 ## Une histoire douloureuse
 

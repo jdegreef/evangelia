@@ -5,7 +5,7 @@ order: 3
 passages: JHN.1.14, MRK.2.5-7, MAT.16.15
 related: did-jesus-exist, did-jesus-claim-to-be-god, trinity
 ---
-Presque tous les historiens s’accordent à dire que Jésus de Nazareth a réellement existé. C’était un maître juif de Galilée qui attirait les foules, qui était connu comme guérisseur et qui a été crucifié sous Ponce Pilate vers l’an 30. Des sources chrétiennes, juives et romaines le mentionnent. (Voir [Jésus a-t-il vraiment existé ?](/fr/questions/did-jesus-exist/).)
+Presque tous les historiens s’accordent à dire que Jésus de Nazareth a réellement existé. C’était un maître juif de Galilée qui attirait les foules, qui était connu comme guérisseur et qui a été crucifié sous Ponce Pilate vers l’an 30. Des sources chrétiennes, juives et romaines le mentionnent. (Voir [Jésus a-t-il vraiment existé ?](/questions/did-jesus-exist/).)
 
 La vraie question n’est pas de savoir s’il a vécu, mais qui il était.
 

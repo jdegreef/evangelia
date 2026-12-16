@@ -1,6 +1,6 @@
 ---
 title: N’êtes-vous pas chrétien seulement à cause de l’endroit où vous êtes né ?
-summary: Le lieu où nous grandissons façonne ce que nous croyons d’abord, et cela vaut pour tout le monde, athées compris. Cela explique comment une croyance est apparue, pas si elle est vraie. Le christianisme invite chacun à examiner les indices par lui-même, et des millions de personnes sont venues à la foi à l’encontre de leur éducation.
+summary: Le lieu où nous grandissons façonne nos premières croyances, pour tout le monde, athées compris. Cela explique d’où vient une croyance, pas si elle est vraie. Le christianisme invite chacun à examiner les indices, et des millions sont venus à la foi contre leur éducation.
 category: religions
 order: 50
 passages: ACT.17.26-27, JER.29.13, ACT.17.11, JHN.7.17
@@ -33,7 +33,7 @@ En même temps, beaucoup de ceux qui ont été élevés dans des foyers chrétie
 
 ## Dieu voit chaque nation
 
-La Bible elle-même en parle. Paul a dit aux Athéniens que Dieu « a fait toutes les nations de l’humanité pour qu’elles habitent sur toute la surface de la terre. Il a fixé les temps qui leur étaient assignés et les limites des lieux où elles habiteraient, afin que tous cherchent Dieu » ([Actes 17.26-27](owb:ACT.17.26-27)). Dieu n’est pas limité par la géographie. Et il jugera chacun avec justice, selon ce qu’il savait (voir [Et ceux qui n’ont jamais entendu parler de Jésus ?](/fr/questions/never-heard/)).
+La Bible elle-même en parle. Paul a dit aux Athéniens que Dieu « a fait toutes les nations de l’humanité pour qu’elles habitent sur toute la surface de la terre. Il a fixé les temps qui leur étaient assignés et les limites des lieux où elles habiteraient, afin que tous cherchent Dieu » ([Actes 17.26-27](owb:ACT.17.26-27)). Dieu n’est pas limité par la géographie. Et il jugera chacun avec justice, selon ce qu’il savait (voir [Et ceux qui n’ont jamais entendu parler de Jésus ?](/questions/never-heard/)).
 
 ## Une invitation à examiner
 

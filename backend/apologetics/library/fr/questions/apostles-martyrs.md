@@ -36,4 +36,4 @@ Les détails de la mort de la plupart des apôtres viennent de traditions ultér
 
 ## Pourquoi c’est important
 
-Les complots sont difficiles à tenir. Sous la menace de la mort, les gens ont tendance à avouer. Pourtant, pas un seul des apôtres n’a jamais dit que la résurrection avait été inventée. Leur transformation, d’hommes effrayés qui se cachaient en témoins audacieux, est l’un des faits que toute théorie doit expliquer. L’explication la plus simple, c’est qu’ils ont vraiment vu ce qu’ils disaient avoir vu (voir [Jésus est-il ressuscité des morts ?](/fr/questions/did-jesus-rise/)).
+Les complots sont difficiles à tenir. Sous la menace de la mort, les gens ont tendance à avouer. Pourtant, pas un seul des apôtres n’a jamais dit que la résurrection avait été inventée. Leur transformation, d’hommes effrayés qui se cachaient en témoins audacieux, est l’un des faits que toute théorie doit expliquer. L’explication la plus simple, c’est qu’ils ont vraiment vu ce qu’ils disaient avoir vu (voir [Jésus est-il ressuscité des morts ?](/questions/did-jesus-rise/)).

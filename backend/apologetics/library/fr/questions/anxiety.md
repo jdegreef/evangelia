@@ -1,6 +1,6 @@
 ---
 title: Comment faire confiance à Dieu quand je suis anxieux ?
-summary: Jésus comprend nos inquiétudes et nous invite à les lui apporter. Il nous rappelle que notre Père sait ce dont nous avons besoin et prend soin de nous. Faire confiance à Dieu ne veut pas dire ne jamais être anxieux ; cela veut dire lui apporter chaque souci, un jour à la fois. L’aide pratique et médicale peut faire partie de la manière dont Dieu aide.
+summary: Jésus comprend nos inquiétudes et nous invite à les lui confier. Notre Père sait ce dont nous avons besoin. Faire confiance à Dieu, ce n’est pas ne jamais être anxieux, mais lui apporter chaque souci, un jour à la fois. L’aide pratique et médicale peut en faire partie.
 category: suffering
 order: 150
 passages: MAT.6.25-27, MAT.6.34, PHP.4.6-7, 1PE.5.7, PSA.62.9, JHN.16.33
@@ -36,7 +36,7 @@ Une grande partie de l’anxiété habite l’avenir, ce qui pourrait arriver. J
 
 ## Quand l’anxiété est une maladie
 
-Pour certains, l’anxiété est plus qu’une inquiétude. Les crises de panique, la peur constante ou les pensées obsédantes peuvent être les signes d’un trouble anxieux. Ce n’est pas le signe d’une foi faible. Il est sage de consulter un médecin ou un thérapeute, et un traitement peut beaucoup aider. La prière et les soins médicaux ne sont pas rivaux ; Dieu peut agir par les deux. (Voir [La dépression signifie-t-elle que ma foi est faible ?](/fr/questions/depression/))
+Pour certains, l’anxiété est plus qu’une inquiétude. Les crises de panique, la peur constante ou les pensées obsédantes peuvent être les signes d’un trouble anxieux. Ce n’est pas le signe d’une foi faible. Il est sage de consulter un médecin ou un thérapeute, et un traitement peut beaucoup aider. La prière et les soins médicaux ne sont pas rivaux ; Dieu peut agir par les deux. (Voir [La dépression signifie-t-elle que ma foi est faible ?](/questions/depression/))
 
 ## La paix dans un monde agité
 

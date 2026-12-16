@@ -1,6 +1,6 @@
 ---
 title: Le christianisme et le sikhisme
-summary: Sikhs et chrétiens adorent tous un seul Dieu, accordent une grande valeur à sa grâce, et sont appelés à servir les autres et à vivre honnêtement. Ils diffèrent sur la question de savoir si Dieu est devenu homme en Jésus, sur le karma et la renaissance, et sur la manière dont nous sommes amenés à Dieu.
+summary: Sikhs et chrétiens adorent un seul Dieu, accordent une grande valeur à sa grâce et sont appelés à servir les autres et à vivre honnêtement. Ils diffèrent sur l’incarnation de Dieu en Jésus, sur le karma et la renaissance, et sur la manière dont on vient à Dieu.
 order: 9
 passages: JHN.1.14, JHN.1.18, PHP.2.6-8, EPH.2.8-9, HEB.10.10
 related: same-god, reincarnation, karma-and-grace, trinity
@@ -35,7 +35,7 @@ Les sikhs se réunissent pour le culte au *gurdwara*, où le Guru Granth Sahib e
 
 **La grâce.** Le sikhisme parle magnifiquement de la grâce de Dieu (*nadar*), et les chrétiens peuvent se réjouir de ce terrain commun. La différence porte sur la manière dont la grâce nous atteint. Les chrétiens croient que la grâce de Dieu se manifeste suprêmement à la croix, où Jésus a porté notre péché, si bien que le pardon est complet et certain. « Car c’est par cette grâce que vous avez été sauvés, par la foi. Rien de cela ne vient de vous : c’est le don de Dieu » ([Éphésiens 2.8](owb:EPH.2.8-9)). Nous sommes sanctifiés « grâce à l’offrande, faite une fois pour toutes, du corps de Jésus Christ » ([Hébreux 10.10](owb:HEB.10.10)).
 
-**La renaissance.** Le sikhisme, comme l’hindouisme, enseigne le karma et de nombreuses vies. Le christianisme enseigne une seule vie, suivie du jugement et de la résurrection (voir [Vivons-nous plus d’une vie ?](/fr/questions/reincarnation/)).
+**La renaissance.** Le sikhisme, comme l’hindouisme, enseigne le karma et de nombreuses vies. Le christianisme enseigne une seule vie, suivie du jugement et de la résurrection (voir [Vivons-nous plus d’une vie ?](/questions/reincarnation/)).
 
 **Les Écritures et la révélation.** Les sikhs honorent le Guru Granth Sahib comme le gourou vivant. Les chrétiens croient que la révélation la plus complète de Dieu est une personne, Jésus, vers qui toute la Bible conduit.
 

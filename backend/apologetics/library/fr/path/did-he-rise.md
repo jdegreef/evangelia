@@ -31,4 +31,4 @@ Les Évangiles insistent : Jésus est ressuscité avec son corps. Il a montré s
 
 Si Jésus est ressuscité, alors ses affirmations étaient vraies. Il est bien celui qu’il disait être. Sa mort n’a pas été une fin tragique, mais une victoire. Et la mort n’est pas non plus la fin pour nous.
 
-Pour aller plus loin, lisez [Jésus est-il ressuscité des morts ?](/fr/questions/did-jesus-rise/). Mais si la résurrection a eu lieu, nous voudrons savoir si les documents qui la rapportent sont dignes de confiance. C’est l’étape suivante.
+Pour aller plus loin, lisez [Jésus est-il ressuscité des morts ?](/questions/did-jesus-rise/). Mais si la résurrection a eu lieu, nous voudrons savoir si les documents qui la rapportent sont dignes de confiance. C’est l’étape suivante.

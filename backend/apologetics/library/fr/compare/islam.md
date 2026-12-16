@@ -27,11 +27,11 @@ La pratique islamique est centrée sur les cinq piliers : la profession de foi, 
 
 **Qui est Jésus.** L’islam honore Jésus comme un grand prophète, mais nie fermement qu’il soit le Fils de Dieu ou qu’il soit divin. Les chrétiens croient que Jésus est le Verbe éternel, qui « était Dieu » et qui « devint chair » ([Jean 1.1-14](owb:JHN.1.1-14)).
 
-**La Trinité.** Les musulmans comprennent souvent la Trinité comme la croyance en trois dieux, ou comme Dieu, Jésus et Marie. Les chrétiens rejettent cela aussi. L’enseignement chrétien, c’est un seul Dieu en trois personnes (voir [Comment Dieu peut-il être trois et un ?](/fr/questions/trinity/)).
+**La Trinité.** Les musulmans comprennent souvent la Trinité comme la croyance en trois dieux, ou comme Dieu, Jésus et Marie. Les chrétiens rejettent cela aussi. L’enseignement chrétien, c’est un seul Dieu en trois personnes (voir [Comment Dieu peut-il être trois et un ?](/questions/trinity/)).
 
 **La croix.** Le Coran (4.157) est généralement compris comme disant que Jésus n’a pas été crucifié, mais qu’on l’a fait croire. Pour les chrétiens, la mort et la résurrection de Jésus sont au centre de tout, et elles comptent parmi les faits les mieux attestés de l’histoire antique ([1 Corinthiens 15.3-8](owb:1CO.15.3-8)).
 
-**Les Écritures.** Les musulmans croient généralement que les Écritures antérieures (la Torah, les Psaumes et l’Évangile) ont été révélées par Dieu mais ont été altérées depuis. Les chrétiens font remarquer que nos manuscrits sont bien antérieurs à Mahomet et montrent que le texte a été fidèlement conservé (voir [La Bible n’a-t-elle pas été modifiée au fil des siècles ?](/fr/questions/has-the-bible-changed/)).
+**Les Écritures.** Les musulmans croient généralement que les Écritures antérieures (la Torah, les Psaumes et l’Évangile) ont été révélées par Dieu mais ont été altérées depuis. Les chrétiens font remarquer que nos manuscrits sont bien antérieurs à Mahomet et montrent que le texte a été fidèlement conservé (voir [La Bible n’a-t-elle pas été modifiée au fil des siècles ?](/questions/has-the-bible-changed/)).
 
 **Le salut.** Dans l’islam, on espère la miséricorde de Dieu sur la base de la foi et des actes, sans certitude. Le christianisme enseigne que le salut est un don de la grâce par le Christ, qui « ne vient pas de ce que quelqu’un a fait » ([Éphésiens 2.8-9](owb:EPH.2.8-9)), et que les croyants peuvent savoir qu’ils sont pardonnés.
 

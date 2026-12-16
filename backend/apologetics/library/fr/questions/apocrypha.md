@@ -1,6 +1,6 @@
 ---
 title: Pourquoi les Bibles catholiques et protestantes sont-elles différentes ?
-summary: Les Bibles catholiques et orthodoxes contiennent quelques livres juifs supplémentaires des siècles qui ont précédé Jésus, souvent appelés apocryphes ou deutérocanoniques. Les protestants suivent la Bible hébraïque utilisée par les Juifs. Tous s’accordent sur le Nouveau Testament et sur le cœur de la foi.
+summary: Les Bibles catholiques et orthodoxes contiennent quelques livres juifs de plus, écrits avant Jésus, appelés apocryphes ou deutérocanoniques. Les protestants suivent la Bible hébraïque des Juifs. Tous s’accordent sur le Nouveau Testament et sur le cœur de la foi.
 category: bible
 order: 140
 passages: ROM.3.2, LUK.24.44, 2TI.3.16
@@ -39,4 +39,4 @@ Les chrétiens catholiques et orthodoxes soulignent le long usage de ces livres 
 
 ## Garder le sens des proportions
 
-C’est une vraie différence, qui mérite d’être comprise avec charité. Mais elle ne touche pas le cœur de la foi. Le Nouveau Testament est identique dans toutes les traditions. Chaque croyance centrale des credo, la Trinité, l’incarnation, la croix, la résurrection, repose sur des livres que tous les chrétiens acceptent. Beaucoup de protestants lisent les apocryphes avec profit, en particulier 1 Maccabées pour son histoire de la période entre les Testaments. (Voir aussi [Qui a décidé quels livres font partie de la Bible ?](/fr/questions/who-chose-the-books/).)
+C’est une vraie différence, qui mérite d’être comprise avec charité. Mais elle ne touche pas le cœur de la foi. Le Nouveau Testament est identique dans toutes les traditions. Chaque croyance centrale des credo, la Trinité, l’incarnation, la croix, la résurrection, repose sur des livres que tous les chrétiens acceptent. Beaucoup de protestants lisent les apocryphes avec profit, en particulier 1 Maccabées pour son histoire de la période entre les Testaments. (Voir aussi [Qui a décidé quels livres font partie de la Bible ?](/questions/who-chose-the-books/).)

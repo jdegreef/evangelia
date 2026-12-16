@@ -1,6 +1,6 @@
 ---
 title: Comment être sûr que Dieu m’a accepté ?
-summary: L’assurance ne repose pas sur la force de vos sentiments ou de votre foi, mais sur ce que Jésus a fait et sur ce que Dieu a promis. La Bible a été écrite pour que les croyants « sachent » qu’ils ont la vie éternelle. Des désirs transformés et le témoignage de l’Esprit le confirment, mais le fondement, c’est le Christ.
+summary: L’assurance ne repose pas sur la force de vos sentiments ou de votre foi, mais sur ce que Jésus a fait et ce que Dieu a promis. La Bible a été écrite pour que les croyants « sachent » qu’ils ont la vie éternelle. Une vie changée et l’Esprit le confirment ; le fondement, c’est le Christ.
 category: life
 order: 90
 passages: 1JN.5.11-13, JHN.10.27-29, JHN.5.24, ROM.8.38-39, PHP.1.6
@@ -37,4 +37,4 @@ La Bible donne aussi des signes qui confirment. Voulez-vous suivre Jésus ? Ête
 
 ## Quand vous péchez
 
-Un chrétien qui pèche ne perd pas sa place dans la famille de Dieu. Il revient vers son Père et confesse son péché, et le Père pardonne (voir [Comment pardonner, et être pardonné ?](/fr/questions/forgiveness/)). Si vous luttez avec le doute, vous n’êtes pas seul (voir [Et si j’ai des doutes ?](/fr/questions/doubt/)). Détournez les yeux de vous-même et regardez à Jésus. Votre sécurité est en lui.
+Un chrétien qui pèche ne perd pas sa place dans la famille de Dieu. Il revient vers son Père et confesse son péché, et le Père pardonne (voir [Comment pardonner, et être pardonné ?](/questions/forgiveness/)). Si vous luttez avec le doute, vous n’êtes pas seul (voir [Et si j’ai des doutes ?](/questions/doubt/)). Détournez les yeux de vous-même et regardez à Jésus. Votre sécurité est en lui.

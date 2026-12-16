@@ -31,7 +31,7 @@ Luc ouvre son Évangile comme un historien grec. Il dit que beaucoup de récits 
 
 ## En accord avec le monde qu’ils décrivent
 
-Les Évangiles mentionnent des dizaines de lieux, de dirigeants et de coutumes réels. Luc nomme avec exactitude des fonctionnaires romains ; Jean décrit des éléments de Jérusalem, comme le bassin de Béthesda et ses cinq portiques, qui ont été détruits en 70 apr. J.-C. et que les fouilles ont ensuite confirmés. Les études sur les noms de personnes dans les Évangiles montrent qu’ils correspondent à la fréquence des noms dans la Palestine du Ier siècle, ce que des faussaires plus tardifs vivant ailleurs auraient eu du mal à imiter. (Voir [L’archéologie](/fr/evidence/archaeology/).)
+Les Évangiles mentionnent des dizaines de lieux, de dirigeants et de coutumes réels. Luc nomme avec exactitude des fonctionnaires romains ; Jean décrit des éléments de Jérusalem, comme le bassin de Béthesda et ses cinq portiques, qui ont été détruits en 70 apr. J.-C. et que les fouilles ont ensuite confirmés. Les études sur les noms de personnes dans les Évangiles montrent qu’ils correspondent à la fréquence des noms dans la Palestine du Ier siècle, ce que des faussaires plus tardifs vivant ailleurs auraient eu du mal à imiter. (Voir [L’archéologie](/evidence/archaeology/).)
 
 ## Des détails que personne n’inventerait
 

@@ -13,8 +13,8 @@ Le message de Jésus s’appelle l’Évangile, ce qui veut dire « bonne nouvel
 
 - **Dieu vous a créé** pour le connaître et jouir de son amour.
 - **Nous nous sommes tous détournés** de lui pour suivre notre propre chemin. C’est ce que la Bible appelle le péché : il nous sépare de Dieu, abîme notre vie et conduit à la mort.
-- **Dieu est venu nous sauver.** Jésus a vécu la vie que nous aurions dû vivre et il est mort de la mort que nous méritions, en prenant notre péché sur lui. Puis il est ressuscité, vainqueur de la mort. (Voir [Pourquoi Jésus devait-il mourir ?](/fr/questions/why-did-jesus-die/).)
-- **Il offre le pardon et une vie nouvelle comme un don gratuit** à tous ceux qui se tournent vers lui. Non parce que nous sommes assez bons, mais parce qu’il est bon. (Voir [Dieu ne m’acceptera-t-il pas si je suis quelqu’un de bien ?](/fr/questions/good-enough/).)
+- **Dieu est venu nous sauver.** Jésus a vécu la vie que nous aurions dû vivre et il est mort de la mort que nous méritions, en prenant notre péché sur lui. Puis il est ressuscité, vainqueur de la mort. (Voir [Pourquoi Jésus devait-il mourir ?](/questions/why-did-jesus-die/).)
+- **Il offre le pardon et une vie nouvelle comme un don gratuit** à tous ceux qui se tournent vers lui. Non parce que nous sommes assez bons, mais parce qu’il est bon. (Voir [Dieu ne m’acceptera-t-il pas si je suis quelqu’un de bien ?](/questions/good-enough/).)
 
 ## Comment répondre
 
@@ -37,4 +37,4 @@ Il n’y a pas de formule magique, mais si vous voulez vous tourner vers Jésus,
 
 Si vous avez fait cette prière, dites-le à quelqu’un. Trouvez une Église où la Bible est enseignée et où Jésus est honoré. Commencez à lire un Évangile, un peu chaque jour. Parlez à Dieu de tout. « Si quelqu’un est en Christ, il fait partie d’une création nouvelle » ([2 Corinthiens 5.17](owb:2CO.5.17)).
 
-Si vous n’êtes pas encore prêt, ce n’est pas grave. Continuez à chercher, continuez à lire, et continuez à apporter vos questions à Dieu. Les [questions](/fr/questions/) de ce site sont là pour vous aider.
+Si vous n’êtes pas encore prêt, ce n’est pas grave. Continuez à chercher, continuez à lire, et continuez à apporter vos questions à Dieu. Les [questions](/questions/) de ce site sont là pour vous aider.

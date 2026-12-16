@@ -35,7 +35,7 @@ Les langues changent. Les mots glissent de sens ; « charité » voulait autrefo
 
 ## Les différences comptent-elles ?
 
-Comparez de bonnes traductions et vous remarquerez des différences de formulation, mais pas d’enseignement. Chaque grande doctrine, de la création à la résurrection, est claire dans toutes. Le texte de base est extrêmement bien conservé (voir [La Bible n’a-t-elle pas été modifiée au fil des siècles ?](/fr/questions/has-the-bible-changed/)). Là où les traductions diffèrent, c’est généralement sur des nuances de sens, et les notes expliquent les options.
+Comparez de bonnes traductions et vous remarquerez des différences de formulation, mais pas d’enseignement. Chaque grande doctrine, de la création à la résurrection, est claire dans toutes. Le texte de base est extrêmement bien conservé (voir [La Bible n’a-t-elle pas été modifiée au fil des siècles ?](/questions/has-the-bible-changed/)). Là où les traductions diffèrent, c’est généralement sur des nuances de sens, et les notes expliquent les options.
 
 ## Laquelle lire ?
 
