@@ -1,9 +1,6 @@
 # Translations still to write. See editorial/translations.py.
 
 # Indonesian, being translated (claude/add-indonesian)
-id apologetics/library/id/questions/spiritual-not-religious.md
-id apologetics/library/id/questions/trinity.md
-id apologetics/library/id/questions/unanswered-prayer.md
 id apologetics/library/id/questions/virgin-birth.md
 id apologetics/library/id/questions/western-religion.md
 id apologetics/library/id/questions/what-caused-the-universe.md
