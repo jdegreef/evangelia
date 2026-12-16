@@ -120,6 +120,21 @@ TEXT = {
         "unsubscribe": "सदस्यता समाप्त करें",
         "credit": "पवित्रशास्त्र ओपन वर्ड बाइबल से (सार्वजनिक डोमेन)।",
     },
+    "zh": {
+        "confirm_subject": "请确认订阅 Evangelia 每周邮件",
+        "confirm_intro": "请确认您希望收到 Evangelia 的每周邮件：每周一个问题、一个真实见证和一节经文。",
+        "confirm_button": "是的，请发给我",
+        "confirm_ignore": "如果这不是您申请的，请忽略这封邮件。您不会再收到我们的任何邮件。",
+        "subject": "本周的 Evangelia",
+        "question": "本周问题",
+        "read_answer": "阅读回答",
+        "story": "一个真实见证",
+        "read_story": "阅读见证",
+        "verse": "一节值得记住的经文",
+        "why": "您收到这封邮件，是因为您在 evangelia.life 上订阅了。",
+        "unsubscribe": "取消订阅",
+        "credit": "经文出自开放圣经（Open Word Bible，公有领域）。",
+    },
 }
 
 

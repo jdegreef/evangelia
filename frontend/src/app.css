@@ -22,9 +22,9 @@
 @import '@fontsource-variable/atkinson-hyperlegible-next';
 
 @theme {
-	--font-display: 'Fraunces Variable', 'Gentium Book Plus', 'Noto Serif Devanagari', Georgia, 'Times New Roman', serif;
-	--font-serif: 'Gentium Book Plus', 'Noto Serif Devanagari', Georgia, 'Times New Roman', serif;
-	--font-sans: 'Hanken Grotesk Variable', 'Noto Sans Devanagari', ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+	--font-display: 'Fraunces Variable', 'Gentium Book Plus', 'Noto Serif Devanagari', var(--cjk-serif), Georgia, 'Times New Roman', serif;
+	--font-serif: 'Gentium Book Plus', 'Noto Serif Devanagari', var(--cjk-serif), Georgia, 'Times New Roman', serif;
+	--font-sans: 'Hanken Grotesk Variable', 'Noto Sans Devanagari', var(--cjk-sans), ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
 }
 
 /* Semantic tokens as Tailwind utilities (bg-surface, text-muted, border-line…). */
@@ -336,7 +336,7 @@
 	--font-serif: var(--font-sans);
 }
 :root[data-font='readable'] body {
-	--font-serif: 'Atkinson Hyperlegible Next Variable', 'Hanken Grotesk Variable', 'Noto Sans Devanagari', ui-sans-serif, system-ui, sans-serif;
+	--font-serif: 'Atkinson Hyperlegible Next Variable', 'Hanken Grotesk Variable', 'Noto Sans Devanagari', var(--cjk-sans), ui-sans-serif, system-ui, sans-serif;
 	--font-sans: var(--font-serif);
 	--font-display: var(--font-serif);
 }
@@ -1371,6 +1371,32 @@ footer.site [aria-current] {
 	font-family: var(--font-serif);
 	font-size: 1.18rem;
 	line-height: calc(1.7 * var(--leading));
+}
+/* Chinese, Japanese and Korean: the house faces have no Han, kana or Hangul,
+   so those characters fall through to the reader's own system faces (as on
+   Open Word Bible), chosen per language so each gets its own glyph forms.
+   Elsewhere the slots hold a face every system already falls back to. */
+:root {
+	--cjk-serif: Georgia;
+	--cjk-sans: system-ui;
+}
+:root:lang(zh) {
+	--cjk-serif: 'Noto Serif SC', 'Source Han Serif SC', 'Songti SC', STSong, SimSun;
+	--cjk-sans: 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans SC', 'Source Han Sans SC';
+}
+/* Han has no italic and no tracking: emphasis stays upright and headings keep
+   their natural spacing; punctuation never starts a line. */
+:lang(zh) {
+	line-break: strict;
+}
+:lang(zh) :is(em, i, cite) {
+	font-style: normal;
+}
+:lang(zh) :is(h1, h2, h3, h4, .page-head *) {
+	letter-spacing: 0;
+}
+.reading:lang(zh) {
+	line-height: calc(1.8 * var(--leading));
 }
 /* Devanagari's headstroke and stacked vowel signs are denser per character
    than Latin at the same size, so Hindi reads one step larger with more

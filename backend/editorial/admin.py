@@ -16,6 +16,7 @@ LANGUAGE_NAMES = {
     "id": "Indonesian",
     "sw": "Swahili",
     "hi": "Hindi",
+    "zh": "Simplified Chinese",
 }
 
 

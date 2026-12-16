@@ -202,7 +202,7 @@
 		};
 	});
 	const ochorus = $derived(getLocale() === 'en' ? `${OCHORUS_URL}/` : `${OCHORUS_URL}/${getLocale()}/`);
-	const ogLocales: Record<string, string> = { en: 'en_US', es: 'es_LA', pt: 'pt_BR', fr: 'fr_FR', id: 'id_ID', sw: 'sw_KE', hi: 'hi_IN' };
+	const ogLocales: Record<string, string> = { en: 'en_US', es: 'es_LA', pt: 'pt_BR', fr: 'fr_FR', id: 'id_ID', sw: 'sw_KE', hi: 'hi_IN', zh: 'zh_CN' };
 
 	function onKeydown(event: KeyboardEvent) {
 		if (event.key === 'Escape' && menuOpen) {
