@@ -1384,18 +1384,27 @@ footer.site [aria-current] {
 	--cjk-serif: 'Noto Serif SC', 'Source Han Serif SC', 'Songti SC', STSong, SimSun;
 	--cjk-sans: 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans SC', 'Source Han Sans SC';
 }
-/* Han has no italic and no tracking: emphasis stays upright and headings keep
-   their natural spacing; punctuation never starts a line. */
-:lang(zh) {
+:root:lang(ko) {
+	--cjk-serif: 'Noto Serif KR', 'Source Han Serif K', 'Nanum Myeongjo', AppleMyungjo, Batang;
+	--cjk-sans: 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', 'Source Han Sans K', 'Nanum Gothic';
+}
+/* Han and Hangul have no italic and no tracking: emphasis stays upright and
+   headings keep their natural spacing; punctuation never starts a line.
+   Korean puts spaces between words, so lines break only at those spaces. */
+:is(:lang(zh), :lang(ko)) {
 	line-break: strict;
 }
-:lang(zh) * {
+:lang(ko) {
+	word-break: keep-all;
+	overflow-wrap: anywhere;
+}
+:is(:lang(zh), :lang(ko)) * {
 	font-style: normal !important;
 }
-:lang(zh) :is(h1, h2, h3, h4, .page-head *) {
+:is(:lang(zh), :lang(ko)) :is(h1, h2, h3, h4, .page-head *) {
 	letter-spacing: 0;
 }
-.reading:lang(zh) {
+.reading:is(:lang(zh), :lang(ko)) {
 	line-height: calc(1.8 * var(--leading));
 }
 /* Arabic script joins its letters, so it takes no tracking anywhere, and

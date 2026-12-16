@@ -88,6 +88,7 @@ LANGUAGE_NAMES = {
     "ar": "Arabic",
     "fa": "Farsi",
     "tl": "Tagalog",
+    "ko": "Korean",
 }
 
 

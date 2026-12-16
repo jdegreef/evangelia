@@ -180,6 +180,21 @@ TEXT = {
         "unsubscribe": "Huminto sa pagtanggap",
         "credit": "Mga talata mula sa Open Word Bible (pampublikong pag-aari).",
     },
+    "ko": {
+        "confirm_subject": "Evangelia 주간 이메일 구독을 확인해 주세요",
+        "confirm_intro": "Evangelia 주간 이메일을 받기 원하시는지 확인해 주세요. 매주 질문 하나, 실제 간증 하나, 성경 말씀 한 구절을 보내 드립니다.",
+        "confirm_button": "네, 받겠습니다",
+        "confirm_ignore": "직접 신청하지 않으셨다면 이 이메일을 무시하셔도 됩니다. 더 이상 연락드리지 않습니다.",
+        "subject": "이번 주 Evangelia",
+        "question": "이번 주의 질문",
+        "read_answer": "답변 읽기",
+        "story": "실제 간증",
+        "read_story": "간증 읽기",
+        "verse": "마음에 새길 말씀",
+        "why": "evangelia.life에서 구독하셨기 때문에 이 이메일을 받으셨습니다.",
+        "unsubscribe": "구독 취소",
+        "credit": "성경 구절: 오픈 워드 바이블(Open Word Bible, 퍼블릭 도메인).",
+    },
 }
 
 

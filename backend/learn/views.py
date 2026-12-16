@@ -39,6 +39,7 @@ SCRIPTURE_CREDIT = {
     "ar": "الكتاب المقدس: الكتاب المقدس المفتوح (Open Word Bible، ملكية عامة)، openwordbible.org",
     "fa": "کتاب‌مقدس: کتاب‌مقدس آزاد (Open Word Bible، مالکیت عمومی)، openwordbible.org",
     "tl": "Bibliya: Open Word Bible (pampublikong pag-aari), openwordbible.org",
+    "ko": "성경: 오픈 워드 바이블(Open Word Bible, 퍼블릭 도메인), openwordbible.org",
 }
 
 
