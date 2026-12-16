@@ -60,6 +60,21 @@ TEXT = {
         "unsubscribe": "Cancelar inscrição",
         "credit": "Escrituras da Open Word Bible (domínio público).",
     },
+    "fr": {
+        "confirm_subject": "Confirmez votre courriel hebdomadaire d’Evangelia",
+        "confirm_intro": "Confirmez que vous souhaitez recevoir le courriel hebdomadaire d’Evangelia : une question, une histoire vraie et un verset de l’Écriture, une fois par semaine.",
+        "confirm_button": "Oui, envoyez-le-moi",
+        "confirm_ignore": "Si vous n’avez rien demandé, ignorez ce courriel : vous n’aurez plus de nouvelles de nous.",
+        "subject": "Evangelia cette semaine",
+        "question": "La question de la semaine",
+        "read_answer": "Lire la réponse",
+        "story": "Un témoignage vrai",
+        "read_story": "Lire le témoignage",
+        "verse": "Un verset à garder",
+        "why": "Vous recevez ce courriel parce que vous vous êtes inscrit sur evangelia.life.",
+        "unsubscribe": "Se désabonner",
+        "credit": "Écritures tirées de la Open Word Bible (domaine public).",
+    },
 }
 
 

@@ -7,9 +7,8 @@ from . import bible
 
 class BibleTests(SimpleTestCase):
     def test_every_content_language_has_its_bible(self):
-        self.assertEqual(bible.languages(), ["en", "es", "pt"])
         self.assertEqual(sorted(settings.CONTENT_LANGUAGES), bible.languages())
-        for language in ("en", "es", "pt"):
+        for language in settings.CONTENT_LANGUAGES:
             meta = bible.edition(language)["meta"]
             self.assertEqual(
                 meta["licence"], "CC0 1.0 Universal (public domain dedication)"
