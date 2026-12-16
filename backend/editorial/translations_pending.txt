@@ -11,10 +11,6 @@ sw apologetics/library/sw/compare/judaism.md
 sw apologetics/library/sw/compare/latter-day-saints.md
 sw apologetics/library/sw/compare/new-age.md
 sw apologetics/library/sw/compare/sikhism.md
-sw apologetics/library/sw/evidence/archaeology.md
-sw apologetics/library/sw/evidence/historical-sources.md
-sw apologetics/library/sw/evidence/manuscripts.md
-sw apologetics/library/sw/evidence/prophecy.md
 sw apologetics/library/sw/glossary.md
 sw apologetics/library/sw/questions/age-of-the-earth.md
 sw apologetics/library/sw/questions/aliens.md

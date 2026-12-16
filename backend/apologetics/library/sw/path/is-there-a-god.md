@@ -2,7 +2,7 @@
 title: Je, kuna Mungu?
 summary: Kuwepo kwa ulimwengu, kufaa kwake kwa uhai na ujuzi wetu wa mema na mabaya vyote vinaelekeza kwa Muumba.
 order: 2
-passages: ROM.1.20, PSA.19.1-4
+passages: ROM.1.20, PSA.19.2-5
 related: does-god-exist, who-made-god, science-and-faith, good-without-god
 ---
 Kabla hatujauliza kuhusu Yesu, tunahitaji kuuliza kama kuna Mungu hata kidogo. Hapa kuna dalili tatu ambazo watu wengi wamezipata kuwa za kushawishi. Hakuna hata moja iliyo uthibitisho wa kihisabati, lakini kwa pamoja zinatoa hoja yenye nguvu.
