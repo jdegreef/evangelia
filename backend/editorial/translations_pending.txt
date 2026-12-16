@@ -2,9 +2,6 @@
 
 
 # Swahili, being translated (claude/add-swahili)
-sw apologetics/library/sw/questions/religion-and-war.md
-sw apologetics/library/sw/questions/same-god.md
-sw apologetics/library/sw/questions/science-and-faith.md
 sw apologetics/library/sw/questions/second-coming.md
 sw apologetics/library/sw/questions/sex-and-marriage.md
 sw apologetics/library/sw/questions/shame.md
