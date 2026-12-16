@@ -210,6 +210,21 @@ TEXT = {
         "unsubscribe": "Отписаться",
         "credit": "Стихи из Open Word Bible (общественное достояние).",
     },
+    "ja": {
+        "confirm_subject": "Evangeliaの週刊メールの登録を確認してください",
+        "confirm_intro": "Evangeliaの週刊メールを受け取るかどうか確認してください。毎週、問い一つ、本当の証し一つ、聖書の言葉一つをお届けします。",
+        "confirm_button": "はい、受け取ります",
+        "confirm_ignore": "お心当たりがない場合は、このメールを無視してください。今後こちらからメールが届くことはありません。",
+        "subject": "今週のEvangelia",
+        "question": "今週の問い",
+        "read_answer": "答えを読む",
+        "story": "本当の証し",
+        "read_story": "証しを読む",
+        "verse": "心に留めたい聖句",
+        "why": "evangelia.lifeで登録されたため、このメールをお送りしています。",
+        "unsubscribe": "配信停止",
+        "credit": "聖句はオープン・ワード・バイブル（Open Word Bible、パブリックドメイン）より。",
+    },
 }
 
 
@@ -300,9 +315,11 @@ def format_ref(ref: str, language: str) -> str:
     book, chapter, first, last = bible.parse(ref)
     names = lookup.NAMES.get(language, lookup.NAMES["en"]).split("|")
     name = names[bible.BOOK_CODES.index(book)]
+    # Chinese and Japanese write no space between a book and its numbers.
+    sep = "" if language in ("zh", "ja") else " "
     if first is None:
-        return f"{name} {chapter}"
-    return f"{name} {chapter}:{first}" + (f"–{last}" if last != first else "")
+        return f"{name}{sep}{chapter}"
+    return f"{name}{sep}{chapter}:{first}" + (f"–{last}" if last != first else "")
 
 
 def digest_subject(digest: Digest, context: dict) -> str:

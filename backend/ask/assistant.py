@@ -90,6 +90,7 @@ LANGUAGE_NAMES = {
     "tl": "Tagalog",
     "ko": "Korean",
     "ru": "Russian",
+    "ja": "Japanese",
 }
 
 
