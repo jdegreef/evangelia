@@ -1,0 +1,53 @@
+kind = "plan"
+slug = "praying-for-friends"
+language = "pt"
+title = "Orando por amigos longe de Deus: 7 dias"
+summary = "Uma semana orando a Bíblia pelas pessoas que você deseja que conheçam Jesus, com um trecho curto, uma nota e uma oração para orar pelos seus amigos pelo nome."
+audience = "everyone"
+body = """
+Uma semana orando a Bíblia pelas pessoas que você deseja que conheçam Jesus. Cada dia tem um trecho curto, uma nota e uma oração para orar pelos seus amigos pelo nome: coloque o nome deles no espaço.
+
+Guarde a sua lista em [Ore por três amigos](/pt/prayer/) e volte a estas orações quando quiser. Ore antes de encontrar os seus amigos e, quando Deus responder, [conte a sua história para nós](/pt/testimonies/share/). Depois, experimente o [desafio de 30 dias para compartilhar a fé](/pt/plans/30-day-sharing-challenge/) ou [O evangelismo em Atos](/pt/plans/evangelism-in-acts/).
+"""
+
+[[days]]
+day = 1
+title = "Deus quer que eles o conheçam"
+passages = ["1TI.2.1-6"]
+note = "Deus \"quer que todos sejam salvos e cheguem a conhecer a verdade\" (2:4). Quando oramos pelos nossos amigos, oramos de acordo com o coração de Deus. Ele os ama mais do que nós. Ore: Pai, obrigado porque você ama ___ ainda mais do que eu. Atraia essa pessoa para você."
+
+[[days]]
+day = 2
+title = "Abra os olhos deles"
+passages = ["2CO.4.3-6"]
+note = "Paulo diz que muitos ainda não conseguem ver \"a luz que brilha do evangelho, o evangelho da glória de Cristo\" (4:4). Só Deus pode fazer a luz brilhar num coração, como fez a luz existir na criação. Ore: Deus, abra os olhos de ___ para ver quem Jesus realmente é. Remova o que está cegando essa pessoa."
+
+[[days]]
+day = 3
+title = "Amoleça o coração deles"
+passages = ["EZK.36.25-27"]
+note = "Deus promete remover o coração de pedra e dar um coração de carne (36:26). Nenhum coração é duro demais para Deus. Ore: Senhor, amoleça o coração de ___. Onde estiver duro, ferido ou fechado, dê um coração novo e aberto para você."
+
+[[days]]
+day = 4
+title = "Envie pessoas para a vida deles"
+passages = ["MAT.9.35-38"]
+note = "Jesus nos mandou pedir ao Senhor da colheita que envie trabalhadores. Peça que Deus cerque os seus amigos de cristãos, e esteja pronto para ser um deles. Ore: Senhor da colheita, envie para a vida de ___ pessoas que o amem e o levem a Jesus. Use a mim também."
+
+[[days]]
+day = 5
+title = "Dê-me palavras e coragem"
+passages = ["COL.4.2-6", "EPH.6.19-20"]
+note = "Até Paulo pediu oração para falar com coragem e clareza. Ore por portas abertas e para você estar pronto. Ore: Deus, abra uma porta para eu falar de você com ___. Dê-me coragem, as palavras certas e o momento certo."
+
+[[days]]
+day = 6
+title = "Encontre-os na necessidade"
+passages = ["MRK.2.1-12"]
+note = "Quatro amigos levaram um paralítico a Jesus, chegando a abrir um telhado, e Jesus viu como eles confiavam nele (2:5). Deus honra os amigos que trazem outros a ele. Ore: Jesus, eu trago ___ a você. Você sabe o que essa pessoa está enfrentando agora. Encontre-a nessa necessidade e mostre o seu amor."
+
+[[days]]
+day = 7
+title = "Continue orando, continue esperando"
+passages = ["LUK.18.1-8", "LUK.15.11-24"]
+note = "Jesus ensinou que devemos orar sempre, sem desanimar (18:1). Algumas pessoas chegam à fé rápido; outras levam anos. O pai de Lucas 15 continuava olhando a estrada e avistou o filho quando ele ainda estava longe (15:20). Ore: Pai, não vou desistir de orar por ___. Mantenha-me com esperança. Traga essa pessoa para casa, no seu tempo."

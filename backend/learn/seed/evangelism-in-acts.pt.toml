@@ -1,0 +1,83 @@
+kind = "plan"
+slug = "evangelism-in-acts"
+language = "pt"
+title = "O evangelismo em Atos: 12 dias"
+summary = "Doze dias, doze conversas reais do livro de Atos. Veja como os primeiros cristãos compartilharam a boa notícia e encontre um modelo para seguir esta semana."
+audience = "everyone"
+body = """
+Doze dias, doze conversas reais do livro de Atos. Veja como os primeiros cristãos compartilharam a boa notícia com multidões e com pessoas, com amigos e desconhecidos, com céticos e buscadores. Todo dia, leia o trecho e a nota e responda à pergunta do final.
+
+Os padrões que você vai ver: depender do Espírito, orar pedindo coragem, começar onde as pessoas estão, fazer perguntas, contar o que você viu, centrar-se em Jesus ressuscitado, convidar a uma resposta e receber as pessoas em comunidade. Quando terminar, experimente o [desafio de 30 dias para compartilhar a fé](/pt/plans/30-day-sharing-challenge/) ou [escreva a sua história de 3 minutos](/pt/guides/write-your-3-minute-story/).
+"""
+
+[[days]]
+day = 1
+title = "A promessa de poder"
+passages = ["ACT.1.1-11"]
+note = "Antes de voltar ao céu, Jesus não deu aos seus seguidores uma estratégia, mas uma promessa: \"Quando o Espírito Santo vier sobre vocês, vocês receberão poder e darão testemunho de mim\" (1:8). Uma testemunha não precisa ser especialista, só contar o que viu. Repare nos círculos: Jerusalém, Judeia, Samaria, os confins da terra. Começa em casa. Quem está na sua Jerusalém, as pessoas mais próximas de você?"
+
+[[days]]
+day = 2
+title = "Pedro prega a uma multidão"
+passages = ["ACT.2.14-41"]
+note = "Semanas depois de negar Jesus, Pedro fala com coragem. A mensagem dele gira em torno de um fato: \"Foi este Jesus que Deus ressuscitou, e todos nós somos testemunhas disso\" (2:32). Ele convida a uma resposta, e cerca de três mil pessoas creem. O que mudou na sua vida desde que você conheceu Jesus?"
+
+[[days]]
+day = 3
+title = "Uma comunidade que atrai"
+passages = ["ACT.2.42-47"]
+note = "A primeira igreja compartilhava refeições, orava, cuidava dos necessitados e se reunia nas casas, e a cada dia o Senhor acrescentava mais pessoas (2:47). A vida em comum tornava a mensagem digna de crédito. Como você poderia convidar alguém para a sua comunidade cristã este mês?"
+
+[[days]]
+day = 4
+title = "Coragem sob pressão"
+passages = ["ACT.4.1-31"]
+note = "Quando mandaram que parassem de falar de Jesus, Pedro e João responderam: \"Não podemos ficar calados sobre as coisas que vimos e ouvimos\" (4:20). Depois oraram, não pedindo segurança, mas coragem. Faça hoje por você a oração de 4:29."
+
+[[days]]
+day = 5
+title = "Cristãos comuns, espalhados"
+passages = ["ACT.8.1-8"]
+note = "A perseguição espalhou os cristãos, e os que foram dispersos iam de um lugar para outro anunciando a boa notícia (8:4). Os apóstolos ficaram. O evangelho se espalhou por meio de cristãos comuns. Onde Deus espalhou você: o trabalho, a escola, o seu bairro?"
+
+[[days]]
+day = 6
+title = "Filipe e o oficial etíope"
+passages = ["ACT.8.26-40"]
+note = "Filipe segue o Espírito, corre até uma carruagem e faz uma pergunta simples: \"O senhor sabe o que é isso que está lendo?\" (8:30). Ele começa de onde o homem está, em Isaías 53, e lhe anuncia a boa notícia de Jesus. Que pergunta simples você poderia fazer a alguém esta semana?"
+
+[[days]]
+day = 7
+title = "Saulo encontra Jesus"
+passages = ["ACT.9.1-22"]
+note = "O maior inimigo da igreja se torna o seu maior mensageiro. Deus também usou Ananias, um cristão comum que teve medo mas obedeceu, e chamou Saulo de \"irmão\". Existe alguém que você considera longe demais de Deus?"
+
+[[days]]
+day = 8
+title = "Pedro e Cornélio"
+passages = ["ACT.10.1-48"]
+note = "Deus precisou mudar os preconceitos de Pedro antes que ele pudesse alcançar Cornélio, um oficial romano. Pedro aprendeu que Deus não favorece uma pessoa mais do que outra, mas aceita em toda nação aqueles que o temem (10:34-35). Existe algum tipo de pessoa com quem você tem dificuldade de compartilhar a fé?"
+
+[[days]]
+day = 9
+title = "Lídia à beira do rio"
+passages = ["ACT.16.11-15"]
+note = "Paulo se senta com um grupo de mulheres num lugar de oração e simplesmente conversa. \"O Senhor abriu o coração dela para que desse atenção ao que Paulo dizia\" (16:14), e Lídia abre a sua casa. Agradeça a Deus porque é ele quem abre os corações, e ore por uma pessoa pelo nome."
+
+[[days]]
+day = 10
+title = "O carcereiro à meia-noite"
+passages = ["ACT.16.22-34"]
+note = "Espancados e presos, Paulo e Silas cantam. O jeito como enfrentam o sofrimento abre o coração do carcereiro: \"Que devo fazer para ser salvo?\" \"Creia no Senhor Jesus, e você será salvo\" (16:30-31). Como o jeito que você enfrenta as dificuldades poderia falar aos outros?"
+
+[[days]]
+day = 11
+title = "Paulo em Atenas"
+passages = ["ACT.17.16-34"]
+note = "Paulo parte do que os atenienses já conhecem, o altar ao deus desconhecido e os próprios poetas deles, e avança para o Criador, para Jesus e para a ressurreição. Alguns zombam, outros querem ouvir mais e alguns creem. Com o que os seus amigos já se importam que poderia ser um ponto de partida?"
+
+[[days]]
+day = 12
+title = "Contando a própria história"
+passages = ["ACT.26.1-29"]
+note = "Diante do rei Agripa, Paulo conta a sua vida antes, como conheceu Jesus e o que aconteceu desde então. Depois convida a uma resposta: a oração dele é que todos os que o ouvem se tornem como ele (26:29). Você consegue contar a sua história em três minutos?"
