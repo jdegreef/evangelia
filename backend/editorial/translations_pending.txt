@@ -2,9 +2,6 @@
 
 
 # Swahili, being translated (claude/add-swahili)
-sw apologetics/library/sw/questions/western-religion.md
-sw apologetics/library/sw/questions/what-caused-the-universe.md
-sw apologetics/library/sw/questions/what-is-god-like.md
 sw apologetics/library/sw/questions/what-is-sin.md
 sw apologetics/library/sw/questions/what-is-the-gospel.md
 sw apologetics/library/sw/questions/where-is-god-in-suffering.md
