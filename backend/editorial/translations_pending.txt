@@ -2,9 +2,6 @@
 
 
 # Swahili, being translated (claude/add-swahili)
-sw apologetics/library/sw/questions/jesus-in-the-old-testament.md
-sw apologetics/library/sw/questions/karma-and-grace.md
-sw apologetics/library/sw/questions/life-after-death.md
 sw apologetics/library/sw/questions/loneliness.md
 sw apologetics/library/sw/questions/lost-gospels.md
 sw apologetics/library/sw/questions/meaning-of-life.md
