@@ -2,9 +2,6 @@
 
 
 # Swahili, being translated (claude/add-swahili)
-sw apologetics/library/sw/questions/why-church.md
-sw apologetics/library/sw/questions/why-did-jesus-die.md
-sw apologetics/library/sw/questions/why-is-god-hidden.md
 sw apologetics/library/sw/questions/why-pray.md
 sw apologetics/library/sw/questions/why-the-resurrection-matters.md
 sw apologetics/library/sw/questions/why-worship.md
