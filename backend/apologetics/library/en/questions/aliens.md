@@ -3,7 +3,7 @@ title: What if there is life on other planets?
 summary: The Bible does not say whether God made life elsewhere. If he did, it would show his creativity, not disprove him. Christians have discussed the question for centuries without fear.
 category: science
 order: 110
-passages: PSA.8.3-4, PSA.19.1, COL.1.16-17, COL.1.20
+passages: PSA.8.4-5, PSA.19.2, COL.1.16-17, COL.1.20
 related: fine-tuning, science-and-faith, can-science-explain-everything
 ---
 Some people think the discovery of alien life would be a blow to Christianity. Would it?
@@ -13,7 +13,7 @@ Some people think the discovery of alien life would be a blow to Christianity. W
 - **Human dignity does not depend on being alone.** Our worth comes from being made in God's image and loved by him, not from being the only creatures in the universe.
 - **So far, there is no evidence of alien life,** and the conditions for life seem rare. But Christians need not fear what we might find.
 
-As the psalmist said, looking at the stars: "what are human beings, that you keep them in mind?" ([Psalm 8:4](owb:PSA.8.3-4)). The answer is that God does.
+As the psalmist said, looking at the stars: "what are human beings, that you keep them in mind?" ([Psalm 8:4](owb:PSA.8.4-5)). The answer is that God does.
 
 <!-- essay -->
 
@@ -29,7 +29,7 @@ The Bible is silent. It is focused on God's relationship with humanity and his p
 
 ## Would it diminish us?
 
-Some fear that if we are not alone, we are not special. But the Bible has never based human dignity on our size or our uniqueness in the cosmos. Even in an ancient universe of countless stars, the psalmist marveled that God cares for us: "When I look up at your heavens, which your fingers made, at the moon and stars you have fixed in their places, what are human beings, that you keep them in mind, mere mortals, that you look after them?" ([Psalm 8:3-4](owb:PSA.8.3-4)). Our worth comes from God's love, which is not divided by being shared.
+Some fear that if we are not alone, we are not special. But the Bible has never based human dignity on our size or our uniqueness in the cosmos. Even in an ancient universe of countless stars, the psalmist marveled that God cares for us: "When I look up at your heavens, which your fingers made, at the moon and stars you have fixed in their places, what are human beings, that you keep them in mind, mere mortals, that you look after them?" ([Psalm 8:3-4](owb:PSA.8.4-5)). Our worth comes from God's love, which is not divided by being shared.
 
 ## Hard questions
 
@@ -37,4 +37,4 @@ Some Christians wonder: would other creatures be fallen? Would they need salvati
 
 ## The evidence so far
 
-At present there is no evidence of life beyond Earth. The more we learn about the conditions needed for complex life, the rarer they appear (see [Is the universe fine-tuned for life?](/questions/fine-tuning/)). Whatever the future holds, the heavens will still "tell over and over how glorious God is" ([Psalm 19:1](owb:PSA.19.1)).
+At present there is no evidence of life beyond Earth. The more we learn about the conditions needed for complex life, the rarer they appear (see [Is the universe fine-tuned for life?](/questions/fine-tuning/)). Whatever the future holds, the heavens will still "tell over and over how glorious God is" ([Psalm 19:1](owb:PSA.19.2)).

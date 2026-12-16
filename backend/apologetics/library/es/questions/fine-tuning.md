@@ -3,7 +3,7 @@ title: ¿Está el universo ajustado para la vida?
 summary: Muchas constantes físicas caen dentro de un margen muy estrecho que permite la existencia de la vida. El azar parece increíblemente improbable, y un «multiverso» plantea sus propias preguntas. Un diseñador es una explicación razonable.
 category: science
 order: 40
-passages: ISA.45.18, PSA.19.1, PSA.104.24, COL.1.16-17
+passages: ISA.45.18, PSA.19.2, PSA.104.24, COL.1.16-17
 related: what-caused-the-universe, does-god-exist, science-and-faith, god-of-the-gaps
 ---
 Los físicos han descubierto que los números básicos de la naturaleza, como la fuerza de la gravedad, la constante cosmológica o la relación entre las masas de las partículas, están equilibrados sobre el filo de una navaja. Si fueran un poco distintos, no habría estrellas, ni química, ni vida.
@@ -43,6 +43,6 @@ Los científicos debaten las cifras exactas, pero el panorama general es ampliam
 
 ## Diseño
 
-La explicación más sencilla es que el universo lo hizo una mente que quería la vida. Eso es lo que enseña la Biblia. «Los cielos dicen una y otra vez lo glorioso que es Dios» ([Salmo 19:1](owb:PSA.19.1)). Dios «la formó para que la gente viviera en ella» ([Isaías 45:18](owb:ISA.45.18)). Pablo dice de Cristo: «en Él fue creado todo lo que hay en el cielo y en la tierra... y todas las cosas se mantienen unidas en Él» ([Colosenses 1:16-17](owb:COL.1.16-17)).
+La explicación más sencilla es que el universo lo hizo una mente que quería la vida. Eso es lo que enseña la Biblia. «Los cielos dicen una y otra vez lo glorioso que es Dios» ([Salmo 19:1](owb:PSA.19.2)). Dios «la formó para que la gente viviera en ella» ([Isaías 45:18](owb:ISA.45.18)). Pablo dice de Cristo: «en Él fue creado todo lo que hay en el cielo y en la tierra... y todas las cosas se mantienen unidas en Él» ([Colosenses 1:16-17](owb:COL.1.16-17)).
 
 El ajuste fino no demuestra por sí solo al Dios de la Biblia. Pero junto con el comienzo del universo y otras evidencias, es un fuerte indicio de un Creador (ver [¿Qué causó el universo?](/questions/what-caused-the-universe/)). No es un «hueco» en el conocimiento, sino un descubrimiento de la física moderna (ver [¿No es Dios solo un «Dios de los huecos»?](/questions/god-of-the-gaps/)).

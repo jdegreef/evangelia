@@ -3,7 +3,7 @@ title: Does Genesis conflict with science?
 summary: Christians hold different views on how to read Genesis 1 and on the age of the earth. They agree on what matters most - God made everything, made people in his image, and the world was spoiled by sin.
 category: science
 order: 20
-passages: GEN.1.1, GEN.1.27, PSA.19.1-4, ROM.5.12
+passages: GEN.1.1, GEN.1.27, PSA.19.2-5, ROM.5.12
 related: science-and-faith, miracles, does-god-exist
 ---
 Faithful Christians who believe the Bible is God's word read the opening chapters of Genesis in different ways.
@@ -50,4 +50,4 @@ These are the truths Genesis is most concerned to teach, and none of them is in 
 
 ## Two books
 
-Christians have often spoken of God's "two books": the book of Scripture and the book of nature. "The heavens tell over and over how glorious God is" ([Psalm 19:1](owb:PSA.19.1)). Since both come from the same author, they cannot finally disagree. When they seem to, the problem is with our reading of one or the other, and humility is needed on both sides.
+Christians have often spoken of God's "two books": the book of Scripture and the book of nature. "The heavens tell over and over how glorious God is" ([Psalm 19:1](owb:PSA.19.2)). Since both come from the same author, they cannot finally disagree. When they seem to, the problem is with our reading of one or the other, and humility is needed on both sides.

@@ -3,7 +3,7 @@ title: ¿Apoya la Biblia la esclavitud?
 summary: La Biblia reguló una forma de servidumbre que ya existía, condenó el secuestro y el tráfico de esclavos, y sembró verdades, que todas las personas llevan la imagen de Dios y son uno en Cristo, que los cristianos usaron después para acabar con la esclavitud.
 category: bible
 order: 120
-passages: GEN.1.27, EXO.21.16, 1TI.1.10, GAL.3.28, PHM.1.15-16, EPH.6.9, DEU.23.15-16, 1CO.7.21
+passages: GEN.1.27, EXO.21.16, 1TI.1.10, GAL.3.28, PHM.1.15-16, EPH.6.9, DEU.23.16-17, 1CO.7.21
 related: old-testament-laws, old-testament-violence, christian-hypocrites, women
 ---
 Es una pregunta dolorosa, porque a veces hubo cristianos que usaron la Biblia para defender la esclavitud. Pero una lectura cuidadosa muestra algo distinto.
@@ -20,7 +20,7 @@ Ninguna respuesta honesta puede pasar por alto que algunos cristianos defendiero
 
 ## La esclavitud en el mundo antiguo
 
-La esclavitud existía en casi todas las sociedades antiguas. En Israel, la forma más común era la servidumbre por deudas: quien no podía pagar una deuda trabajaba para su acreedor durante un tiempo limitado. La ley de Moisés la reguló de forma inusualmente humana para la época. Los siervos hebreos debían quedar libres el séptimo año y salir con provisiones. Un esclavo fugitivo no debía ser devuelto a su amo ([Deuteronomio 23:15-16](owb:DEU.23.15-16)). Herir a un esclavo le daba la libertad.
+La esclavitud existía en casi todas las sociedades antiguas. En Israel, la forma más común era la servidumbre por deudas: quien no podía pagar una deuda trabajaba para su acreedor durante un tiempo limitado. La ley de Moisés la reguló de forma inusualmente humana para la época. Los siervos hebreos debían quedar libres el séptimo año y salir con provisiones. Un esclavo fugitivo no debía ser devuelto a su amo ([Deuteronomio 23:15-16](owb:DEU.23.16-17)). Herir a un esclavo le daba la libertad.
 
 Estas leyes no creaban el ideal; limitaban el daño en un mundo caído, como Jesús dijo que las leyes del divorcio fueron una concesión a la dureza del corazón ([Mateo 19:8](owb:MAT.19.8)). No son un modelo para todos los tiempos.
 

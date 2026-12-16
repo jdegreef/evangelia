@@ -3,7 +3,7 @@ title: O que causou o universo?
 summary: Tudo o que começa a existir tem uma causa, e o universo começou a existir. A melhor explicação é uma causa além do espaço, do tempo e da matéria: algo muito parecido com o Deus da Bíblia.
 category: god
 order: 50
-passages: GEN.1.1, HEB.11.3, PSA.19.1, ROM.1.20
+passages: GEN.1.1, HEB.11.3, PSA.19.2, ROM.1.20
 related: does-god-exist, who-made-god, fine-tuning, science-and-faith
 ---
 Um argumento simples, muitas vezes chamado de argumento *kalam*, é assim:

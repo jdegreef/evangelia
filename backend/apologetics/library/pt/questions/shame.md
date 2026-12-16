@@ -3,7 +3,7 @@ title: Deus pode me amar depois do que eu fiz?
 summary: A vergonha nos diz que somos sujos ou quebrados demais para ser amados. O evangelho diz que Deus conhece o pior de nós e nos ama mesmo assim. Jesus levou a nossa vergonha na cruz, e todo aquele que vem a ele é recebido como um filho perdido que volta para casa.
 category: suffering
 order: 130
-passages: LUK.15.21-24, ISA.1.18, ROM.8.1, HEB.12.2, 1TI.1.15, PSA.34.18
+passages: LUK.15.21-24, ISA.1.18, ROM.8.1, HEB.12.2, 1TI.1.15, PSA.34.19
 related: forgiveness, assurance, what-is-sin, good-enough
 ---
 Algumas pessoas carregam um peso secreto: algo que fizeram, ou algo que fizeram com elas, que as faz se sentir sem valor ou impossíveis de amar. Deus pode mesmo amar alguém como eu?
@@ -12,7 +12,7 @@ Algumas pessoas carregam um peso secreto: algo que fizeram, ou algo que fizeram 
 - **Jesus carregou a vergonha por nós.** "Ele suportou uma cruz e considerou a sua vergonha como nada" ([Hebreus 12:2](owb:HEB.12.2)).
 - **Nenhuma condenação.** "Os que estão em Cristo Jesus agora não enfrentam nenhuma sentença de condenação" ([Romanos 8:1](owb:ROM.8.1)).
 - **Você não está longe demais.** Paulo, que tinha perseguido os cristãos, escreveu: "Cristo Jesus veio ao mundo para salvar os pecadores, e eu sou o pior deles" ([1 Timóteo 1:15](owb:1TI.1.15)).
-- **Deus está perto dos quebrantados.** "O SENHOR fica perto dos que têm o coração partido" ([Salmo 34:18](owb:PSA.34.18)).
+- **Deus está perto dos quebrantados.** "O SENHOR fica perto dos que têm o coração partido" ([Salmo 34:18](owb:PSA.34.19)).
 
 <!-- essay -->
 
@@ -30,7 +30,7 @@ A crucificação foi pensada para envergonhar. As vítimas eram despidas e expos
 
 ## Quando a vergonha vem do que os outros fizeram
 
-Nem toda vergonha vem dos nossos próprios erros. Muitas pessoas carregam a vergonha de abusos, rejeições ou humilhações que sofreram. Se esse é o seu caso, ouça isto com clareza: o que fizeram com você não foi culpa sua, e Deus não vê você como sujo. Jesus tocou leprosos, acolheu excluídos e defendeu mulheres que os outros desprezavam. "O SENHOR fica perto dos que têm o coração partido e salva os que têm o espírito esmagado" ([Salmo 34:18](owb:PSA.34.18)). Se você sofreu abuso, por favor, fale com alguém de confiança e, quando necessário, busque ajuda profissional e proteção.
+Nem toda vergonha vem dos nossos próprios erros. Muitas pessoas carregam a vergonha de abusos, rejeições ou humilhações que sofreram. Se esse é o seu caso, ouça isto com clareza: o que fizeram com você não foi culpa sua, e Deus não vê você como sujo. Jesus tocou leprosos, acolheu excluídos e defendeu mulheres que os outros desprezavam. "O SENHOR fica perto dos que têm o coração partido e salva os que têm o espírito esmagado" ([Salmo 34:18](owb:PSA.34.19)). Se você sofreu abuso, por favor, fale com alguém de confiança e, quando necessário, busque ajuda profissional e proteção.
 
 ## Nada está fora do alcance dele
 

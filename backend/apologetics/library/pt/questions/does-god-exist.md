@@ -3,7 +3,7 @@ title: Deus existe?
 summary: O universo teve um começo, está ajustado com precisão para a vida e contém mentes que distinguem o certo do errado. A melhor explicação para as três coisas é Deus.
 category: god
 order: 10
-passages: ROM.1.20, PSA.19.1-4, ACT.17.24-28
+passages: ROM.1.20, PSA.19.2-5, ACT.17.24-28
 related: who-made-god, is-faith-blind, science-and-faith, good-without-god
 ---
 Os cristãos creem que Deus existe, não por um salto no escuro, mas porque o mundo aponta para além de si mesmo.
@@ -17,7 +17,7 @@ Nada disso obriga ninguém a crer, mas, juntas, essas coisas fazem de Deus a exp
 
 <!-- essay -->
 
-Às vezes as pessoas falam como se crer em Deus fosse questão de gosto, como preferir café a chá. Mas a pergunta sobre Deus é uma pergunta sobre o que é real, e merece o mesmo pensamento honesto que dedicamos a qualquer outra coisa importante. A própria Bíblia diz que o mundo não se cala sobre o seu Criador: "Os céus contam sem cessar como Deus é glorioso" ([Salmo 19:1](owb:PSA.19.1)), e o que não se pode ver de Deus, "o Seu poder sem fim e a Sua natureza divina, está claramente à vista, compreendido por meio das coisas que Ele fez" ([Romanos 1:20](owb:ROM.1.20)).
+Às vezes as pessoas falam como se crer em Deus fosse questão de gosto, como preferir café a chá. Mas a pergunta sobre Deus é uma pergunta sobre o que é real, e merece o mesmo pensamento honesto que dedicamos a qualquer outra coisa importante. A própria Bíblia diz que o mundo não se cala sobre o seu Criador: "Os céus contam sem cessar como Deus é glorioso" ([Salmo 19:1](owb:PSA.19.2)), e o que não se pode ver de Deus, "o Seu poder sem fim e a Sua natureza divina, está claramente à vista, compreendido por meio das coisas que Ele fez" ([Romanos 1:20](owb:ROM.1.20)).
 
 ## Por que existe algo em vez de nada?
 

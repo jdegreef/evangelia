@@ -3,14 +3,14 @@ title: E se eu tiver dúvidas?
 summary: A dúvida não é o oposto da fé. Muitas pessoas fiéis na Bíblia duvidaram. Leve as suas perguntas a Deus com honestidade e procure respostas.
 category: life
 order: 40
-passages: MRK.9.24, JHN.20.24-29, PSA.42.5, JUD.1.22
+passages: MRK.9.24, JHN.20.24-29, PSA.42.6, JUD.1.22
 related: is-faith-blind, unanswered-prayer, did-jesus-rise
 ---
 A dúvida faz parte da vida de muitos cristãos, e não é pecado fazer perguntas difíceis.
 
 - **A Bíblia está cheia de pessoas que duvidaram.** Um pai gritou para Jesus: "Eu creio! Socorre a minha falta de fé!" ([Marcos 9:24](owb:MRK.9.24)). Jesus o ajudou.
 - **Jesus foi paciente com Tomé.** Tomé se recusou a crer na ressurreição sem evidências. Jesus apareceu e o convidou a ver e tocar ([João 20:27](owb:JHN.20.27)).
-- **Os Salmos mostram como duvidar bem.** "Por que você está tão abatida, ó minha alma?... Espere em Deus" ([Salmo 42:5](owb:PSA.42.5)). As perguntas honestas são levadas *a* Deus, e não para longe dele.
+- **Os Salmos mostram como duvidar bem.** "Por que você está tão abatida, ó minha alma?... Espere em Deus" ([Salmo 42:5](owb:PSA.42.6)). As perguntas honestas são levadas *a* Deus, e não para longe dele.
 - **Os cristãos são chamados a ser gentis com quem duvida:** "Sejam misericordiosos com alguns que estão vacilando" ([Judas 1:22](owb:JUD.1.22)).
 
 Dê nome à sua dúvida com clareza. Procure boas respostas; este site é um começo. Converse com um cristão maduro em quem você confia. Continue orando, mesmo que seja só: "Deus, se tu estás aí, mostra-te para mim." Fé não é ter certeza de tudo. É confiar naquele que é digno de confiança.
@@ -39,7 +39,7 @@ Ajuda saber que tipo de dúvida você tem.
 
 ## Duvidar bem
 
-O salmista fala consigo mesmo na sua dúvida: "Por que você está tão abatida, ó minha alma? Por que essa agitação dentro de mim? Espere em Deus" ([Salmo 42:5](owb:PSA.42.5)). Ele leva a sua dúvida a Deus, e não para longe dele. Alguns passos práticos:
+O salmista fala consigo mesmo na sua dúvida: "Por que você está tão abatida, ó minha alma? Por que essa agitação dentro de mim? Espere em Deus" ([Salmo 42:5](owb:PSA.42.6)). Ele leva a sua dúvida a Deus, e não para longe dele. Alguns passos práticos:
 
 1. Dê nome à dúvida com clareza. Medos vagos são mais difíceis de enfrentar do que perguntas específicas.
 2. Procure respostas com pessoas que levam a pergunta a sério.

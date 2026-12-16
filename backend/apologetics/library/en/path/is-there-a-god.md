@@ -2,7 +2,7 @@
 title: Is there a God?
 summary: The existence of the universe, its fitness for life and our knowledge of right and wrong all point to a Creator.
 order: 2
-passages: ROM.1.20, PSA.19.1-4
+passages: ROM.1.20, PSA.19.2-5
 related: does-god-exist, who-made-god, science-and-faith, good-without-god
 ---
 Before we ask about Jesus, we need to ask whether there is a God at all. Here are three clues that many people have found convincing. None is a mathematical proof, but together they make a strong case.

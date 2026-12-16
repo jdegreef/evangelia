@@ -3,7 +3,7 @@ title: A Bíblia não está aberta a qualquer interpretação?
 summary: Algumas passagens são difíceis, e os cristãos discordam em alguns detalhes. Mas a mensagem principal da Bíblia é clara, e ela pode ser lida de forma responsável, como qualquer texto. Os seus ensinos centrais são cridos por cristãos em toda parte há dois mil anos.
 category: bible
 order: 150
-passages: 2PE.3.15-16, DEU.29.29, ACT.17.11, EPH.4.4-6
+passages: 2PE.3.15-16, DEU.29.28, ACT.17.11, EPH.4.4-6
 related: how-to-read-the-bible, denominations, bible-contradictions, bible-translations
 ---
 "Essa é só a sua interpretação." É uma resposta comum quando os cristãos citam a Bíblia. Ela é justa?
@@ -11,7 +11,7 @@ related: how-to-read-the-bible, denominations, bible-contradictions, bible-trans
 - **Todo texto precisa ser interpretado,** de uma notícia a um contrato. Isso não significa que todas as interpretações sejam igualmente boas. Podemos perguntar o que o autor quis dizer, no contexto.
 - **A Bíblia admite que algumas partes são difíceis.** Pedro diz que as cartas de Paulo têm "algumas coisas difíceis de entender", que alguns "distorcem" ([2 Pedro 3:16](owb:2PE.3.15-16)). Só é possível distorcer porque existe um sentido verdadeiro para ser distorcido.
 - **A mensagem principal é clara.** Deus nos fez, nós nos afastamos dele, Jesus morreu e ressuscitou para nos salvar, e somos chamados a confiar nele e segui-lo. Cristãos de todas as tradições e de todos os séculos concordaram nesse centro.
-- **Algumas coisas não foram reveladas.** "As coisas encobertas pertencem ao SENHOR, o nosso Deus, mas o que foi revelado pertence a nós" ([Deuteronômio 29:29](owb:DEU.29.29)). A humildade diante do que não é claro nos ajuda a nos apegar firmemente ao que é claro.
+- **Algumas coisas não foram reveladas.** "As coisas encobertas pertencem ao SENHOR, o nosso Deus, mas o que foi revelado pertence a nós" ([Deuteronômio 29:29](owb:DEU.29.28)). A humildade diante do que não é claro nos ajuda a nos apegar firmemente ao que é claro.
 
 <!-- essay -->
 
@@ -35,7 +35,7 @@ Os cristãos discordam em algumas coisas: como batizar, como a igreja deve ser g
 
 ## O claro e o obscuro
 
-Nem todo versículo é igualmente claro, e nem toda pergunta é respondida. "As coisas encobertas pertencem ao SENHOR, o nosso Deus, mas o que foi revelado pertence a nós e aos nossos filhos para sempre" ([Deuteronômio 29:29](owb:DEU.29.29)). Um leitor sábio se apega com firmeza ao que é claro e com humildade ao que não é.
+Nem todo versículo é igualmente claro, e nem toda pergunta é respondida. "As coisas encobertas pertencem ao SENHOR, o nosso Deus, mas o que foi revelado pertence a nós e aos nossos filhos para sempre" ([Deuteronômio 29:29](owb:DEU.29.28)). Um leitor sábio se apega com firmeza ao que é claro e com humildade ao que não é.
 
 ## A verdadeira questão
 

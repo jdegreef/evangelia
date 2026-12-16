@@ -3,7 +3,7 @@ title: How can I trust God when I'm anxious?
 summary: Jesus understands our worries and invites us to bring them to him. He reminds us that our Father knows and cares for us. Trusting God does not mean never feeling anxious; it means taking each worry to him, one day at a time. Practical and medical help can be part of how God helps.
 category: suffering
 order: 150
-passages: MAT.6.25-27, MAT.6.34, PHP.4.6-7, 1PE.5.7, PSA.62.8, JHN.16.33
+passages: MAT.6.25-27, MAT.6.34, PHP.4.6-7, 1PE.5.7, PSA.62.9, JHN.16.33
 related: depression, why-pray, where-is-god-in-suffering, doubt
 ---
 Worry about money, health, family, the future: anxiety is one of the most common struggles of our time. What does faith have to say?
@@ -26,7 +26,7 @@ Jesus is not saying that our needs do not matter. He is saying that we have a Fa
 
 ## Take it to him
 
-Peter wrote: "Do this by throwing every worry you have onto him, because you matter to him" ([1 Peter 5:7](owb:1PE.5.7)). The picture is of throwing a heavy load onto someone stronger. The Psalms say the same: "People, rely on him in every season; empty your hearts out before him. God is our shelter" ([Psalm 62:8](owb:PSA.62.8)).
+Peter wrote: "Do this by throwing every worry you have onto him, because you matter to him" ([1 Peter 5:7](owb:1PE.5.7)). The picture is of throwing a heavy load onto someone stronger. The Psalms say the same: "People, rely on him in every season; empty your hearts out before him. God is our shelter" ([Psalm 62:8](owb:PSA.62.9)).
 
 Paul gives a practical pattern: "Do not worry about anything. Instead, in everything, bring your requests to God through prayer and petition, with thanksgiving. And God's peace, which is beyond all our understanding, will stand guard over your hearts and your minds in Christ Jesus" ([Philippians 4:6-7](owb:PHP.4.6-7)). Name the specific worry. Ask God for help. Thank him for what he has already done. Then let his peace stand guard.
 

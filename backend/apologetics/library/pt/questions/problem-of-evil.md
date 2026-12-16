@@ -18,7 +18,7 @@ E, se não existe Deus, o mal não é realmente "mal", apenas acontecimentos de 
 
 <!-- essay -->
 
-Se você está fazendo esta pergunta porque está sofrendo, vale a pena dizer primeiro: a Bíblia não pede que você finja que está tudo bem. Livros inteiros dela, como Jó e muitos dos Salmos, são gritos honestos de dor. "Até quando, SENHOR? Tu vais me esquecer de uma vez por todas?" ([Salmo 13:1](owb:PSA.13.1)). Deus aguenta as suas perguntas e a sua raiva.
+Se você está fazendo esta pergunta porque está sofrendo, vale a pena dizer primeiro: a Bíblia não pede que você finja que está tudo bem. Livros inteiros dela, como Jó e muitos dos Salmos, são gritos honestos de dor. "Até quando, SENHOR? Tu vais me esquecer de uma vez por todas?" ([Salmo 13:1](owb:PSA.13.2)). Deus aguenta as suas perguntas e a sua raiva.
 
 O que vem a seguir não é uma explicação arrumada que faz a dor ir embora. É um conjunto de razões pelas quais os cristãos creem que Deus é bom mesmo num mundo como o nosso.
 
