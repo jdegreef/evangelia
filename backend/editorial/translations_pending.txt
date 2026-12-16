@@ -125,10 +125,6 @@ hi apologetics/library/hi/questions/why-worship.md
 hi apologetics/library/hi/questions/wishful-thinking.md
 hi apologetics/library/hi/questions/women.md
 hi apologetics/library/hi/questions/wrath.md
-hi content/seed/articles/hi/evangelism-apologetics-discipleship.md
-hi content/seed/articles/hi/isnt-evangelism-pushy.md
-hi content/seed/articles/hi/the-great-commission.md
-hi content/seed/articles/hi/what-happens-in-conversion.md
 hi content/seed/guides/hi/conversation-questions.md
 hi content/seed/guides/hi/easter-invitation.md
 hi content/seed/guides/hi/first-30-days.md
