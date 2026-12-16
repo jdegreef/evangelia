@@ -12,10 +12,16 @@
 	let copied = $state(false);
 	let cardUrl = $state('');
 	let cardFile: File | null = null;
+	let canShare = $state(false);
 
 	$effect(() => {
 		url = window.location.href.split('#')[0];
+		canShare = 'share' in navigator;
 	});
+
+	function share() {
+		navigator.share({ title: resource.title, text: resource.share_text, url }).catch(() => {});
+	}
 	onDestroy(() => cardUrl && URL.revokeObjectURL(cardUrl));
 
 	async function copy() {
@@ -59,16 +65,30 @@
 </script>
 
 <section class="share-tools no-print" aria-label={m.share_tools()}>
-	<a class="button" href={whatsappUrl(resource.share_text, url)} target="_blank" rel="noopener"
-		>{m.share_whatsapp()}</a
-	>
+	{#if canShare}
+		<button class="button" onclick={share}>{m.action_share()}</button>
+	{:else}
+		<a class="button" href={whatsappUrl(resource.share_text, url)} target="_blank" rel="noopener"
+			>{m.share_whatsapp()}</a
+		>
+	{/if}
 	{#if resource.card}
 		<button class="button ghost" onclick={card}>{m.share_card()}</button>
 	{/if}
-	<button class="button ghost" onclick={copy}>{copied ? m.share_copied() : m.share_copy_link()}</button>
-	<button class="button ghost" onclick={() => window.print()}>{m.share_print()}</button>
-	<button class="button ghost" onclick={printTract}>{m.share_print_tract()}</button>
-	<p class="hint">{m.share_print_hint()}</p>
+	<details class="share-tools-more">
+		<summary>{m.share_more_tools()}</summary>
+		<div class="share-tools-menu">
+			{#if canShare}
+				<a class="pill" href={whatsappUrl(resource.share_text, url)} target="_blank" rel="noopener"
+					>{m.share_whatsapp()}</a
+				>
+			{/if}
+			<button class="pill" onclick={copy}>{copied ? m.share_copied() : m.share_copy_link()}</button>
+			<button class="pill" onclick={() => window.print()}>{m.share_print()}</button>
+			<button class="pill" onclick={printTract}>{m.share_print_tract()}</button>
+			<p class="hint">{m.share_print_hint()}</p>
+		</div>
+	</details>
 	{#if cardUrl}
 		<figure class="card-preview">
 			<img src={cardUrl} alt={m.share_card_alt()} width="540" height="540" />
@@ -85,8 +105,43 @@
 		margin-top: 1.5rem;
 		align-items: center;
 	}
+	.share-tools-more {
+		display: contents;
+	}
+	.share-tools-more summary {
+		padding: 8px 4px;
+		list-style: none;
+		color: var(--color-accent);
+		font-weight: 600;
+		cursor: pointer;
+	}
+	.share-tools-more summary::after {
+		content: ' ▾';
+	}
+	.share-tools-more[open] summary::after {
+		content: ' ▴';
+	}
+	.share-tools-more summary::-webkit-details-marker {
+		display: none;
+	}
+	.share-tools-menu {
+		display: flex;
+		flex-basis: 100%;
+		flex-wrap: wrap;
+		gap: 0.5rem;
+		padding-top: 0.25rem;
+	}
+	@media (max-width: 767.98px) {
+		.share-tools > :global(.button) {
+			flex: 1 1 auto;
+			justify-content: center;
+			white-space: nowrap;
+			min-height: 44px;
+		}
+	}
 	.hint {
 		flex-basis: 100%;
+		margin: 0;
 		font-size: 0.8rem;
 		color: var(--color-muted);
 	}

@@ -10,6 +10,8 @@
 	import NewsletterSignup from '$lib/components/NewsletterSignup.svelte';
 	import VerseArt from '$lib/components/VerseArt.svelte';
 	import { watchReveals } from '$lib/reveal';
+	import Icon from '$lib/components/Icon.svelte';
+	import { groupSections, visibleSections, type Group } from '$lib/menu';
 	import SearchDialog from '$lib/components/SearchDialog.svelte';
 	import VersePreview from '$lib/components/VersePreview.svelte';
 	import FeedbackLink from '$lib/components/FeedbackLink.svelte';
@@ -54,18 +56,34 @@
 		install.prompt = null;
 	}
 
-	const nav = [
-		['/testimonies/', m.nav_testimonies],
-		['/questions/', m.nav_questions],
-		['/share/', m.nav_share],
-		['/articles/', m.nav_articles],
-		['/guides/', m.nav_guides],
-		['/courses/', m.nav_courses],
-		['/plans/', m.nav_plans],
-		['/presentations/', m.nav_presentations],
-		['/library/', m.nav_library],
-		['/about/', m.nav_about]
-	] as const;
+	// The sections, grouped, less any that hold nothing yet in this language ($lib/menu).
+	const words: Record<string, [() => string, () => string]> = {
+		questions: [m.nav_questions, m.menu_text_questions],
+		courses: [m.nav_courses, m.menu_text_courses],
+		plans: [m.nav_plans, m.menu_text_plans],
+		articles: [m.nav_articles, m.menu_text_articles],
+		guides: [m.nav_guides, m.menu_text_guides],
+		presentations: [m.nav_presentations, m.menu_text_presentations],
+		library: [m.nav_library, m.menu_text_library],
+		share: [m.share_title, m.menu_text_share],
+		testimonies: [m.nav_testimonies, m.menu_text_testimonies],
+		wall: [m.wall_title, m.menu_text_wall],
+		prayer: [m.prayer_title, m.menu_text_prayer],
+		saved: [m.saved_title, m.menu_text_saved],
+		newsletter: [m.newsletter_title, m.menu_text_newsletter],
+		hubs: [m.hubs_title, m.menu_text_hubs],
+		churches: [m.churches_title, m.menu_text_churches],
+		about: [m.nav_about, m.menu_text_about]
+	};
+	const groupNames: Record<Group, () => string> = {
+		learn: m.menu_group_learn,
+		share: m.menu_group_share,
+		yours: m.menu_group_yours,
+		about: m.menu_group_about
+	};
+	const empty = $derived<string[]>(data.empty ?? []);
+	const nav = $derived(visibleSections(empty).filter((s) => s.primary));
+	const groups = $derived(groupSections(empty));
 	const names: Record<string, string> = { en: 'English', es: 'Español', pt: 'Português' };
 	const here = $derived(deLocalizeHref(page.url.pathname));
 	const embedded = $derived(here.startsWith('/embed/'));
@@ -75,12 +93,41 @@
 	const languages = $derived((page.data as { languages?: string[] }).languages);
 	const switchTo = (locale: string) =>
 		!languages || languages.includes(locale) ? here : here.replace(/[^/]+\/$/, '');
-	// The header's language button goes to the next language in turn, as a
-	// phone's header has room for one button; the footer lists them all.
-	const other = $derived(locales[(locales.indexOf(getLocale()) + 1) % locales.length]);
-
 	let menuOpen = $state(false);
+	let sheet = $state<HTMLDialogElement>();
 	afterNavigate(() => (menuOpen = false));
+	// The menu is a modal sheet: the page behind is inert and does not scroll,
+	// Escape or a tap outside closes it.
+	$effect(() => {
+		if (!sheet) return;
+		if (menuOpen && !sheet.open) sheet.showModal();
+		else if (!menuOpen && sheet.open) sheet.close();
+	});
+	// Search and the menu never show at once.
+	$effect(() => {
+		if (searchUi.open) menuOpen = false;
+	});
+	function search() {
+		menuOpen = false;
+		openSearch();
+	}
+
+	// On a phone the header slims once the page scrolls, to give the reading room.
+	// Reading down the page, the tab bar steps aside (a reading page's own
+	// actions take its place, ActionBar.svelte); scrolling up brings it back.
+	let scrolled = $state(false);
+	let lastY = 0;
+	function onScroll() {
+		const y = window.scrollY;
+		scrolled = y > 40;
+		if (Math.abs(y - lastY) < 8) return;
+		document.documentElement.dataset.scrolling = y > lastY && y > 120 ? 'down' : 'up';
+		lastY = y;
+	}
+	afterNavigate(() => {
+		lastY = 0;
+		document.documentElement.dataset.scrolling = 'up';
+	});
 
 	// Fold the sections into the menu whenever they do not fit on one line.
 	let bar = $state<HTMLElement>();
@@ -96,19 +143,27 @@
 		document.documentElement.style.setProperty('--page-w', `${document.documentElement.clientWidth}px`);
 	onMount(() => {
 		measure();
+		onScroll();
 		window.addEventListener('resize', measure);
+		window.addEventListener('scroll', onScroll, { passive: true });
 		fit();
 		const watch = new ResizeObserver(() => fit());
 		if (bar) watch.observe(bar);
 		return () => {
 			watch.disconnect();
 			window.removeEventListener('resize', measure);
+			window.removeEventListener('scroll', onScroll);
 		};
 	});
 	const ochorus = $derived(getLocale() === 'en' ? `${OCHORUS_URL}/` : `${OCHORUS_URL}/${getLocale()}/`);
 	const ogLocales: Record<string, string> = { en: 'en_US', es: 'es_LA', pt: 'pt_BR' };
 
 	function onKeydown(event: KeyboardEvent) {
+		if (event.key === 'Escape' && menuOpen) {
+			menuOpen = false;
+			document.querySelector<HTMLElement>('.menu-btn')?.focus();
+			return;
+		}
 		if (!searchUi.open && isSearchShortcut(event)) {
 			event.preventDefault();
 			openSearch();
@@ -136,23 +191,22 @@
 	<!-- The church widget's frame ($lib/embed): the card alone. -->
 	{@render children()}
 {:else}
-<header class="site" class:compact>
+<a class="skip-link" href="#main">{m.skip_to_content()}</a>
+
+<header class="site" class:compact class:scrolled>
 	<div class="wrap bar" bind:this={bar}>
 		<a class="brand" href={localizeHref('/')} aria-current={here === '/' ? 'page' : undefined}>
 			<Mark /><span class="brand-name">{m.site_name()}</span>
 		</a>
-		<nav class="primary" class:open={menuOpen} id="site-nav" aria-label={m.nav_main()}>
+		<nav class="primary" aria-label={m.nav_main()}>
 			<ul class="nav-list">
-				{#each nav as [href, label] (href)}
-					<li><a class="nav-link" href={localizeHref(href)} aria-current={current(href)}>{label()}</a></li>
+				{#each nav as section (section.href)}
+					<li>
+						<a class="nav-link" href={localizeHref(section.href)} aria-current={current(section.href)}
+							>{words[section.key][0]()}</a
+						>
+					</li>
 				{/each}
-				<li class="menu-only">
-					{#if auth.user}
-						<button class="nav-link w-full" onclick={signOut}>{m.nav_sign_out()}</button>
-					{:else}
-						<a class="nav-link" href={signInUrl(page.url.pathname)}>{m.nav_sign_in()}</a>
-					{/if}
-				</li>
 			</ul>
 		</nav>
 		<div class="tools">
@@ -163,21 +217,24 @@
 				aria-keyshortcuts="Control+K Meta+K /"
 				aria-label={m.nav_search()}
 				title={`${m.nav_search()} (Ctrl K)`}
-				onclick={() => openSearch()}
-				><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"
-					><circle cx="11" cy="11" r="6.5" /><path d="M16 16l4.5 4.5" /></svg
-				></button
+				onclick={search}><Icon name="search" size={20} /></button
 			>
 			<AppearanceMenu />
-			<a
-				class="tool-btn"
-				href={localizeHref(switchTo(other), { locale: other })}
-				hreflang={other}
-				lang={other}
-				data-sveltekit-reload
-				aria-label={names[other] ?? other}
-				title={names[other] ?? other}><span class="lang-code">{other.toUpperCase()}</span></a
-			>
+			<ul class="lang-switch" aria-label={m.nav_language()}>
+				{#each locales as locale (locale)}
+					<li>
+						<a
+							href={localizeHref(switchTo(locale), { locale })}
+							hreflang={locale}
+							lang={locale}
+							data-sveltekit-reload
+							aria-current={locale === getLocale() ? 'true' : undefined}
+							aria-label={names[locale] ?? locale}
+							title={names[locale] ?? locale}>{locale.toUpperCase()}</a
+						>
+					</li>
+				{/each}
+			</ul>
 			{#if auth.user}
 				<button class="tool-btn signin" onclick={signOut}>{m.nav_sign_out()}</button>
 			{:else}
@@ -186,19 +243,63 @@
 			<button
 				class="tool-btn menu-btn"
 				aria-expanded={menuOpen}
-				aria-controls="site-nav"
+				aria-controls="site-menu"
 				aria-label={m.nav_menu()}
-				onclick={() => (menuOpen = !menuOpen)}
+				onclick={() => (menuOpen = !menuOpen)}><Icon name="more" size={22} /></button
 			>
-				<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true">
-					{#if menuOpen}<path d="M6 6l12 12M18 6L6 18" />{:else}<path d="M4 7h16M4 12h16M4 17h16" />{/if}
-				</svg>
-			</button>
 		</div>
 	</div>
 </header>
 
-<main class="wrap">
+<!-- The menu: the sections in groups, each with a line on what it holds. A
+     sheet from the bottom on a phone, a panel under the header elsewhere. -->
+<dialog
+	class="menu-sheet"
+	id="site-menu"
+	aria-label={m.nav_menu()}
+	bind:this={sheet}
+	onclose={() => (menuOpen = false)}
+	onclick={(e) => e.target === sheet && (menuOpen = false)}
+>
+	<div class="menu-body">
+		<div class="menu-top">
+			<h2>{m.nav_menu()}</h2>
+			<button type="button" class="tool-btn" aria-label={m.menu_close()} onclick={() => (menuOpen = false)}
+				><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"
+					><path d="M6 6l12 12M18 6L6 18" /></svg
+				></button
+			>
+		</div>
+		{#each groups as { group, sections } (group)}
+			<section class="menu-group" aria-labelledby="menu-{group}">
+				<h3 id="menu-{group}">{groupNames[group]()}</h3>
+				<ul>
+					{#each sections as section (section.href)}
+						<li>
+							<a class="menu-item" href={localizeHref(section.href)} aria-current={current(section.href)}>
+								<Icon name={section.icon} size={20} />
+								<span class="menu-item-text">
+									<span class="menu-item-title">{words[section.key][0]()}</span>
+									<span class="menu-item-line">{words[section.key][1]()}</span>
+								</span>
+							</a>
+						</li>
+					{/each}
+				</ul>
+			</section>
+		{/each}
+		<div class="menu-foot">
+			{#if auth.user}
+				<button type="button" class="button ghost" onclick={signOut}>{m.nav_sign_out()}</button>
+			{:else}
+				<a class="button" href={signInUrl(page.url.pathname)}>{m.nav_sign_in()}</a>
+			{/if}
+			{#if askOn}<a class="button ghost" href={localizeHref('/ask/')}>{m.assistant_title()}</a>{/if}
+		</div>
+	</div>
+</dialog>
+
+<main class="wrap" id="main" tabindex="-1">
 	{@render children()}
 	<FeedbackLink />
 </main>
@@ -216,21 +317,21 @@
 				<a class="brand" href={localizeHref('/')}><Mark /><span class="brand-name">{m.site_name()}</span></a>
 				<p>{m.site_tagline()}</p>
 			</div>
-			<nav aria-labelledby="foot-learn">
-				<h2 id="foot-learn">{m.footer_learn()}</h2>
-				<ul>
-					{#each nav as [href, label] (href)}<li><a href={localizeHref(href)}>{label()}</a></li>{/each}
-					<li><button type="button" class="foot-link" onclick={() => openSearch()}>{m.nav_search()}</button></li>
-					{#if askOn}<li><a href={localizeHref('/ask/')}>{m.assistant_title()}</a></li>{/if}
-					<li><a href={localizeHref('/newsletter/')}>{m.newsletter_title()}</a></li>
-					<li><a href={localizeHref('/saved/')}>{m.saved_title()}</a></li>
-					<li><a href={localizeHref('/churches/')}>{m.churches_title()}</a></li>
-					<li><a href={localizeHref('/for/')}>{m.hubs_title()}</a></li>
-					<li><a href={localizeHref('/settings/')}>{m.appearance_title()}</a></li>
-					<li><a href={localizeHref('/style-guide/')}>{m.style_guide_title()}</a></li>
-					{#if install.prompt}<li><button type="button" class="foot-link" onclick={installApp}>{m.install_app()}</button></li>{/if}
-				</ul>
-			</nav>
+			{#each groups as { group, sections } (group)}
+				<nav aria-labelledby="foot-{group}">
+					<h2 id="foot-{group}">{groupNames[group]()}</h2>
+					<ul>
+						{#each sections as section (section.href)}<li><a href={localizeHref(section.href)}>{words[section.key][0]()}</a></li>{/each}
+						{#if group === 'yours'}
+							<li><button type="button" class="foot-link" onclick={() => openSearch()}>{m.nav_search()}</button></li>
+							{#if askOn}<li><a href={localizeHref('/ask/')}>{m.assistant_title()}</a></li>{/if}
+							<li><a href={localizeHref('/settings/')}>{m.appearance_title()}</a></li>
+							<li><a href={localizeHref('/style-guide/')}>{m.style_guide_title()}</a></li>
+							{#if install.prompt}<li><button type="button" class="foot-link" onclick={installApp}>{m.install_app()}</button></li>{/if}
+						{/if}
+					</ul>
+				</nav>
+			{/each}
 			<nav aria-labelledby="foot-family">
 				<h2 id="foot-family">{m.footer_family()}</h2>
 				<ul>
@@ -262,6 +363,17 @@
 		</div>
 	</div>
 </footer>
+
+<!-- On a phone the main sections sit at the bottom, in reach of a thumb. -->
+<nav class="tabbar" aria-label={m.nav_tabs()}>
+	<a href={localizeHref('/')} aria-current={here === '/' ? 'page' : undefined}><Icon name="home" size={22} /><span>{m.nav_home()}</span></a>
+	<a href={localizeHref('/questions/')} aria-current={current('/questions/')}><Icon name="questions" size={22} /><span>{m.nav_questions()}</span></a>
+	<a href={localizeHref('/share/')} aria-current={current('/share/')}><Icon name="share" size={22} /><span>{m.nav_share()}</span></a>
+	<button type="button" aria-haspopup="dialog" onclick={search}><Icon name="search" size={22} /><span>{m.nav_search()}</span></button>
+	<button type="button" aria-haspopup="dialog" aria-expanded={menuOpen} aria-controls="site-menu" onclick={() => (menuOpen = !menuOpen)}
+		><Icon name="more" size={22} /><span>{m.nav_more()}</span></button
+	>
+</nav>
 
 <SearchDialog />
 <VersePreview />

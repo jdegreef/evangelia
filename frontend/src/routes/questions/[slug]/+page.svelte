@@ -7,6 +7,8 @@
 	import ReadingProgress from '$lib/components/ReadingProgress.svelte';
 	import { readingMinutes } from '$lib/reading';
 	import ShareBar from '$lib/components/ShareBar.svelte';
+	import ActionBar from '$lib/components/ActionBar.svelte';
+	import { nestHeadings, renderMarkdown, sectionsOf } from '$lib/markdown';
 	import { page } from '$app/state';
 	import { SITE_URL } from '$lib/config';
 	import { m } from '$lib/paraglide/messages';
@@ -19,6 +21,9 @@
 	const minutes = $derived(readingMinutes(q.short_answer, q.body ?? ''));
 	const category = $derived(CATEGORIES.find(([c]) => c === q.category)?.[1]);
 	const video = $derived(q.video_url ? videoEmbedUrl(q.video_url) : null);
+	const sections = $derived(
+		q.body ? sectionsOf(nestHeadings(renderMarkdown(q.body, getLocale(), localizeHref))) : []
+	);
 </script>
 
 <Seo
@@ -41,6 +46,17 @@
 		</p>
 	</header>
 
+	{#if sections.length > 1}
+		<nav class="toc no-print" aria-label={m.toc_title()}>
+			<ul class="pill-row">
+				<li><a class="pill" href="#short-answer">{m.short_answer()}</a></li>
+				{#each sections as s (s.id)}
+					<li><a class="pill" href="#{s.id}">{s.title}</a></li>
+				{/each}
+			</ul>
+		</nav>
+	{/if}
+
 	{#if video}
 		<div class="mb-8 aspect-video overflow-hidden rounded-[12px] bg-surface-2">
 			<iframe
@@ -62,7 +78,7 @@
 	{#if q.body}
 		<section class="mt-10" aria-labelledby="long-answer">
 			<h2 id="long-answer" class="font-serif text-2xl font-semibold">{m.long_answer()}</h2>
-			<Prose source={q.body} dropcap />
+			<Prose source={q.body} dropcap nested />
 		</section>
 	{/if}
 
@@ -72,4 +88,5 @@
 		{m.ask_still()} <a href={localizeHref('/questions/ask/')}>{m.ask_title()}</a>
 	</p>
 	<ShareBar url={SITE_URL + page.url.pathname} title={q.title} heading={m.share_page_heading()} message={m.share_page_message()} />
+	<ActionBar url={SITE_URL + page.url.pathname} title={q.title} message={m.share_page_message()} />
 </article>

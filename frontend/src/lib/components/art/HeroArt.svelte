@@ -9,7 +9,7 @@
 			<stop offset="1" class="sun-glow" stop-opacity="0" />
 		</radialGradient>
 	</defs>
-	<circle cx="720" cy="230" r="230" fill="url(#hero-sun-glow)" />
+	<circle class="glow" cx="720" cy="230" r="230" fill="url(#hero-sun-glow)" />
 	<g class="rays">
 		{#each Array.from({ length: 13 }, (_, i) => -84 + i * 14) as angle (angle)}
 			<path d="M720 230 L720 -40" transform="rotate({angle} 720 230)" />
