@@ -130,16 +130,6 @@ id content/seed/articles/id/evangelism-apologetics-discipleship.md
 id content/seed/articles/id/isnt-evangelism-pushy.md
 id content/seed/articles/id/the-great-commission.md
 id content/seed/articles/id/what-happens-in-conversion.md
-id content/seed/guides/id/conversation-questions.md
-id content/seed/guides/id/easter-invitation.md
-id content/seed/guides/id/first-30-days.md
-id content/seed/guides/id/i-want-to-follow-jesus.md
-id content/seed/guides/id/introverts.md
-id content/seed/guides/id/invite-to-church.md
-id content/seed/guides/id/scared-to-share.md
-id content/seed/guides/id/use-evangelia-with-a-friend.md
-id content/seed/guides/id/whatsapp-and-social-media.md
-id content/seed/guides/id/write-your-3-minute-story.md
 id learn/seed/30-day-sharing-challenge.id.toml
 id learn/seed/evangelism-in-acts.id.toml
 id learn/seed/first-steps.id.toml
