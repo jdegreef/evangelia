@@ -8,7 +8,13 @@ from django.utils.html import format_html_join
 
 from .workflow import can_publish
 
-LANGUAGE_NAMES = {"en": "English", "es": "Spanish", "pt": "Portuguese", "fr": "French"}
+LANGUAGE_NAMES = {
+    "en": "English",
+    "es": "Spanish",
+    "pt": "Portuguese",
+    "fr": "French",
+    "id": "Indonesian",
+}
 
 
 def _name(code: str) -> str:

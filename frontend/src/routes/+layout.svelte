@@ -84,7 +84,7 @@
 	const empty = $derived<string[]>(data.empty ?? []);
 	const nav = $derived(visibleSections(empty).filter((s) => s.primary));
 	const groups = $derived(groupSections(empty));
-	const names: Record<string, string> = { en: 'English', es: 'Español', pt: 'Português', fr: 'Français' };
+	const names: Record<string, string> = { en: 'English', es: 'Español', pt: 'Português', fr: 'Français', id: 'Bahasa Indonesia' };
 	const here = $derived(deLocalizeHref(page.url.pathname));
 	const embedded = $derived(here.startsWith('/embed/'));
 	const current = (href: string) => (here.startsWith(href) ? 'page' : undefined);
@@ -156,7 +156,7 @@
 		};
 	});
 	const ochorus = $derived(getLocale() === 'en' ? `${OCHORUS_URL}/` : `${OCHORUS_URL}/${getLocale()}/`);
-	const ogLocales: Record<string, string> = { en: 'en_US', es: 'es_LA', pt: 'pt_BR', fr: 'fr_FR' };
+	const ogLocales: Record<string, string> = { en: 'en_US', es: 'es_LA', pt: 'pt_BR', fr: 'fr_FR', id: 'id_ID' };
 
 	function onKeydown(event: KeyboardEvent) {
 		if (event.key === 'Escape' && menuOpen) {
