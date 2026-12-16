@@ -2,10 +2,6 @@
 
 
 # Swahili, being translated (claude/add-swahili)
-sw apologetics/library/sw/questions/apostles-martyrs.md
-sw apologetics/library/sw/questions/are-the-gospels-reliable.md
-sw apologetics/library/sw/questions/assurance.md
-sw apologetics/library/sw/questions/baptism.md
 sw apologetics/library/sw/questions/become-a-christian.md
 sw apologetics/library/sw/questions/bible-contradictions.md
 sw apologetics/library/sw/questions/bible-translations.md
