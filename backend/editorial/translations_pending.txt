@@ -14,12 +14,6 @@ hi apologetics/library/hi/evidence/historical-sources.md
 hi apologetics/library/hi/evidence/manuscripts.md
 hi apologetics/library/hi/evidence/prophecy.md
 hi apologetics/library/hi/glossary.md
-hi apologetics/library/hi/path/can-i-trust-the-bible.md
-hi apologetics/library/hi/path/did-he-rise.md
-hi apologetics/library/hi/path/honest-questions.md
-hi apologetics/library/hi/path/is-there-a-god.md
-hi apologetics/library/hi/path/what-it-means.md
-hi apologetics/library/hi/path/who-is-jesus.md
 hi apologetics/library/hi/questions/age-of-the-earth.md
 hi apologetics/library/hi/questions/aliens.md
 hi apologetics/library/hi/questions/all-religions-same.md
