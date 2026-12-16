@@ -1,11 +1,5 @@
 # Translations still to write. See editorial/translations.py.
 
 # French questions, being translated (claude/add-french)
-fr apologetics/library/fr/questions/why-did-jesus-die.md
-fr apologetics/library/fr/questions/why-is-god-hidden.md
-fr apologetics/library/fr/questions/why-pray.md
-fr apologetics/library/fr/questions/why-the-resurrection-matters.md
-fr apologetics/library/fr/questions/why-worship.md
-fr apologetics/library/fr/questions/wishful-thinking.md
 fr apologetics/library/fr/questions/women.md
 fr apologetics/library/fr/questions/wrath.md
