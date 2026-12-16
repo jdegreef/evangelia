@@ -25,6 +25,8 @@
 	let website = $state('');
 	let phase = $state<'idle' | 'sending' | 'sent' | 'error'>('idle');
 	const id = $props.id();
+	// On a phone the two halves are tabs: pray for others first, or ask.
+	let tab = $state<'pray' | 'ask'>('pray');
 
 	onMount(async () => {
 		try {
@@ -36,6 +38,7 @@
 			const response = await fetch(`${API_BASE_URL}/api/prayer/?language=${getLocale()}`);
 			if (!response.ok) throw new Error(String(response.status));
 			rows = (await response.json()).results;
+			if (!rows?.length) tab = 'ask';
 		} catch {
 			failed = true;
 		}
@@ -64,8 +67,17 @@
 
 <PageHead title={m.wall_title()} dek={m.wall_intro()} eyebrow={m.nav_share()} />
 
+<div class="wall-tabs pill-row" role="tablist" aria-label={m.wall_title()}>
+	<button type="button" class="pill" role="tab" aria-selected={tab === 'pray'} aria-controls={`${id}-wall-panel`} onclick={() => (tab = 'pray')}
+		>{m.wall_list_title()}</button
+	>
+	<button type="button" class="pill" role="tab" aria-selected={tab === 'ask'} aria-controls={`${id}-ask-panel`} onclick={() => (tab = 'ask')}
+		>{m.wall_ask_title()}</button
+	>
+</div>
+
 <div class="wall-layout">
-	<section class="card ask" aria-labelledby={`${id}-ask`}>
+	<section class="card ask" class:tab-hidden={tab !== 'ask'} id={`${id}-ask-panel`} aria-labelledby={`${id}-ask`}>
 		<h2 id={`${id}-ask`} class="font-display text-h3">{m.wall_ask_title()}</h2>
 		{#if phase === 'sent'}
 			<p class="mt-3" role="status">{m.wall_ask_thanks()}</p>
@@ -94,7 +106,7 @@
 		{/if}
 	</section>
 
-	<section aria-labelledby={`${id}-wall`}>
+	<section class:tab-hidden={tab !== 'pray'} id={`${id}-wall-panel`} aria-labelledby={`${id}-wall`}>
 		<h2 id={`${id}-wall`} class="font-display text-h3">{m.wall_list_title()}</h2>
 		{#if failed}
 			<p class="text-muted mt-3">{m.wall_offline()}</p>
@@ -138,6 +150,24 @@
 </div>
 
 <style>
+	.wall-tabs {
+		display: none;
+	}
+	@media (max-width: 767.98px) {
+		.wall-tabs {
+			display: flex;
+			gap: 8px;
+			margin-bottom: 1.25rem;
+		}
+		.wall-tabs [aria-selected='true'] {
+			border-color: var(--color-accent);
+			background: var(--color-accent);
+			color: var(--color-accent-contrast);
+		}
+		.tab-hidden {
+			display: none;
+		}
+	}
 	.wall-layout {
 		display: grid;
 		gap: 2rem;

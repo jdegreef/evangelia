@@ -1,9 +1,14 @@
 <script lang="ts">
-	import { renderMarkdown } from '$lib/markdown';
+	import { nestHeadings, renderMarkdown } from '$lib/markdown';
 	import { getLocale, localizeHref } from '$lib/paraglide/runtime';
 
-	let { source, dropcap = false }: { source: string; dropcap?: boolean } = $props();
-	const html = $derived(renderMarkdown(source, getLocale(), (href) => localizeHref(href)));
+	// `nested`: the text sits under a heading of the page's own, so its headings
+	// move down a level and get anchors ($lib/markdown nestHeadings).
+	let { source, dropcap = false, nested = false }: { source: string; dropcap?: boolean; nested?: boolean } = $props();
+	const html = $derived.by(() => {
+		const out = renderMarkdown(source, getLocale(), (href) => localizeHref(href));
+		return nested ? nestHeadings(out) : out;
+	});
 </script>
 
 <div class="reading" class:dropcap>{@html html}</div>

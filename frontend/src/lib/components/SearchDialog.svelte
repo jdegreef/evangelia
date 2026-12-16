@@ -5,11 +5,21 @@
 	// arrow keys move through them and Enter opens one.
 	import { tick } from 'svelte';
 	import { goto } from '$app/navigation';
-	import { search } from '$lib/api';
+	import { listQuestions, search } from '$lib/api';
+	import { askEnabled } from '$lib/ask';
 	import { m } from '$lib/paraglide/messages';
 	import { getLocale, localizeHref } from '$lib/paraglide/runtime';
 	import { formatRef, owbUrl } from '$lib/scripture';
-	import { closeSearch, groupHits, searchUi, type Hit } from '$lib/searchUi.svelte';
+	import {
+		addRecent,
+		closeSearch,
+		groupHits,
+		highlight,
+		readRecent,
+		searchUi,
+		storeRecent,
+		type Hit
+	} from '$lib/searchUi.svelte';
 	import type { SearchResponse } from '$lib/types';
 
 	const DEBOUNCE_MS = 180;
@@ -70,8 +80,42 @@
 		// A reference typed on purpose ("John 3:16") comes first.
 		return passage ? [...bible, ...site] : [...site, ...bible];
 	});
-	const groups = $derived(groupHits(hits));
-	const indexOf = (hit: Hit) => hits.indexOf(hit);
+	// A kind picked from the chips over the results narrows them to that kind.
+	let only = $state('all');
+	const allGroups = $derived(groupHits(hits));
+	const shown = $derived(only === 'all' ? hits : hits.filter((h) => h.kind === only));
+	const groups = $derived(groupHits(shown));
+	const indexOf = (hit: Hit) => shown.indexOf(hit);
+
+	// Before anything is typed: the reader's recent searches, a few to try and
+	// some good first questions, so search never opens on a blank page.
+	const STARTERS = ['does-god-exist', 'did-jesus-rise', 'problem-of-evil', 'has-the-bible-changed', 'shame'];
+	let recent = $state<string[]>([]);
+	let starters = $state<{ slug: string; title: string }[]>([]);
+	const tries = $derived(m.search_try_terms().split('|'));
+	let startersAsked = false;
+	$effect(() => {
+		if (!searchUi.open) return;
+		recent = readRecent();
+		if (startersAsked) return;
+		startersAsked = true;
+		listQuestions(fetch).then((all) => {
+			const bySlug = new Map(all.map((q) => [q.slug, q]));
+			starters = STARTERS.map((s) => bySlug.get(s)).filter((q) => q !== undefined);
+		});
+	});
+	function remember() {
+		recent = addRecent(recent, searchUi.query);
+		storeRecent(recent);
+	}
+	function clearRecent() {
+		recent = [];
+		storeRecent([]);
+	}
+	function fill(q: string) {
+		searchUi.query = q;
+		input?.focus();
+	}
 
 	// Open and close the native dialog with the shared state.
 	$effect(() => {
@@ -103,6 +147,7 @@
 			failed = found === null;
 			loading = false;
 			active = 0;
+			only = 'all';
 		}, DEBOUNCE_MS);
 		return () => clearTimeout(timer);
 	});
@@ -116,7 +161,22 @@
 		tick().then(() => document.getElementById(`search-hit-${active}`)?.scrollIntoView({ block: 'nearest' }));
 	}
 
+	// Ask Evangelia, offered under the results once the API says it is on.
+	let askOn = $state(false);
+	$effect(() => {
+		if (searchUi.open) askEnabled().then((on) => (askOn = on));
+	});
+
+	async function askInstead(event: MouseEvent) {
+		event.preventDefault();
+		const q = searchUi.query.trim();
+		closeSearch();
+		await tick();
+		await goto(`${localizeHref('/ask/')}?q=${encodeURIComponent(q)}`);
+	}
+
 	async function choose(hit: Hit) {
+		remember();
 		closeSearch();
 		if (hit.external) window.open(hit.href, '_blank', 'noopener');
 		else await goto(hit.href);
@@ -129,18 +189,18 @@
 			closeSearch();
 			return;
 		}
-		if (!hits.length) return;
+		if (!shown.length) return;
 		if (event.key === 'ArrowDown') {
 			event.preventDefault();
-			active = (active + 1) % hits.length;
+			active = (active + 1) % shown.length;
 			scrollActive();
 		} else if (event.key === 'ArrowUp') {
 			event.preventDefault();
-			active = (active - 1 + hits.length) % hits.length;
+			active = (active - 1 + shown.length) % shown.length;
 			scrollActive();
 		} else if (event.key === 'Enter') {
 			event.preventDefault();
-			choose(hits[active]);
+			choose(shown[active]);
 		}
 	}
 
@@ -169,9 +229,9 @@
 				placeholder={m.search_placeholder()}
 				aria-label={m.search_title()}
 				role="combobox"
-				aria-expanded={hits.length > 0}
+				aria-expanded={shown.length > 0}
 				aria-controls="search-hits"
-				aria-activedescendant={hits.length ? `search-hit-${active}` : undefined}
+				aria-activedescendant={shown.length ? `search-hit-${active}` : undefined}
 				aria-autocomplete="list"
 				autocomplete="off"
 				spellcheck="false"
@@ -189,12 +249,67 @@
 				{#if loading}{m.search_loading()}{:else if results}{m.search_count({ count: hits.length })}{/if}
 			</p>
 			{#if !searchUi.query.trim()}
-				<p class="search-hint">{m.search_intro()}</p>
+				<div class="search-start">
+					{#if recent.length}
+						<section aria-labelledby="search-recent">
+							<div class="search-start-head">
+								<h3 id="search-recent">{m.search_recent()}</h3>
+								<button type="button" class="search-text-btn" onclick={clearRecent}>{m.search_recent_clear()}</button>
+							</div>
+							<ul class="search-recent">
+								{#each recent as q (q)}
+									<li><button type="button" onclick={() => fill(q)}>{q}</button></li>
+								{/each}
+							</ul>
+						</section>
+					{/if}
+					<section aria-labelledby="search-try">
+						<h3 id="search-try">{m.search_try()}</h3>
+						<ul class="search-tries">
+							{#each tries as q (q)}<li><button type="button" class="pill" onclick={() => fill(q)}>{q}</button></li>{/each}
+						</ul>
+					</section>
+					{#if starters.length}
+						<section aria-labelledby="search-starters">
+							<h3 id="search-starters">{m.search_start()}</h3>
+							<ul class="search-starters">
+								{#each starters as q (q.slug)}
+									<li>
+										<a
+											href={localizeHref(`/questions/${q.slug}/`)}
+											onclick={(event) => {
+												event.preventDefault();
+												closeSearch();
+												goto(localizeHref(`/questions/${q.slug}/`));
+											}}>{q.title}</a
+										>
+									</li>
+								{/each}
+							</ul>
+						</section>
+					{/if}
+					<p class="search-hint">{m.search_intro()}</p>
+				</div>
 			{:else if failed}
 				<p class="search-hint">{m.search_failed()}</p>
 			{:else if empty}
 				<p class="search-hint">{m.search_none({ query: searchUi.query.trim() })}</p>
 			{:else if results}
+				<div class="search-filters">
+					<p class="search-count">{m.search_count({ count: hits.length })}</p>
+					{#if allGroups.length > 1}
+						<ul class="search-chips" aria-label={m.search_filter()}>
+							<li><button type="button" class="pill" aria-pressed={only === 'all'} onclick={() => ((only = 'all'), (active = 0))}>{m.search_filter_all()}</button></li>
+							{#each allGroups as g (g.kind)}
+								<li>
+									<button type="button" class="pill" aria-pressed={only === g.kind} onclick={() => ((only = g.kind), (active = 0))}
+										>{kindLabel(g.kind)} <span class="search-chip-n">{g.hits.length}</span></button
+									>
+								</li>
+							{/each}
+						</ul>
+					{/if}
+				</div>
 				<div id="search-hits" role="listbox" aria-label={m.search_title()} class:stale={loading}>
 					{#each groups as group (group.kind)}
 						<div role="group" aria-labelledby={`search-group-${group.kind}`} class="search-group">
@@ -216,8 +331,12 @@
 									}}
 									onmousemove={() => (active = i)}
 								>
-									<span class="search-hit-title">{hit.title}</span>
-									{#if hit.summary}<span class="search-hit-summary" class:verse={hit.kind === 'bible'}>{hit.summary}</span>{/if}
+									<span class="search-hit-title"
+										>{#each highlight(hit.title, searchUi.query) as part, n (n)}{#if part.hit}<mark>{part.text}</mark>{:else}{part.text}{/if}{/each}</span
+									>
+									{#if hit.summary}<span class="search-hit-summary" class:verse={hit.kind === 'bible'}
+											>{#each highlight(hit.summary, searchUi.query) as part, n (n)}{#if part.hit}<mark>{part.text}</mark>{:else}{part.text}{/if}{/each}</span
+										>{/if}
 								</a>
 							{/each}
 						</div>
@@ -235,6 +354,9 @@
 						</div>
 					{/each}
 				</div>
+			{/if}
+			{#if askOn && searchUi.query.trim().length >= 3 && (results || failed)}
+				<a class="search-ask" href={localizeHref('/ask/')} onclick={askInstead}>{m.assistant_in_search({ query: searchUi.query.trim() })}</a>
 			{/if}
 		</div>
 

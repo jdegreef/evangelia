@@ -13,10 +13,10 @@ and its accounts), [Logia](https://logia.faith) and Ochorus (its stack).
 
 | Path | Holds |
 |---|---|
-| `backend/` | Django + DRF API on Render Postgres. Apps: `content` (topics, articles, guides, testimonies), `search` (site search and sitemap), `newsletter` (the weekly email), `share` (gospel presentations, conversation guides and next steps for new believers, seeded from `share/seed/`), `learn` (courses, reading plans, presentations, progress, certificates), `editorial` (publishing, translations, admin sign-in), `scripture` (the bundled Open Word Bible), `accounts` (sign-in through Open Word Bible), `common` (health, deploy) |
+| `backend/` | Django + DRF API on Render Postgres. Apps: `content` (topics, articles, guides, testimonies), `search` (site search and sitemap), `newsletter` (the weekly email), `share` (gospel presentations, conversation guides and next steps for new believers, seeded from `share/seed/`), `learn` (courses, reading plans, presentations, progress, certificates), `editorial` (publishing, translations, admin sign-in), `scripture` (the bundled Open Word Bible), `accounts` (sign-in through Open Word Bible), `ask` (Ask Evangelia, the assistant that answers from the site's pages), `common` (health, deploy) |
 | `frontend/` | SvelteKit static site, prerendered for search; Paraglide interface text in `messages/<locale>.json` |
 | `render.yaml` | Render blueprint: database, API, site |
-| `docs/` | `deploy.md` (Render + Cloudflare), `accounts.md` (sign-in), `testimonies.md` (editors' guide to testimonies), `testimony-outreach.md` and `.es.md` (the kit for gathering testimonies: messages, interviews, consent), `reader-questions.md` ("Ask a question" and its queue), `share-your-faith-course.md` (the first course's lessons), `seo.md` (search, sitemap, social cards), `photos.md` (licensed photos and their credits), `email.md` (weekly email), `analytics.md`, `learning.md` (courses, plans, presentations, editorial workflow) |
+| `docs/` | `deploy.md` (Render + Cloudflare), `accounts.md` (sign-in), `testimonies.md` (editors' guide to testimonies), `testimony-outreach.md` and `.es.md` (the kit for gathering testimonies: messages, interviews, consent), `reader-questions.md` ("Ask a question" and its queue), `share-your-faith-course.md` (the first course's lessons), `seo.md` (search, sitemap, social cards), `photos.md` (licensed photos and their credits), `email.md` (weekly email), `analytics.md`, `learning.md` (courses, plans, presentations, editorial workflow), `ask.md` (Ask Evangelia, the AI assistant: turning it on, limits, cost) |
 
 ## Local development
 
@@ -72,6 +72,7 @@ All reads take `?language=en|es|pt`.
 - `GET /api/search/?q=` (every registered content type, plus Scripture), `/api/search/sitemap/`
 - `POST /api/newsletter/{subscribe,confirm,unsubscribe}/`
 - `GET /api/me/` (signed in)
+- `GET /api/ask/` (`{enabled}`), `POST /api/ask/` `{question, language}` (Ask Evangelia; docs/ask.md)
 - `GET /api/health/`
 
 ## Licence

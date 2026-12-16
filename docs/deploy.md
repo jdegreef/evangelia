@@ -39,7 +39,31 @@ Later, as on Open Word Bible (`docs/cloudflare.md` there), the static site can
 move from Render to Cloudflare Workers static assets, deployed by CI, which
 removes Render's bandwidth charge altogether.
 
-## 4. Open Word Bible
+## 4. Keeping the site in step with the API
+
+The site is prerendered from `api.evangelia.life` when it builds.
+
+- Before `vite build`, `frontend/scripts/check-api.mjs` waits (up to about
+  five minutes) for the API to answer with content. If it never does, the
+  build fails and Render keeps the last good version live, so the site is
+  never replaced by empty pages.
+- Render rebuilds `evangelia-web` by itself only when `frontend/` changes. So
+  that new seed content (questions, courses, share guides) reaches the site,
+  the API's release command calls `evangelia-web`'s deploy hook: copy it from
+  Render → evangelia-web → Settings → Deploy Hook into `WEB_DEPLOY_HOOK_URL`
+  on `evangelia-api`.
+
+### When the site shows no content
+
+1. Open `https://api.evangelia.life/api/health/`. It should say `{"ok": true}`.
+   If the name does not resolve, the Cloudflare CNAME `api` →
+   `evangelia-api.onrender.com` is missing (step 3), or the custom domain is not
+   yet verified on Render (step 2).
+2. If the API answers, look at `evangelia-api`'s latest deploy log for the
+   release command (`load_apologetics`, `load_learning_seed`…).
+3. Then Render → evangelia-web → Manual Deploy → Deploy latest commit.
+
+## 5. Open Word Bible
 
 Sign-in needs Evangelia registered as a partner site on Open Word Bible
 (docs/accounts.md).
