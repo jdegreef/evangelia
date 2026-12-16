@@ -3,7 +3,7 @@ title: Crer em Deus não é como crer em fadas?
 summary: As fadas seriam mais uma coisa dentro do universo, e não há evidência delas. Deus é a explicação de por que existe um universo, e o cristianismo se apoia em acontecimentos públicos da história.
 category: god
 order: 110
-passages: GEN.1.1, ROM.1.20, PSA.19.1, 1CO.15.6, ACT.26.26
+passages: GEN.1.1, ROM.1.20, PSA.19.2, 1CO.15.6, ACT.26.26
 related: does-god-exist, what-caused-the-universe, is-faith-blind, did-jesus-rise
 ---
 Alguns céticos dizem: "Você não crê em Zeus, em Thor nem no Monstro de Espaguete Voador. Eu só vou um deus além." Mas Deus não é esse tipo de coisa.
@@ -26,7 +26,7 @@ O Deus da Bíblia não é a maior coisa do universo. Ele é a razão de existir 
 
 ## Motivos, e não desejos
 
-Não temos motivo nenhum para pensar que as fadas existem, e temos bons motivos para pensar que não: nenhum vestígio, nenhuma necessidade delas em explicação alguma. Deus é diferente. Pessoas sérias apresentam há milhares de anos motivos sérios para crer nele: o universo teve um começo e precisa de uma causa ([O que causou o universo?](/questions/what-caused-the-universe/)); as suas constantes físicas estão finamente equilibradas para a vida; valores morais objetivos parecem exigir um legislador moral; e a mente humana consegue entender um universo racional. "Os céus contam sem cessar como Deus é glorioso" ([Salmo 19:1](owb:PSA.19.1)). Você pode achar esses argumentos mais ou menos convincentes, mas são argumentos, e muitos dos maiores filósofos e cientistas da história os acharam persuasivos. Ninguém jamais argumentou assim a favor da fada do dente.
+Não temos motivo nenhum para pensar que as fadas existem, e temos bons motivos para pensar que não: nenhum vestígio, nenhuma necessidade delas em explicação alguma. Deus é diferente. Pessoas sérias apresentam há milhares de anos motivos sérios para crer nele: o universo teve um começo e precisa de uma causa ([O que causou o universo?](/questions/what-caused-the-universe/)); as suas constantes físicas estão finamente equilibradas para a vida; valores morais objetivos parecem exigir um legislador moral; e a mente humana consegue entender um universo racional. "Os céus contam sem cessar como Deus é glorioso" ([Salmo 19:1](owb:PSA.19.2)). Você pode achar esses argumentos mais ou menos convincentes, mas são argumentos, e muitos dos maiores filósofos e cientistas da história os acharam persuasivos. Ninguém jamais argumentou assim a favor da fada do dente.
 
 ## Uma fé ligada à história
 

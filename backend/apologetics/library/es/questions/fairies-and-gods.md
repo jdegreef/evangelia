@@ -3,7 +3,7 @@ title: ¿No es creer en Dios como creer en hadas?
 summary: Las hadas serían una cosa más dentro del universo, y no hay evidencia de ellas. Dios es la explicación de por qué existe un universo, y el cristianismo se basa en hechos públicos de la historia.
 category: god
 order: 110
-passages: GEN.1.1, ROM.1.20, PSA.19.1, 1CO.15.6, ACT.26.26
+passages: GEN.1.1, ROM.1.20, PSA.19.2, 1CO.15.6, ACT.26.26
 related: does-god-exist, what-caused-the-universe, is-faith-blind, did-jesus-rise
 ---
 Algunos escépticos dicen: «Tú no crees en Zeus, en Thor ni en el Monstruo de Espagueti Volador. Yo solo voy un dios más allá». Pero Dios no es esa clase de cosa.
@@ -26,7 +26,7 @@ El Dios de la Biblia no es lo más grande del universo. Es la razón de que haya
 
 ## Razones, no deseos
 
-No tenemos razones para pensar que existen las hadas, y sí buenas razones para pensar que no: ningún rastro, ninguna necesidad de ellas en ninguna explicación. Con Dios es distinto. Personas reflexivas han ofrecido razones serias para creer en Él durante miles de años: el universo tuvo un comienzo y necesita una causa ([¿Qué causó el universo?](/questions/what-caused-the-universe/)); sus constantes físicas están finamente equilibradas para la vida; los valores morales objetivos parecen requerir un legislador moral; y la mente humana puede entender un universo racional. «Los cielos dicen una y otra vez lo glorioso que es Dios» ([Salmo 19:1](owb:PSA.19.1)). Puede que estos argumentos te convenzan más o menos, pero son argumentos, y muchos de los mayores filósofos y científicos de la historia los han encontrado convincentes. Nadie ha argumentado nunca así a favor del ratoncito Pérez.
+No tenemos razones para pensar que existen las hadas, y sí buenas razones para pensar que no: ningún rastro, ninguna necesidad de ellas en ninguna explicación. Con Dios es distinto. Personas reflexivas han ofrecido razones serias para creer en Él durante miles de años: el universo tuvo un comienzo y necesita una causa ([¿Qué causó el universo?](/questions/what-caused-the-universe/)); sus constantes físicas están finamente equilibradas para la vida; los valores morales objetivos parecen requerir un legislador moral; y la mente humana puede entender un universo racional. «Los cielos dicen una y otra vez lo glorioso que es Dios» ([Salmo 19:1](owb:PSA.19.2)). Puede que estos argumentos te convenzan más o menos, pero son argumentos, y muchos de los mayores filósofos y científicos de la historia los han encontrado convincentes. Nadie ha argumentado nunca así a favor del ratoncito Pérez.
 
 ## Una fe ligada a la historia
 

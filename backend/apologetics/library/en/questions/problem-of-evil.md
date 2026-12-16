@@ -18,7 +18,7 @@ And if there is no God, evil is not really "evil" at all, only events we dislike
 
 <!-- essay -->
 
-If you are asking this question because you are suffering, it is worth saying first: the Bible does not ask you to pretend you are fine. Whole books of it, like Job and many of the Psalms, are honest cries of pain. "How long, LORD? Will you go on forgetting me for good?" ([Psalm 13:1](owb:PSA.13.1)). God can handle your questions and your anger.
+If you are asking this question because you are suffering, it is worth saying first: the Bible does not ask you to pretend you are fine. Whole books of it, like Job and many of the Psalms, are honest cries of pain. "How long, LORD? Will you go on forgetting me for good?" ([Psalm 13:1](owb:PSA.13.2)). God can handle your questions and your anger.
 
 What follows is not a tidy explanation that makes pain go away. It is a set of reasons why Christians believe God is good even in a world like ours.
 

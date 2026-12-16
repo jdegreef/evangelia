@@ -3,7 +3,7 @@ title: ¿Y si hay vida en otros planetas?
 summary: La Biblia no dice si Dios creó vida en otros lugares. Si lo hizo, mostraría Su creatividad, no Lo refutaría. Los cristianos llevan siglos hablando de esta pregunta sin miedo.
 category: science
 order: 110
-passages: PSA.8.3-4, PSA.19.1, COL.1.16-17, COL.1.20
+passages: PSA.8.4-5, PSA.19.2, COL.1.16-17, COL.1.20
 related: fine-tuning, science-and-faith, can-science-explain-everything
 ---
 Algunos piensan que descubrir vida extraterrestre sería un golpe para el cristianismo. ¿Lo sería?
@@ -13,7 +13,7 @@ Algunos piensan que descubrir vida extraterrestre sería un golpe para el cristi
 - **La dignidad humana no depende de estar solos.** Nuestro valor viene de estar hechos a imagen de Dios y de ser amados por Él, no de ser las únicas criaturas del universo.
 - **Hasta ahora no hay evidencia de vida extraterrestre,** y las condiciones para la vida parecen escasas. Pero los cristianos no tienen por qué temer lo que podamos encontrar.
 
-Como dijo el salmista al mirar las estrellas: «¿qué son los seres humanos para que Tú pienses en ellos?» ([Salmo 8:4](owb:PSA.8.3-4)). La respuesta es que Dios piensa en ellos.
+Como dijo el salmista al mirar las estrellas: «¿qué son los seres humanos para que Tú pienses en ellos?» ([Salmo 8:4](owb:PSA.8.4-5)). La respuesta es que Dios piensa en ellos.
 
 <!-- essay -->
 
@@ -29,7 +29,7 @@ La Biblia guarda silencio. Se centra en la relación de Dios con la humanidad y 
 
 ## ¿Nos haría menos?
 
-Algunos temen que, si no estamos solos, no somos especiales. Pero la Biblia nunca ha basado la dignidad humana en nuestro tamaño ni en ser únicos en el cosmos. Incluso en un universo antiguo de estrellas incontables, el salmista se maravillaba de que Dios cuide de nosotros: «Cuando miro Tus cielos, hechos por Tus dedos, la luna y las estrellas que Tú fijaste en su lugar, ¿qué son los seres humanos para que Tú pienses en ellos, simples mortales, para que Tú los cuides?» ([Salmo 8:3-4](owb:PSA.8.3-4)). Nuestro valor viene del amor de Dios, que no se divide por compartirse.
+Algunos temen que, si no estamos solos, no somos especiales. Pero la Biblia nunca ha basado la dignidad humana en nuestro tamaño ni en ser únicos en el cosmos. Incluso en un universo antiguo de estrellas incontables, el salmista se maravillaba de que Dios cuide de nosotros: «Cuando miro Tus cielos, hechos por Tus dedos, la luna y las estrellas que Tú fijaste en su lugar, ¿qué son los seres humanos para que Tú pienses en ellos, simples mortales, para que Tú los cuides?» ([Salmo 8:3-4](owb:PSA.8.4-5)). Nuestro valor viene del amor de Dios, que no se divide por compartirse.
 
 ## Preguntas difíciles
 
@@ -37,4 +37,4 @@ Algunos cristianos se preguntan: ¿serían caídas otras criaturas? ¿Necesitar�
 
 ## La evidencia hasta ahora
 
-Por ahora no hay evidencia de vida fuera de la Tierra. Cuanto más aprendemos de las condiciones necesarias para la vida compleja, más escasas parecen (ver [¿Está el universo ajustado para la vida?](/questions/fine-tuning/)). Sea lo que sea que traiga el futuro, los cielos seguirán diciendo «una y otra vez lo glorioso que es Dios» ([Salmo 19:1](owb:PSA.19.1)).
+Por ahora no hay evidencia de vida fuera de la Tierra. Cuanto más aprendemos de las condiciones necesarias para la vida compleja, más escasas parecen (ver [¿Está el universo ajustado para la vida?](/questions/fine-tuning/)). Sea lo que sea que traiga el futuro, los cielos seguirán diciendo «una y otra vez lo glorioso que es Dios» ([Salmo 19:1](owb:PSA.19.2)).

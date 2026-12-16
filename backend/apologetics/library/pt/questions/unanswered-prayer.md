@@ -47,4 +47,4 @@ A oração não é, antes de tudo, uma técnica para conseguir coisas. É conver
 
 ## Continue orando
 
-Se você está cansado de orar, diga isso a Deus. Os Salmos estão cheios de queixas honestas. "O SENHOR fica perto dos que têm o coração partido" ([Salmo 34:18](owb:PSA.34.18)). Continue indo até ele, mesmo com a sua decepção. Ele está ouvindo.
+Se você está cansado de orar, diga isso a Deus. Os Salmos estão cheios de queixas honestas. "O SENHOR fica perto dos que têm o coração partido" ([Salmo 34:18](owb:PSA.34.19)). Continue indo até ele, mesmo com a sua decepção. Ele está ouvindo.

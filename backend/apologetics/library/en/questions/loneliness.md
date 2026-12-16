@@ -3,7 +3,7 @@ title: What does God say to the lonely?
 summary: God made us for relationship, and he knows the pain of being alone. Jesus himself was deserted by his friends. God promises never to abandon his people, calls us his friends, and places the lonely in families. The church is meant to be that family.
 category: suffering
 order: 160
-passages: GEN.2.18, PSA.25.16, PSA.68.6, HEB.13.5, JHN.15.15, 2TI.4.16-17
+passages: GEN.2.18, PSA.25.16, PSA.68.7, HEB.13.5, JHN.15.15, 2TI.4.16-17
 related: why-church, depression, grief, meaning-of-life
 ---
 Loneliness is widespread today, even among people surrounded by others online. What hope does faith offer?
@@ -12,7 +12,7 @@ Loneliness is widespread today, even among people surrounded by others online. W
 - **You can tell him honestly.** "Turn toward me and show me grace, for I am lonely and in misery" ([Psalm 25:16](owb:PSA.25.16)).
 - **He will never leave you.** "I will not ever let you go, and I will never, never abandon you" ([Hebrews 13:5](owb:HEB.13.5)).
 - **Jesus calls you his friend.** "I have called you friends" ([John 15:15](owb:JHN.15.15)).
-- **God gives the lonely a home.** "God gives the lonely a home to live in" ([Psalm 68:6](owb:PSA.68.6)), and the church is meant to be that family.
+- **God gives the lonely a home.** "God gives the lonely a home to live in" ([Psalm 68:6](owb:PSA.68.7)), and the church is meant to be that family.
 
 <!-- essay -->
 
@@ -36,7 +36,7 @@ Jesus knows what it is to be abandoned. And he offers friendship: "I do not call
 
 ## A family for the lonely
 
-God's answer to loneliness is not only himself, but his people. "God gives the lonely a home to live in" ([Psalm 68:6](owb:PSA.68.6)). The church is meant to be a family where widows, singles, strangers and outsiders find belonging (see [Why go to church?](/questions/why-church/)). Churches do not always live up to this, but many do.
+God's answer to loneliness is not only himself, but his people. "God gives the lonely a home to live in" ([Psalm 68:6](owb:PSA.68.7)). The church is meant to be a family where widows, singles, strangers and outsiders find belonging (see [Why go to church?](/questions/why-church/)). Churches do not always live up to this, but many do.
 
 ## Small steps
 

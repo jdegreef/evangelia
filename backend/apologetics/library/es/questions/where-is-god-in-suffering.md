@@ -3,12 +3,12 @@ title: ¿Dónde está Dios cuando sufro?
 summary: Dios no está lejos de tu dolor. Jesús lloró, sufrió y murió, y promete estar con Su pueblo en cada prueba. Quizá no explique todas las razones, pero no te deja solo.
 category: suffering
 order: 70
-passages: PSA.34.18, JHN.11.35, ISA.43.2, PSA.23.4, HEB.13.5
+passages: PSA.34.19, JHN.11.35, ISA.43.2, PSA.23.4, HEB.13.5
 related: problem-of-evil, unanswered-prayer, grief, good-from-suffering
 ---
 Cuando estamos sufriendo, los argumentos pueden sentirse fríos. La Biblia hace más que argumentar; ofrece un Dios que se acerca.
 
-- **Está cerca de los que tienen el corazón roto.** «El SEÑOR se mantiene cerca de los que tienen el corazón roto, y rescata a los que tienen el espíritu aplastado» ([Salmo 34:18](owb:PSA.34.18)).
+- **Está cerca de los que tienen el corazón roto.** «El SEÑOR se mantiene cerca de los que tienen el corazón roto, y rescata a los que tienen el espíritu aplastado» ([Salmo 34:18](owb:PSA.34.19)).
 - **Conoce el sufrimiento desde dentro.** Ante la tumba de Su amigo, «Jesús lloró» ([Juan 11:35](owb:JHN.11.35)). En la cruz soportó el dolor, la traición y el abandono.
 - **Pasa por ello contigo.** «Cuando atravieses las aguas, yo estaré a tu lado» ([Isaías 43:2](owb:ISA.43.2)). No siempre quita el valle, pero lo atraviesa con nosotros ([Salmo 23:4](owb:PSA.23.4)).
 - **Nunca se irá.** «Jamás te soltaré, y nunca, nunca te abandonaré» ([Hebreos 13:5](owb:HEB.13.5)).
@@ -37,6 +37,6 @@ Dios no promete que Su pueblo escapará de toda prueba. Promete estar con ellos 
 
 ## Un Dios que le pondrá fin
 
-El sufrimiento no tiene la última palabra. Jesús resucitado es la promesa de que Dios un día enjugará toda lágrima. Hasta entonces, «El SEÑOR se mantiene cerca de los que tienen el corazón roto» ([Salmo 34:18](owb:PSA.34.18)).
+El sufrimiento no tiene la última palabra. Jesús resucitado es la promesa de que Dios un día enjugará toda lágrima. Hasta entonces, «El SEÑOR se mantiene cerca de los que tienen el corazón roto» ([Salmo 34:18](owb:PSA.34.19)).
 
 Si estás sufriendo, considera hablar con un pastor, un amigo cristiano de confianza o un consejero. No tienes que cargarlo solo. (Para la pregunta más amplia, ver [Si Dios es bueno, ¿por qué existen el mal y el sufrimiento?](/questions/problem-of-evil/)).

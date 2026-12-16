@@ -3,7 +3,7 @@ title: Hasn't the church always opposed science?
 summary: No. Most historians today reject the "war between science and religion" story. Many founders of modern science were devout Christians, and the belief in a rational Creator helped make science possible. Galileo's case was real, but it was not typical.
 category: science
 order: 80
-passages: PSA.111.2, PSA.19.1, PRO.25.2, ROM.1.20
+passages: PSA.111.2, PSA.19.2, PRO.25.2, ROM.1.20
 related: science-and-faith, god-of-the-gaps, evolution, christian-hypocrites
 ---
 The popular story says that religion has always held science back. Historians of science tell a different story.
@@ -19,7 +19,7 @@ In the late nineteenth century, two books, by John William Draper and Andrew Dic
 
 ## Why science began where it did
 
-Many civilizations made great advances in mathematics, astronomy and medicine. But modern experimental science arose in Europe in the sixteenth and seventeenth centuries. Many historians link this to a Christian view of the world. If the world was made by a rational God, it would be orderly and understandable. If it was made freely, not by necessity, you would need to go and look at it, not just reason about how it must be. And if humans are made in God's image, our minds might be able to understand his work. "The heavens tell over and over how glorious God is" ([Psalm 19:1](owb:PSA.19.1)).
+Many civilizations made great advances in mathematics, astronomy and medicine. But modern experimental science arose in Europe in the sixteenth and seventeenth centuries. Many historians link this to a Christian view of the world. If the world was made by a rational God, it would be orderly and understandable. If it was made freely, not by necessity, you would need to go and look at it, not just reason about how it must be. And if humans are made in God's image, our minds might be able to understand his work. "The heavens tell over and over how glorious God is" ([Psalm 19:1](owb:PSA.19.2)).
 
 The universities where science developed were founded by the church. Many early scientists were priests or devout laymen who saw their work as a form of worship.
 

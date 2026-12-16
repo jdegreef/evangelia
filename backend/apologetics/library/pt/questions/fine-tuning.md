@@ -3,7 +3,7 @@ title: O universo é ajustado com precisão para a vida?
 summary: Muitas constantes físicas estão numa faixa muito estreita que permite a existência de vida. O acaso parece absurdamente improvável, e um "multiverso" levanta as suas próprias perguntas. Um projetista é uma explicação razoável.
 category: science
 order: 40
-passages: ISA.45.18, PSA.19.1, PSA.104.24, COL.1.16-17
+passages: ISA.45.18, PSA.19.2, PSA.104.24, COL.1.16-17
 related: what-caused-the-universe, does-god-exist, science-and-faith, god-of-the-gaps
 ---
 Os físicos descobriram que os números básicos da natureza, como a intensidade da gravidade, a constante cosmológica e a razão entre as massas das partículas, estão equilibrados no fio da navalha. Se fossem um pouco diferentes, não haveria estrelas, nem química, nem vida.
@@ -43,6 +43,6 @@ Os cientistas debatem os números exatos, mas o quadro geral é amplamente aceit
 
 ## Projeto
 
-A explicação mais simples é que o universo foi feito por uma mente que tinha a vida como intenção. É isso que a Bíblia ensina. "Os céus contam sem cessar como Deus é glorioso" ([Salmo 19:1](owb:PSA.19.1)). Deus "a formou para ser habitada" ([Isaías 45:18](owb:ISA.45.18)). Paulo diz de Cristo: "Nele foi criado tudo o que há no céu e na terra... e Nele todas as coisas se mantêm unidas" ([Colossenses 1:16-17](owb:COL.1.16-17)).
+A explicação mais simples é que o universo foi feito por uma mente que tinha a vida como intenção. É isso que a Bíblia ensina. "Os céus contam sem cessar como Deus é glorioso" ([Salmo 19:1](owb:PSA.19.2)). Deus "a formou para ser habitada" ([Isaías 45:18](owb:ISA.45.18)). Paulo diz de Cristo: "Nele foi criado tudo o que há no céu e na terra... e Nele todas as coisas se mantêm unidas" ([Colossenses 1:16-17](owb:COL.1.16-17)).
 
 O ajuste fino, sozinho, não prova o Deus da Bíblia. Mas, junto com o começo do universo e outras evidências, é um forte indicador de um Criador (veja [O que causou o universo?](/questions/what-caused-the-universe/)). Não é uma "lacuna" no conhecimento, mas uma descoberta da física moderna (veja [Deus não é só um "Deus das lacunas"?](/questions/god-of-the-gaps/)).

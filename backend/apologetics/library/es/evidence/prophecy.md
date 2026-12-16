@@ -2,7 +2,7 @@
 title: La profecía
 summary: Siglos antes de Jesús, las Escrituras hebreas hablaron de un rey venidero y de un siervo sufriente. Jesús las cumplió de maneras que nadie podría haber arreglado.
 order: 3
-passages: ISA.53.3-10, MIC.5.2, ZEC.9.9, LUK.24.27
+passages: ISA.53.3-10, MIC.5.1, ZEC.9.9, LUK.24.27
 related: did-jesus-claim-to-be-god, why-did-jesus-die, has-the-bible-changed
 ---
 Después de Su resurrección, Jesús caminó con dos discípulos y, «comenzando por Moisés y siguiendo por todos los profetas, les explicó lo que se decía acerca de Él en todas las Escrituras» ([Lucas 24:27](owb:LUK.24.27)). Los primeros cristianos estaban convencidos de que las Escrituras hebreas apuntaban a Jesús. Estos son algunos de los pasajes que tenían en mente.
@@ -17,7 +17,7 @@ Los intérpretes judíos a menudo han leído al siervo como la nación de Israel
 
 ## El rey de Belén
 
-Miqueas, que escribió en el siglo VIII a. C., dice que de Belén saldrá un gobernante de Israel, «cuyos orígenes vienen desde antiguo, desde tiempos remotos» ([Miqueas 5:2](owb:MIC.5.2)). Jesús nació en Belén, aunque creció en Nazaret.
+Miqueas, que escribió en el siglo VIII a. C., dice que de Belén saldrá un gobernante de Israel, «cuyos orígenes vienen desde antiguo, desde tiempos remotos» ([Miqueas 5:2](owb:MIC.5.1)). Jesús nació en Belén, aunque creció en Nazaret.
 
 ## El rey humilde
 
@@ -25,7 +25,7 @@ Zacarías dice que el rey de Jerusalén vendrá «humilde y montado sobre un asn
 
 ## El grito desde la cruz
 
-El Salmo 22 comienza: «Dios mío, Dios mío, ¿por qué me has abandonado?», las palabras que Jesús gritó en la cruz. El salmo sigue describiendo a un hombre burlado por los que miran, cuyas manos y pies son atacados y cuya ropa se reparte a suertes ([Salmo 22:16-18](owb:PSA.22.16-18)), todo escrito siglos antes de que se inventara la crucifixión. Termina en triunfo, con las naciones volviéndose a Dios.
+El Salmo 22 comienza: «Dios mío, Dios mío, ¿por qué me has abandonado?», las palabras que Jesús gritó en la cruz. El salmo sigue describiendo a un hombre burlado por los que miran, cuyas manos y pies son atacados y cuya ropa se reparte a suertes ([Salmo 22:16-18](owb:PSA.22.17-19)), todo escrito siglos antes de que se inventara la crucifixión. Termina en triunfo, con las naciones volviéndose a Dios.
 
 ## El ungido quitado de en medio
 

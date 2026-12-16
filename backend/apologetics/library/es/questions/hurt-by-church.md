@@ -3,7 +3,7 @@ title: ¿Y si he sido herido por la iglesia?
 summary: Las heridas causadas por la iglesia son reales. Dios no está del lado de quienes abusan de su poder: Jesús reservó Sus palabras más duras para líderes religiosos que aplastaban a la gente. Tu dolor Le importa. Sanar lleva tiempo, y Jesús no es igual a quienes te hirieron en Su nombre.
 category: suffering
 order: 170
-passages: MAT.23.4, EZK.34.4, MAT.18.6, 1PE.5.2-3, MAT.12.20, PSA.34.18
+passages: MAT.23.4, EZK.34.4, MAT.18.6, 1PE.5.2-3, MAT.12.20, PSA.34.19
 related: christian-hypocrites, why-church, forgiveness, shame
 ---
 Algunas de las heridas más profundas de ciertas personas vinieron de una iglesia: juicios duros, manipulación, traición o incluso abuso. ¿Pueden seguir confiando en Dios?
@@ -34,7 +34,7 @@ Si sufriste abuso, lo que pasó estuvo mal y no fue culpa tuya. El abuso es un d
 
 ## Jesús no es igual a quienes te hirieron
 
-Puede llevar mucho tiempo separar a Jesús de las personas que usaron mal Su nombre. Tómate ese tiempo. Lee los Evangelios y observa cómo trata Jesús a las personas heridas: con ternura, con paciencia, con honra. «No acabará de romper la caña doblada ni apagará la mecha que apenas arde» ([Mateo 12:20](owb:MAT.12.20)). «El SEÑOR se mantiene cerca de los que tienen el corazón roto» ([Salmo 34:18](owb:PSA.34.18)).
+Puede llevar mucho tiempo separar a Jesús de las personas que usaron mal Su nombre. Tómate ese tiempo. Lee los Evangelios y observa cómo trata Jesús a las personas heridas: con ternura, con paciencia, con honra. «No acabará de romper la caña doblada ni apagará la mecha que apenas arde» ([Mateo 12:20](owb:MAT.12.20)). «El SEÑOR se mantiene cerca de los que tienen el corazón roto» ([Salmo 34:18](owb:PSA.34.19)).
 
 ## Encontrar una iglesia segura
 
