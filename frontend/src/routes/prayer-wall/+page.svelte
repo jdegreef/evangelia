@@ -174,9 +174,13 @@
 		margin-top: 1.5rem;
 	}
 	@media (min-width: 900px) {
+		/* The requests lead; asking sits beside them. */
 		.wall-layout {
-			grid-template-columns: 22rem 1fr;
+			grid-template-columns: 1fr 22rem;
 			align-items: start;
+		}
+		.ask {
+			order: 2;
 		}
 		.ask {
 			align-self: start;
