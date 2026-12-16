@@ -1,5 +1,3 @@
 # Translations still to write. See editorial/translations.py.
 
 # French questions, being translated (claude/add-french)
-fr apologetics/library/fr/questions/women.md
-fr apologetics/library/fr/questions/wrath.md
