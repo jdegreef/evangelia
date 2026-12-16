@@ -36,5 +36,5 @@ Bado utatenda dhambi. Usijifiche na usikate tamaa. Mwambie Mungu kwa uaminifu, n
 refs: MRK.5.19
 Mwambie rafiki au mwanafamilia kile kilichokutokea, kwa urahisi na kwa uaminifu. Huhitaji kuwa na majibu yote. Hadithi yako ni mojawapo ya njia bora ambazo Mungu huzitumia kuwafikia wengine.
 
-## Kufunga
+## Closing
 **Endelea mbele.** Angalia [Shuhuda](/sw/testimonies/) kwenye tovuti hii ili utiwe moyo na wengine waliotembea njia hii, na ukiwa tayari, [maelezo ya Injili](/sw/share/) yatakusaidia kushiriki kile ulichokipata.

@@ -28,5 +28,5 @@ Mungu alifanya kile tusichoweza. Yesu aliishi maisha makamilifu, akafa msalabani
 refs: JHN.1.12, ROM.10.9
 Kujua kwamba daraja lipo haitoshi; tunapaswa kulivuka. Hiyo inamaanisha kuiacha dhambi yetu na kumwamini Yesu binafsi, kama Mwokozi na Bwana. *Chora mtu mdogo akitembea juu ya msalaba kuelekea kwa Mungu.*
 
-## Kufunga
+## Closing
 **Maswali ya kuuliza.** "Ungejiweka wapi katika picha hii?" "Je, kuna kitu kinachokuzuia kuvuka daraja?" "Ungependa kumwamini Yesu leo?" Akitaka, msaidie kumwambia Mungu kwa maneno yake mwenyewe, kisha msome [Hatua zinazofuata](/sw/next-steps/) pamoja. Asipotaka, mshukuru kwa kusikiliza na muendelee na mazungumzo.

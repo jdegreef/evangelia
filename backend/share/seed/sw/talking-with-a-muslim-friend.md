@@ -32,5 +32,5 @@ Waislamu wengi huona ni aibu kwamba Mungu angemwacha Yesu asulubiwe. Eleza kwamb
 refs: LUK.1.1-4, JHN.20.31
 Jambo la kusaidia zaidi unaloweza kufanya ni kusoma Injili pamoja na rafiki yako. Luka au Yohana ni mahali pazuri pa kuanzia. Someni kifungu kifupi, uliza "Unaona nini kuhusu Yesu hapa?", na acha maandiko yaongee.
 
-## Kufunga
+## Closing
 **Kuwa mvumilivu na uombe.** Kwa Waislamu wengi, kumfuata Yesu kunaweza kugharimu familia, jamii na wakati mwingine usalama. Usimlazimishe mtu yeyote kamwe. Mwombee rafiki yako, endelea kumpenda, na umwamini Mungu afanye kile ambacho ni yeye tu anayeweza kufanya.

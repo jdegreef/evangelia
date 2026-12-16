@@ -67,7 +67,7 @@ ANSWERED_EMAIL = {
     ),
     "sw": (
         "Swali lako limejibiwa",
-        "Habari{name},\n\nAsante kwa kutuma swali lako kwa Evangelia:\n\n\"{question}\"\n\nTumeandika jibu na tunatumaini litakusaidia:\n{url}\n\nUkiwa na swali lingine, jibu barua pepe hii tu.\n\nEvangelia",
+        'Habari{name},\n\nAsante kwa kutuma swali lako kwa Evangelia:\n\n"{question}"\n\nTumeandika jibu na tunatumaini litakusaidia:\n{url}\n\nUkiwa na swali lingine, jibu barua pepe hii tu.\n\nEvangelia',
     ),
 }
 

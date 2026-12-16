@@ -36,5 +36,5 @@ Ongeeni wakati wa mapumziko na wa chakula cha mchana, si wakati wa kazi. Usitumi
 refs: JHN.1.46
 Toa kitu kidogo na mahususi: "Ungependa tusome moja ya Injili pamoja wakati wa chakula cha mchana?" au "Tuna jioni ya nyimbo za Krismasi kanisani, ungependa kuja?" Kisha endelea kuwa rafiki yao, vyovyote watakavyosema.
 
-## Kufunga
+## Closing
 **Waombee kwa majina.** Mwombe Mungu nafasi, ujasiri na kwa ajili ya mioyo yao. Watu wengi hufika kwenye imani baada ya miaka ya ushuhuda wa kimya wa rafiki, kwa hiyo usikate tamaa.

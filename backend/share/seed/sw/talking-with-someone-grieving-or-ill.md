@@ -36,5 +36,5 @@ Uliza, "Ingekuwa sawa nikikuombea?" Watu wengi husema ndiyo. Iwe fupi, ya kweli 
 refs: JHN.11.25-26, LUK.23.42-43
 Kunapokuwa na uwazi, shiriki tumaini la ufufuo. Kwa mtu anayekufa na anayetaka kumjua Mungu, kamwe hajachelewa: mhalifu msalabani alimgeukia Yesu katika saa zake za mwisho, na Yesu akamwahidi paradiso siku ileile. Eleza Injili kwa urahisi na uulize kama angependa kumwamini Yesu.
 
-## Kufunga
+## Closing
 **Jitunze wewe pia.** Kutembea na mtu katika mateso kunagharimu. Shiriki mzigo na wengine katika kanisa lako, na umletee Mungu huzuni yako mwenyewe.

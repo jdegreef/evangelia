@@ -38,7 +38,7 @@ Yesu anataka uwe rafiki yake milele. Unaweza kumwambia Mungu samahani kwa mambo 
 
 **Jadilini:** Ungependa kuwa rafiki wa Yesu milele?
 
-## Kufunga
+## Closing
 **Ombi ambalo mtoto anaweza kuomba:**
 
 > Mungu mpendwa, asante kwa kuniumba na kunipenda. Samahani kwa mambo mabaya niliyofanya. Asante kwa kumtuma Yesu kufa kwa ajili yangu na kurudi kuwa hai. Tafadhali nisamehe. Yesu, nataka kuwa rafiki yako na kukufuata milele. Amina.

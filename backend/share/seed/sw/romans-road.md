@@ -28,7 +28,7 @@ Zawadi hupokelewa, haipatikani kwa kuifanyia kazi. Kumwamini Yesu ni kumgeukia k
 refs: ROM.5.1, ROM.8.1
 Wanaomwamini Yesu wanafanywa kuwa na uhusiano sahihi na Mungu. Hatia imeondoka, vita vimekwisha, na hakuna kitu kinachoweza kuwatenga na upendo wake. Hapa ndipo maisha mapya yanapoanzia.
 
-## Kufunga
+## Closing
 **Jinsi ya kuitikia.** Hakuna maneno ya kichawi, lakini unaweza kumwambia Mungu unachoamini kwa maneno yako mwenyewe. Unaweza kuomba kitu kama hiki:
 
 > Mungu, najua nimetenda dhambi na kwenda njia yangu mwenyewe. Asante kwamba Yesu alikufa kwa ajili yangu na akafufuka. Naiacha dhambi yangu na kumwamini kama Bwana wangu. Tafadhali nisamehe na unifanye mpya. Amina.

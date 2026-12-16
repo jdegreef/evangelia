@@ -40,5 +40,5 @@ Wakatoliki wengi wamesikia Biblia ikisomwa wakati wa Misa lakini hawajawahi kuis
 refs: EXO.20.12, 1PE.3.1-2
 Waheshimu wazazi wako. Hudhuria ubatizo, harusi na mazishi ya familia kwa upendo. Usibishane kwenye sherehe; chagua nyakati tulivu za faragha. Acha maisha yaliyobadilika, yenye furaha na unyenyekevu yaongee kwanza, na uwe mvumilivu. Ona pia [Kuzungumza kuhusu imani na familia yako](/sw/share/talking-with-family/).
 
-## Kufunga
+## Closing
 **Badala ya kusema "Wakatoliki si Wakristo," sema:** "Ningependa umjue Yesu binafsi na uwe na uhakika wa wokovu wako, kama nilivyokuja kuwa nao." Kisha endelea kuwapenda, endelea kuwaombea kwa majina, na umwamini Mungu kuhusu wakati wake.

@@ -32,5 +32,5 @@ Mwombee kila mmoja wao, kila siku ukiweza. Mwombe Mungu ailainishe mioyo, ukiwem
 refs: LUK.15.20, GAL.6.9
 Acha mlango wazi na uendelee kuwapenda. Baba katika hadithi ya Yesu aliitazama njia kwa miaka. Watu wengi hufika kwenye imani muda mrefu baada ya familia yao kuzungumza nao kwa mara ya kwanza, wakati mwingine miongo kadhaa baadaye.
 
-## Kufunga
+## Closing
 **Kitu cha kuwapa.** Wakati ukifika, wape kitu kifupi cha kusoma, kama [Hadithi kubwa katika sura nne](/sw/share/the-big-story/), au moja ya Injili. Kitu wanachoweza kusoma peke yao, bila shinikizo, mara nyingi hufanya zaidi ya mazungumzo marefu.

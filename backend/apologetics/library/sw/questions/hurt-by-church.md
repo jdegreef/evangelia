@@ -1,6 +1,6 @@
 ---
 title: Je, kama nimeumizwa na kanisa?
-summary: Kuumizwa na kanisa ni halisi, na wakati mwingine ni zito sana. Mungu hayuko upande wa wanaotumia vibaya mamlaka yao: Yesu aliweka maneno yake makali zaidi kwa viongozi wa dini waliowakandamiza watu. Maumivu yako ni muhimu kwake. Uponyaji huchukua muda, na Yesu si kama wale waliokuumiza kwa jina lake.
+summary: Kuumizwa na kanisa ni halisi, na wakati mwingine ni zito. Mungu hayuko upande wa wanaotumia vibaya mamlaka yao: Yesu aliweka maneno yake makali zaidi kwa viongozi wa dini waliowakandamiza watu. Maumivu yako ni muhimu kwake. Uponyaji huchukua muda, na Yesu si kama wale waliokuumiza kwa jina lake.
 category: suffering
 order: 170
 passages: MAT.23.4, EZK.34.4, MAT.18.6, 1PE.5.2-3, MAT.12.20, PSA.34.19

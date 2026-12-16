@@ -32,5 +32,5 @@ Hoja moja iliyo wazi ni bora kuliko hoja kumi. Tumia Biblia, ambayo makundi yote
 refs: JHN.9.25
 Hiyo ni sawa. Sema: "Mimi si mtaalamu, lakini Yesu amebadilisha maisha yangu. Naweza kuwaambia jinsi alivyofanya?" Kisha simulia hadithi yako kwa dakika chache.
 
-## Kufunga
+## Closing
 **Waombee kwa majina baada ya kuondoka.** Mashahidi na Wamormoni wengi wa zamani husema kwamba Mkristo mmoja mpole aliyewaombea na kuwaonyesha neema ndiye aliyeleta tofauti kubwa.

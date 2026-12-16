@@ -34,5 +34,5 @@ refs: JHN.20.30-31
 refs: 2TI.2.24-25
 Usidhani kwamba kwa siri amemkasirikia Mungu. Usitumie hoja usizozielewa. Usishinde mabishano na kumpoteza mtu. Endelea kuwa rafiki yake vyovyote atakavyoamua.
 
-## Kufunga
+## Closing
 **Hoja zinaweza kusafisha njia, lakini ni Mungu peke yake anayetoa imani.** Mwombee rafiki yako kwa jina ([Waombee marafiki watatu](/sw/prayer/)), dumisha urafiki wenu, na uwe tayari swali linalofuata litakapokuja.

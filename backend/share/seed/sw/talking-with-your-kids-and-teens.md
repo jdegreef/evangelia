@@ -28,5 +28,5 @@ Uliza maswali rahisi ili kupima uelewa: *Yesu ni nani? Kwa nini alikufa? Kumfuat
 refs: LUK.15.20
 Inauma, na ni jambo la kawaida. Endelea kuwapenda, endelea kuomba, dumisha uhusiano wenu kuwa imara na epuka masharti ya mwisho. Kumbuka baba katika hadithi ya Yesu aliyeendelea kuitazama njia akimngoja mwanawe.
 
-## Kufunga
+## Closing
 **Ishi kile unachoamini.** Jinsi unavyoomba msamaha, unavyosamehe, unavyoomba na unavyowatendea wengine vitaongea na watoto wako muda mrefu kabla hawajaweza kufuata hoja.

@@ -1,4 +1,1 @@
 # Translations still to write. See editorial/translations.py.
-
-
-# Swahili, being translated (claude/add-swahili)

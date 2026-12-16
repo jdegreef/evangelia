@@ -24,5 +24,5 @@ Kila anayemwamini maana yake yeyote: hakuna aliyepotea mno, aliye wa kidini mno 
 refs: JHN.3.17-18, JHN.10.28
 Kuna njia mbili jambo hili linaweza kuishia. Bila yeye tunaangamia, tukitengwa na Mungu milele. Pamoja naye tuna uzima wa milele: maisha pamoja na Mungu yanayoanza sasa na ambayo kifo hakiwezi kuyakomesha.
 
-## Kufunga
+## Closing
 **Uliza:** "Ni sehemu gani ya mstari huu ungependa iwe kweli kwako?" Kama rafiki yako anataka kumwamini Yesu, msaidie kumwambia Mungu hivyo kwa maneno yake mwenyewe, na umwelekeze kwenye [Hatua zinazofuata](/sw/next-steps/).

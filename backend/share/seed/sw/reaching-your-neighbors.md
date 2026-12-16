@@ -35,5 +35,5 @@ refs: ECC.3.1
 - **Pasaka:** mwaliko wa kanisani na chakula cha mchana.
 - **Nyakati ngumu:** chakula, ziara, ujumbe kwamba unawaombea.
 
-## Kufunga
+## Closing
 **Kuwa mvumilivu.** Urafiki na majirani mara nyingi huchukua miaka. Usiwachukulie majirani zako kama miradi. Wapende kwa sababu ni watu ambao Mungu anawapenda, na umwamini yeye kuhusu wakati wake.

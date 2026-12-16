@@ -36,5 +36,5 @@ Kwa upendo, kuwa mkweli: Biblia inakataza kuwauliza wafu na mizimu. Si ili kuond
 refs: ACT.19.18-20
 Omba pamoja naye ili amwamini Yesu peke yake na kuacha desturi za zamani. Mwache aamue cha kufanya na vitu vilivyofungamana na desturi hizo, kama waumini wa Efeso walivyofanya. Mwunganishe na kanisa linalojali, tarajia mchakato, na umkumbushe mara kwa mara ushindi wa Yesu. Ona [Hatua zinazofuata kwa waumini wapya](/sw/next-steps/).
 
-## Kufunga
+## Closing
 **Usimtishe wala kumwaibisha rafiki yako,** na usimchukulie kama mtu hatari. Endelea kumwelekeza kwa Yesu aliye hai, anayeshika funguo za mauti na kuzimu, na anayempenda kuliko wewe unavyompenda.

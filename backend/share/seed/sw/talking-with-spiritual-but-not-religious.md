@@ -38,5 +38,5 @@ Hizi zinaweza kusaidia: [Je, dini zote hazifundishi kimsingi jambo lilelile?](/s
 refs: JER.29.13
 Watu wanaothamini uzoefu mara nyingi huitikia mwaliko: "Ungesoma Injili moja pamoja nami na kuona unamwonaje Yesu?" ([Mjue Yesu: siku 7 katika Yohana](/sw/plans/meet-jesus/)). Au: "Ungejaribu kumwomba Yesu kwa uaminifu kwa wiki moja, na kumwomba akuonyeshe kama yeye ni halisi?"
 
-## Kufunga
+## Closing
 **Kuwa halisi wewe mwenyewe.** Shiriki uzoefu wako mwenyewe wa maombi, amani na msamaha, pamoja na mashaka yako. Rafiki yako tayari anatafuta; Mungu ndiye anayemvuta. Sehemu yako ni kumwelekeza kwa Yesu na kumpenda njiani.

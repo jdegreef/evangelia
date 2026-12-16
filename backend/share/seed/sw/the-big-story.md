@@ -24,7 +24,7 @@ Mungu hakutuacha. Alikuja mwenyewe ndani ya Yesu, aliyeishi maisha tuliyopaswa k
 refs: 2CO.5.17, REV.21.4-5
 Yesu atarudi kufanya kila kitu kuwa kipya: hakuna kifo tena, hakuna machozi tena. Maisha hayo mapya yanaanza sasa kwa yeyote anayemwamini. Anasamehe, anatoa Roho wake, na anaanza kutufanya upya kutoka ndani.
 
-## Kufunga
+## Closing
 **Wewe uko wapi katika hadithi hii?** Unaweza kuacha kuyaongoza maisha yako mwenyewe na kumwamini Yesu leo, ukimwambia Mungu hivyo kwa maneno yako mwenyewe. Ukifanya hivyo, mwambie mtu anayemfuata Yesu, na usome [Hatua zinazofuata](/sw/next-steps/).
 
 Swali zuri la kumwuliza rafiki baada ya kushiriki hili: "Ni sura gani unaona ni ngumu zaidi kuamini?" Kisha sikiliza.

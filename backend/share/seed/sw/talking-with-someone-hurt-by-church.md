@@ -34,5 +34,5 @@ refs: 1TI.1.15
 refs: GAL.6.2
 Usiwasukume kurudi kanisani. Anza na urafiki, chakula, au kusoma Injili pamoja ([Mjue Yesu: siku 7 katika Yohana](/sw/plans/meet-jesus/)). Watambulishe kwa Wakristo walio na afya ya kiroho katika mazingira madogo. Wanapokuwa tayari, wasaidie kupata kanisa lililo salama, la kweli na lenye unyenyekevu.
 
-## Kufunga
+## Closing
 **Waombee:** "Bwana Yesu, unajua kila jeraha ambalo rafiki yangu anabeba. Ponya kilichovunjika. Msaidie akuone jinsi ulivyo kweli, mpole na wa kuaminika. Nifanye niwe salama na mvumilivu." Amina.
