@@ -2,9 +2,6 @@
 
 
 # Swahili, being translated (claude/add-swahili)
-sw apologetics/library/sw/questions/has-the-bible-changed.md
-sw apologetics/library/sw/questions/heaven.md
-sw apologetics/library/sw/questions/hell.md
 sw apologetics/library/sw/questions/holy-spirit.md
 sw apologetics/library/sw/questions/how-to-read-the-bible.md
 sw apologetics/library/sw/questions/hurt-by-church.md
