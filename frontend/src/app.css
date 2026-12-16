@@ -328,7 +328,7 @@ button.nav-link {
 	overscroll-behavior: contain;
 }
 .menu-sheet::backdrop {
-	background: rgb(20 14 10 / 0.45);
+	background: rgb(20 16 12 / 0.45);
 }
 .menu-body {
 	display: grid;
@@ -407,7 +407,8 @@ button.nav-link {
 }
 
 /* The tab bar: a phone's main sections at the bottom of the screen. */
-.tabbar {
+.tabbar,
+.action-bar {
 	display: none;
 }
 @media (max-width: 767.98px) {
@@ -457,6 +458,77 @@ button.nav-link {
 	.tabbar [aria-current],
 	.tabbar [aria-expanded='true'] {
 		color: var(--accent);
+	}
+	.tabbar,
+	.action-bar {
+		transition: transform 220ms ease;
+	}
+	/* A reading page's actions (ActionBar.svelte) take the tab bar's place
+	   while the reader scrolls down. */
+	.action-bar {
+		position: fixed;
+		inset-inline: 0;
+		bottom: 0;
+		z-index: 46;
+		display: flex;
+		gap: 8px;
+		padding: 8px 12px calc(8px + env(safe-area-inset-bottom, 0px));
+		border-top: 1px solid var(--line);
+		background: color-mix(in srgb, var(--surface) 96%, transparent);
+		-webkit-backdrop-filter: saturate(1.4) blur(12px);
+		backdrop-filter: saturate(1.4) blur(12px);
+		transform: translateY(110%);
+	}
+	[data-scrolling='down'] .action-bar {
+		transform: none;
+	}
+	[data-scrolling='down'] .tabbar:has(~ * .action-bar),
+	[data-scrolling='down'] body:has(.action-bar) .tabbar {
+		transform: translateY(110%);
+	}
+	.action-bar button {
+		display: inline-flex;
+		align-items: center;
+		justify-content: center;
+		gap: 7px;
+		height: 44px;
+		border: 1px solid var(--line-strong);
+		border-radius: 999px;
+		background: var(--surface);
+		color: var(--text);
+		font: inherit;
+		font-size: 14.5px;
+		font-weight: 600;
+		cursor: pointer;
+	}
+	.action-bar .action-save {
+		flex: none;
+		width: 44px;
+	}
+	.action-bar .action-save[aria-pressed='true'] {
+		color: var(--accent);
+		border-color: var(--accent);
+		background: var(--accent-soft);
+	}
+	.action-bar .action-share {
+		flex: 1.2;
+		border-color: var(--accent);
+		background: var(--accent);
+		color: var(--accent-contrast);
+	}
+	.action-bar .action-note {
+		flex: 1;
+	}
+	/* Small tap targets grow a little on a touch screen. */
+	.pill {
+		min-height: 36px;
+	}
+	.reading-progress {
+		height: 3px;
+	}
+	header.site.scrolled ~ * .reading-progress,
+	body:has(header.site.scrolled) .reading-progress {
+		top: 52px;
 	}
 	/* The bar holds search and the menu, so the header keeps only the brand
 	   and the languages, and slims once the page scrolls. */
@@ -1031,6 +1103,122 @@ footer.site [aria-current] {
 	margin: 0;
 	padding: 20px 12px;
 	color: var(--muted);
+}
+/* Before a search: recent searches, a few to try, good first questions. */
+.search-start {
+	display: grid;
+	gap: 18px;
+	padding: 14px 12px 4px;
+}
+.search-start h3 {
+	margin: 0 0 8px;
+	font-family: var(--font-sans);
+	font-size: 13px;
+	font-weight: 700;
+	color: var(--muted);
+}
+.search-start-head {
+	display: flex;
+	align-items: baseline;
+	justify-content: space-between;
+}
+.search-text-btn {
+	border: 0;
+	background: none;
+	color: var(--accent);
+	font: inherit;
+	font-size: 13.5px;
+	font-weight: 600;
+	cursor: pointer;
+}
+.search-start ul {
+	list-style: none;
+	margin: 0;
+	padding: 0;
+}
+.search-recent button {
+	display: block;
+	width: 100%;
+	min-height: 40px;
+	border: 0;
+	background: none;
+	color: var(--text);
+	font: inherit;
+	font-size: 15.5px;
+	text-align: start;
+	cursor: pointer;
+}
+.search-tries {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 8px;
+}
+.search-tries .pill {
+	font: inherit;
+	font-size: 14px;
+	cursor: pointer;
+}
+.search-starters a {
+	display: block;
+	padding: 10px 0;
+	border-top: 1px solid var(--line);
+	color: var(--text);
+	font-family: var(--font-display);
+	font-size: 16.5px;
+	font-weight: 600;
+	line-height: 1.3;
+	text-decoration: none;
+}
+.search-starters a:hover {
+	color: var(--accent);
+}
+.search-start .search-hint {
+	padding: 0;
+	font-size: 14px;
+}
+/* After a search: the count, and chips to show one kind of result. */
+.search-filters {
+	display: grid;
+	gap: 8px;
+	padding: 10px 12px 4px;
+}
+.search-count {
+	margin: 0;
+	color: var(--muted);
+	font-size: 13.5px;
+}
+.search-chips {
+	display: flex;
+	gap: 6px;
+	list-style: none;
+	margin: 0 -12px;
+	padding: 0 12px 2px;
+	overflow-x: auto;
+	scrollbar-width: none;
+}
+.search-chips li {
+	flex: none;
+}
+.search-chips .pill {
+	font: inherit;
+	font-size: 13.5px;
+	cursor: pointer;
+}
+.search-chips .pill[aria-pressed='true'] {
+	color: var(--accent);
+	font-weight: 600;
+	background: var(--accent-soft);
+	box-shadow: inset 0 0 0 1.5px var(--accent);
+}
+.search-chip-n {
+	color: var(--muted);
+	font-weight: 400;
+}
+.search-hit mark {
+	background: var(--accent-soft);
+	color: inherit;
+	border-radius: 3px;
+	padding: 0 1px;
 }
 .stale {
 	opacity: 0.6;
@@ -2006,5 +2194,91 @@ footer.site {
 	.card,
 	.panel {
 		box-shadow: none;
+	}
+}
+
+/* "On this page": the long answer's sections as a row of pills. */
+.toc {
+	margin-block: -0.5rem 1.75rem;
+}
+.toc ul {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 0.5rem;
+	list-style: none;
+	margin: 0;
+	padding: 0;
+}
+.toc .pill {
+	font-size: 0.875rem;
+	max-width: 22rem;
+	overflow: hidden;
+	text-overflow: ellipsis;
+	white-space: nowrap;
+}
+
+/* Questions index: a filter box and the topics as jump links. */
+.questions-tools {
+	position: sticky;
+	top: var(--header-h);
+	z-index: 5;
+	display: grid;
+	gap: 10px;
+	margin: -8px 0 24px;
+	padding: 10px 0;
+	background: var(--bg);
+}
+.questions-filter {
+	display: block;
+	min-width: 0;
+}
+.questions-filter input {
+	box-sizing: border-box;
+	width: 100%;
+	min-height: 44px;
+	padding: 0 16px;
+	border: 1px solid var(--line);
+	border-radius: 999px;
+	background: var(--surface);
+	color: var(--text);
+	font: inherit;
+}
+.questions-filter input:focus-visible {
+	outline: 2px solid var(--accent);
+	outline-offset: 1px;
+}
+.topic-chips {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 8px;
+	margin: 0;
+	padding: 0;
+	list-style: none;
+}
+.topic-chips .pill {
+	font-size: 0.875rem;
+}
+@media (max-width: 767.98px) {
+	/* The phone header shrinks to 52px once scrolled. */
+	.questions-tools {
+		top: 52px;
+		margin-inline: -20px;
+		padding-inline: 20px;
+	}
+	/* On a phone the questions read as a plain list of titles. */
+	.question-list {
+		gap: 0 !important;
+		border-top: 1px solid var(--line);
+	}
+	.question-list .card {
+		padding: 14px 2px;
+		border: 0;
+		border-bottom: 1px solid var(--line);
+		border-radius: 0;
+		background: none;
+		box-shadow: none;
+	}
+	.question-list .card-summary {
+		display: none;
 	}
 }

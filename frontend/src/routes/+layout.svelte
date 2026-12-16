@@ -110,8 +110,21 @@
 	}
 
 	// On a phone the header slims once the page scrolls, to give the reading room.
+	// Reading down the page, the tab bar steps aside (a reading page's own
+	// actions take its place, ActionBar.svelte); scrolling up brings it back.
 	let scrolled = $state(false);
-	const onScroll = () => (scrolled = window.scrollY > 40);
+	let lastY = 0;
+	function onScroll() {
+		const y = window.scrollY;
+		scrolled = y > 40;
+		if (Math.abs(y - lastY) < 8) return;
+		document.documentElement.dataset.scrolling = y > lastY && y > 120 ? 'down' : 'up';
+		lastY = y;
+	}
+	afterNavigate(() => {
+		lastY = 0;
+		document.documentElement.dataset.scrolling = 'up';
+	});
 
 	// Fold the sections into the menu whenever they do not fit on one line.
 	let bar = $state<HTMLElement>();
