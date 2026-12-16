@@ -139,6 +139,4 @@ hi content/seed/guides/hi/scared-to-share.md
 hi content/seed/guides/hi/use-evangelia-with-a-friend.md
 hi content/seed/guides/hi/whatsapp-and-social-media.md
 hi content/seed/guides/hi/write-your-3-minute-story.md
-hi learn/seed/gospel-of-john.hi.toml
 hi learn/seed/sharing-your-faith.hi.toml
-hi learn/seed/the-resurrection.hi.toml
