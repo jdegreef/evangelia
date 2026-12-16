@@ -2,9 +2,6 @@
 
 
 # Swahili, being translated (claude/add-swahili)
-sw apologetics/library/sw/questions/slavery.md
-sw apologetics/library/sw/questions/soul.md
-sw apologetics/library/sw/questions/spiritual-not-religious.md
 sw apologetics/library/sw/questions/trinity.md
 sw apologetics/library/sw/questions/unanswered-prayer.md
 sw apologetics/library/sw/questions/virgin-birth.md
