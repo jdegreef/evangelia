@@ -1,0 +1,9 @@
+/* Arabic and Farsi script, which none of the house faces has: Noto Naskh
+   Arabic beside Gentium and Fraunces for reading and headings, Noto Sans
+   Arabic beside Hanken Grotesk for the interface, as on Open Word Bible.
+   Linked only on Arabic and Farsi pages ($lib/fontSheets.ts); the Arabic
+   subset files alone. */
+@import '@fontsource/noto-naskh-arabic/arabic-400.css';
+@import '@fontsource/noto-naskh-arabic/arabic-700.css';
+@import '@fontsource/noto-sans-arabic/arabic-400.css';
+@import '@fontsource/noto-sans-arabic/arabic-700.css';

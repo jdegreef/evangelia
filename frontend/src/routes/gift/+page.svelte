@@ -33,7 +33,7 @@
 				<blockquote class="gift-note" aria-label={m.gift_note_label()}>{gift.note}</blockquote>
 			{/if}
 			<h1 class="gift-title">{gift.title}</h1>
-			<a class="button" href={gift.path}>{m.gift_open()} →</a>
+			<a class="button" href={gift.path}>{m.gift_open()} <span class="flip">→</span></a>
 		</div>
 		<p class="gift-about"><Mark /> {m.gift_about()}</p>
 	{:else}

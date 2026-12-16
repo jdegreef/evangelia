@@ -154,7 +154,7 @@
 	.steps,
 	.tips {
 		margin: 0.5rem 0 0;
-		padding-left: 1.25rem;
+		padding-inline-start: 1.25rem;
 		display: grid;
 		gap: 0.5rem;
 	}

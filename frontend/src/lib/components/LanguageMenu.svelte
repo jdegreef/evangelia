@@ -94,7 +94,7 @@
 	.lang-panel {
 		position: absolute;
 		top: calc(100% + 10px);
-		right: 0;
+		inset-inline-end: 0;
 		z-index: 60;
 		width: 240px;
 		padding: 6px;
@@ -106,8 +106,8 @@
 	.up .lang-panel {
 		top: auto;
 		bottom: calc(100% + 10px);
-		right: auto;
-		left: 0;
+		inset-inline-end: auto;
+		inset-inline-start: 0;
 	}
 	ul {
 		list-style: none;

@@ -1,0 +1,71 @@
+kind = "plan"
+slug = "first-steps"
+language = "tl"
+title = "Mga unang hakbang: 10 araw para sa mga bagong mananampalataya"
+summary = "Sampung babasahin para sa sinumang kasisimula pa lang sumunod kay Jesus: katiyakan, panalangin, ang Bibliya, ang iglesya, bautismo at pagbabahagi ng iyong pananampalataya."
+audience = "new_believers"
+body = """
+Kung kamakailan mo lang inilagak ang iyong tiwala kay Jesus, maligayang pagdating sa pamilya ng Diyos. Dadalhin ka ng planong ito sa sampung pundasyon ng buhay Kristiyano, isa bawat araw.
+
+Basahin nang dahan-dahan ang bawat talata. Pagkatapos, ipanalangin ang iyong nabasa sa sarili mong mga salita. Kung maaari, basahin ito kasama ng isa pang Kristiyano at pag-usapan ninyo ito.
+"""
+
+[[days]]
+day = 1
+title = "Pinatawad ka na"
+passages = ["ROM.5.1-11"]
+note = "Sa pamamagitan ni Jesus, may kapayapaan tayo sa Diyos. Ang kapayapaang ito ay hindi nakasalalay sa nararamdaman mo ngayon, kundi sa ginawa ni Cristo nang mamatay Siya para sa atin habang tayo'y mga makasalanan pa."
+
+[[days]]
+day = 2
+title = "Isa kang bagong nilalang"
+passages = ["2CO.5.14-21"]
+note = "Ang sinumang na kay Cristo ay bahagi ng isang bagong paglalang. Wala na ang mga lumang bagay. Pasalamatan ang Diyos sa bagong buhay na ibinigay Niya sa iyo, at sa salita ng pakikipagkasundo na ipinagkakatiwala Niya ngayon sa iyo upang ibahagi."
+
+[[days]]
+day = 3
+title = "Walang makapaghihiwalay sa iyo"
+passages = ["ROM.8.28-39"]
+note = "Ang iyong kaligtasan ay hawak ng Diyos, hindi ng sarili mong lakas. Basahin muli ang mga talatang 38 at 39, at ilista ang mga bagay na sinasabi ni Pablo na hindi makapaghihiwalay sa iyo sa pag-ibig ng Diyos."
+
+[[days]]
+day = 4
+title = "Pag-aaral manalangin"
+passages = ["MAT.6.5-15"]
+note = "Itinuturo sa atin ni Jesus na manalangin sa Diyos bilang ating Ama, nang payak at tapat. Ipanalangin ngayon nang dahan-dahan ang Ama Namin, isang linya sa bawat pagkakataon, sa sarili mong mga salita."
+
+[[days]]
+day = 5
+title = "Ang salita ng Diyos"
+passages = ["PSA.119.1-16", "2TI.3.14-17"]
+note = "Ang Kasulatan ay hiningahan ng Diyos at kapaki-pakinabang sa pagtuturo at sa pagsasanay. Pumili ng oras at lugar para basahin ang Bibliya araw-araw. Magsimula sa isa sa mga Ebanghelyo."
+
+[[days]]
+day = 6
+title = "Pamumuhay nang magkakasama"
+passages = ["ACT.2.36-47"]
+note = "Nagtitipon ang mga unang mananampalataya, natututo mula sa mga apostol, nagsasalo sa pagkain at nananalangin. Ang pagsunod kay Jesus ay hindi para gawin nang mag-isa. Humanap ng iglesyang nagtuturo ng Bibliya, at pumunta roon ngayong linggo."
+
+[[days]]
+day = 7
+title = "Bautismo"
+passages = ["ROM.6.1-11", "ACT.8.26-40"]
+note = "Ang bautismo ay larawan ng pagkamatay at muling pagkabuhay kasama ni Cristo, at isang pampublikong tanda na ikaw ay sa Kaniya. Kung hindi ka pa nababautismuhan bilang mananampalataya, kausapin ang isang pastor tungkol dito."
+
+[[days]]
+day = 8
+title = "Kapag ikaw ay nadapa"
+passages = ["1JN.1.5-10", "1JN.2.1-2"]
+note = "Nagkakasala pa rin ang mga Kristiyano. Kapag nangyari ito sa iyo, huwag kang magtago: ipahayag mo ito sa Diyos, na tapat sa pagpapatawad. Si Jesus mismo ang nagsasalita sa Ama para sa atin."
+
+[[days]]
+day = 9
+title = "Ang Banal na Espiritu"
+passages = ["GAL.5.13-26"]
+note = "Ang Espiritu ng Diyos ay nananahan sa bawat mananampalataya, at pinalalago Niya sa atin ang Kaniyang bunga: pag-ibig, kagalakan, kapayapaan at iba pa. Alin sa mga bungang ito ang gusto mong makitang lumago sa iyong buhay? Hingin mo ito sa Diyos."
+
+[[days]]
+day = 10
+title = "Sabihin sa iba"
+passages = ["MRK.5.1-20"]
+note = "Pinauwi ni Jesus ang lalaking pinagaling upang ipaalam sa kaniyang mga kasambahay ang ginawa ng Panginoon para sa kaniya. Kanino mo maaaring ikuwento ang bago mong pananampalataya ngayong linggo? Makatutulong ang kurso ng Evangelia na \"Pagbabahagi ng pananampalataya\"."

@@ -32,7 +32,7 @@
 	{:else}
 		<form method="POST" action={`${API_BASE_URL}/api/editorial/sign-in/`}>
 			<input type="hidden" name="token" value={auth.token} />
-			<button class="button">{m.editor_open()} →</button>
+			<button class="button">{m.editor_open()} <span class="flip">→</span></button>
 		</form>
 	{/if}
 </div>

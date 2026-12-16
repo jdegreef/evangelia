@@ -73,6 +73,34 @@ ANSWERED_EMAIL = {
         "आपके प्रश्न का उत्तर तैयार है",
         "नमस्ते{name},\n\nEvangelia से प्रश्न पूछने के लिए धन्यवाद:\n\n“{question}”\n\nहमने इसका उत्तर लिखा है, और आशा करते हैं कि यह आपकी सहायता करेगा:\n{url}\n\nयदि आपके मन में और प्रश्न हों, तो बस इस ईमेल का उत्तर दें।\n\nEvangelia",
     ),
+    "zh": (
+        "您的问题已有回答",
+        "您好{name}，\n\n感谢您向 Evangelia 提问：\n\n“{question}”\n\n我们已经写好了回答，希望对您有帮助：\n{url}\n\n如果您还有其他问题，直接回复这封邮件即可。\n\nEvangelia",
+    ),
+    "ar": (
+        "إجابة سؤالك جاهزة",
+        "مرحبًا{name}،\n\nشكرًا لأنك طرحت سؤالك على Evangelia:\n\n«{question}»\n\nكتبنا إجابة عنه، ونرجو أن تفيدك:\n{url}\n\nإن كانت لديك أسئلة أخرى، فما عليك إلا أن ترد على هذه الرسالة.\n\nEvangelia",
+    ),
+    "fa": (
+        "پاسخ پرسش شما آماده است",
+        "سلام{name}،\n\nسپاس که پرسش خود را با Evangelia در میان گذاشتید:\n\n«{question}»\n\nپاسخی برای آن نوشته‌ایم و امیدواریم برایتان مفید باشد:\n{url}\n\nاگر پرسش دیگری دارید، کافی است به همین ایمیل پاسخ دهید.\n\nEvangelia",
+    ),
+    "tl": (
+        "Handa na ang sagot sa iyong tanong",
+        "Kumusta{name},\n\nSalamat sa pagbabahagi mo ng iyong tanong sa Evangelia:\n\n\"{question}\"\n\nSumulat kami ng sagot dito, at sana'y makatulong ito sa iyo:\n{url}\n\nKung may iba ka pang tanong, sumagot ka lang sa email na ito.\n\nEvangelia",
+    ),
+    "ko": (
+        "질문에 대한 답변이 준비되었습니다",
+        "안녕하세요{name},\n\nEvangelia에 질문을 보내 주셔서 감사합니다.\n\n\"{question}\"\n\n이 질문에 대한 답변을 썼습니다. 도움이 되기를 바랍니다.\n{url}\n\n다른 질문이 있으시면 이 이메일에 답장해 주세요.\n\nEvangelia",
+    ),
+    "ru": (
+        "Ответ на ваш вопрос готов",
+        "Здравствуйте{name}!\n\nСпасибо, что задали свой вопрос Evangelia:\n\n«{question}»\n\nМы написали на него ответ и надеемся, что он вам поможет:\n{url}\n\nЕсли у вас есть другие вопросы, просто ответьте на это письмо.\n\nEvangelia",
+    ),
+    "ja": (
+        "ご質問への回答ができました",
+        "こんにちは{name}。\n\nEvangeliaにご質問をお寄せいただき、ありがとうございます。\n\n「{question}」\n\nこのご質問への回答を書きました。お役に立てれば幸いです。\n{url}\n\nほかにもご質問があれば、このメールに返信してください。\n\nEvangelia",
+    ),
 }
 
 

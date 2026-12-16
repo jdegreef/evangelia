@@ -54,7 +54,7 @@
 			<p class="font-semibold">{m.course_certificate_ready()}</p>
 			<a
 				class="mt-2 inline-block font-semibold"
-				href={localizeHref(`/certificate/?code=${progress.certificate.code}`)}>{m.certificate_view()} →</a
+				href={localizeHref(`/certificate/?code=${progress.certificate.code}`)}>{m.certificate_view()} <span class="flip">→</span></a
 			>
 		{:else if progress}
 			<p>{m.course_progress({ done: progress.completed.length, total: course.lessons.length })}</p>
@@ -69,7 +69,7 @@
 			<a
 				class="button mt-4"
 				href={localizeHref(`/courses/${course.slug}/${nextLesson.slug}/`)}
-				>{progress?.completed.length || (!progress && onDevice.length) ? m.course_continue() : m.course_start()} →</a
+				>{progress?.completed.length || (!progress && onDevice.length) ? m.course_continue() : m.course_start()} <span class="flip">→</span></a
 			>
 		{/if}
 	</div>
@@ -77,7 +77,7 @@
 	<KeepOffline
 		paths={[localizeHref(`/courses/${course.slug}/`), ...course.lessons.map((l) => localizeHref(`/courses/${course.slug}/${l.slug}/`))]}
 	/>
-	<p class="no-print mt-3"><a class="pill" href={localizeHref(`/courses/${course.slug}/guide/`)}>{m.guide_link()} →</a></p>
+	<p class="no-print mt-3"><a class="pill" href={localizeHref(`/courses/${course.slug}/guide/`)}>{m.guide_link()} <span class="flip">→</span></a></p>
 	<ReadTogether titles={course.lessons.map((l) => l.title)} defaultPace="weekly" unit="lesson" bind:current={groupLesson} />
 
 	<div class="reading mt-8">{@html html}</div>

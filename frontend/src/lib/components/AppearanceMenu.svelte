@@ -69,7 +69,7 @@
 	.ap-badge {
 		position: absolute;
 		top: 4px;
-		right: 4px;
+		inset-inline-end: 4px;
 		width: 7px;
 		height: 7px;
 		border-radius: 50%;
@@ -78,7 +78,7 @@
 	.ap-panel {
 		position: absolute;
 		top: calc(100% + 10px);
-		right: 0;
+		inset-inline-end: 0;
 		z-index: 60;
 		width: min(360px, calc(100vw - 24px));
 		max-height: calc(100dvh - var(--header-h) - 24px);
@@ -93,8 +93,8 @@
 	.up .ap-panel {
 		top: auto;
 		bottom: calc(100% + 10px);
-		right: auto;
-		left: 0;
+		inset-inline-end: auto;
+		inset-inline-start: 0;
 	}
 	.ap-head {
 		display: flex;

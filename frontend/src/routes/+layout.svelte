@@ -24,6 +24,7 @@
 	import { CF_ANALYTICS_TOKEN, LOGIA_URL, OCHORUS_URL, OWB_SITE_URL, SITE_URL } from '$lib/config';
 	import { alternates, analyticsTag } from '$lib/seo';
 	import { SCRIPT_FONTS } from '$lib/fontSheets';
+	import { textDirection } from '$lib/languages';
 	import { m } from '$lib/paraglide/messages';
 	import { deLocalizeHref, getLocale, localizeHref, locales } from '$lib/paraglide/runtime';
 
@@ -111,6 +112,14 @@
 		if (!sheet) return;
 		if (menuOpen && !sheet.open) sheet.showModal();
 		else if (!menuOpen && sheet.open) sheet.close();
+	});
+	// Pages not prerendered start from the fallback page, which says English
+	// and left to right: give <html> the page's own language and direction, so
+	// the :lang() type rules and right-to-left layout apply.
+	$effect(() => {
+		const locale = getLocale();
+		document.documentElement.lang = locale;
+		document.documentElement.dir = textDirection(locale);
 	});
 	// Search and the menu never show at once.
 	$effect(() => {
@@ -202,7 +211,7 @@
 		};
 	});
 	const ochorus = $derived(getLocale() === 'en' ? `${OCHORUS_URL}/` : `${OCHORUS_URL}/${getLocale()}/`);
-	const ogLocales: Record<string, string> = { en: 'en_US', es: 'es_LA', pt: 'pt_BR', fr: 'fr_FR', id: 'id_ID', sw: 'sw_KE', hi: 'hi_IN' };
+	const ogLocales: Record<string, string> = { en: 'en_US', es: 'es_LA', pt: 'pt_BR', fr: 'fr_FR', id: 'id_ID', sw: 'sw_KE', hi: 'hi_IN', zh: 'zh_CN', ar: 'ar_AR', fa: 'fa_IR', tl: 'tl_PH', ko: 'ko_KR', ru: 'ru_RU', ja: 'ja_JP' };
 
 	function onKeydown(event: KeyboardEvent) {
 		if (event.key === 'Escape' && menuOpen) {
@@ -356,7 +365,7 @@
 			<a class="card foot-prayer" href={localizeHref('/prayer-wall/')}>
 				<span class="foot-prayer-icon"><Icon name="prayer" size={22} /></span>
 				<span class="foot-prayer-text"><strong>{m.footer_prayer_title()}</strong><span>{m.footer_prayer_text()}</span></span>
-				<span class="foot-arrow" aria-hidden="true">→</span>
+				<span class="foot-arrow" aria-hidden="true"><span class="flip">→</span></span>
 			</a>
 		</div>
 		<div class="foot-grid">

@@ -56,9 +56,9 @@
 
 <div class="daily">
 	<div class="daily-nav">
-		<button type="button" class="pill" onclick={() => move(-1)} aria-label={m.daily_prev()}>←</button>
+		<button type="button" class="pill" onclick={() => move(-1)} aria-label={m.daily_prev()}><span class="flip">←</span></button>
 		<p class="daily-date" aria-live="polite">{label}</p>
-		<button type="button" class="pill" onclick={() => move(1)} aria-label={m.daily_next()}>→</button>
+		<button type="button" class="pill" onclick={() => move(1)} aria-label={m.daily_next()}><span class="flip">→</span></button>
 	</div>
 
 	{#if item}
@@ -112,7 +112,7 @@
 	}
 	.daily-how {
 		list-style: decimal;
-		padding-left: 1.25rem;
+		padding-inline-start: 1.25rem;
 		margin-top: 0.75rem;
 		display: grid;
 		gap: 0.5rem;

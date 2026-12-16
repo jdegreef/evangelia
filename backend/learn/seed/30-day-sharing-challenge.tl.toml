@@ -1,0 +1,191 @@
+kind = "plan"
+slug = "30-day-sharing-challenge"
+language = "tl"
+title = "30-araw na hamon sa pagbabahagi"
+summary = "Isang maliit na hakbang bawat araw sa loob ng tatlumpung araw: isang maikling babasahin at limang-minutong gawain. Ipanalangin ang mga kaibigan, isulat ang iyong kuwento, makipag-usap nang totoo, at mag-anyaya ng isang tao na makilala si Jesus."
+audience = "everyone"
+body = """
+Isang maliit na hakbang bawat araw sa loob ng tatlumpung araw. Bawat araw ay may maikling babasahin mula sa Bibliya at isang simpleng gawain na mga limang minuto lang. Sa pagtatapos, araw-araw mo nang naipanalangin ang iyong mga kaibigan, naisulat mo na ang iyong kuwento, nakapagkaroon ka na ng tunay na mga usapan tungkol sa pananampalataya, at marahil ay naanyayahan mo na ang isang tao na makilala si Jesus. Gawin ito nang mag-isa o kasama ng isang grupo: ibahagi ang hakbang ng bawat araw sa inyong group chat at ipanalangin ang mga pangalan ng isa't isa.
+
+Ang unang linggo ay para manalangin at maghanda, ang ikalawa ay para pumansin at makipag-ugnayan, ang ikatlo ay para magsalita, at ang ikaapat ay para mag-anyaya. Mga gagamitin mo: [Ipanalangin ang tatlong kaibigan](/tl/prayer/), [Ang Daan ng Mga Taga-Roma](/tl/share/romans-road/), [Isulat ang iyong 3-minutong kuwento](/tl/guides/write-your-3-minute-story/), [10 tanong na nagbubukas ng usapan tungkol sa pananampalataya](/tl/guides/conversation-questions/), ang [pang-araw-araw na post para sa WhatsApp](/tl/share/daily/), [Paano mag-imbita ng kaibigan sa simbahan o sa isang event](/tl/guides/invite-to-church/) at [Kapag sinabi ng kaibigan mo na "Gusto kong sumunod kay Jesus"](/tl/guides/i-want-to-follow-jesus/).
+"""
+
+[[days]]
+day = 1
+title = "Humingi sa Diyos ng pag-ibig"
+passages = ["MAT.9.35-38"]
+note = "Nakita ni Jesus ang napakaraming tao at nahabag Siya sa kanila. Hakbang: hilingin sa Diyos na ibigay sa iyo ang Kaniyang puso para sa mga tao sa paligid mo."
+
+[[days]]
+day = 2
+title = "Pumili ng tatlong pangalan"
+passages = ["1TI.2.1-4"]
+note = "Nais ng Diyos na ang lahat ng tao ay maligtas. Hakbang: isulat ang tatlong tao na gusto mong makakilala kay Jesus, at idagdag sila sa Ipanalangin ang tatlong kaibigan."
+
+[[days]]
+day = 3
+title = "Ipanalangin ang mga bukas na puso"
+passages = ["ACT.16.11-15"]
+note = "Binuksan ng Panginoon ang puso ni Lidia. Hakbang: ipanalangin ang bawat isa sa iyong tatlo ayon sa pangalan, na buksan ng Diyos ang kanilang puso."
+
+[[days]]
+day = 4
+title = "Ipanalangin ang mga bukas na pinto"
+passages = ["COL.4.2-4"]
+note = "Hiniling ni Pablo na buksan ang isang pinto para sa mensahe. Hakbang: humingi sa Diyos ng pagkakataong makapagsalita tungkol kay Jesus, at na mapansin mo ito pagdating nito."
+
+[[days]]
+day = 5
+title = "Pag-aralan ang mensahe"
+passages = ["1CO.15.1-4"]
+note = "Ito ang puso ng ebanghelyo. Hakbang: basahin ang Ang Daan ng Mga Taga-Roma at magsanay na ipaliwanag ito sa sarili mong mga salita."
+
+[[days]]
+day = 6
+title = "Alalahanin ang iyong kuwento"
+passages = ["MRK.5.18-20"]
+note = "Pinauwi ni Jesus ang lalaki upang ipaalam ang ginawa ng Panginoon. Hakbang: isulat ang ilang tala tungkol sa buhay mo bago si Jesus, kung paano mo Siya nakilala, at kung ano ang nagbago."
+
+[[days]]
+day = 7
+title = "Magpahinga at magnilay"
+passages = ["PSA.96"]
+note = "Umawit sa Panginoon at ipahayag ang Kaniyang pagliligtas. Hakbang: pasalamatan ang Diyos sa pagliligtas sa iyo, at sumulat ng isang pangungusap kung bakit gusto mong makilala Siya ng iba."
+
+[[days]]
+day = 8
+title = "Maging naroroon"
+passages = ["JHN.4.1-10"]
+note = "Naglaan si Jesus ng oras para sa isang babae sa tabi ng balon. Hakbang: itabi ang iyong cellphone sa isang usapan ngayon at makinig nang totoo."
+
+[[days]]
+day = 9
+title = "Magtanong"
+passages = ["MRK.8.27-29"]
+note = "Nagtanong si Jesus, \"Sino ako ayon sa inyo?\" Hakbang: tanungin ang isang tao, \"Ano ang pinakamaganda at pinakamahirap na bahagi ng linggo mo?\""
+
+[[days]]
+day = 10
+title = "Paglingkuran ang isang tao"
+passages = ["MAT.5.14-16"]
+note = "Magliwanag ang inyong ilaw upang makita ng mga tao ang inyong mabubuting gawa. Hakbang: gumawa ng isang hindi inaasahang kabutihan para sa isa sa iyong tatlo."
+
+[[days]]
+day = 11
+title = "Mag-alok na manalangin"
+passages = ["JAS.5.13-16"]
+note = "Ipanalangin ang isa't isa. Hakbang: kapag may nagbahagi sa iyo ng alalahanin, sabihin, \"Puwede ba kitang ipanalangin tungkol diyan?\""
+
+[[days]]
+day = 12
+title = "Magsalo sa pagkain"
+passages = ["LUK.19.1-10"]
+note = "Si Jesus mismo ang nagsabing tutuloy Siya sa bahay ni Zaqueo. Hakbang: imbitahan ang isa sa iyong tatlo na magkape o kumain ngayong linggo."
+
+[[days]]
+day = 13
+title = "Tapusin ang iyong kuwento"
+passages = ["ACT.26.12-23"]
+note = "Ikinuwento ni Pablo ang kaniyang karanasan sa isang hari. Hakbang: tapusin ang Isulat ang iyong 3-minutong kuwento at basahin ito nang malakas nang isang beses."
+
+[[days]]
+day = 14
+title = "Magpahinga at magnilay"
+passages = ["PSA.67"]
+note = "Pasalamatan Ka nawa ng bawat bayan. Hakbang: ipanalangin muli ang iyong tatlong pangalan. Ano ang ipinakita sa iyo ng Diyos ngayong linggo?"
+
+[[days]]
+day = 15
+title = "Banggitin nang natural ang iyong pananampalataya"
+passages = ["1PE.3.13-16"]
+note = "Maging handang ibigay ang dahilan ng iyong pag-asa. Hakbang: sa isang usapan, banggitin ang simbahan, panalangin o isang bagay mula sa Bibliya bilang normal na bahagi ng buhay mo."
+
+[[days]]
+day = 16
+title = "Magtanong tungkol sa espirituwal na bagay"
+passages = ["ACT.17.22-28"]
+note = "Nagsimula si Pablo sa alam na ng mga taga-Atenas. Hakbang: itanong, \"Lumaki ka bang may pananampalataya?\" o \"Kumusta ka at ang Diyos ngayon?\""
+
+[[days]]
+day = 17
+title = "Magbahagi ng isang bagay online"
+passages = ["COL.4.5-6"]
+note = "Maging magiliw nawa ang inyong pananalita. Hakbang: i-post sa iyong status ang pang-araw-araw na post para sa WhatsApp o isang verse card."
+
+[[days]]
+day = 18
+title = "Magpadala ng isang sagot"
+passages = ["PRO.15.23"]
+note = "Ang salita sa tamang panahon, anong buti nito! Hakbang: padalhan ang isang kaibigan ng sagot mula sa mga tanong na may kinalaman sa isang bagay na mahalaga sa kaniya."
+
+[[days]]
+day = 19
+title = "Ikuwento ang iyong karanasan"
+passages = ["JHN.9.24-25"]
+note = "\"Dati akong bulag, at ngayon ay nakakikita na ako.\" Hakbang: tanungin ang isang kaibigan, \"Puwede ko bang ikuwento sa iyo kung paano ako sumampalataya?\" at ikuwento ito sa loob ng tatlong minuto."
+
+[[days]]
+day = 20
+title = "Harapin ang isang mahirap na tanong"
+passages = ["2TI.2.24-25"]
+note = "Ang lingkod ng Panginoon ay dapat mabait at mapagtiis. Hakbang: basahin ang aralin tungkol sa pagsagot sa mahihirap na tanong, at magsanay na sabihing, \"Hindi ko alam, pero alamin natin nang magkasama.\""
+
+[[days]]
+day = 21
+title = "Magpahinga at magnilay"
+passages = ["ROM.1.16-17"]
+note = "Ang ebanghelyo ang kapangyarihan ng Diyos na nagliligtas. Hakbang: isulat ang mga usapang naranasan mo na, at pasalamatan ang Diyos sa bawat isa, gaano man kaliit."
+
+[[days]]
+day = 22
+title = "Mag-anyayang magbasa"
+passages = ["JHN.1.43-46"]
+note = "Sinabi ni Felipe, \"Halika at tingnan mo.\" Hakbang: anyayahan ang isang tao na basahin kasama mo ang Kilalanin si Jesus: 7 araw sa Juan."
+
+[[days]]
+day = 23
+title = "Mag-anyaya sa simbahan"
+passages = ["LUK.14.16-23"]
+note = "Sinabi ng panginoon: lumabas ka sa mga daan at pakiusapan mong mabuti ang mga tao na pumasok. Hakbang: personal na anyayahan ang isang tao sa isang pagsamba o event ng simbahan."
+
+[[days]]
+day = 24
+title = "Ipaliwanag ang ebanghelyo"
+passages = ["ROM.10.9-15"]
+note = "Paano sila makaririnig kung walang nagpapahayag? Hakbang: kung bukas ang isang tao, ipaliwanag sa kaniya nang hakbang-hakbang ang Ang Tulay o Ang Daan ng Mga Taga-Roma."
+
+[[days]]
+day = 25
+title = "Maging handa sa isang oo"
+passages = ["ACT.8.35-39"]
+note = "Ipinangaral ni Felipe sa opisyal ang magandang balita tungkol kay Jesus. Hakbang: basahin ang Kapag sinabi ng kaibigan mo na \"Gusto kong sumunod kay Jesus\"."
+
+[[days]]
+day = 26
+title = "Mag-follow up"
+passages = ["1TH.2.7-8"]
+note = "Ibinahagi ni Pablo hindi lamang ang ebanghelyo kundi pati ang kaniyang sarili. Hakbang: kumustahin ang isang taong nakausap mo nang mas maaga ngayong buwan."
+
+[[days]]
+day = 27
+title = "Magsama ng kaibigan"
+passages = ["ECC.4.9-10"]
+note = "Mas mabuti ang dalawa kaysa sa isa. Hakbang: anyayahan ang isang kaibigang Kristiyano na gawin ang hamong ito kasama mo sa susunod na buwan."
+
+[[days]]
+day = 28
+title = "Patuloy na manalangin"
+passages = ["LUK.18.1-8"]
+note = "Laging manalangin at huwag manghina ang loob. Hakbang: ipanalangin muli ang iyong tatlo, at magdagdag ng ikaapat kung may taong inilagay ang Diyos sa puso mo."
+
+[[days]]
+day = 29
+title = "Planuhin ang susunod mong hakbang"
+passages = ["PHP.1.3-6"]
+note = "Ang nagsimula ng mabuting gawa ay magpapatuloy nito hanggang sa matapos ito. Hakbang: pumili ng isang gawing ipagpapatuloy: araw-araw na panalangin para sa mga kaibigan, isang espirituwal na tanong bawat linggo, o isang paanyaya bawat buwan."
+
+[[days]]
+day = 30
+title = "Ipagdiwang ang gawa ng Diyos"
+passages = ["ACT.14.26-27"]
+note = "Isinalaysay nila ang lahat ng ginawa ng Diyos. Hakbang: isulat ang ginawa ng Diyos ngayong buwan at pasalamatan Siya. Kung gusto mo, ibahagi ang iyong kuwento sa Evangelia."

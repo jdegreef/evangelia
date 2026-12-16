@@ -38,7 +38,7 @@
 		</ul>
 	{:else}
 		<p class="empty">{m.saved_empty()}</p>
-		<a class="button mt-4" href={localizeHref('/questions/')}>{m.nav_questions()} →</a>
+		<a class="button mt-4" href={localizeHref('/questions/')}>{m.nav_questions()} <span class="flip">→</span></a>
 	{/if}
 {/if}
 

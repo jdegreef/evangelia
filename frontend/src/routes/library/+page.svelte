@@ -17,7 +17,7 @@
 		<span class="card-title">Ochorus</span>
 		<span class="card-summary">{m.library_card_text()}</span>
 	</span>
-	<span class="button">{m.library_link()} →</span>
+	<span class="button">{m.library_link()} <span class="flip">→</span></span>
 </a>
 
 <style>

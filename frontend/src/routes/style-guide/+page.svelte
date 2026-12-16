@@ -45,7 +45,7 @@
 
 <Seo title={m.style_guide_title()} description={m.sg_intro()} noindex />
 <PageHead title={m.style_guide_title()} dek={m.sg_intro()} />
-<p class="sg-guide"><a href={GUIDE}>{m.sg_full_guide()} →</a></p>
+<p class="sg-guide"><a href={GUIDE}>{m.sg_full_guide()} <span class="flip">→</span></a></p>
 
 <section class="block" aria-labelledby="sg-colours">
 	<div class="block-head"><h2 id="sg-colours">{m.sg_colours()}</h2></div>
@@ -113,7 +113,7 @@
 				<span class="icon-badge"><Icon name="questions" /></span>
 				<span class="tile-title">{m.nav_questions()}</span>
 				<span class="tile-text">{m.home_tile_questions()}</span>
-				<span class="tile-go" aria-hidden="true">→</span>
+				<span class="tile-go" aria-hidden="true"><span class="flip">→</span></span>
 			</a>
 		</li>
 		<li>

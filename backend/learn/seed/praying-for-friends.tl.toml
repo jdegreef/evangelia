@@ -1,0 +1,53 @@
+kind = "plan"
+slug = "praying-for-friends"
+language = "tl"
+title = "Pananalangin para sa mga kaibigang malayo sa Diyos: 7 araw"
+summary = "Isang linggo ng pananalangin gamit ang Bibliya para sa mga taong nais mong makakilala kay Jesus, na may maikling talata, paliwanag at panalanging ipananalangin para sa iyong mga kaibigan ayon sa pangalan."
+audience = "everyone"
+body = """
+Isang linggo ng pananalangin gamit ang Bibliya para sa mga taong nais mong makakilala kay Jesus. Bawat araw ay may maikling talata, paliwanag at panalanging ipananalangin para sa iyong mga kaibigan ayon sa pangalan: ilagay ang kanilang pangalan sa patlang.
+
+Itala ang iyong listahan sa [Ipanalangin ang tatlong kaibigan](/tl/prayer/) at balikan ang mga panalanging ito anumang oras. Manalangin bago mo makita ang iyong mga kaibigan, at kapag sumagot ang Diyos, [ibahagi sa amin ang kuwento mo](/tl/testimonies/share/). Pagkatapos, subukan ang [30-araw na hamon sa pagbabahagi](/tl/plans/30-day-sharing-challenge/) o ang [Ebanghelismo sa Mga Gawa](/tl/plans/evangelism-in-acts/).
+"""
+
+[[days]]
+day = 1
+title = "Nais ng Diyos na makilala nila Siya"
+passages = ["1TI.2.1-6"]
+note = "Ang Diyos ay \"nagnanais na ang lahat ng tao ay maligtas at makaalam ng katotohanan\" (2:4). Kapag ipinapanalangin natin ang ating mga kaibigan, nananalangin tayo nang kaayon ng sariling puso ng Diyos. Mas mahal Niya sila kaysa sa pagmamahal natin. Manalangin: Ama, salamat po dahil mas mahal Mo pa si ___ kaysa sa pagmamahal ko. Ilapit Mo po siya sa Iyong sarili."
+
+[[days]]
+day = 2
+title = "Buksan ang kanilang mga mata"
+passages = ["2CO.4.3-6"]
+note = "Sinasabi ni Pablo na marami pa ang hindi makakita ng \"liwanag na nagmumula sa Ebanghelyo, ang Ebanghelyo ng kaluwalhatian ni Cristo\" (4:4). Ang Diyos lamang ang makapagpapasikat ng liwanag sa isang puso, gaya nang pinasikat Niya ang liwanag sa paglikha sa pamamagitan ng Kaniyang salita. Manalangin: Diyos ko, buksan Mo po ang mga mata ni ___ upang makita niya kung sino talaga si Jesus. Alisin Mo po ang anumang bumubulag sa kaniya."
+
+[[days]]
+day = 3
+title = "Palambutin ang kanilang puso"
+passages = ["EZK.36.25-27"]
+note = "Nangangako ang Diyos na aalisin Niya ang pusong bato at magbibigay ng pusong laman (36:26). Walang pusong napakatigas para sa Diyos. Manalangin: Panginoon, palambutin Mo po ang puso ni ___. Kung saan siya matigas, sugatan o sarado, bigyan Mo po siya ng bagong pusong bukas sa Iyo."
+
+[[days]]
+day = 4
+title = "Magpadala ng mga tao sa kanilang buhay"
+passages = ["MAT.9.35-38"]
+note = "Sinabi ni Jesus na hilingin natin sa Panginoon ng anihan na magpadala ng mga manggagawa. Ipanalangin na palibutan ng Diyos ng mga mananampalataya ang iyong mga kaibigan, at maging handa kang maging isa sa kanila. Manalangin: Panginoon ng anihan, magpadala Ka po ng mga tao sa buhay ni ___ na magmamahal sa kaniya at magtuturo sa kaniya kay Jesus. Gamitin Mo rin po ako."
+
+[[days]]
+day = 5
+title = "Bigyan ako ng salita at lakas ng loob"
+passages = ["COL.4.2-6", "EPH.6.19-20"]
+note = "Kahit si Pablo ay humiling ng panalangin upang makapagsalita nang may tapang at linaw. Ipanalangin ang mga bukas na pinto, at na maging handa ka. Manalangin: Diyos ko, buksan Mo po ang isang pinto para makausap ko si ___ tungkol sa Iyo. Bigyan Mo po ako ng lakas ng loob, ng tamang salita at ng tamang panahon."
+
+[[days]]
+day = 6
+title = "Tagpuin sila sa kanilang pangangailangan"
+passages = ["MRK.2.1-12"]
+note = "Binuhat ng apat na magkakaibigan ang isang lalaking paralisado papunta kay Jesus, binutas pa nila ang bubong, at nakita ni Jesus ang kanilang pananampalataya (2:5). Pinararangalan ng Diyos ang mga kaibigang naglalapit ng iba sa Kaniya. Manalangin: Jesus, inilalapit ko po sa Iyo si ___. Alam Mo ang pinagdaraanan niya ngayon. Tagpuin Mo po siya sa pangangailangang iyon at ipakita Mo sa kaniya ang Iyong pag-ibig."
+
+[[days]]
+day = 7
+title = "Patuloy na manalangin, patuloy na umasa"
+passages = ["LUK.18.1-8", "LUK.15.11-24"]
+note = "Itinuro ni Jesus na dapat tayong \"laging manalangin at huwag manghina ang loob\" (18:1). May mga taong mabilis na sumasampalataya; ang iba ay inaabot ng maraming taon. Ang ama sa Lucas 15 ay patuloy na nagbantay sa daan, at \"malayo pa siya ay natanaw na siya ng kaniyang ama\" (15:20). Manalangin: Ama, hindi po ako susuko sa pananalangin para kay ___. Panatilihin Mo po akong umaasa. Iuwi Mo po siya sa Iyo, sa Iyong takdang panahon."

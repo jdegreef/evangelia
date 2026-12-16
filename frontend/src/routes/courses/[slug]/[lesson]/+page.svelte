@@ -76,7 +76,7 @@
 		<div class="no-print mt-6 panel bg-accent-soft">
 			<p class="font-semibold">{m.lesson_course_done()}</p>
 			<a class="mt-2 inline-block font-semibold" href={localizeHref(`/certificate/?code=${progress.certificate.code}`)}
-				>{m.certificate_view()} →</a
+				>{m.certificate_view()} <span class="flip">→</span></a
 			>
 		</div>
 	{/if}
@@ -84,17 +84,17 @@
 	<nav class="no-print mt-10 flex flex-wrap justify-between gap-4 border-t border-line pt-6">
 		{#if lesson.previous}
 			<a class="font-semibold" href={localizeHref(`/courses/${course}/${lesson.previous.slug}/`)}
-				>← {m.lesson_previous()}: {lesson.previous.title}</a
+				><span class="flip">←</span> {m.lesson_previous()}: {lesson.previous.title}</a
 			>
 		{:else}
-			<a class="font-semibold" href={localizeHref(`/courses/${course}/`)}>← {m.lesson_back()}</a>
+			<a class="font-semibold" href={localizeHref(`/courses/${course}/`)}><span class="flip">←</span> {m.lesson_back()}</a>
 		{/if}
 		{#if lesson.next}
 			<a class="font-semibold" href={localizeHref(`/courses/${course}/${lesson.next.slug}/`)}
-				>{m.lesson_next()}: {lesson.next.title} →</a
+				>{m.lesson_next()}: {lesson.next.title} <span class="flip">→</span></a
 			>
 		{:else}
-			<a class="font-semibold" href={localizeHref(`/courses/${course}/`)}>{m.lesson_back()} →</a>
+			<a class="font-semibold" href={localizeHref(`/courses/${course}/`)}>{m.lesson_back()} <span class="flip">→</span></a>
 		{/if}
 	</nav>
 </article>
