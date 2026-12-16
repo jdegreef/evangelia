@@ -2,9 +2,6 @@
 
 
 # Swahili, being translated (claude/add-swahili)
-sw apologetics/library/sw/questions/forgiveness.md
-sw apologetics/library/sw/questions/four-gospels.md
-sw apologetics/library/sw/questions/free-will.md
 sw apologetics/library/sw/questions/genesis-and-science.md
 sw apologetics/library/sw/questions/god-and-man.md
 sw apologetics/library/sw/questions/god-of-the-gaps.md
