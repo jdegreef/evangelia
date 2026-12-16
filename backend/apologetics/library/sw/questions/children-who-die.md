@@ -1,5 +1,5 @@
 ---
-title: Ni nini huwapata watoto wachanga na watoto wadogo wanaokufa?
+title: Nini huwapata watoto wachanga na wadogo wanaokufa?
 summary: Biblia haijibu swali hili moja kwa moja, lakini inatoa sababu imara za tumaini. Mungu ni mwenye haki na rehema kikamilifu, Yesu aliwakaribisha watoto, na Mfalme Daudi alitarajia kumwona tena mwanawe mchanga. Wakristo wengi wa mapokeo mbalimbali wanaamini kwamba wadogo hawa wako salama kwa Mungu.
 category: suffering
 order: 110

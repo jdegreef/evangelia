@@ -1,5 +1,5 @@
 ---
-title: Je, Yesu hakunakiliwa kutoka kwa hadithi za miungu ya kipagani?
+title: Je, Yesu hakunakiliwa kutoka hadithi za miungu ya kipagani?
 summary: Mifanano inayodaiwa na Horus, Mithras au Dionysus kwa kiasi kikubwa huanguka ikichunguzwa. Yesu ni mtu wa historia, mwenye mizizi katika Uyahudi wa karne ya kwanza, na habari zake zinasimuliwa na watu waliomjua.
 category: jesus
 order: 70

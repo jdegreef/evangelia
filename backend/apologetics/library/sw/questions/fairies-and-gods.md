@@ -1,5 +1,5 @@
 ---
-title: Je, kumwamini Mungu si kama kuamini hadithi za majini na vibwengo?
+title: Je, kumwamini Mungu si sawa na kuamini hadithi za mazimwi?
 summary: Viumbe kama hao wangekuwa kitu kimoja zaidi ndani ya ulimwengu, na hakuna ushahidi wao. Mungu ndiye maelezo ya kwa nini kuna ulimwengu kabisa, na Ukristo umesimama juu ya matukio ya wazi katika historia.
 category: god
 order: 110

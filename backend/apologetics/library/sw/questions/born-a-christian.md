@@ -1,5 +1,5 @@
 ---
-title: Je, wewe si Mkristo kwa sababu tu ya mahali ulipozaliwa?
+title: Je, wewe si Mkristo tu kwa sababu ya mahali ulipozaliwa?
 summary: Mahali tunapokulia huathiri kile tunachoamini kwanza, kwa kila mtu, hata wasioamini Mungu. Hilo linaeleza jinsi imani ilivyotokea, si kama ni ya kweli. Ukristo unamkaribisha kila mtu kuchunguza ushahidi mwenyewe, na mamilioni wamefikia imani kinyume na malezi yao.
 category: religions
 order: 50

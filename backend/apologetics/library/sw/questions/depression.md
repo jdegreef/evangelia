@@ -1,5 +1,5 @@
 ---
-title: Je, msongo wa mawazo unamaanisha imani yangu ni dhaifu?
+title: Je, sonona inamaanisha imani yangu ni dhaifu?
 summary: Hapana. Msongo wa mawazo (sonona) ni ugonjwa halisi unaowapata waumini na wasioamini pia, na Biblia imejaa watu waaminifu waliozama katika kukata tamaa. Mungu hutukuta gizani. Kutafuta msaada wa kitabibu na wa vitendo ni hekima, si ukosefu wa imani, nawe huhitaji kuubeba peke yako.
 category: suffering
 order: 140

@@ -1,5 +1,5 @@
 ---
-title: Je, Mungu anaweza kuumba jiwe zito kiasi kwamba hawezi kulinyanyua?
+title: Je, Mungu anaweza kuumba jiwe zito mno asiloweza kulinyanyua?
 summary: Kuwa mwenye uwezo wote hakumaanishi kuweza kufanya upuuzi. Mungu anaweza kufanya kila kitu kinachowezekana kufanywa; mpingano kama "jiwe zito kupita uwezo wa Mungu mwenye uwezo wote" si kitu kabisa, ni maneno tu.
 category: god
 order: 90

@@ -1,5 +1,5 @@
 ---
-title: Ikiwa Mungu anajua kila kitu, je, sisi ni huru kweli?
+title: Ikiwa Mungu anajua kila kitu, je, kweli tuko huru?
 summary: Kujua kile mtu atakachofanya si sawa na kumlazimisha kukifanya. Biblia inafundisha kwamba Mungu ni mtawala mkuu na pia kwamba watu hufanya maamuzi halisi ambayo wanawajibika kwayo.
 category: god
 order: 100

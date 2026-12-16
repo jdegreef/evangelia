@@ -1,5 +1,5 @@
 ---
-title: Kwa nini kuna Injili nne zinazosimulia habari kwa njia tofauti?
+title: Kwa nini kuna Injili nne zinazosimulia hadithi kwa namna tofauti?
 summary: Mashahidi wanne hutoa picha kamili na tajiri zaidi kuliko mmoja. Tofauti zao katika mambo madogo ndizo tunazotarajia kutoka kwa masimulizi yanayojitegemea, nazo zinakubaliana katika kila jambo la msingi. Kama zingefanana neno kwa neno, tungeshuku kwamba zilipangwa pamoja.
 category: bible
 order: 160

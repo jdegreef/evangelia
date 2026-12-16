@@ -1,5 +1,5 @@
 ---
-title: Je, Ukristo si mkongojo tu kwa ajili ya walio dhaifu?
+title: Je, Ukristo si gongo tu kwa walio dhaifu?
 summary: Ukristo unasema waziwazi kwamba sisi ni dhaifu na tunahitaji msaada, na hilo si kasoro bali ni ukweli. Kama imani inatufariji haituambii kama ni ya kweli. Na kumfuata Yesu si njia rahisi ya kukwepa: kunadai ujasiri, kujitoa na upendo wenye gharama.
 category: life
 order: 60

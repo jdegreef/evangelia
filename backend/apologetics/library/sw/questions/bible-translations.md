@@ -1,5 +1,5 @@
 ---
-title: Kwa nini kuna tafsiri nyingi hivi za Biblia?
+title: Kwa nini kuna tafsiri nyingi za Biblia?
 summary: Lugha hubadilika na wasomaji hutofautiana, kwa hiyo watafsiri hufanya maamuzi tofauti kati ya usahihi wa neno kwa neno na maana ya kawaida. Tafsiri nzuri zinakubaliana katika kila jambo muhimu, na kuzilinganisha husaidia.
 category: bible
 order: 80

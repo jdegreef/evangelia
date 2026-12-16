@@ -1,5 +1,5 @@
 ---
-title: Je, ulimwengu umepangwa kwa usahihi kwa ajili ya uhai?
+title: Je, ulimwengu umerekebishwa kwa ustadi kwa ajili ya uhai?
 summary: Vipimo vingi vya fizikia viko ndani ya mipaka myembamba sana inayoruhusu uhai kuwepo. Bahati inaonekana kuwa jambo lisilowezekana kabisa, na "ulimwengu mwingi" unaleta maswali yake wenyewe. Mbunifu ni maelezo yenye busara.
 category: science
 order: 40

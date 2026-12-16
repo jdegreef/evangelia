@@ -1,5 +1,5 @@
 ---
-title: Je, Kutoka kweli kulitokea?
+title: Je, Kutoka kulitokea kweli?
 summary: Hakuna kumbukumbu ya moja kwa moja ya kiakiolojia ya Kutoka, jambo lisiloshangaza kwa watu waliokuwa safarini jangwani. Lakini kuna sababu nzuri za kufikiri kwamba kulitokea, na imani yote na utambulisho wa Israeli vimesimama juu yake.
 category: bible
 order: 170

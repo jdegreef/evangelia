@@ -1,5 +1,5 @@
 ---
-title: Vipi kuhusu Vita vya Msalaba na Mahakama za Kidini?
+title: Vipi kuhusu Vita vya Msalaba na Baraza la Kuhukumu Wazushi?
 summary: Wakristo walifanya mambo ya kutisha katika Vita vya Msalaba na katika Mahakama za Kidini, na hilo linapaswa kukubaliwa kwa uaminifu. Matendo hayo yalipingana na mafundisho ya Yesu. Historia pia ni ngumu kuliko hadithi maarufu zinavyodai, na kipimo cha kuyahukumu kinatoka kwa Yesu mwenyewe.
 category: religions
 order: 80
