@@ -2,9 +2,6 @@
 
 
 # Swahili, being translated (claude/add-swahili)
-sw apologetics/library/sw/questions/loneliness.md
-sw apologetics/library/sw/questions/lost-gospels.md
-sw apologetics/library/sw/questions/meaning-of-life.md
 sw apologetics/library/sw/questions/miracles.md
 sw apologetics/library/sw/questions/natural-disasters.md
 sw apologetics/library/sw/questions/never-heard.md
