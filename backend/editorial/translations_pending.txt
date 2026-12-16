@@ -2,9 +2,6 @@
 
 
 # Swahili, being translated (claude/add-swahili)
-sw apologetics/library/sw/questions/crutch.md
-sw apologetics/library/sw/questions/denominations.md
-sw apologetics/library/sw/questions/depression.md
 sw apologetics/library/sw/questions/did-jesus-claim-to-be-god.md
 sw apologetics/library/sw/questions/did-jesus-exist.md
 sw apologetics/library/sw/questions/did-jesus-get-it-wrong.md
