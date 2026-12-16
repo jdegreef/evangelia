@@ -1,0 +1,53 @@
+kind = "plan"
+slug = "psalms-for-hard-days"
+language = "tl"
+title = "Mga Awit para sa mahihirap na araw: 7 araw"
+summary = "Isang linggo sa pitong awit para sa sinumang nababalisa, nalulungkot, natatakot o pagod na pagod: mga tapat na panalangin na nagbabalik sa pag-asa."
+audience = "everyone"
+body = """
+Ang Mga Awit ang aklat ng panalangin ng Bibliya, at marami sa mga ito ay isinulat sa panahon ng kahirapan. Binibigyan tayo ng mga ito ng salita kapag wala tayong masabi, at ipinapakita nito na maaari tayong maging tapat sa Diyos tungkol sa takot, pighati at galit.
+
+Bawat araw, basahin nang dahan-dahan ang awit, marahil nang malakas. Pagkatapos, basahin ang paliwanag at manalangin sa sarili mong mga salita. Kung dumaraan ka sa matinding pagsubok, maaari ding makatulong ang aming mga sagot tungkol sa [pagkabalisa](/tl/questions/anxiety/), [depresyon](/tl/questions/depression/) at [pagdadalamhati](/tl/questions/grief/).
+"""
+
+[[days]]
+day = 1
+title = "Ang PANGINOON ay aking pastol"
+passages = ["PSA.23"]
+note = "Ang pinakaminamahal na awit na ito ay naglalarawan sa Diyos bilang pastol na umaakay, nagpapakain at nag-iingat, kahit sa pinakamadilim na lambak. Saan mo kailangan ang Kaniyang pag-aalaga ngayon?"
+
+[[days]]
+day = 2
+title = "Bakit ka nakayuko nang ganiyan kababa?"
+passages = ["PSA.42"]
+note = "Tapat ang manunulat tungkol sa kaniyang kawalan ng pag-asa, at kinakausap niya ang sarili niyang kaluluwa: umasa ka sa Diyos. Malaya mong madadala sa Diyos ang iyong kalungkutan kung ano man ito."
+
+[[days]]
+day = 3
+title = "Ang Diyos ang ating kanlungan"
+passages = ["PSA.46"]
+note = "Kahit gumuho ang lupa at magngalit ang mga bansa, ang Diyos ay kanlungan at kalakasan. Malapit sa dulo ay sinasabi ng Diyos: tumigil kayo, at kilalanin ninyong ako ang Diyos. Maglaan ng ilang minuto ng katahimikan ngayon."
+
+[[days]]
+day = 4
+title = "Malapit sa mga wasak ang puso"
+passages = ["PSA.34"]
+note = "Pinupuri ni David ang Diyos na sumagot sa kaniya sa gitna ng kaniyang mga takot. Sinasabi niyang nananatiling malapit ang PANGINOON sa mga taong wasak ang puso. Isulat ang isang bagay na kinatatakutan mo, at ibigay ito sa Diyos."
+
+[[days]]
+day = 5
+title = "Ibuhos ang iyong puso"
+passages = ["PSA.62"]
+note = "Tahimik ako sa harap ng Diyos lamang, sabi ng mang-aawit. Inaanyayahan niya ang lahat na umasa sa Diyos sa bawat panahon at ibuhos ang kanilang puso sa harap Niya. Ano ang sasabihin mo sa Diyos kung lubos kang magiging tapat?"
+
+[[days]]
+day = 6
+title = "Ang aking saklolo ay mula sa PANGINOON"
+passages = ["PSA.121"]
+note = "Isang awit para sa mga manlalakbay: ang Diyos na gumawa ng langit at lupa ay hindi natutulog, at binabantayan Niya ang iyong paglabas at pagpasok. Ipanalangin ang awit na ito para sa araw na nasa harap mo."
+
+[[days]]
+day = 7
+title = "Kilala Mo ako"
+passages = ["PSA.139"]
+note = "Kilala ka ng Diyos nang lubusan, bawat isip at bawat hakbang, at wala kang mapupuntahan na wala Siya. Nilikha ka nang may pag-iingat. Ano ang pakiramdam na lubos kang kilala at minamahal pa rin?"

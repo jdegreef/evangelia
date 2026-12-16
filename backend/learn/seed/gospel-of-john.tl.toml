@@ -1,0 +1,139 @@
+kind = "plan"
+slug = "gospel-of-john"
+language = "tl"
+title = "Ang Ebanghelyo ni Juan sa loob ng 21 araw"
+summary = "Isang kabanata bawat araw sa buong Ebanghelyo ni Juan, na may maikling paliwanag at isang tanong, para sa sinumang gustong malaman kung sino si Jesus."
+audience = "seekers"
+body = """
+Sinasabi sa atin ni Juan kung bakit niya isinulat ang kaniyang Ebanghelyo: upang ang mga mambabasa ay sumampalataya na si Jesus ang Cristo, ang Anak ng Diyos, at sa pagsampalataya ay magkaroon sila ng buhay sa Kaniyang pangalan ([Juan 20:31](owb:JHN.20.31)). Dadalhin ka ng planong ito sa buong aklat sa loob ng tatlong linggo, isang kabanata bawat araw.
+
+Hindi mo kailangang maniwala sa anuman para magsimula. Basahin ang bawat kabanata gaya ng pagbasa mo sa anumang salaysay tungkol sa isang pambihirang tao. Pagkatapos, basahin ang paliwanag at pag-isipan ang tanong. Kung gusto mo, hilingin sa Diyos, kung Siya ay totoo, na ipakita Niya sa iyo kung ito ay totoo.
+
+Kung may tanong na lumitaw habang nagbabasa ka, hanapin ito sa aming bahaging [Mga Tanong](/tl/questions/). Pagkatapos mo, sinusuri ng kurso tungkol sa [muling pagkabuhay](/tl/courses/) ang mga ebidensiya para sa pangyayaring tinutungo ng Ebanghelyo ni Juan.
+"""
+
+[[days]]
+day = 1
+title = "Ang Salita ay naging tao"
+passages = ["JHN.1"]
+note = "Nagsisimula si Juan bago pa ang pasimula, sa Salita na kasama ng Diyos at Siyang Diyos, at naging tao. Habang binabasa mo ang buong Ebanghelyo, patuloy na itanong: sino ba ang taong ito?"
+
+[[days]]
+day = 2
+title = "Tubig na naging alak"
+passages = ["JHN.2"]
+note = "Ang unang tanda ni Jesus ay sa isang kasalan: ginawa Niyang pinakamasarap na alak ang tubig. Pagkatapos ay nilinis Niya ang templo. Ano ang sinasabi ng dalawang tagpong ito tungkol sa dinala ni Jesus?"
+
+[[days]]
+day = 3
+title = "Ipanganak mula sa itaas"
+passages = ["JHN.3"]
+note = "Isang iginagalang na guro ang lumapit kay Jesus sa gabi, at sinabi sa kaniya ni Jesus na kailangan niya ng isang ganap na bagong kapanganakan. Basahin nang dahan-dahan ang talatang 16. Ano ang sinasabi nito tungkol sa pag-ibig ng Diyos, at tungkol sa iyo?"
+
+[[days]]
+day = 4
+title = "Tubig na buháy"
+passages = ["JHN.4"]
+note = "Kinausap ni Jesus ang isang babaeng Samaritana na iniiwasan ng iba. Kilala Niya ang buong buhay nito, at inaalok Niya ito ng tubig na buháy. Ano ang iyong inuuhaw?"
+
+[[days]]
+day = 5
+title = "Ibig mo bang gumaling?"
+passages = ["JHN.5"]
+note = "Pinagaling ni Jesus ang isang lalaking tatlumpu't walong taon nang may sakit, at pagkatapos ay gumawa Siya ng mga kamangha-manghang pahayag tungkol sa Kaniyang kaugnayan sa Ama. Pansinin ang sinasabi Niya tungkol sa buhay at paghatol."
+
+[[days]]
+day = 6
+title = "Ang tinapay ng buhay"
+passages = ["JHN.6"]
+note = "Matapos pakainin ang limang libong tao, sinabi ni Jesus na Siya mismo ang tinapay ng buhay. Marami ang umalis. Itinanong ni Pedro kung saan pa sila pupunta. Paano ka sasagot?"
+
+[[days]]
+day = 7
+title = "Sino ba Siya?"
+passages = ["JHN.7"]
+note = "Sa isang pista sa Jerusalem, nagtatalo ang mga tao tungkol kay Jesus. Sinasabi ng ilan na mabuti Siya, ang iba naman ay nanlilinlang daw Siya ng mga tao. Inaanyayahan ni Jesus ang sinumang nauuhaw na lumapit sa Kaniya at uminom."
+
+[[days]]
+day = 8
+title = "Ang ilaw ng sanlibutan"
+passages = ["JHN.8"]
+note = "Ipinagtanggol ni Jesus ang isang babaeng nahuli sa pangangalunya, at pagkatapos ay tinawag Niya ang Kaniyang sarili na ilaw ng sanlibutan. Sa dulo ay sinabi Niya: bago pa nabuhay si Abraham, ako nga. Sa palagay mo, bakit ganoon katindi ang naging reaksiyon ng mga tao?"
+
+[[days]]
+day = 9
+title = "Dati akong bulag, ngayon ay nakakikita na ako"
+passages = ["JHN.9"]
+note = "Pinagaling ni Jesus ang isang lalaking ipinanganak na bulag. Hindi alam ng lalaki ang lahat ng sagot, pero alam niya kung ano ang nangyari sa kaniya. Ano ang pagkakaiba ng nakakikita gamit ang iyong mga mata at ng nakakikita kung sino si Jesus?"
+
+[[days]]
+day = 10
+title = "Ang mabuting pastol"
+passages = ["JHN.10"]
+note = "Tinawag ni Jesus ang Kaniyang sarili na mabuting pastol na nag-aalay ng Kaniyang buhay para sa mga tupa. Kilala Niya ang Kaniyang mga tupa, at kilala nila ang Kaniyang tinig. Anong uri ng pinuno si Jesus?"
+
+[[days]]
+day = 11
+title = "Ang muling pagkabuhay at ang buhay"
+passages = ["JHN.11"]
+note = "Namatay si Lazaro, ang kaibigan ni Jesus. Umiyak si Jesus, at pagkatapos ay binuhay Niya ito mula sa mga patay. Tinanong Niya si Marta ng tanong na itinatanong din Niya sa bawat mambabasa: sinasampalatayanan mo ba ito?"
+
+[[days]]
+day = 12
+title = "Dumating na ang oras"
+passages = ["JHN.12"]
+note = "Pumasok si Jesus sa Jerusalem bilang hari, nakasakay sa isang batang asno. Sinabi Niya na ang butil ng trigo ay kailangang mamatay upang mamunga. Ano sa palagay mo ang ibig Niyang sabihin?"
+
+[[days]]
+day = 13
+title = "Hinugasan Niya ang kanilang mga paa"
+passages = ["JHN.13"]
+note = "Sa Kaniyang huling gabi, ginawa ni Jesus ang gawain ng isang alipin at hinugasan ang mga paa ng Kaniyang mga alagad, pati ang paa ng magkakanulo sa Kaniya. Ano ang ipinapakita nito tungkol sa Diyos?"
+
+[[days]]
+day = 14
+title = "Ang daan, ang katotohanan at ang buhay"
+passages = ["JHN.14"]
+note = "Inaaliw ni Jesus ang Kaniyang mga nababagabag na kaibigan: aalis Siya upang ihanda ang isang lugar para sa kanila. Sinabi Niyang Siya ang daan, ang katotohanan at ang buhay, at ipinangako Niya ang Banal na Espiritu. Alin sa Kaniyang mga salita ang pinakakailangan mo ngayon?"
+
+[[days]]
+day = 15
+title = "Ang puno ng ubas at ang mga sanga"
+passages = ["JHN.15"]
+note = "Sinabi ni Jesus na Siya ang puno ng ubas at ang Kaniyang mga tagasunod ang mga sanga. Ang buhay at bunga ay nagmumula sa pananatiling nakaugnay sa Kaniya. Tinawag Niya silang mga kaibigan, hindi mga lingkod."
+
+[[days]]
+day = 16
+title = "Dinaig ko na ang sanlibutan"
+passages = ["JHN.16"]
+note = "Tapat si Jesus na haharap ang Kaniyang mga tagasunod sa kapighatian at pighati. Ngunit ipinangako Niya na ang kanilang pighati ay mapapalitan ng kagalakan, at dinaig na Niya ang sanlibutan."
+
+[[days]]
+day = 17
+title = "Ipinanalangin tayo ni Jesus"
+passages = ["JHN.17"]
+note = "Bago Siya hulihin, ipinanalangin ni Jesus ang Kaniyang mga alagad, at ang lahat ng sasampalataya sa pamamagitan ng kanilang mensahe. Kasama riyan ang mga nagbabasa ngayon. Ano ang hinihiling Niya sa Ama?"
+
+[[days]]
+day = 18
+title = "Hinuli at ikinaila"
+passages = ["JHN.18"]
+note = "Hinuli at sinisiyasat si Jesus. Si Pedro, na nangakong mamamatay para sa Kaniya, ay tatlong beses na nagkailang kilala Siya. Nagtanong si Pilato: ano ang katotohanan? Pansinin kung sino talaga ang may hawak ng sitwasyon."
+
+[[days]]
+day = 19
+title = "Natapos na"
+passages = ["JHN.19"]
+note = "Ipinako sa krus si Jesus. Ang Kaniyang huling salita sa Juan ay natapos na ang Kaniyang gawain. Bakit kinailangan Niyang mamatay? Basahin nang dahan-dahan, at alalahanin na ginawa Niya ito nang kusang-loob, para sa mga taong gaya natin."
+
+[[days]]
+day = 20
+title = "Nabuhay Siyang muli"
+passages = ["JHN.20"]
+note = "Natagpuan ni Maria na walang laman ang libingan, at pagkatapos ay nakatagpo niya si Jesus mismo. Nag-alinlangan si Tomas hanggang sa makakita siya, at pagkatapos ay sumamba. Sa dulo, sinasabi sa atin ni Juan kung bakit niya isinulat ang aklat na ito. Basahin ang talatang 31 at itanong kung ano ang kahulugan nito para sa iyo."
+
+[[days]]
+day = 21
+title = "Mahal mo ba ako?"
+passages = ["JHN.21"]
+note = "Ipinagluto ng muling nabuhay na si Jesus ng almusal ang Kaniyang mga kaibigan, at magiliw na ibinalik si Pedro, na nagkaila sa Kaniya. Tatlong beses Niyang itinanong: mahal mo ba ako? Pagkatapos ay sinabi Niya: sumunod ka sa akin. Ganoon din ang itinatanong ni Jesus sa iyo."

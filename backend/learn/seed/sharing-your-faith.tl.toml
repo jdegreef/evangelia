@@ -1,0 +1,456 @@
+kind = "course"
+slug = "sharing-your-faith"
+language = "tl"
+title = "Pagbabahagi ng pananampalataya"
+summary = "Walong maiikling aralin tungkol sa pagsasabi sa iba tungkol kay Jesus: ang mensahe, ang iyong kuwento, panalangin, mahuhusay na tanong, mahihirap na tanong, iba't ibang tao at pag-anyaya ng tugon."
+level = "beginner"
+passages = ["MAT.28.18-20", "1PE.3.15-16"]
+body = """
+Gusto ng karamihan sa mga Kristiyano na sabihin sa iba ang tungkol kay Jesus, at pakiramdam ng karamihan sa atin ay hindi natin alam kung paano. Para sa iyo ang kursong ito kung naisip mo na kahit minsan, *Hindi ko alam kung ano ang sasabihin ko.*
+
+Sa walong aralin, matututuhan mo ang mensahe ng ebanghelyo sa simpleng pananalita, kung paano ikuwento ang sarili mong karanasan, kung paano ipanalangin ang mga tao ayon sa kanilang pangalan, kung paano magsimula ng usapan, kung paano sagutin nang may kahinahunan ang mahihirap na tanong, kung paano makipag-usap sa pamilya, sa mga katrabaho at sa mga kaibigang iba ang pananampalataya, at kung paano anyayahan ang isang tao na tumugon.
+
+Mga labinlimang minuto ang bawat aralin. Basahin ang mga talata, pag-aralan ang aralin, saka sagutin ang ilang tanong. Mag-sign in gamit ang iyong Open Word Bible account para maitago ang iyong progreso at makatanggap ng sertipiko kapag natapos mo ito.
+
+Hindi mo kailangang maging dalubhasa. Mga mangingisda ang mga unang alagad. Ang mayroon sila ay si Jesus, at isang kuwentong maibabahagi.
+"""
+
+[[lessons]]
+slug = "why-share"
+title = "Bakit pa magbabahagi?"
+summary = "Isinusugo ni Jesus ang Kaniyang bayan, at ang pag-ibig sa kapwa ang nagtutulak sa atin na magsalita."
+minutes = 12
+passages = ["MAT.28.18-20", "2CO.5.14-20", "ROM.10.13-15"]
+body = """
+## Isinusugo tayo ni Jesus
+
+Matapos ang Kaniyang muling pagkabuhay, tinipon ni Jesus ang Kaniyang mga alagad at sinabi sa kanila na ang lahat ng awtoridad sa langit at sa lupa ay ibinigay sa Kaniya. Sa awtoridad na iyon ay isinugo Niya sila: humayo at gawing mga alagad ang lahat ng bansa, bautismuhan sila at turuang tuparin ang lahat ng Kaniyang iniutos. At nangako Siyang sasamahan sila araw-araw (Mateo 28:18–20).
+
+Hindi lang para sa labing-isa ang utos na iyon. Dumadaloy ito sa bawat salinlahi ng Kaniyang mga tagasunod. Kung ikaw ay kay Jesus, isinusugo ka.
+
+## Ang pag-ibig ang nagtutulak sa atin
+
+Isinulat ni Pablo, "Ang pag-ibig ni Cristo ang nagtutulak sa amin" (2 Mga Taga-Corinto 5:14). Dati siyang kaaway ng iglesya, at ipinagkasundo siya ng Diyos sa Kaniyang sarili. Ngayon ay tinatawag niya ang kaniyang sarili na sugo: isang nagdadala ng mensahe mula sa isang hari.
+
+Ibinabahagi natin ang ebanghelyo dahil tinanggap natin ito. Kung nakakita ka ng lunas sa isang sakit na pumapatay sa mga kaibigan mo, hindi mo ito sasarilinin.
+
+## May kailangang magsalita
+
+Sa Mga Taga-Roma 10, nagtanong si Pablo ng sunud-sunod na simpleng tanong: paano tatawag ang mga tao sa isang hindi nila sinampalatayanan? Paano sila sasampalataya sa isang hindi pa nila narinig? Paano sila makaririnig kung walang nagsasabi sa kanila?
+
+Maaaring pumili ang Diyos ng anumang paraan para ipalaganap ang balita. Mga tao ang pinili Niya. May nagsabi sa iyo, o may sumulat ng nabasa mo. Ngayon ay ikaw naman.
+
+## Hindi nag-iisa, hindi sa sariling lakas
+
+Hindi pagbebenta ang pagbabahagi ng pananampalataya, at hindi nakasalalay sa iyo ang resulta. Ang Diyos ang nagbubukas ng mga puso. Ang bahagi natin ay maging tapat: mamuhay, manalangin at magsalita. Tutulungan ka ng natitirang bahagi ng kursong ito sa bawat isa.
+
+**Ngayong linggo:** isulat ang pangalan ng tatlo hanggang limang tao sa buhay mo na hindi pa sumusunod kay Jesus. Gagamitin mo ang listahang ito sa mga susunod na aralin.
+"""
+
+[[lessons.questions]]
+prompt = "Sa Mateo 28, sa anong batayan isinugo ni Jesus ang Kaniyang mga alagad?"
+choices = ["Sa kanilang pagsasanay at karanasan", "Sa lahat ng awtoridad sa langit at sa lupa na ibinigay sa Kaniya", "Sa pagsang-ayon ng mga pinuno ng relihiyon"]
+answer = 1
+explanation = "Nagsimula si Jesus sa Kaniyang sariling awtoridad, at nagtapos sa pangakong sasamahan sila araw-araw."
+
+[[lessons.questions]]
+prompt = "Ano ang itinawag ni Pablo sa kaniyang sarili at sa ibang mananampalataya sa 2 Mga Taga-Corinto 5?"
+choices = ["Mga hukom", "Mga sugo para kay Cristo", "Mga pilosopo"]
+answer = 1
+explanation = "Ang sugo ay nagdadala ng mensahe mula sa isang hari. Ang mensahe ay: makipagkasundo kayo sa Diyos."
+
+[[lessons.questions]]
+prompt = "Sino ang nagdadala sa isang tao sa pananampalataya?"
+choices = ["Ang Diyos, na nagbubukas ng mga puso; tapat lang tayong nagsasalita", "Tayo, kung sapat na mahusay ang ating mga argumento", "Walang sinuman: nagkataon lang ito"]
+answer = 0
+explanation = "Tayo ang nagtatanim at nagdidilig; ang Diyos ang nagpapalago (1 Mga Taga-Corinto 3:6–7). Pinalalaya tayo nito mula sa panggigipit."
+
+[[lessons]]
+slug = "the-message"
+title = "Ang mensahe sa apat na salita"
+summary = "Diyos, kasalanan, Jesus, tugon: ang ebanghelyong maipapaliwanag mo kahit sa isang pirasong papel."
+minutes = 15
+passages = ["1CO.15.1-8", "ROM.3.21-26", "ROM.6.23", "EPH.2.8-10"]
+body = """
+Bago mo maibahagi ang ebanghelyo, kailangan mong masabi kung ano ito. Ibinuod ito ni Pablo bilang "una at pinakamahalaga": si Cristo ay namatay para sa ating mga kasalanan ayon sa mga Kasulatan, inilibing Siya, muli Siyang binuhay sa ikatlong araw, at nagpakita Siya sa maraming saksi (1 Mga Taga-Corinto 15:3–8).
+
+Isang simpleng paraan para maalala ang buong kuwento ay ang apat na salita.
+
+## 1. Diyos
+
+Nilikha tayo ng Diyos at ang lahat ng umiiral. Siya ay mabuti, banal at makatarungan, at nilikha Niya tayo upang makilala Siya at mamuhay sa Kaniyang pag-ibig. Tayo ay sa Kaniya.
+
+## 2. Kasalanan
+
+Tumalikod tayo sa Diyos. Bawat isa sa atin ay sumunod sa sariling daan. Gaya ng sinabi ni Pablo, "Ang lahat ay nagkasala, at hindi abot ng sinuman ang kaluwalhatian ng Diyos" (Mga Taga-Roma 3:23). Ang kasalanan ay hindi lang masamang pag-uugali; ito ay isang nasirang ugnayan. Ang bunga nito ay kamatayan at pagkawalay sa Diyos (Mga Taga-Roma 6:23).
+
+## 3. Jesus
+
+Hindi tayo pinabayaan ng Diyos doon. Isinugo Niya ang Kaniyang Anak. Ipinamuhay ni Jesus ang buhay na dapat sana ay ipinamuhay natin, namatay sa krus kapalit natin, pinasan ang ating kasalanan, at muling nabuhay mula sa mga patay. Dahil sa Kaniya, ang Diyos ay maaaring maging matuwid at siya ring nagpapatawad (Mga Taga-Roma 3:26).
+
+## 4. Tugon
+
+Ang kaligtasan ay isang kaloob, tinatanggap sa biyaya sa pamamagitan ng pananampalataya, hindi pinagsisikapang kamtin sa mabubuting gawa (Mga Taga-Efeso 2:8–9). Tinatawag ng Diyos ang lahat na talikuran ang kasalanan (magsisi) at magtiwala kay Jesus bilang Tagapagligtas at Panginoon. Ang sinumang gumagawa nito ay pinatatawad, ginagawang bago at isinasama sa pamilya ng Diyos.
+
+## Pagsasanay
+
+Subukang sabihin nang malakas ang apat na punto sa loob ng dalawang minuto, sa sarili mong pananalita. Iguhit ang mga ito bilang apat na simpleng larawan kung makatutulong: isang korona o ang araw (Diyos), isang puwang (kasalanan), isang krus na nagdudugtong sa puwang (Jesus), at isang taong tumatawid (tugon).
+
+Panatilihing nakatuon kay Jesus. Maraming bagay ang maaaring pagtalunan ng mga tao; ang puso ng ating mensahe ay isang Persona, na namatay at muling nabuhay.
+
+Kapag handa ka nang gabayan ang isang tao rito, gamitin ang isa sa mga simpleng presentasyon ng Evangelia: [Ang Daan ng Mga Taga-Roma](/tl/share/romans-road/), [ang malaking kuwento](/tl/share/the-big-story/) o [Juan 3:16](/tl/share/john-3-16/). Bawat isa ay maipapadala bilang card sa WhatsApp.
+"""
+
+[[lessons.questions]]
+prompt = "Ayon sa 1 Mga Taga-Corinto 15, ano ang \"una at pinakamahalaga\"?"
+choices = ["Na si Cristo ay namatay para sa ating mga kasalanan, inilibing, muling binuhay sa ikatlong araw at nagpakita sa mga saksi", "Na ipangilin natin ang Araw ng Pamamahinga", "Na sumali tayo sa isang iglesya bago sumampalataya"]
+answer = 0
+explanation = "Nakasentro ang buod ni Pablo sa kamatayan at muling pagkabuhay ni Jesus."
+
+[[lessons.questions]]
+prompt = "Ayon sa Mga Taga-Roma 6:23, ano ang kaloob ng Diyos?"
+choices = ["Kayamanan at kalusugan", "Buhay na walang hanggan kay Cristo Jesus na ating Panginoon", "Mahabang buhay sa lupa"]
+answer = 1
+explanation = "Kamatayan ang ibinabayad ng kasalanan, ngunit ang walang-bayad na kaloob ng Diyos ay buhay na walang hanggan kay Cristo Jesus."
+
+[[lessons.questions]]
+prompt = "Paano naliligtas ang isang tao, ayon sa Mga Taga-Efeso 2:8–9?"
+choices = ["Sa paggawa ng mas maraming mabuti kaysa masama", "Sa biyaya sa pamamagitan ng pananampalataya, bilang kaloob ng Diyos", "Sa pagkapanganak sa isang pamilyang Kristiyano"]
+answer = 1
+explanation = "Ang kaligtasan ay hindi nagmula sa ating sarili o sa ating mga gawa, kaya walang sinumang makapagmamalaki. Sumusunod ang mabubuting gawa bilang bunga (talata 10)."
+
+[[lessons]]
+slug = "your-story"
+title = "Pagkukuwento ng sarili mong karanasan"
+summary = "Kung paano ikuwento sa loob ng tatlong minuto ang ginawa ni Jesus para sa iyo."
+minutes = 15
+passages = ["ACT.26.1-29", "MRK.5.18-20", "1PE.3.15-16"]
+body = """
+Nang pagalingin ni Jesus ang lalaki mula sa lupain ng mga Geraseno, nakiusap ang lalaki na sumama sa Kaniya. Hindi pumayag si Jesus: "Umuwi ka sa iyong mga kasambahay, at ipaalam mo sa kanila ang lahat ng ginawa ng Panginoon para sa iyo" (Marcos 5:19). Hindi niya kailangan ng diploma sa teolohiya. May kuwento siya.
+
+Ang kuwento mo ay isa sa pinakanatural na paraan para pag-usapan si Jesus. Maaaring makipagtalo ang mga tao tungkol sa isang ideya; mas mahirap makipagtalo tungkol sa nangyari sa iyo.
+
+## Isang simpleng hugis
+
+Nang humarap si Pablo kay Haring Agripa (Mga Gawa 26), ikinuwento niya ang kaniyang karanasan sa tatlong bahagi. Magagamit mo rin ang hugis na iyon:
+
+1. **Noon:** kung ano ang buhay mo, kung ano ang hinahanap mo o inaasahan mo.
+2. **Paano:** kung paano ka nagtiwala kay Jesus. Sino o ano ang ginamit ng Diyos.
+3. **Ngayon:** kung ano ang naiba na. Maging tapat: hindi "naglaho ang lahat ng problema ko," kundi kung ano ang kahulugan ni Jesus para sa iyo ngayon.
+
+Kung bata ka pa nang sumampalataya ka, maaaring maikli ang iyong "noon." Ayos lang iyon. Sa halip, ikuwento ang panahong naging talagang iyo ang pananampalataya mo, o nang dalhin ka ni Jesus sa isang mahirap na pinagdaanan.
+
+## Ilang payo
+
+- **Gawin itong mga tatlong minuto lang.** Puwede ka pang magdagdag kung magtanong sila.
+- **Gawing bida si Jesus.** Itinuturo ng kuwento mo ang Kaniyang sarili, hindi ikaw.
+- **Iwasan ang mga salitang pang-simbahan.** Ang mga salitang gaya ng "naligtas," "ipinanganak na muli" o "pinabanal" ay maaaring walang kahulugan sa kaibigan mo. Sabihin ang ibig mong sabihin sa pang-araw-araw na pananalita.
+- **Maging tapat.** Huwag magpalabis. Mas mabuti ang isang totoo at karaniwang kuwento kaysa sa isang madramang kuwento na hindi lubos na totoo.
+- **Magtapos sa isang tulay.** Halimbawa: "May nangyari na bang ganyan sa iyo?" o "Nasaan ka na ngayon sa lahat ng ito?"
+
+## Pagsasanay
+
+Isulat ang iyong kuwento sa mga 300 salita, gamit ang noon, paano at ngayon. Pagkatapos ay ikuwento ito sa isang kaibigang Kristiyano at itanong kung ano ang malinaw at ano ang nakalilito.
+
+Sinasabi ni Pedro na maging handa tayong magbigay ng dahilan ng pag-asang taglay natin, nang may kaamuan at paggalang (1 Pedro 3:15–16). Bahagi ng dahilang iyon ang kuwento mo.
+"""
+
+[[lessons.questions]]
+prompt = "Ano ang iniutos ni Jesus na gawin ng lalaking pinagaling sa Marcos 5?"
+choices = ["Sumunod sa Kaniya sa susunod na bayan", "Umuwi at sabihin sa kaniyang mga kakilala ang lahat ng ginawa ng Panginoon para sa kaniya", "Ilihim ito sa lahat"]
+answer = 1
+explanation = "Pinauwi siya ni Jesus na may kuwentong maibabahagi, at ipinamalita iyon ng lalaki sa buong Decapolis."
+
+[[lessons.questions]]
+prompt = "Ano ang isang simpleng hugis na may tatlong bahagi para sa iyong kuwento?"
+choices = ["Noon, paano, ngayon", "Problema, argumento, konklusyon", "Nakaraan, kasalukuyan at hinaharap ng iglesya"]
+answer = 0
+explanation = "Bago ka nagtiwala kay Jesus, kung paano ka nagtiwala sa Kaniya, at kung ano ang naiba pagkatapos."
+
+[[lessons.questions]]
+prompt = "Sino ang dapat na bida sa iyong kuwento?"
+choices = ["Ikaw", "Ang taong nagdala sa iyo sa simbahan", "Si Jesus"]
+answer = 2
+explanation = "Ang kuwento mo ay isang palatandaang nakaturo kay Jesus."
+
+[[lessons]]
+slug = "prayer-and-the-spirit"
+title = "Ang panalangin at ang Banal na Espiritu"
+summary = "Ipanalangin ang mga tao ayon sa kanilang pangalan, at umasa sa Espiritung nauuna sa iyo."
+minutes = 12
+passages = ["COL.4.2-6", "JHN.16.7-11", "ACT.1.8", "1TI.2.1-6"]
+body = """
+## Kausapin ang Diyos tungkol sa mga tao bago mo kausapin ang mga tao tungkol sa Diyos
+
+Hiniling ni Pablo sa mga taga-Colosas na ipanalangin na buksan ng Diyos ang isang pinto para sa mensahe, at maihayag niya ito nang malinaw (Mga Taga-Colosas 4:3–4). Nagsisimula ang ebanghelismo sa panalangin.
+
+Kunin ang listahan ng mga pangalang isinulat mo sa aralin 1. Ipanalangin ang bawat tao, ayon sa kaniyang pangalan, araw-araw ngayong linggo. Ilang bagay na maipapanalangin:
+
+- Na ilapit sila ng Diyos sa Kaniyang sarili (Juan 6:44).
+- Na makita nila ang kanilang pangangailangan, at makita nang malinaw si Jesus.
+- Na bigyan ka ng Diyos ng mga pagkakataon, at ng tapang na samantalahin ang mga ito.
+- Ang kanilang mga pang-araw-araw na pangangailangan: trabaho, kalusugan, pamilya. Pagkatapos ay kumustahin sila tungkol sa mga bagay na iyon.
+
+## Nauuna sa iyo ang Espiritu
+
+Sinabi ni Jesus sa Kaniyang mga alagad na pagdating ng Banal na Espiritu, patutunayan Niyang mali ang sanlibutan tungkol sa kasalanan, katuwiran at paghatol (Juan 16:8). Hindi natin trabaho iyon. Hindi natin kayang ipadama sa sinuman ang kaniyang pangangailangan sa Diyos; kaya iyon ng Espiritu.
+
+Bago Siya umakyat sa langit, nangako si Jesus: "Pagdating sa inyo ng Banal na Espiritu, tatanggap kayo ng kapangyarihan, at kayo ay magiging mga saksi ko" (Mga Gawa 1:8). Ang Espiritu ring bumuhay kay Jesus ay nananahan sa bawat mananampalataya. Hindi ka humahayo nang mag-isa.
+
+## Makinig habang naglalakad
+
+Hilingin sa Diyos sa buong araw na ipakita sa iyo kung kanino Siya kumikilos na. Kadalasan, ito ang kaibigang nagtatanong tungkol sa weekend mo, ang katrabahong dumaraan sa mahirap na panahon, o ang kapitbahay na bumanggit ng isang lamay. Pansinin sila.
+
+## Manalangin kasama ng mga tao
+
+Isa sa pinakasimple at pinakamakapangyarihang magagawa mo ay ang mag-alok na ipanalangin ang isang tao, doon mismo. "Nakalulungkot na pinagdaraanan mo iyan. Puwede ba kitang ipanalangin?" Kakaunti ang tumatanggi, at marami ang naaantig dahil may nagmalasakit. Gawin itong maikli at simple, at kumustahin sila pagkatapos: "Kumusta na ang nanay mo?"
+
+**Ngayong linggo:** ipanalangin araw-araw ang mga pangalan sa iyong listahan, at mag-alok na ipanalangin nang harapan ang isang tao.
+"""
+
+[[lessons.questions]]
+prompt = "Ano ang hiniling ni Pablo na ipanalangin ng mga taga-Colosas?"
+choices = ["Na buksan ng Diyos ang isang pinto para sa mensahe at maihayag niya ito nang malinaw", "Na manalo siya sa bawat debate", "Na matapos na ang pag-uusig"]
+answer = 0
+explanation = "Mga Taga-Colosas 4:3–4. Umasa si Pablo sa panalangin, hindi sa teknik."
+
+[[lessons.questions]]
+prompt = "Ayon sa Juan 16, sino ang nagpapatunay na mali ang sanlibutan tungkol sa kasalanan?"
+choices = ["Ang mangangaral", "Ang Banal na Espiritu", "Ang pamahalaan"]
+answer = 1
+explanation = "Gawain iyon ng Espiritu. Ang bahagi natin ay magsalita at umibig."
+
+[[lessons.questions]]
+prompt = "Ano ang isang simpleng paraan para simulang manalangin kasama ng isang tao?"
+choices = ["Hintaying pumunta sila sa simbahan", "Mag-alok na ipanalangin sila agad kapag nagbahagi sila ng pangangailangan", "Ipanalangin lang ang mga tao nang palihim"]
+answer = 1
+explanation = "Ang maikling panalangin sa mismong sandaling iyon ay nagpapakita ng malasakit, at nagbubukas ng pinto sa higit pa."
+
+[[lessons]]
+slug = "starting-conversations"
+title = "Pagsisimula ng mga usapan"
+summary = "Matuto sa paraan ng pakikipag-usap ni Jesus sa babae sa balon: pumansin, magtanong, makinig."
+minutes = 15
+passages = ["JHN.4.1-42", "COL.4.5-6"]
+body = """
+Maraming Kristiyano ang natitigilan hindi dahil hindi nila alam ang sasabihin tungkol kay Jesus, kundi dahil hindi nila alam kung paano makararating doon. Huwaran ang pakikipag-usap ni Jesus sa isang babaeng Samaritana sa Juan 4.
+
+## Nagsimula si Jesus sa isang karaniwang bagay
+
+Pagod Siya at nauuhaw, at humingi Siya ng maiinom (Juan 4:7). Lumampas Siya sa mga hangganan ng lipunan para gawin ito: iniiwasan ng mga Judio ang mga Samaritano, at karaniwang hindi kinakausap ng mga lalaki sa publiko ang mga babaeng hindi nila kakilala. Nagsimula Siya sa sandaling magkasama nilang pinagdaraanan.
+
+Magagawa mo rin iyon. Kumustahin ang araw ng isang tao, ang trabaho niya, ang pamilya niya, ang binabasa o pinapanood niya. Maging interesado sa mga tao, hindi lang sa pagdating sa "punto."
+
+## Mula sa karaniwan, lumipat Siya sa espirituwal
+
+Mula sa tubig, lumipat si Jesus sa "tubig na buháy" (talata 10). Ginamit Niya ang nasa harap nila para ituro ang isang bagay na mas malalim. Maghanap ng mga natural na tulay:
+
+- Matapos mong marinig ang tungkol sa isang mabigat na linggo: "Paano mo nakakayang magpatuloy kapag ganyan ang mga pangyayari?"
+- Kapag may bumanggit ng isang namatayan: "Ano sa tingin mo ang nangyayari pagkamatay natin?"
+- Kapag tinanong nila ang weekend mo: banggitin ang simbahan, at ang narinig mo roon.
+
+## Nagtanong Siya at nakinig
+
+Hinayaan ni Jesus na magsalita ang babae, at sinagot Niya ang mga tutol nito. Nabubuksan ng mahuhusay na tanong ang loob ng mga tao. Ilang masusubukan:
+
+- "May paniniwala ka ba tungkol sa mga espirituwal na bagay?"
+- "Sino sa tingin mo si Jesus?"
+- "Kung makapagtatanong ka sa Diyos ng isang tanong, ano iyon?"
+- "Ano ang kailangang maging totoo para pag-isipan mong sumunod kay Jesus?"
+
+Pagkatapos ay makinig. Makinig nang totoo. Malalaman mo kung ano ang mahalaga sa kanila, at makakamit mo ang karapatang magsalita.
+
+## Tapat Siyang nagsalita tungkol sa buhay ng babae, at tungkol sa Kaniyang sarili
+
+Mahinahong binanggit ni Jesus ang buhay ng babae (talata 16–18), at saka malinaw na sinabi sa kaniya kung sino Siya: ang Mesiyas (talata 26). Sa takdang panahon, kailangang makarating ang mga usapan kay Jesus mismo.
+
+## Hayaang maging magiliw ang iyong pananalita
+
+Sinasabi ni Pablo na samantalahin ang bawat pagkakataon, at hayaang ang ating pananalita ay "laging magiliw at tinimplahan ng asin" (Mga Taga-Colosas 4:5–6). Mabait, kawili-wili, tapat.
+
+**Ngayong linggo:** itanong ang isa sa mga tanong sa itaas sa isang tao sa iyong listahan, at makinig.
+"""
+
+[[lessons.questions]]
+prompt = "Paano sinimulan ni Jesus ang pakikipag-usap Niya sa babaeng Samaritana?"
+choices = ["Sa pagsasabi sa kaniya na makasalanan siya", "Sa paghingi sa kaniya ng maiinom", "Sa pagsipi sa kautusan ni Moises"]
+answer = 1
+explanation = "Nagsimula Siya sa isang karaniwang sandaling pareho nilang pinagdaraanan, at lumampas Siya sa mga hadlang ng lipunan para gawin ito."
+
+[[lessons.questions]]
+prompt = "Ano ang ginamit ni Jesus bilang tulay patungo sa mga espirituwal na bagay?"
+choices = ["Tubig, na naging \"tubig na buháy\"", "Ang panahon", "Isang himala ng tinapay"]
+answer = 0
+explanation = "Lumipat Siya mula sa tubig sa balon patungo sa tubig na buháy na Kaniyang ibinibigay."
+
+[[lessons.questions]]
+prompt = "Ayon sa Mga Taga-Colosas 4:6, ano dapat ang katangian ng ating pananalita?"
+choices = ["Matalino at laging panalo sa bawat pagtatalo", "Magiliw at tinimplahan ng asin", "Maikli at diretso sa punto"]
+answer = 1
+explanation = "Mabait at kawili-wili, upang malaman natin kung paano sasagutin ang bawat tao."
+
+[[lessons]]
+slug = "hard-questions"
+title = "Pagsagot sa mahihirap na tanong"
+summary = "Kahinahunan, paggalang, katapatan, at pagbabalik kay Jesus."
+minutes = 15
+passages = ["1PE.3.15-16", "2TI.2.24-26", "ACT.17.16-34", "JUD.1.22"]
+body = """
+Maaga o huli, may magtatanong sa iyo ng mahirap na tanong. Paano ang pagdurusa? Paano ang ibang relihiyon? Hindi ba't puno ng mali ang Bibliya? Paano mo nalaman na muling nabuhay si Jesus mula sa mga patay?
+
+## Maging handa, at maging mahinahon
+
+Isinulat ni Pedro: maging handa kayo sa lahat ng panahon na magbigay ng dahilan ng pag-asang taglay ninyo, ngunit gawin ito nang may kaamuan at paggalang (1 Pedro 3:15–16). Mahalaga ang dalawang bahagi. Ang totoong sagot na ibinigay nang may paghamak ay hindi sagot ng isang Kristiyano.
+
+Sinabi ni Pablo kay Timoteo na ang lingkod ng Panginoon ay hindi dapat palaaway kundi mabait sa lahat, matiyaga at mahinahong itinutuwid ang mga sumasalungat (2 Timoteo 2:24–25). Ang layunin ay hindi manalo sa pagtatalo kundi makamit ang puso ng tao.
+
+## Alamin kung ano ang nasa likod ng tanong
+
+May mga tanong na pang-isip; may mga nagmumula sa sakit. Ang "Paano mapapahintulutan ng isang mabuting Diyos ang pagdurusa?" ay maaaring nangangahulugang "Bakit namatay ang anak ko?" Itanong: "Malaking tanong iyan. Bakit mo naitanong?" Pagkatapos ay makinig. Maaaring ang sagot ang humubog sa lahat ng sasabihin mo.
+
+## Ayos lang na sabihing "Hindi ko alam"
+
+Hindi mo kailangang malaman ang lahat ng sagot. Sabihin: "Magandang tanong iyan. Hindi ko alam, pero gusto kong alamin. Puwede ba nating pag-usapan ulit sa susunod na linggo?" Pagkatapos ay mag-aral ka. Ang seksiyong Mga Tanong ng Evangelia ay isang magandang simula.
+
+## Ibalik kay Jesus
+
+Maraming tanong ang humahantong sa huli sa iisang tanong: sino si Jesus, at muli ba Siyang nabuhay mula sa mga patay? Kung muling nabuhay si Jesus, Siya nga ang sinabi Niyang Siya, at binabago niyon kung paano natin haharapin ang bawat iba pang tanong. Sa Atenas, nakipag-usap si Pablo sa mga pilosopo ayon sa kanilang sariling paraan ng pag-iisip, ngunit nagtapos siya sa muling pagkabuhay (Mga Gawa 17:31).
+
+## Tatlong karaniwang tanong, sa madaling salita
+
+- **"Hindi ba't pare-pareho lang ang lahat ng relihiyon?"** Magkakaibang-magkakaiba ang sinasabi nila tungkol sa Diyos, sa kasalanan at sa kaligtasan. Natatangi ang sinasabi ni Jesus: na ang Diyos mismo ang dumating para iligtas tayo, sa biyaya, hindi sa sarili nating pagsisikap.
+- **"Bakit may pagdurusa?"** Hindi ito itinatago ng Bibliya. Pumasok ang Diyos sa ating pagdurusa sa katauhan ni Jesus at nangangakong wawakasan ito. Ipinapakita ng krus na hindi Siya malayo.
+- **"Mapagkakatiwalaan ko ba ang Bibliya?"** Mas marami tayong sinaunang manuskrito ng Bagong Tipan kaysa sa ibang sinaunang akda, at ang mga salaysay nito tungkol kay Jesus ay isinulat habang buhay pa ang mga nakasaksi sa mga pangyayari.
+
+Kaawaan ang mga nag-aalinlangan (Judas 22). Ang pagdududa ay hindi katapusan ng pananampalataya; kadalasan, ito ang daan patungo roon.
+"""
+
+[[lessons.questions]]
+prompt = "Sa 1 Pedro 3:15–16, paano tayo dapat magbigay ng dahilan ng ating pag-asa?"
+choices = ["Nang malakas at may tiwala sa sarili", "Nang may kaamuan at paggalang", "Kung mga pastor lang tayo"]
+answer = 1
+explanation = "Ipinapares ni Pedro ang kahandaan sa kaamuan at paggalang."
+
+[[lessons.questions]]
+prompt = "Ano ang mabuting unang tugon sa isang mahirap na tanong?"
+choices = ["Magbigay agad ng mahabang sagot", "Alamin kung ano ang nasa likod ng tanong, at makinig", "Ibahin ang usapan"]
+answer = 1
+explanation = "Maraming tanong ang may dalang sakit o personal na kuwento. Nauuna ang pag-unawa bago ang pagsagot."
+
+[[lessons.questions]]
+prompt = "Ano ang dapat mong gawin kung hindi mo alam ang sagot?"
+choices = ["Mag-imbento ng sagot", "Aminin ito, at mag-alok na alamin at mag-usap ulit", "Tapusin ang pagkakaibigan"]
+answer = 1
+explanation = "Nagpapatibay ng tiwala ang katapatan, at nananatiling bukas ang pinto dahil sa kasunod na usapan."
+
+[[lessons]]
+slug = "different-people"
+title = "Iba't ibang tao, iba't ibang usapan"
+summary = "Pamilya, mga katrabaho at mga kaibigang iba ang pananampalataya: iisang ebanghelyo, ibang panimulang punto."
+minutes = 15
+passages = ["1CO.9.19-23", "ACT.17.22-31"]
+body = """
+Isinulat ni Pablo, "Sa lahat ng tao ay naging lahat ng bagay ako, upang sa anumang paraan ay mailigtas ko ang ilan" (1 Mga Taga-Corinto 9:22). Hindi niya kailanman binago ang mensahe. Ang binago niya ay kung saan siya nagsisimula, upang marinig ito ng mga tao.
+
+## Pamilya
+
+Kadalasang nakikita tayo ng pamilya sa pinakamasama nating kalagayan, kaya rito pinakamalakas magsalita ang ating pamumuhay. Maging matiyaga. Humingi ng tawad kapag nagkamali ka. Maglingkod nang walang ibang pakay. Maghintay ng mga tapat na sandali sa halip na pilitin ang usapan sa isang salu-salo tuwing may okasyon. Ipanalangin sila nang pangmatagalan. Tingnan ang gabay na [Pakikipag-usap tungkol sa pananampalataya sa pamilya mo](/tl/share/talking-with-family/).
+
+## Mga katrabaho
+
+Sa trabaho, unti-unting nabubuo ang tiwala sa pamamagitan ng mahusay na trabaho, kabaitan at katapatan. Igalang ang mga patakaran ng iyong pinagtatrabahuhan at ang oras ng iyong mga kasamahan. Maging bukas kapag tinanong tungkol sa weekend mo o kung paano mo hinaharap ang stress, at maging handang ikuwento nang maikli ang iyong karanasan. Tingnan ang [Pakikipag-usap tungkol sa pananampalataya sa isang katrabaho](/tl/share/talking-with-a-coworker/).
+
+## Mga kaibigang iba ang pananampalataya
+
+Magsimula sa pag-aaral. Tanungin ang kaibigan mo kung ano ang pinaniniwalaan niya at kung ano ang kahulugan nito sa kaniya, at makinig nang mabuti. Ipakita ang paggalang sa kaniya bilang tao kahit hindi kayo magkasundo. Humanap ng pinagkakasunduan, at saka magsalita nang malinaw tungkol kay Jesus: kung sino Siya, ang Kaniyang kamatayan at ang Kaniyang muling pagkabuhay. Sa Atenas, nagsimula si Pablo sa isang altar na may nakasulat na "Sa isang diyos na hindi kilala" at nagtapos sa muling nabuhay na si Jesus (Mga Gawa 17:23, 31). Tingnan ang [Pakikipag-usap tungkol kay Jesus sa isang kaibigang Muslim](/tl/share/talking-with-a-muslim-friend/) para sa isang halimbawa.
+
+## Mga kaibigang walang pananampalataya
+
+Maraming tao ang hindi pa kailanman seryosong nag-isip tungkol sa Diyos. Kaibigan mo rito ang mga tanong: "Ano sa tingin mo ang nagbibigay ng kahulugan sa buhay?" "Sino sa tingin mo si Jesus?" Anyayahan silang basahin kasama mo ang isa sa mga Ebanghelyo. Ang plano ng Evangelia na [Kilalanin si Jesus: 7 araw sa Juan](/tl/plans/meet-jesus/) ay magandang simula.
+
+## Iisang mensahe, maraming pinto
+
+Sinuman ang kausap mo, nananatiling pareho ang puso ng mensahe: Diyos, kasalanan, Jesus, tugon. Mahalin ang taong nasa harap mo, at hayaang umangkop sa kaniya ang usapan.
+
+**Ngayong linggo:** pumili ng isang gabay na angkop sa isang tao sa iyong listahan, at basahin ito nang dalawang beses.
+"""
+
+[[lessons.questions]]
+prompt = "Ano ang binago ni Pablo kapag nakikipag-usap siya sa iba't ibang tao?"
+choices = ["Ang mensahe mismo", "Kung saan siya nagsisimula, upang marinig ng mga tao ang parehong mensahe", "Wala: pareho ang mga salitang sinasabi niya sa lahat"]
+answer = 1
+explanation = "Naging lahat ng bagay siya sa lahat ng tao, ngunit nanatiling pareho ang ebanghelyong ipinangaral niya."
+
+[[lessons.questions]]
+prompt = "Paano nagsimulang magsalita si Pablo sa mga taga-Atenas?"
+choices = ["Sa panlilibak sa kanilang mga diyus-diyosan", "Sa isang altar na nakita niya, na may nakasulat na \"Sa isang diyos na hindi kilala\"", "Sa pagsipi sa kautusan ni Moises"]
+answer = 1
+explanation = "Nagsimula siya sa isang bagay na alam nila at nagtapos sa muling pagkabuhay ni Jesus (Mga Gawa 17:23, 31)."
+
+[[lessons.questions]]
+prompt = "Ano ang mabuting unang hakbang sa isang kaibigang iba ang pananampalataya?"
+choices = ["Itanong kung ano ang pinaniniwalaan niya at makinig nang mabuti", "Sabihin sa kaniyang mali siya", "Iwasan nang lubusan ang paksa"]
+answer = 0
+explanation = "Nagpapakita ng paggalang ang pakikinig at tumutulong ito sa iyo na magsalita nang malinaw tungkol kay Jesus sa bandang huli."
+
+[[lessons]]
+slug = "inviting-a-response"
+title = "Pag-anyaya ng tugon"
+summary = "Kung paano tanungin ang isang tao kung gusto niyang sumunod kay Jesus, at kung ano ang susunod."
+minutes = 15
+passages = ["ROM.10.9-13", "ACT.2.36-42", "MAT.28.19-20", "LUK.15.1-10"]
+body = """
+## Huwag matakot magtanong
+
+Sa isang punto, ang pinakamapagmahal na magagawa mo ay ang magtanong: "May pumipigil ba sa iyo na magtiwala kay Jesus ngayon?" Maraming tao ang hindi pa kailanman natanong nang ganoon.
+
+Nang mangaral si Pedro noong Pentecostes, nagtanong ang mga tao, "Ano ang dapat naming gawin?" Malinaw ang sagot niya: magsisi at magpabautismo sa pangalan ni Jesu-Cristo upang patawarin ang inyong mga kasalanan (Mga Gawa 2:37–38).
+
+## Ang kahulugan ng pagtugon
+
+Isinulat ni Pablo na kung ipahayag ng iyong mga labi na si Jesus ay Panginoon, at sumampalataya ka sa iyong puso na binuhay Siya ng Diyos mula sa mga patay, maliligtas ka (Mga Taga-Roma 10:9). Ang pagtugon kay Jesus ay nangangahulugang:
+
+- **Pag-amin** na nagkasala tayo at kailangan natin ng kapatawaran.
+- **Pananampalataya** na namatay si Jesus para sa ating mga kasalanan at muling nabuhay.
+- **Pagtalikod** sa sarili nating daan at pagtitiwala kay Jesus bilang Panginoon.
+
+Walang mahiwagang mga salita. Pero kadalasan, nakatutulong ang sabay na pananalangin. Maaari mong sabihin: "Gusto mo bang manalangin ngayon at sabihin ito sa Diyos? Puwede mong gamitin ang sarili mong mga salita, o puwede akong manalangin at sundan mo kung iyon talaga ang gusto mong sabihin."
+
+## Kung sabihin nilang "hindi pa"
+
+Ayos lang iyon. Pasalamatan sila sa kanilang katapatan. Itanong kung ano ang pumipigil sa kanila, patuloy na manalangin, patuloy na maging kaibigan. Maraming tao ang inaabot ng ilang taon. Huwag kailanman hayaang nakasalalay ang inyong pagkakaibigan sa kanilang sagot.
+
+## Kung sabihin nilang oo
+
+Nagagalak ang langit (Lucas 15:7, 10), at dapat ikaw rin. Pagkatapos ay tulungan silang gawin ang mga susunod na hakbang na ibinigay ni Jesus sa Mateo 28: ang maging alagad, ang magpabautismo, at ang matutong sumunod sa Kaniya. Sa praktika:
+
+- **Magbasa ng Bibliya nang magkasama.** Magsimula sa Ebanghelyo ni Juan. Makatutulong ang mga plano sa pagbabasa ng Evangelia.
+- **Ipakilala sila sa isang iglesya**, at samahan sila sa unang pagpunta nila.
+- **Pag-usapan ang bautismo** kasama ng isang pastor.
+- **Turuan silang manalangin**, nang simple at tapat.
+- **Tulungan silang magkuwento sa iba.** Kadalasan, ang mga bagong mananampalataya ang pinakamahuhusay na ebanghelista.
+
+Ang pahina ng Evangelia na [Mga susunod na hakbang](/tl/next-steps/) at ang planong [Mga unang hakbang: 10 araw para sa mga bagong mananampalataya](/tl/plans/first-steps/) ay ginawa para rito.
+
+## Magpatuloy
+
+Natapos mo na ang kursong ito, ngunit simula pa lang ito. Patuloy na ipanalangin ang mga pangalan sa iyong listahan. Panatilihing handa ang iyong kuwento. Patuloy na magtanong ng mahuhusay na tanong. At alalahanin ang pangako ni Jesus: "Ako mismo ay kasama ninyo araw-araw, hanggang sa katapusan ng panahon" (Mateo 28:20).
+"""
+
+[[lessons.questions]]
+prompt = "Ano ang sinabi ni Pedro sa mga tao na gawin nila noong Pentecostes?"
+choices = ["Magsisi at magpabautismo sa pangalan ni Jesu-Cristo", "Umuwi at pag-isipan ito nang isang taon", "Mag-alay ng handog sa templo"]
+answer = 0
+explanation = "Mga Gawa 2:38. Ang tugon sa ebanghelyo ay pagsisisi at pananampalataya, na ipinapakita sa bautismo."
+
+[[lessons.questions]]
+prompt = "Ayon sa Mga Taga-Roma 10:9, ano ang dapat paniwalaan ng isang tao sa kaniyang puso?"
+choices = ["Na mabuti siyang tao", "Na binuhay ng Diyos si Jesus mula sa mga patay", "Na lahat ng relihiyon ay patungo sa Diyos"]
+answer = 1
+explanation = "Ipahayag si Jesus bilang Panginoon at sumampalatayang binuhay Siya ng Diyos mula sa mga patay."
+
+[[lessons.questions]]
+prompt = "Paano ka dapat tumugon kung sabihin ng kaibigan mo na \"hindi pa\"?"
+choices = ["Tigilan ang pakikipagkaibigan sa kaniya", "Gipitin siya hanggang pumayag", "Pasalamatan siya, patuloy na manalangin at patuloy na maging kaibigan"]
+answer = 2
+explanation = "Hindi estratehiya ang ating pagkakaibigan. Kumikilos ang Diyos sa Kaniyang takdang panahon."

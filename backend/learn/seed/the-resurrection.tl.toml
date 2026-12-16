@@ -1,0 +1,304 @@
+kind = "course"
+slug = "the-resurrection"
+language = "tl"
+title = "Ang muling pagkabuhay ni Jesus"
+summary = "Anim na aralin tungkol sa pangyayaring pinagsasaligan ng lahat: kung bakit ito mahalaga, ang kamatayan, ang walang laman na libingan, ang mga pagpapakita, ang mga nagbagong alagad, at ang kahulugan nito para sa iyo."
+level = "beginner"
+passages = ["1CO.15.3-8", "1CO.15.12-20"]
+body = """
+Nakatayo o bumabagsak ang Kristiyanismo sa iisang pahayag: na si Jesus na taga-Nazaret, na ipinako sa krus sa ilalim ni Poncio Pilato, ay bumangon mula sa mga patay sa Kaniyang katawan. Sinabi ni Pablo na kung hindi ito nangyari, walang laman ang pananampalatayang Kristiyano.
+
+Maingat na sinusuri ng kursong ito ang pahayag na iyan. Sa anim na aralin, makikita mo kung bakit napakahalaga ng muling pagkabuhay, at pagkatapos ay titimbangin mo ang mga ebidensiya: ang kamatayan at paglilibing kay Jesus, ang walang laman na libingan, ang mga pagpapakita, at ang pagbabago ng Kaniyang mga tagasunod. Titingnan mo ang mga pangunahing alternatibong paliwanag, at sa huli ang kahulugan ng muling pagkabuhay para sa iyong buhay.
+
+Mga labinlimang minuto ang bawat aralin. Basahin ang mga talata, pag-aralan ang aralin, at sagutin ang ilang tanong. Mag-sign in gamit ang iyong Open Word Bible account upang maitala ang iyong progreso at makatanggap ng sertipiko kapag natapos mo.
+
+Mananampalataya ka man na gustong maging handang magbigay ng dahilan ng iyong pag-asa, o isang taong hindi pa sigurado, malugod kang tinatanggap. Sundan ang ebidensiya kung saan man ito humantong.
+"""
+
+[[lessons]]
+slug = "why-it-matters"
+title = "Kung bakit ito napakahalaga"
+summary = "Itinaya ni Pablo ang buong pananampalatayang Kristiyano sa iisang pangyayari."
+minutes = 12
+passages = ["1CO.15.12-20"]
+body = """
+## Dito nakasalalay ang lahat
+
+Karamihan sa mga relihiyon ay maaaring magpatuloy kahit lumabas na bahagyang alamat lang ang kuwento ng buhay ng kanilang tagapagtatag, dahil nakasalalay ang mga ito sa mga aral. Iba ang Kristiyanismo. Nakasalalay ito sa isang pangyayari.
+
+Prangkang sinabi ito ni Pablo: "kung hindi muling binuhay si Cristo, walang laman ang aming ipinangangaral, at wala ring laman ang inyong pananampalataya" ([1 Mga Taga-Corinto 15:14](owb:1CO.15.14)). At muli: "kung hindi muling binuhay si Cristo, walang saysay ang inyong pananampalataya, at kayo ay nasa inyong mga kasalanan pa rin" ([1 Mga Taga-Corinto 15:17](owb:1CO.15.17-20)).
+
+Pambihirang bagay itong isulat. Inaanyayahan ni Pablo ang mga tao na suriin ito. Kung hindi totoo ang muling pagkabuhay, sabi niya, iwanan ang pananampalataya.
+
+## Ang ipinapakita ng muling pagkabuhay
+
+Kung talagang bumangon si Jesus, binabago nito ang lahat:
+
+- **Pinatutunayan nito kung sino si Jesus.** Inangkin Niya ang awtoridad na magpatawad ng mga kasalanan at nagsalita tungkol sa Kaniyang sarili bilang Anak ng Ama. Ang muling pagkabuhay ang pagpapatunay ng Diyos sa mga pahayag na iyon.
+- **Ipinapakita nito na may naisakatuparan ang Kaniyang kamatayan.** Ang isang patay na Mesiyas ay isang bigong Mesiyas. Ang isang muling nabuhay na Mesiyas ay nagtagumpay laban sa kasalanan at kamatayan.
+- **Nagbibigay ito ng tunay na pag-asa.** "Si Cristo ay muling binuhay mula sa mga patay: Siya ang unang bunga ng mga namatay" ([1 Mga Taga-Corinto 15:20](owb:1CO.15.17-20)). Ang Kaniyang muling pagkabuhay ang unang bigkis ng isang anihang kasama ang lahat ng sa Kaniya.
+
+## Isang tanong ng kasaysayan
+
+Dahil inaangkin ang muling pagkabuhay bilang isang pangyayari sa kasaysayan, maaari tayong magtanong tungkol dito gaya ng ginagawa ng mga historyador. Ano ang sinasabi ng mga sanggunian? Anong mga katotohanan ang tinatanggap ng karamihan sa mga historyador, Kristiyano man o hindi? Anong paliwanag ang pinakaangkop sa mga katotohanang iyon?
+
+Iyan ang gagawin ng natitirang bahagi ng kursong ito. Hindi mo kailangang isara ang iyong isip para maniwala. Inaanyayahan kang mag-isip.
+
+**Ngayong linggo:** basahin ang 1 Mga Taga-Corinto 15 nang tuloy-tuloy. Pansinin kung ilang beses sinabi ni Pablo ang "binuhay".
+"""
+
+[[lessons.questions]]
+prompt = "Ayon kay Pablo sa 1 Mga Taga-Corinto 15, ano ang kasunod kung hindi muling binuhay si Cristo?"
+choices = ["Dapat lang sundin ng mga Kristiyano ang Kaniyang mga aral", "Walang laman at walang saysay ang pananampalatayang Kristiyano", "Walang mahalagang nagbabago"]
+answer = 1
+explanation = "Itinaya ni Pablo ang lahat sa muling pagkabuhay: kung wala ito, walang laman ang pananampalataya at nasa ating mga kasalanan pa rin tayo."
+
+[[lessons.questions]]
+prompt = "Ano ang tawag ni Pablo sa muling nabuhay na Cristo sa 1 Mga Taga-Corinto 15:20?"
+choices = ["Ang unang bunga ng mga namatay", "Isang espiritung nagpakita", "Isang dakilang guro"]
+answer = 0
+explanation = "Ang unang bunga ay ang unang bahagi ng ani, isang pangako na may darating pang higit. Ipinapangako ng muling pagkabuhay ni Jesus ang sa atin."
+
+[[lessons.questions]]
+prompt = "Bakit tayo makapagtatanong tungkol sa muling pagkabuhay gaya ng ginagawa ng mga historyador?"
+choices = ["Dahil isa lamang itong simbolo", "Dahil inaangkin ito bilang tunay na pangyayari sa kasaysayan", "Dahil iniiwasan ng Bibliya ang mga detalye"]
+answer = 1
+explanation = "Inaangkin ng Kristiyanismo na may nangyari sa isang tunay na lugar at panahon, kaya maaaring suriin ang mga ebidensiya."
+
+[[lessons]]
+slug = "he-really-died"
+title = "Talagang namatay Siya"
+summary = "Ang pagpapako sa krus ng mga Romano, ang sibat, at ang paglilibing."
+minutes = 14
+passages = ["JHN.19.28-42", "MRK.15.42-47"]
+body = """
+## Isang pampublikong pagbitay
+
+Bago magkaroon ng muling pagkabuhay, kailangang may kamatayan muna. Na ipinako sa krus si Jesus ay isa sa pinakamatibay na napatunayang katotohanan ng sinaunang kasaysayan. Iniuulat ito ng apat na Ebanghelyo, palagi itong binabanggit ni Pablo, at binabanggit ng mga manunulat na hindi Kristiyano, gaya ng Romanong historyador na si Tacitus, na si Cristo ay "dumanas ng sukdulang parusa" sa ilalim ni Poncio Pilato.
+
+Mga propesyonal na tagapagbitay ang mga kawal na Romano. Ang pagpapako sa krus ay ginawa upang pumatay nang mabagal at sa harap ng publiko, at maaaring nakasalalay ang buhay mismo ng mga kawal sa pagtiyak na patay na ang mga hinatulan.
+
+## Ang sibat
+
+Itinala ni Juan na binali ng mga kawal ang mga binti ng dalawang lalaking ipinakong kasama ni Jesus, upang mapabilis ang kanilang kamatayan, ngunit nadatnan nilang patay na si Jesus. "Gayunman, inulos ng isa sa mga kawal ng sibat ang Kaniyang tagiliran, at agad na umagos ang dugo at tubig." Idinagdag ni Juan na nakita niya ito mismo: "Ang nakakita nito ay nagpatotoo tungkol dito, at totoo ang kaniyang patotoo" ([Juan 19:34-35](owb:JHN.19.34-35)).
+
+## Pinatunayan at inilibing
+
+Sinasabi sa atin ni Marcos na nang hingin ni Jose na taga-Arimatea, isang kagawad ng konseho, ang bangkay, "Nagtaka si Pilato na patay na Siya. Ipinatawag niya ang senturion at tinanong kung matagal na Siyang patay. Nang sabihin ito sa kaniya ng senturion, ibinigay niya ang bangkay kay Jose" ([Marcos 15:44-45](owb:MRK.15.44-45)). Binalot ang bangkay ng telang lino at inilagay sa isang libingang inukit sa bato, at iginulong ang isang bato sa pasukan.
+
+## Ang ideyang "nawalan lang ng malay"
+
+May mga nagmungkahi na nawalan lang ng malay si Jesus sa krus at nagkamalay muli sa libingan. Halos walang historyador ang tumatanggap nito ngayon. Ang isang taong hinagupit, ipinako sa krus at inulos, at pagkatapos ay iniwan sa isang malamig na libingan nang walang nag-aalaga, ay hindi makapagtutulak ng isang mabigat na bato at makapagpapakita sa kaniyang mga tagasunod bilang ang nagtagumpay laban sa kamatayan. Sa pinakamarami, awa ang mapupukaw niya, hindi pagsamba. (Tingnan ang [Talaga bang namatay si Jesus sa krus?](/tl/questions/did-jesus-really-die/))
+
+**Ngayong linggo:** basahin nang dahan-dahan ang Juan 19:28-42. Itala ang bawat detalyeng nagpapakitang talagang namatay at inilibing si Jesus.
+"""
+
+[[lessons.questions]]
+prompt = "Aling Romanong historyador na hindi Kristiyano ang bumanggit sa pagbitay kay Cristo sa ilalim ni Poncio Pilato?"
+choices = ["Tacitus", "Homer", "Plato"]
+answer = 0
+explanation = "Si Tacitus, na sumulat noong unang bahagi ng ikalawang siglo, ay bumanggit sa pagbitay kay Cristo sa ilalim ni Pilato."
+
+[[lessons.questions]]
+prompt = "Ano ang ginawa ni Pilato nang hingin ni Jose ang bangkay?"
+choices = ["Tumanggi siya", "Tiniyak niya sa senturion na patay na si Jesus", "Ipinadala niya ang sarili niyang manggagamot"]
+answer = 1
+explanation = "Nagtaka si Pilato at pinatunayan muna ang kamatayan sa senturion bago ibinigay ang bangkay (Marcos 15:44-45)."
+
+[[lessons.questions]]
+prompt = "Bakit tinatanggihan ng mga historyador ang ideyang nawalan lang ng malay si Jesus?"
+choices = ["Dahil hindi kailanman binabanggit ng mga Ebanghelyo ang krus", "Dahil hindi makukumbinsi ng isang halos patay na tao ang sinuman na nagtagumpay siya laban sa kamatayan", "Dahil walang pinto ang mga libingan"]
+answer = 1
+explanation = "Awa ang mapupukaw ng isang malubhang sugatang nakaligtas, hindi ang paniniwalang bumangon siya nang may kapangyarihan."
+
+[[lessons]]
+slug = "the-empty-tomb"
+title = "Ang walang laman na libingan"
+summary = "Kung bakit natagpuang walang laman ang libingan, at kung bakit inamin ito pati ng mga kalaban ni Jesus."
+minutes = 15
+passages = ["MRK.16.1-8", "MAT.28.11-15"]
+body = """
+## Mga babae sa madaling-araw
+
+Maaga noong Linggo pagkatapos ng pagpapako sa krus, pumunta sa libingan ang ilang babaeng sumusunod kay Jesus upang tapusin ang pagpapahid ng pabango sa Kaniyang katawan. Nadatnan nilang naigulong na ang bato. Isang binatang nakaputi ang nagsabi sa kanila, "Huwag kayong mabahala. Hinahanap ninyo si Jesus na taga-Nazaret, ang ipinako sa krus. Muli Siyang binuhay; wala Siya rito. Tingnan ninyo, ito ang pinaglagyan nila sa Kaniya" ([Marcos 16:6](owb:MRK.16.6)).
+
+## Mga dahilan para seryosohin ito
+
+Maraming historyador, kasama ang ilang hindi Kristiyano, ang tumatanggap na natagpuang walang laman ang libingan. Narito ang ilan sa mga dahilan:
+
+- **Ipinahayag ito sa Jerusalem.** Ipinangaral ng mga unang Kristiyano ang muling pagkabuhay sa mismong lungsod kung saan inilibing si Jesus. Kung nasa libingan pa ang bangkay, madali sanang maipakita ito.
+- **Mga babae ang mga unang saksi.** Sa kulturang iyon, kadalasang hindi gaanong pinahahalagahan ang patotoo ng mga babae. Kung inimbento lang ang kuwento, malabong gawin ng mga nag-imbento na mga babae ang mga unang saksi. Kasama ito sa mga Ebanghelyo dahil iyon ang nangyari. Kahit ang mga apostol ay inakala noong una na ang ibinalita ng mga babae ay "parang kahibangan" ([Lucas 24:11](owb:LUK.24.11)).
+- **Inamin ito ng mga kalaban.** Itinala ni Mateo na binayaran ng mga awtoridad ang mga bantay upang sabihing, "Dumating ang Kaniyang mga alagad nang gabi habang natutulog kami at ninakaw Siya" ([Mateo 28:13](owb:MAT.28.12-15)). May saysay lamang ang paliwanag na iyon kung talagang walang laman ang libingan.
+
+## Hindi ito patunay sa ganang sarili
+
+Hindi napatutunayan ng walang laman na libingan sa ganang sarili nito ang muling pagkabuhay. Hindi sumampalataya ang mga alagad dahil lamang walang laman ang libingan. Sumampalataya sila dahil nakatagpo nila ang muling nabuhay na si Jesus, na siyang paksa ng susunod na aralin. Ngunit ang walang laman na libingan ay isang matibay na katotohanang kailangang maipaliwanag ng anumang paliwanag. (Tingnan ang [Walang laman ba ang libingan dahil ninakaw ang bangkay?](/tl/questions/empty-tomb/))
+
+**Ngayong linggo:** basahin ang Marcos 16:1-8 at Mateo 28:11-15. Anong mga paliwanag tungkol sa walang laman na libingan ang makikita mo roon?
+"""
+
+[[lessons.questions]]
+prompt = "Sino ang mga unang nakatuklas na walang laman ang libingan?"
+choices = ["Ang mga punong saserdote", "Ilang babaeng sumusunod kay Jesus", "Mga opisyal na Romano"]
+answer = 1
+explanation = "Pinangangalanan ng apat na Ebanghelyo ang mga babae bilang mga unang saksi, isang detalyeng malabong imbentuhin sa kulturang iyon."
+
+[[lessons.questions]]
+prompt = "Anong kuwento ang ipinakalat ng mga awtoridad, ayon sa Mateo 28?"
+choices = ["Na hindi namatay si Jesus", "Na ninakaw ng mga alagad ang bangkay habang natutulog ang mga bantay", "Na inilipat nila ang bangkay"]
+answer = 1
+explanation = "Ipinagpapalagay ng kanilang kuwento na walang laman ang libingan; ang pinagtatalunan lang nila ay kung bakit."
+
+[[lessons.questions]]
+prompt = "Bakit mahalaga na sa Jerusalem unang ipinangaral ang muling pagkabuhay?"
+choices = ["Dahil wala pang nakaririnig doon tungkol kay Jesus", "Dahil malapit ang libingan at madaling masusuri ang pahayag", "Dahil walang mga libingan sa Jerusalem"]
+answer = 1
+explanation = "Ang pangangaral nito malapit sa libingan ay nag-anyaya ng pagsusuri; ang pagpapakita ng bangkay ay sana'y tumapos na sa kilusan."
+
+[[lessons]]
+slug = "he-appeared"
+title = "Nagpakita Siya sa marami"
+summary = "Isang napakaagang listahan ng mga saksi, at mga pagpapakita sa mga grupo, mga nag-aalinlangan at mga kaaway."
+minutes = 15
+passages = ["1CO.15.1-11", "LUK.24.36-49", "JHN.20.24-29"]
+body = """
+## Isang napakaagang kredo
+
+Sa 1 Mga Taga-Corinto 15, ipinapasa ni Pablo ang isang buod ng pananampalataya na sinasabi niyang "tinanggap ko rin mismo": "na si Cristo ay namatay para sa ating mga kasalanan, ayon sa mga Kasulatan; na inilibing Siya; na muli Siyang binuhay sa ikatlong araw, ayon sa mga Kasulatan; at na nagpakita Siya kay Cefas, at pagkatapos ay sa Labindalawa. Sumunod ay nagpakita Siya sa mahigit limandaang kapatid sa iisang pagkakataon. Ang karamihan sa kanila ay buhay pa hanggang ngayon, ngunit ang ilan ay namatay na. Pagkatapos ay nagpakita Siya kay Santiago, at kasunod niya ay sa lahat ng apostol. Sa kahuli-hulihan... ay nagpakita rin Siya sa akin" ([1 Mga Taga-Corinto 15:3-8](owb:1CO.15.3-8)).
+
+Itinatakda ng karamihan sa mga iskolar, kasama ang mga mapag-alinlangan, ang petsa ng kredong ito sa loob ng ilang taon mula sa kamatayan ni Jesus. Napakaaga nito para sa isang sinaunang sanggunian. Hindi ito alamat na lumago sa loob ng maraming siglo.
+
+Pansinin din ang puna ni Pablo na buhay pa ang karamihan sa limandaan. Para bang sinasabi niya: puntahan ninyo sila at tanungin.
+
+## Iba't ibang tao, iba't ibang lugar
+
+Ang mga pagpapakita ay hindi sa iisang tao sa isang panaginip. Nangyari ang mga ito sa mga indibidwal at sa mga grupo, sa loob at sa labas ng bahay, sa loob ng ilang linggo. Kumain si Jesus kasama ng Kaniyang mga alagad, at inanyayahan silang hipuin Siya: "Tingnan ninyo ang aking mga kamay at ang aking mga paa, at makikita ninyong ako nga ito. Hipuin ninyo ako at tingnan. Ang espiritu ay walang laman at buto; nakikita ninyong mayroon ako" ([Lucas 24:39](owb:LUK.24.39)).
+
+## Mga nag-aalinlangan at mga kaaway
+
+Hindi lahat ng saksi ay sabik na mananampalataya. Ayaw maniwala ni Tomas nang walang ebidensiya; nang makita niya si Jesus, sinabi niya, "Panginoon ko at Diyos ko!" ([Juan 20:28](owb:JHN.20.27-29)). Si Santiago, ang kapatid ni Jesus, ay hindi sumampalataya sa Kaniya noong panahon ng Kaniyang ministeryo, ngunit naging pinuno siya ng iglesya sa Jerusalem. Si Pablo ay mang-uusig ng mga Kristiyano hanggang sa makatagpo niya ang muling nabuhay na si Jesus.
+
+## Mga guni-guni?
+
+May mga nagmumungkahi na nagkaroon ng mga guni-guni ang mga alagad. Ngunit ang guni-guni ay pansariling karanasan; hindi nagkakaroon ng iisang guni-guni ang isang grupo. Hindi rin nito maipaliliwanag ang walang laman na libingan, ni makukumbinsi ang isang nag-aalinlangang gaya ni Santiago o isang kaaway na gaya ni Pablo. (Tingnan ang [Guni-guni lang ba ang nakita ng mga alagad?](/tl/questions/hallucinations/))
+
+**Ngayong linggo:** basahin ang 1 Mga Taga-Corinto 15:1-11. Ilista ang lahat ng sinasabi ni Pablo na nakakita sa muling nabuhay na si Jesus.
+"""
+
+[[lessons.questions]]
+prompt = "Gaano kaaga, humigit-kumulang, itinatakda ng karamihan sa mga iskolar ang kredo sa 1 Mga Taga-Corinto 15:3-8?"
+choices = ["Sa loob ng ilang taon mula sa kamatayan ni Jesus", "Mga 300 taon pagkatapos", "Noong Gitnang Panahon"]
+answer = 0
+explanation = "Kahit maraming mapag-alinlangang iskolar ay nagtatakda ng kredong ito sa loob ng ilang taon mula sa pagpapako sa krus."
+
+[[lessons.questions]]
+prompt = "Ilang tao ang sinasabi ni Pablo na nakakita sa muling nabuhay na si Jesus sa iisang pagkakataon?"
+choices = ["Labindalawa", "Mahigit 500", "Tatlo"]
+answer = 1
+explanation = "Idinagdag ni Pablo na buhay pa ang karamihan sa kanila, kaya inaanyayahan niya ang kaniyang mga mambabasa na suriin ito."
+
+[[lessons.questions]]
+prompt = "Alin sa mga saksing ito ang dating mang-uusig ng mga Kristiyano?"
+choices = ["Pedro", "Pablo", "Maria Magdalena"]
+answer = 1
+explanation = "Kaaway ng iglesya si Pablo hanggang sa magpakita sa kaniya ang muling nabuhay na si Jesus."
+
+[[lessons]]
+slug = "changed-lives"
+title = "Mga takot na naging matapang"
+summary = "Kung ano ang nagpabago sa mga takot na alagad upang maging walang takot na mga saksi, at nagpasimula sa iglesya."
+minutes = 13
+passages = ["ACT.2.22-36", "ACT.4.1-22"]
+body = """
+## Mula sa pagtatago tungo sa pangangaral
+
+Nang hulihin si Jesus, nagsitakas ang Kaniyang mga alagad. Tatlong beses na ikinaila ni Pedro na kilala niya Siya. Pagkatapos ng pagpapako sa krus, nagtipon sila sa likod ng mga nakakandadong pinto, natatakot. Gayunman, sa loob lamang ng ilang linggo, ang mga taong iyon din ang hayagang nangangaral sa Jerusalem: "Ang Jesus na ito ang muling binuhay ng Diyos, at kaming lahat ay mga saksi nito" ([Mga Gawa 2:32](owb:ACT.2.32)).
+
+May nagpabago sa kanila. Ang sabi nila, ito ay ang pagtatagpo nila sa muling nabuhay na si Jesus.
+
+## Handang magdusa
+
+Hinuli ng mga awtoridad sina Pedro at Juan at inutusan silang tumigil sa pagsasalita tungkol kay Jesus. Sumagot sila, "Para sa amin, hindi kami maaaring manahimik tungkol sa aming nakita at narinig" ([Mga Gawa 4:20](owb:ACT.4.20)). Marami sa mga apostol ang kinalaunan ay dumanas ng pagkabilanggo, pambubugbog at, ayon sa sinaunang tradisyon, kamatayan dahil sa kanilang patotoo.
+
+May mga taong namamatay para sa mga bagay na pinaniniwalaan nilang totoo, kahit nagkakamali sila. Ngunit nasa posisyon ang mga apostol na malaman kung talagang nakita nilang buhay si Jesus. Karaniwang hindi nagdurusa at namamatay ang mga tao para sa alam nilang kasinungalingan. (Tingnan ang [Mamamatay ba ang mga apostol para sa isang kasinungalingan?](/tl/questions/apostles-martyrs/))
+
+## Isang bagong kilusan
+
+Ipinaliliwanag din ng muling pagkabuhay ang iba pang kapansin-pansing katotohanan:
+
+- **Pagsamba tuwing Linggo.** Nagsimulang magtipon ang mga Judiong mananampalataya sa unang araw ng linggo, ang araw ng muling pagkabuhay, bukod pa sa Sabbath.
+- **Isang ipinako sa krus na Mesiyas.** Para sa karamihan ng mga Judio noong panahong iyon, salungat sa sarili ang isang Mesiyas na namatay sa krus. Ang muling pagkabuhay lamang ang makapagtutulak sa mga unang mananampalataya na ipahayag ang isang lalaking ipinako sa krus bilang Panginoon.
+- **Mabilis na paglago.** Lumaganap ang iglesya sa buong daigdig ng Roma sa loob ng isang henerasyon, kahit wala itong kapangyarihan, kayamanan o hukbo.
+
+## Ang pinakamahusay na paliwanag
+
+Kapag pinagsama natin ang mga katotohanan, ang kamatayan, ang walang laman na libingan, ang mga pagpapakita at ang pagbabago ng mga alagad, ang paliwanag na ibinigay mismo ng mga alagad ang pinakaangkop: binuhay ng Diyos si Jesus mula sa mga patay. Nahihirapan ang ibang mga paliwanag na ipaliwanag ang lahat ng katotohanan nang sabay-sabay.
+
+**Ngayong linggo:** basahin ang Mga Gawa 4:1-22. Ano ang nagbigay ng tapang kina Pedro at Juan?
+"""
+
+[[lessons.questions]]
+prompt = "Ano ang sinabi nina Pedro at Juan nang utusan silang tumigil sa pagsasalita tungkol kay Jesus?"
+choices = ["Mananahimik kami", "Hindi kami maaaring manahimik tungkol sa aming nakita at narinig", "Magtatanong kami sa mga Romano"]
+answer = 1
+explanation = "Nagmula ang kanilang katapangan sa kanilang nakita at narinig (Mga Gawa 4:20)."
+
+[[lessons.questions]]
+prompt = "Bakit mahalaga ang kahandaan ng mga apostol na magdusa?"
+choices = ["Nasa posisyon sila na malaman kung nakita nilang buhay si Jesus", "Gusto nilang yumaman", "Wala silang ibang magawa"]
+answer = 0
+explanation = "Maaaring mamatay ang mga tao para sa maling paniniwala, ngunit bihira para sa isang bagay na alam nilang inimbento nila."
+
+[[lessons.questions]]
+prompt = "Aling pagbabago sa gawi ang tumuturo sa muling pagkabuhay?"
+choices = ["Pagsamba sa unang araw ng linggo", "Pagtatayo ng isang bagong templo", "Paghinto sa lahat ng panalangin"]
+answer = 0
+explanation = "Ang unang araw ng linggo, ang Linggo, ang naging araw ng pagsamba ng mga Kristiyano dahil sa araw na iyon bumangon si Jesus."
+
+[[lessons]]
+slug = "what-it-means"
+title = "Ano ang kahulugan nito para sa iyo"
+summary = "Bagong kapanganakan, isang buhay na pag-asa, at isang paanyayang sumampalataya."
+minutes = 12
+passages = ["JHN.11.17-27", "1PE.1.3-9", "JHN.20.24-31"]
+body = """
+## Isang buhay na pag-asa
+
+Kung nabuhay na muli si Jesus, hindi lang ito kawili-wiling kasaysayan. Binabago nito kung paano tayo namumuhay at kung paano natin hinaharap ang kamatayan. Isinulat ni Pedro: "Dahil sa Kaniyang dakilang awa ay binigyan Niya tayo ng bagong kapanganakan. Sa pamamagitan ng muling pagkabuhay ni Jesus Cristo mula sa mga patay ay dinala Niya tayo sa isang buhay na pag-asa" ([1 Pedro 1:3](owb:1PE.1.3)).
+
+## Hindi katapusan ang kamatayan
+
+Habang nakatayo sa libingan ng Kaniyang kaibigang si Lazaro, sinabi ni Jesus: "Ako ang muling pagkabuhay at ang buhay. Ang mga sumasampalataya sa akin, mamatay man sila, ay mabubuhay, at ang lahat ng nabubuhay at sumasampalataya sa akin ay hindi na mamamatay kailanman. Sinasampalatayanan mo ba ito?" ([Juan 11:25-26](owb:JHN.11.25-26)). Dahil Siya ay bumangon, ang mga sa Kaniya ay babangon din. (Tingnan ang [May buhay ba pagkatapos ng kamatayan?](/tl/questions/life-after-death/))
+
+## Si Jesus ay Panginoon
+
+Ang ibig sabihin ng muling pagkabuhay ay totoo ang mga pahayag ni Jesus. Hindi lang Siya isang marunong na guro; Siya ay Panginoon. Nangangailangan iyan ng tugon. Si Tomas, ang nag-alinlangan, ay tumugon sa pamamagitan ng pagpapatirapa sa paanan ni Jesus: "Panginoon ko at Diyos ko!" Sumagot si Jesus, "Sumampalataya ka ba dahil nakita mo ako? Mapalad ang mga sumampalataya nang hindi nakakita" ([Juan 20:28-29](owb:JHN.20.27-29)).
+
+Hindi natin makikita si Jesus gaya ng pagkakita ni Tomas. Ngunit nasa atin ang patotoo ng mga nakakita, na isinulat "upang sumampalataya kayo".
+
+## Ang iyong tugon
+
+Kung sinundan mo ang kursong ito bilang isang naghahanap, nasuri mo na ang mga ebidensiya. Ang susunod na hakbang ay hindi lang ang sumang-ayon sa isang konklusyon, kundi ang magtiwala sa buháy na si Jesus. Maaari mo Siyang kausapin ngayon. (Tingnan ang [Paano ako magiging Kristiyano?](/tl/questions/become-a-christian/))
+
+Kung sumusunod ka na kay Jesus, hayaang bigyan ka ng muling pagkabuhay ng tapang. Hindi walang laman ang iyong pananampalataya. Hindi nasasayang ang iyong pagpapagal para sa Kaniya. At maging handang ibahagi sa iba ang dahilan ng iyong pag-asa, nang may kahinahunan at paggalang.
+
+**Ngayong linggo:** ikuwento sa isang tao ang natutuhan mo sa kursong ito, at kung bakit ito mahalaga sa iyo.
+"""
+
+[[lessons.questions]]
+prompt = "Ayon sa 1 Pedro 1:3, saan tayo dinala ng muling pagkabuhay?"
+choices = ["Sa isang buhay na pag-asa", "Sa isang hanay ng mga patakaran", "Sa isang bagong relihiyon ng mga gawa"]
+answer = 0
+explanation = "Nagsasalita si Pedro tungkol sa isang bagong kapanganakan at isang buhay na pag-asa sa pamamagitan ng muling pagkabuhay ni Jesus."
+
+[[lessons.questions]]
+prompt = "Ano ang sinabi ni Jesus kay Marta bago Niya binuhay si Lazaro?"
+choices = ["Ako ang muling pagkabuhay at ang buhay", "Ako ay isang propeta", "Ang kamatayan ang katapusan"]
+answer = 0
+explanation = "Ipinangako ni Jesus na ang mga sumasampalataya sa Kaniya ay mabubuhay, mamatay man sila (Juan 11:25-26)."
+
+[[lessons.questions]]
+prompt = "Ano ang sinabi ni Tomas nang makita niya ang muling nabuhay na si Jesus?"
+choices = ["Nag-aalinlangan pa rin ako", "Panginoon ko at Diyos ko!", "Magpakita Ka pa ng mga tanda"]
+answer = 1
+explanation = "Mula sa pag-aalinlangan ay humantong si Tomas sa pagsamba, at kinilala si Jesus bilang Panginoon at Diyos."

@@ -1,0 +1,83 @@
+kind = "plan"
+slug = "evangelism-in-acts"
+language = "tl"
+title = "Ebanghelismo sa Mga Gawa: 12 araw"
+summary = "Labindalawang araw, labindalawang totoong usapan mula sa Mga Gawa. Tingnan kung paano ibinahagi ng mga unang Kristiyano ang Mabuting Balita, at tumuklas ng huwarang masusunod mo ngayong linggo."
+audience = "everyone"
+body = """
+Labindalawang araw, labindalawang totoong usapan mula sa aklat ng Mga Gawa. Tingnan kung paano ibinahagi ng mga unang Kristiyano ang Mabuting Balita sa maraming tao at sa iisang tao, sa mga kaibigan at sa mga estranghero, sa mga nagdududa at sa mga naghahanap. Bawat araw, basahin ang talata at ang tala, saka sagutin ang tanong sa dulo.
+
+Ang mga huwarang makikita mo: umasa sa Espiritu, ipanalangin ang katapangan, magsimula kung nasaan ang mga tao, magtanong, ikuwento ang iyong nakita, ituon ang lahat sa muling nabuhay na si Jesus, mag-anyaya ng tugon, at tanggapin ang mga tao sa samahan ng mga mananampalataya. Pagkatapos mo, subukan ang [30-araw na hamon sa pagbabahagi](/tl/plans/30-day-sharing-challenge/) o [isulat ang iyong 3-minutong kuwento](/tl/guides/write-your-3-minute-story/).
+"""
+
+[[days]]
+day = 1
+title = "Ang pangako ng kapangyarihan"
+passages = ["ACT.1.1-11"]
+note = "Bago bumalik si Jesus sa langit, hindi isang estratehiya ang ibinigay Niya sa Kaniyang mga tagasunod kundi isang pangako: \"Pagdating sa inyo ng Banal na Espiritu, tatanggap kayo ng kapangyarihan, at kayo ay magiging mga saksi ko\" (1:8). Hindi kailangang dalubhasa ang isang saksi; kailangan lang niyang ikuwento ang kaniyang nakita. Pansinin ang mga bilog na palawak nang palawak: Jerusalem, Judea, Samaria, hanggang sa dulo ng daigdig. Nagsisimula ito sa sariling tahanan. Sino ang nasa iyong \"Jerusalem,\" ang mga taong pinakamalapit sa iyo?"
+
+[[days]]
+day = 2
+title = "Nangaral si Pedro sa maraming tao"
+passages = ["ACT.2.14-41"]
+note = "Ilang linggo lang matapos niyang itatwa si Jesus, buong tapang nang nagsasalita si Pedro. Nakatuon ang kaniyang mensahe sa iisang katotohanan: \"Ang Jesus na ito ang muling binuhay ng Diyos, at kaming lahat ay mga saksi nito\" (2:32). Nanawagan siya ng tugon, at mga tatlong libo ang sumampalataya. Ano ang nagbago sa buhay mo mula nang makilala mo si Jesus?"
+
+[[days]]
+day = 3
+title = "Isang samahang nakaaakit"
+passages = ["ACT.2.42-47"]
+note = "Ang unang iglesya ay sama-samang kumakain, nananalangin, tumutulong sa nangangailangan at nagtitipon sa mga tahanan, at araw-araw ay idinaragdag ng Panginoon sa kanilang samahan ang mga inililigtas (2:47). Dahil sa kanilang pamumuhay nang magkakasama, naging kapani-paniwala ang mensahe. Paano mo maaanyayahan ang isang tao sa iyong samahang Kristiyano ngayong buwan?"
+
+[[days]]
+day = 4
+title = "Katapangan sa gitna ng panggigipit"
+passages = ["ACT.4.1-31"]
+note = "Nang utusan silang tumigil sa pagsasalita tungkol kay Jesus, sumagot sina Pedro at Juan, \"Hindi kami maaaring manahimik tungkol sa aming nakita at narinig\" (4:20). Pagkatapos ay nanalangin sila, hindi para sa kaligtasan nila, kundi para sa katapangan. Ipanalangin mo para sa iyong sarili ngayon ang panalangin sa 4:29."
+
+[[days]]
+day = 5
+title = "Mga karaniwang mananampalataya, nangalat"
+passages = ["ACT.8.1-8"]
+note = "Dahil sa pag-uusig, nangalat ang mga mananampalataya, at \"ang mga nangalat ay nagpunta sa iba't ibang lugar, na ipinangangaral ang magandang balita ng salita\" (8:4). Naiwan ang mga apostol. Lumaganap ang ebanghelyo sa pamamagitan ng mga karaniwang Kristiyano. Saan ka ikinalat ng Diyos: sa trabaho, sa paaralan, sa inyong lugar?"
+
+[[days]]
+day = 6
+title = "Si Felipe at ang opisyal na taga-Etiopia"
+passages = ["ACT.8.26-40"]
+note = "Sumunod si Felipe sa Espiritu, patakbong lumapit sa isang karwahe at nagtanong ng isang simpleng tanong: \"Nauunawaan mo po ba ang binabasa mo?\" (8:30). Nagsimula siya kung nasaan ang lalaki, sa Isaias 53, at ibinalita niya rito ang Mabuting Balita tungkol kay Jesus. Anong simpleng tanong ang maitatanong mo sa isang tao ngayong linggo?"
+
+[[days]]
+day = 7
+title = "Nakatagpo ni Saulo si Jesus"
+passages = ["ACT.9.1-22"]
+note = "Ang pinakamatinding kaaway ng iglesya ay naging pinakadakilang tagapagdala nito ng mensahe. Ginamit din ng Diyos si Ananias, isang karaniwang mananampalataya na natakot ngunit sumunod, at tinawag si Saulo na \"kapatid.\" May tao bang itinuring mo nang napakalayo na sa Diyos para maabot pa?"
+
+[[days]]
+day = 8
+title = "Si Pedro at si Cornelio"
+passages = ["ACT.10.1-48"]
+note = "Kinailangang baguhin ng Diyos ang mga pagtatangi ni Pedro bago niya maabot si Cornelio, isang opisyal na Romano. Natutuhan ni Pedro na walang itinatangi ang Diyos, kundi sa bawat bansa ay tinatanggap Niya ang may takot sa Kaniya (10:34-35). May uri ba ng tao na nahihirapan kang pagbahagian ng pananampalataya?"
+
+[[days]]
+day = 9
+title = "Si Lidia sa tabi ng ilog"
+passages = ["ACT.16.11-15"]
+note = "Naupo si Pablo kasama ang isang grupo ng mga babae sa isang lugar ng panalangin at nakipag-usap lang sa kanila. \"Binuksan ng Panginoon ang kaniyang puso upang pakinggang mabuti ang sinasabi ni Pablo\" (16:14), at binuksan naman ni Lidia ang kaniyang tahanan. Pasalamatan ang Diyos na Siya ang nagbubukas ng mga puso, at ipanalangin ang isang tao, gamit ang kaniyang pangalan."
+
+[[days]]
+day = 10
+title = "Ang bantay ng bilangguan sa hatinggabi"
+passages = ["ACT.16.22-34"]
+note = "Binugbog at ibinilanggo, umawit sina Pablo at Silas. Ang paraan ng pagharap nila sa pagdurusa ang nagbukas ng puso ng bantay: \"Ano po ang dapat kong gawin upang maligtas?\" \"Sumampalataya ka sa Panginoong Jesus, at maliligtas ka\" (16:30-31). Paano maaaring magsalita sa iba ang paraan mo ng pagharap sa hirap?"
+
+[[days]]
+day = 11
+title = "Si Pablo sa Atenas"
+passages = ["ACT.17.16-34"]
+note = "Nagsimula si Pablo sa alam na ng mga taga-Atenas, ang kanilang altar para sa isang diyos na hindi kilala at ang kanila mismong mga makata, saka siya lumipat sa Manlilikha, kay Jesus at sa muling pagkabuhay. May ilang nanlibak, may ilang gustong makarinig pa, at may ilang sumampalataya. Ano ang pinahahalagahan na ng mga kaibigan mo na maaaring maging simula ng usapan?"
+
+[[days]]
+day = 12
+title = "Ikinuwento niya ang sarili niyang karanasan"
+passages = ["ACT.26.1-29"]
+note = "Sa harap ni Haring Agripa, ikinuwento ni Pablo ang buhay niya noon, kung paano niya nakatagpo si Jesus at kung ano ang nangyari mula noon. Pagkatapos ay nag-anyaya siya ng tugon: ang dalangin niya ay maging gaya niya ang bawat nakikinig sa kaniya (26:29). Kaya mo bang ikuwento ang iyong karanasan sa loob ng tatlong minuto?"
