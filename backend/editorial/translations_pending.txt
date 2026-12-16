@@ -127,16 +127,6 @@ sw apologetics/library/sw/questions/why-worship.md
 sw apologetics/library/sw/questions/wishful-thinking.md
 sw apologetics/library/sw/questions/women.md
 sw apologetics/library/sw/questions/wrath.md
-sw content/seed/guides/sw/conversation-questions.md
-sw content/seed/guides/sw/easter-invitation.md
-sw content/seed/guides/sw/first-30-days.md
-sw content/seed/guides/sw/i-want-to-follow-jesus.md
-sw content/seed/guides/sw/introverts.md
-sw content/seed/guides/sw/invite-to-church.md
-sw content/seed/guides/sw/scared-to-share.md
-sw content/seed/guides/sw/use-evangelia-with-a-friend.md
-sw content/seed/guides/sw/whatsapp-and-social-media.md
-sw content/seed/guides/sw/write-your-3-minute-story.md
 sw learn/seed/30-day-sharing-challenge.sw.toml
 sw learn/seed/evangelism-in-acts.sw.toml
 sw learn/seed/first-steps.sw.toml
