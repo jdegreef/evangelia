@@ -793,5 +793,16 @@
 	"verse_share": "Share this verse",
 	"reading_left": "{minutes} min left",
 	"menu_search": "Search or ask…",
-	"footer_top": "Back to top"
+	"footer_top": "Back to top",
+	"footer_prayer_title": "Need prayer?",
+	"footer_prayer_text": "Others will pray with you.",
+	"footer_owb_line": "A free Bible in many languages",
+	"footer_logia_line": "Notes on every verse",
+	"footer_ochorus_line": "Christian classics to read free",
+	"footer_light": "Light",
+	"footer_dark": "Dark",
+	"footer_share_site": "Share Evangelia",
+	"footer_share_text": "Honest answers about faith and true stories of what God is doing:",
+	"footer_copy_link": "Copy link",
+	"footer_copied": "Link copied"
 }

@@ -18,7 +18,8 @@
 	import AppearanceMenu from '$lib/components/AppearanceMenu.svelte';
 	import LanguageMenu from '$lib/components/LanguageMenu.svelte';
 	import NavMenu from '$lib/components/NavMenu.svelte';
-	import { initAppearance } from '$lib/appearance.svelte';
+	import { appearance, initAppearance, setAppearance } from '$lib/appearance.svelte';
+	import { resolveTheme } from '$lib/appearance';
 	import { isSearchShortcut, openSearch, searchUi } from '$lib/searchUi.svelte';
 	import { CF_ANALYTICS_TOKEN, LOGIA_URL, OCHORUS_URL, OWB_SITE_URL, SITE_URL } from '$lib/config';
 	import { alternates, analyticsTag } from '$lib/seo';
@@ -125,6 +126,26 @@
 		window.scrollTo({ top: 0, behavior: document.documentElement.dataset.motion === 'reduce' ? 'auto' : 'smooth' });
 	}
 	const testimoniesOn = $derived(!empty.includes('testimonies'));
+	// The footer's quick light and dark; the full choice is under Aa.
+	let deviceDark = $state(false);
+	onMount(() => {
+		const dark = window.matchMedia('(prefers-color-scheme: dark)');
+		const set = () => (deviceDark = dark.matches);
+		set();
+		dark.addEventListener('change', set);
+		return () => dark.removeEventListener('change', set);
+	});
+	const resolvedTheme = $derived(resolveTheme(appearance.theme, deviceDark));
+	let copied = $state(false);
+	async function copySite() {
+		try {
+			await navigator.clipboard.writeText(`${SITE_URL}/`);
+			copied = true;
+			setTimeout(() => (copied = false), 2000);
+		} catch {
+			/* no clipboard: the link is still in the address bar */
+		}
+	}
 	// On a phone the footer's groups fold into rows you open one at a time;
 	// a wider screen shows them all. Prerendered open, so they read without script.
 	let footOpen = $state(true);
@@ -326,7 +347,14 @@
 				<VerseArt passage={data.footerVerse} compact />
 			</section>
 		{/if}
-		{#if !here.startsWith('/newsletter/')}<div class="foot-signup"><NewsletterSignup compact /></div>{/if}
+		<div class="foot-cards">
+			{#if !here.startsWith('/newsletter/')}<div class="card foot-signup"><NewsletterSignup compact /></div>{/if}
+			<a class="card foot-prayer" href={localizeHref('/prayer-wall/')}>
+				<span class="foot-prayer-icon"><Icon name="prayer" size={22} /></span>
+				<span class="foot-prayer-text"><strong>{m.footer_prayer_title()}</strong><span>{m.footer_prayer_text()}</span></span>
+				<span class="foot-arrow" aria-hidden="true">→</span>
+			</a>
+		</div>
 		<div class="foot-grid">
 			<div class="foot-about">
 				<a class="brand" href={localizeHref('/')}><Mark /><span class="brand-name">{m.site_name()}</span></a>
@@ -349,19 +377,31 @@
 						</nav>
 					</details>
 				{/each}
-				<details class="foot-col" bind:open={footOpen}>
-					<summary><h2 id="foot-family">{m.footer_family()}</h2></summary>
-					<nav aria-labelledby="foot-family">
-						<ul>
-							<li><a href={OWB_SITE_URL}>Open Word Bible</a></li>
-							<li><a href={LOGIA_URL}>Logia</a></li>
-							<li><a href={ochorus}>Ochorus</a></li>
-						</ul>
-					</nav>
-				</details>
 			</div>
+			<section class="foot-family" aria-labelledby="foot-family">
+				<h2 id="foot-family">{m.footer_family()}</h2>
+				<ul>
+					<li><a class="card" href={OWB_SITE_URL}><strong>Open Word Bible</strong><span>{m.footer_owb_line()}</span></a></li>
+					<li><a class="card" href={LOGIA_URL}><strong>Logia</strong><span>{m.footer_logia_line()}</span></a></li>
+					<li><a class="card" href={ochorus}><strong>Ochorus</strong><span>{m.footer_ochorus_line()}</span></a></li>
+				</ul>
+			</section>
 			<div class="foot-tools">
 				<LanguageMenu path={switchTo} up label id="foot-language-list" />
+				<div class="foot-theme" role="group" aria-label={m.appearance_title()}>
+					<button type="button" class="tool-btn" aria-pressed={resolvedTheme === 'light'} onclick={() => setAppearance({ theme: 'light' })}
+						>{m.footer_light()}</button
+					>
+					<button type="button" class="tool-btn" aria-pressed={resolvedTheme === 'dark'} onclick={() => setAppearance({ theme: 'dark' })}
+						>{m.footer_dark()}</button
+					>
+				</div>
+				<div class="foot-share">
+					<a class="tool-btn" href={`https://wa.me/?text=${encodeURIComponent(`${m.footer_share_text()} ${SITE_URL}/`)}`} rel="noopener"
+						>{m.footer_share_site()}</a
+					>
+					<button type="button" class="tool-btn" onclick={copySite}>{copied ? m.footer_copied() : m.footer_copy_link()}</button>
+				</div>
 				<a class="foot-top" href="#main">↑ {m.footer_top()}</a>
 			</div>
 		<div class="foot-base">

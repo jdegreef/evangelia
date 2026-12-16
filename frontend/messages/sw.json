@@ -793,5 +793,16 @@
 	"verse_share": "Shiriki mstari huu",
 	"reading_left": "Zimebaki dakika {minutes}",
 	"menu_search": "Tafuta au uliza…",
-	"footer_top": "Rudi juu"
+	"footer_top": "Rudi juu",
+	"footer_prayer_title": "Unahitaji maombi?",
+	"footer_prayer_text": "Wengine wataomba pamoja nawe.",
+	"footer_owb_line": "Biblia ya bure kwa lugha nyingi",
+	"footer_logia_line": "Maelezo ya kila mstari",
+	"footer_ochorus_line": "Vitabu vya Kikristo vya zamani, bure",
+	"footer_light": "Mwanga",
+	"footer_dark": "Giza",
+	"footer_share_site": "Shiriki Evangelia",
+	"footer_share_text": "Majibu ya kweli kuhusu imani na hadithi za kweli za kazi ya Mungu:",
+	"footer_copy_link": "Nakili kiungo",
+	"footer_copied": "Kiungo kimenakiliwa"
 }

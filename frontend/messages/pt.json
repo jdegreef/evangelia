@@ -793,5 +793,16 @@
 	"verse_share": "Compartilhar este versículo",
 	"reading_left": "Faltam {minutes} min",
 	"menu_search": "Pesquise ou pergunte…",
-	"footer_top": "Voltar ao topo"
+	"footer_top": "Voltar ao topo",
+	"footer_prayer_title": "Precisa de oração?",
+	"footer_prayer_text": "Outros vão orar com você.",
+	"footer_owb_line": "Uma Bíblia gratuita em muitos idiomas",
+	"footer_logia_line": "Notas sobre cada versículo",
+	"footer_ochorus_line": "Clássicos cristãos para ler de graça",
+	"footer_light": "Claro",
+	"footer_dark": "Escuro",
+	"footer_share_site": "Compartilhe a Evangelia",
+	"footer_share_text": "Respostas honestas sobre a fé e histórias verdadeiras do que Deus está fazendo:",
+	"footer_copy_link": "Copiar link",
+	"footer_copied": "Link copiado"
 }

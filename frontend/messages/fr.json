@@ -793,5 +793,16 @@
 	"verse_share": "Partager ce verset",
 	"reading_left": "{minutes} min restantes",
 	"menu_search": "Chercher ou demander…",
-	"footer_top": "Haut de page"
+	"footer_top": "Haut de page",
+	"footer_prayer_title": "Besoin de prière ?",
+	"footer_prayer_text": "D’autres prieront avec vous.",
+	"footer_owb_line": "Une Bible gratuite en plusieurs langues",
+	"footer_logia_line": "Des notes sur chaque verset",
+	"footer_ochorus_line": "Des classiques chrétiens à lire gratuitement",
+	"footer_light": "Clair",
+	"footer_dark": "Sombre",
+	"footer_share_site": "Partager Evangelia",
+	"footer_share_text": "Des réponses honnêtes sur la foi et des histoires vraies de ce que Dieu fait :",
+	"footer_copy_link": "Copier le lien",
+	"footer_copied": "Lien copié"
 }
