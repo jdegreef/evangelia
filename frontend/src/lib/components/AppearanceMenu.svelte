@@ -11,6 +11,8 @@
 	import { appearance } from '$lib/appearance.svelte';
 	import AppearanceControls from './AppearanceControls.svelte';
 
+	/** `up` opens the panel above the button (the menu's foot). */
+	let { up = false }: { up?: boolean } = $props();
 	let open = $state(false);
 	let wrap = $state<HTMLElement>();
 	let button = $state<HTMLButtonElement>();
@@ -30,7 +32,7 @@
 
 <svelte:window onclick={onWindowClick} onkeydown={onKeydown} />
 
-<div class="ap-menu" bind:this={wrap}>
+<div class="ap-menu" class:up bind:this={wrap}>
 	<button
 		bind:this={button}
 		type="button"
@@ -87,6 +89,12 @@
 		background: var(--surface);
 		color: var(--text);
 		box-shadow: var(--shadow-pop);
+	}
+	.up .ap-panel {
+		top: auto;
+		bottom: calc(100% + 10px);
+		right: auto;
+		left: 0;
 	}
 	.ap-head {
 		display: flex;

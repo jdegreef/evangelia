@@ -29,7 +29,9 @@
 		church: 'M12 3v4M10 5h4M6.5 20.5V11l5.5-4 5.5 4v9.5M3.5 20.5h17M10 20.5v-4a2 2 0 0 1 4 0v4',
 		home: 'M4 10.5L12 4l8 6.5v9.5h-5.5v-6h-5v6H4z',
 		search: 'M11 17.5a6.5 6.5 0 1 0 0-13 6.5 6.5 0 0 0 0 13zM16 16l4.5 4.5',
-		more: 'M4 7h16M4 12h16M4 17h16'
+		more: 'M4 7h16M4 12h16M4 17h16',
+		// The language button: a globe.
+		globe: 'M12 20.5a8.5 8.5 0 1 0 0-17 8.5 8.5 0 0 0 0 17zM3.5 12h17M12 3.5c2.3 2.4 3.4 5.2 3.4 8.5s-1.1 6.1-3.4 8.5c-2.3-2.4-3.4-5.2-3.4-8.5s1.1-6.1 3.4-8.5z'
 	} as const;
 	export type IconName = keyof typeof ICONS;
 </script>

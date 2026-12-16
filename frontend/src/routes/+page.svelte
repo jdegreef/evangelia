@@ -1,6 +1,5 @@
 <script lang="ts">
 	import Seo from '$lib/components/Seo.svelte';
-	import Empty from '$lib/components/Empty.svelte';
 	import TestimonyCard from '$lib/components/TestimonyCard.svelte';
 	import TestimonyGrid from '$lib/components/TestimonyGrid.svelte';
 	import HeroArt from '$lib/components/art/HeroArt.svelte';
@@ -8,6 +7,8 @@
 	import Icon, { type IconName } from '$lib/components/Icon.svelte';
 	import VerseArt from '$lib/components/VerseArt.svelte';
 	import SeasonBand from '$lib/components/SeasonBand.svelte';
+	import Cover from '$lib/components/art/Cover.svelte';
+	import { openSearch } from '$lib/searchUi.svelte';
 	import { m } from '$lib/paraglide/messages';
 	import { getLocale, localizeHref } from '$lib/paraglide/runtime';
 	import { SITE_URL } from '$lib/config';
@@ -44,11 +45,19 @@
 	]);
 
 	// Three front doors, by where the reader is.
-	const paths: [IconName, string, () => string, () => string][] = [
+	// Four front doors, by where the reader is. "I need hope" goes to the
+	// psalms plan where this language has it, else to the prayer wall.
+	const hopeHref = $derived(data.plans.some((p) => p.slug === 'psalms-for-hard-days') ? '/plans/psalms-for-hard-days/' : '/prayer-wall/');
+	const paths = $derived<[IconName, string, () => string, () => string][]>([
 		['questions', '/why-i-believe/', m.home_path_questions, m.home_path_questions_text],
+		['about', '/new/', m.home_path_new, m.home_path_new_text],
 		['share', '/share/', m.home_path_share, m.home_path_share_text],
-		['about', '/new/', m.home_path_new, m.home_path_new_text]
-	];
+		['prayer', hopeHref, m.home_path_hope, m.home_path_hope_text]
+	]);
+	const shelf = $derived([
+		...data.courses.map((c) => ({ slug: c.slug, title: c.title, href: `/courses/${c.slug}/`, kind: m.nav_courses(), meta: m.course_lessons({ count: c.lessons }) })),
+		...data.plans.map((p) => ({ slug: p.slug, title: p.title, href: `/plans/${p.slug}/`, kind: m.nav_plans(), meta: m.plan_days({ count: p.days }) }))
+	]);
 
 	// The last page saved on this device, to come back to.
 	onMount(loadSaved);
@@ -72,6 +81,9 @@
 		<p class="eyebrow">{m.home_eyebrow()}</p>
 		<h1>{lead}{#if rest.length}{' '}<em>{rest.join(' ')}</em>{/if}</h1>
 		<p class="hero-sub">{m.home_sub()}</p>
+		<button type="button" class="hero-search" onclick={() => openSearch()} aria-haspopup="dialog"
+			><Icon name="search" size={20} /><span>{m.home_search_placeholder()}</span></button
+		>
 		<div class="actions">
 			<a class="button" href={localizeHref('/questions/')}>{m.home_cta_questions()}</a>
 			{#if storiesOn}
@@ -127,6 +139,26 @@
 
 <SeasonBand questions={data.questionTitles} />
 
+{#if shelf.length}
+	<section class="block" aria-labelledby="home-shelf">
+		<div class="block-head">
+			<h2 id="home-shelf">{m.home_shelf_title()}</h2>
+			<a class="more" href={localizeHref('/courses/')}>{m.see_all()} →</a>
+		</div>
+		<ul class="home-shelf swipe-row">
+			{#each shelf as item, i (item.href)}
+				<li>
+					<a class="shelf-item" href={localizeHref(item.href)}>
+						<Cover slug={item.slug} title={item.title} label={item.kind} size="sm" offset={i} />
+						<span class="card-title">{item.title}</span>
+						<span class="card-meta">{item.kind} · {item.meta}</span>
+					</a>
+				</li>
+			{/each}
+		</ul>
+	</section>
+{/if}
+
 <section class="block" aria-labelledby="home-sections">
 	<div class="block-head"><h2 id="home-sections">{m.home_sections()}</h2></div>
 	<ul class="tiles tiles-home">
@@ -164,16 +196,13 @@
 	<section aria-label={m.home_verse_heading()}><VerseArt passage={data.verse} /></section>
 {/if}
 
-{#each blocks as [kind, title, more, items] (kind)}
+{#each blocks.filter(([, , , items]) => items.length > 0) as [kind, title, more, items] (kind)}
 	<section class="block" aria-labelledby="home-{kind}">
 		<div class="block-head">
 			<h2 id="home-{kind}">{title()}</h2>
 			<a class="more" href={localizeHref(more)}>{m.see_all()} →</a>
 		</div>
-		{#if items.length === 0}
-			<Empty />
-		{:else}
-			<ul class="cards cards-tight">
+		<ul class="cards cards-tight">
 				{#each items as item (item.slug)}
 					<li>
 						<a href={localizeHref(item.href)} class="card">
@@ -183,6 +212,7 @@
 					</li>
 				{/each}
 			</ul>
-		{/if}
 	</section>
 {/each}
+
+<p class="trust-line">{m.home_trust()}</p>
