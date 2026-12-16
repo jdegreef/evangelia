@@ -30,8 +30,10 @@
 		['share', m.home_guides, '/share/', data.resources.map((r) => ({ ...r, href: resourcePath(r) }))]
 	]);
 
-	// The hero's line in two beats; the second set in italic oxblood.
-	const [lead, ...rest] = $derived(m.home_hero_title().split(/(?<=\.)\s+/));
+	// The hero's line in two beats; the second set in italic oxblood. A beat
+	// ends at a full stop: ". " in most scripts, 。 in Chinese and Japanese
+	// (no space after it), । in Hindi.
+	const [lead, ...rest] = $derived(m.home_hero_title().split(/(?<=\.)\s+|(?<=[。।])\s*(?=\S)/));
 
 	// Sections with nothing in this language yet are left out ($lib/menu).
 	const storiesOn = $derived(!(data.empty ?? []).includes('testimonies'));
