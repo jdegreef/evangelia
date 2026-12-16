@@ -1,0 +1,53 @@
+kind = "plan"
+slug = "psalms-for-hard-days"
+language = "sw"
+title = "Zaburi kwa siku ngumu: siku 7"
+summary = "Wiki moja katika zaburi saba kwa yeyote mwenye wasiwasi, huzuni, hofu au aliyechoka: maombi ya kweli yanayorudisha kwenye tumaini."
+audience = "everyone"
+body = """
+Zaburi ni kitabu cha maombi cha Biblia, na nyingi kati yake ziliandikwa nyakati ngumu. Zinatupa maneno tunapokosa maneno, na zinaonyesha kwamba tunaweza kuwa wakweli mbele za Mungu kuhusu hofu, huzuni na hasira.
+
+Kila siku, soma zaburi polepole, labda kwa sauti. Kisha soma maelezo na uombe kwa maneno yako mwenyewe. Kama unapitia magumu, majibu yetu kuhusu [wasiwasi](/sw/questions/anxiety/), [sonona](/sw/questions/depression/) na [huzuni ya kufiwa](/sw/questions/grief/) yanaweza kusaidia pia.
+"""
+
+[[days]]
+day = 1
+title = "BWANA ndiye mchungaji wangu"
+passages = ["PSA.23"]
+note = "Zaburi inayopendwa kuliko zote inamwonyesha Mungu kama mchungaji anayeongoza, anayelisha na anayelinda, hata katika bonde lenye giza kuu. Unahitaji utunzaji wake wapi leo?"
+
+[[days]]
+day = 2
+title = "Kwa nini umeinama hivi?"
+passages = ["PSA.42"]
+note = "Mwandishi ni mkweli kuhusu kukata tamaa kwake, naye anaiambia nafsi yake: mngoje Mungu kwa tumaini. Unaruhusiwa kuleta huzuni yako kwa Mungu kama ilivyo."
+
+[[days]]
+day = 3
+title = "Mungu ni kimbilio letu"
+passages = ["PSA.46"]
+note = "Hata dunia ikitikisika na mataifa yakighadhibika, Mungu ni kimbilio na nguvu. Karibu na mwisho Mungu anasema: tulieni, mjue kwamba mimi ni Mungu. Chukua dakika chache za utulivu leo."
+
+[[days]]
+day = 4
+title = "Karibu na waliovunjika moyo"
+passages = ["PSA.34"]
+note = "Daudi anamsifu Mungu aliyemjibu katika hofu zake. Anasema BWANA yuko karibu na wale ambao mioyo yao imevunjika. Andika jambo moja unaloliogopa, ulimkabidhi Mungu."
+
+[[days]]
+day = 5
+title = "Imimina moyo wako"
+passages = ["PSA.62"]
+note = "Mwandishi wa zaburi anasema nafsi yangu imetulia mbele za Mungu peke yake. Anamkaribisha kila mtu amtumaini Mungu nyakati zote na kumimina moyo wake mbele zake. Ungemwambia Mungu nini kama ungekuwa mkweli kabisa?"
+
+[[days]]
+day = 6
+title = "Msaada wangu unatoka kwa BWANA"
+passages = ["PSA.121"]
+note = "Wimbo kwa wasafiri: Mungu aliyeumba mbingu na dunia halali usingizi kamwe, naye analinda kutoka kwako na kuingia kwako. Iombe zaburi hii juu ya siku iliyo mbele yako."
+
+[[days]]
+day = 7
+title = "Unanijua"
+passages = ["PSA.139"]
+note = "Mungu anakujua kabisa, kila wazo na kila hatua, na hakuna mahali unapoweza kwenda asipokuwepo. Uliumbwa kwa uangalifu. Unajisikiaje kujulikana kikamilifu na bado kupendwa?"
