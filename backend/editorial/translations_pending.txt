@@ -2,9 +2,6 @@
 
 
 # Swahili, being translated (claude/add-swahili)
-sw apologetics/library/sw/questions/is-faith-blind.md
-sw apologetics/library/sw/questions/is-hell-fair.md
-sw apologetics/library/sw/questions/is-suffering-punishment.md
 sw apologetics/library/sw/questions/jesus-in-the-old-testament.md
 sw apologetics/library/sw/questions/karma-and-grace.md
 sw apologetics/library/sw/questions/life-after-death.md
