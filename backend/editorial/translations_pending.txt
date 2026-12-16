@@ -2,12 +2,8 @@
 
 
 # Swahili, being translated (claude/add-swahili)
-sw apologetics/library/sw/compare/atheism.md
 sw apologetics/library/sw/compare/buddhism.md
-sw apologetics/library/sw/compare/hinduism.md
-sw apologetics/library/sw/compare/islam.md
 sw apologetics/library/sw/compare/jehovahs-witnesses.md
-sw apologetics/library/sw/compare/judaism.md
 sw apologetics/library/sw/compare/latter-day-saints.md
 sw apologetics/library/sw/compare/new-age.md
 sw apologetics/library/sw/compare/sikhism.md
