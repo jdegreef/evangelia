@@ -126,13 +126,5 @@ id apologetics/library/id/questions/why-worship.md
 id apologetics/library/id/questions/wishful-thinking.md
 id apologetics/library/id/questions/women.md
 id apologetics/library/id/questions/wrath.md
-id learn/seed/30-day-sharing-challenge.id.toml
-id learn/seed/evangelism-in-acts.id.toml
-id learn/seed/first-steps.id.toml
-id learn/seed/gospel-of-john.id.toml
-id learn/seed/meet-jesus.id.toml
-id learn/seed/praying-for-friends.id.toml
-id learn/seed/presentation-sharing-your-faith.id.toml
-id learn/seed/psalms-for-hard-days.id.toml
 id learn/seed/sharing-your-faith.id.toml
 id learn/seed/the-resurrection.id.toml

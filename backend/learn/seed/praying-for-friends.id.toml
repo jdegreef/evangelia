@@ -1,0 +1,53 @@
+kind = "plan"
+slug = "praying-for-friends"
+language = "id"
+title = "Mendoakan teman-teman yang jauh dari Allah: 7 hari"
+summary = "Seminggu mendoakan Alkitab bagi orang-orang yang Anda rindukan mengenal Yesus, dengan perikop pendek, catatan dan doa untuk mendoakan teman Anda dengan menyebut nama mereka."
+audience = "everyone"
+body = """
+Seminggu mendoakan Alkitab bagi orang-orang yang Anda rindukan mengenal Yesus. Setiap hari ada perikop pendek, catatan dan doa untuk mendoakan teman Anda dengan menyebut nama mereka: isilah nama mereka di bagian yang kosong.
+
+Simpan daftar Anda di [Doakan tiga teman](/id/prayer/) dan kembalilah ke doa-doa ini kapan saja. Berdoalah sebelum bertemu teman Anda, dan saat Allah menjawab, [ceritakan kisah Anda kepada kami](/id/testimonies/share/). Selanjutnya, cobalah [Tantangan berbagi 30 hari](/id/plans/30-day-sharing-challenge/) atau [Penginjilan dalam Kisah Para Rasul](/id/plans/evangelism-in-acts/).
+"""
+
+[[days]]
+day = 1
+title = "Allah ingin mereka mengenal-Nya"
+passages = ["1TI.2.1-6"]
+note = "Allah \"menghendaki semua orang diselamatkan dan mengenal kebenaran\" (2:4). Saat kita mendoakan teman-teman kita, kita berdoa sesuai dengan isi hati Allah sendiri. Ia mengasihi mereka lebih daripada kita. Berdoalah: Bapa, terima kasih karena Engkau mengasihi ___ lebih daripada aku. Tariklah dia kepada-Mu."
+
+[[days]]
+day = 2
+title = "Bukalah mata mereka"
+passages = ["2CO.4.3-6"]
+note = "Paulus berkata bahwa banyak orang belum dapat melihat \"terang yang memancar dari Injil, yaitu Injil tentang kemuliaan Kristus\" (4:4). Hanya Allah yang dapat membuat terang bersinar di dalam hati, seperti Ia memfirmankan terang pada waktu penciptaan. Berdoalah: Allah, bukalah mata ___ untuk melihat siapa Yesus sesungguhnya. Singkirkanlah apa pun yang membutakannya."
+
+[[days]]
+day = 3
+title = "Lembutkanlah hati mereka"
+passages = ["EZK.36.25-27"]
+note = "Allah berjanji menjauhkan hati yang keras seperti batu dan memberikan hati yang lembut dari daging (36:26). Tidak ada hati yang terlalu keras bagi Allah. Berdoalah: Tuhan, lembutkanlah hati ___. Di mana hatinya keras, terluka atau tertutup, berilah dia hati baru yang terbuka bagi-Mu."
+
+[[days]]
+day = 4
+title = "Utuslah orang-orang ke dalam hidup mereka"
+passages = ["MAT.9.35-38"]
+note = "Yesus menyuruh kita meminta kepada Tuhan yang empunya tuaian supaya Ia mengirim pekerja-pekerja. Doakanlah supaya Allah mengelilingi teman-teman Anda dengan orang-orang percaya, dan bersiaplah menjadi salah satunya. Berdoalah: Tuhan yang empunya tuaian, utuslah ke dalam hidup ___ orang-orang yang akan mengasihinya dan mengarahkannya kepada Yesus. Pakailah aku juga."
+
+[[days]]
+day = 5
+title = "Berilah aku kata-kata dan keberanian"
+passages = ["COL.4.2-6", "EPH.6.19-20"]
+note = "Bahkan Paulus meminta didoakan supaya dapat berbicara dengan berani dan jelas. Doakanlah pintu-pintu yang terbuka, dan doakanlah diri Anda sendiri supaya siap. Berdoalah: Allah, bukalah pintu bagiku untuk berbicara dengan ___ tentang Engkau. Berilah aku keberanian, kata-kata yang tepat dan waktu yang tepat."
+
+[[days]]
+day = 6
+title = "Temuilah mereka dalam kebutuhan mereka"
+passages = ["MRK.2.1-12"]
+note = "Empat orang sahabat menggotong seorang lumpuh kepada Yesus, bahkan sampai membongkar atap, dan Yesus melihat betapa mereka percaya (2:5). Allah menghargai sahabat-sahabat yang membawa orang lain kepada-Nya. Berdoalah: Yesus, aku membawa ___ kepada-Mu. Engkau tahu apa yang sedang dia hadapi sekarang. Temuilah dia dalam kebutuhan itu dan tunjukkanlah kasih-Mu kepadanya."
+
+[[days]]
+day = 7
+title = "Teruslah berdoa, teruslah berharap"
+passages = ["LUK.18.1-8", "LUK.15.11-24"]
+note = "Yesus mengajarkan bahwa kita \"harus selalu berdoa dan tidak boleh putus asa\" (18:1). Sebagian orang cepat menjadi percaya; yang lain butuh bertahun-tahun. Ayah dalam Lukas 15 terus memandang ke jalan dan melihat anaknya ketika ia masih jauh (15:20). Berdoalah: Bapa, aku tidak akan berhenti mendoakan ___. Teguhkanlah pengharapanku. Bawalah dia pulang kepada-Mu, pada waktu-Mu."

@@ -1,0 +1,191 @@
+kind = "plan"
+slug = "30-day-sharing-challenge"
+language = "id"
+title = "Tantangan berbagi 30 hari"
+summary = "Satu langkah kecil setiap hari selama tiga puluh hari: bacaan pendek dan tindakan lima menit. Doakan teman, tulis kisah Anda, lakukan percakapan yang sungguh-sungguh, dan ajak seseorang mengenal Yesus."
+audience = "everyone"
+body = """
+Satu langkah kecil setiap hari selama tiga puluh hari. Setiap hari ada bacaan Alkitab pendek dan satu tindakan sederhana yang memakan waktu sekitar lima menit. Pada akhirnya Anda sudah mendoakan teman setiap hari, menulis kisah Anda, melakukan percakapan yang sungguh-sungguh tentang iman, dan mungkin mengajak seseorang mengenal Yesus. Lakukan sendiri atau bersama kelompok: bagikan langkah setiap hari di grup obrolan Anda dan saling mendoakan nama-nama yang kalian bawa.
+
+Minggu 1 adalah berdoa dan bersiap, minggu 2 memperhatikan dan menjalin hubungan, minggu 3 berbicara, dan minggu 4 mengundang. Alat yang akan Anda pakai: [Doakan tiga teman](/id/prayer/), [Jalan Roma](/id/share/romans-road/), [Tulis kisah 3 menit Anda](/id/guides/write-your-3-minute-story/), [10 pertanyaan yang membuka percakapan rohani](/id/guides/conversation-questions/), [kiriman harian untuk WhatsApp](/id/share/daily/), [Cara mengundang teman ke gereja](/id/guides/invite-to-church/) dan [Saat seorang teman berkata "Saya ingin mengikut Yesus"](/id/guides/i-want-to-follow-jesus/).
+"""
+
+[[days]]
+day = 1
+title = "Mintalah kasih kepada Allah"
+passages = ["MAT.9.35-38"]
+note = "Yesus melihat orang banyak dan hati-Nya tergerak oleh belas kasihan. Langkah: mintalah Allah memberi Anda hati-Nya bagi orang-orang di sekitar Anda."
+
+[[days]]
+day = 2
+title = "Pilih tiga nama"
+passages = ["1TI.2.1-4"]
+note = "Allah menghendaki semua orang diselamatkan. Langkah: tuliskan tiga orang yang Anda rindukan mengenal Yesus, dan tambahkan mereka ke Doakan tiga teman."
+
+[[days]]
+day = 3
+title = "Doakan hati yang terbuka"
+passages = ["ACT.16.11-15"]
+note = "Tuhan membuka hati Lidia. Langkah: doakan ketiga orang Anda dengan menyebut nama mereka, supaya Allah membuka hati mereka."
+
+[[days]]
+day = 4
+title = "Doakan pintu yang terbuka"
+passages = ["COL.4.2-4"]
+note = "Paulus meminta supaya pintu terbuka bagi pemberitaan. Langkah: mintalah Allah memberi kesempatan untuk berbicara tentang Yesus, dan supaya Anda menyadarinya saat kesempatan itu datang."
+
+[[days]]
+day = 5
+title = "Pelajari pesannya"
+passages = ["1CO.15.1-4"]
+note = "Inilah inti Injil. Langkah: bacalah Jalan Roma dan berlatihlah menjelaskannya dengan kata-kata Anda sendiri."
+
+[[days]]
+day = 6
+title = "Ingatlah kisah Anda"
+passages = ["MRK.5.18-20"]
+note = "Yesus menyuruh orang itu pulang untuk menceritakan apa yang telah Tuhan lakukan. Langkah: catatlah hidup Anda sebelum mengenal Yesus, bagaimana Anda bertemu dengan-Nya, dan apa yang telah berubah."
+
+[[days]]
+day = 7
+title = "Istirahat dan renungkan"
+passages = ["PSA.96"]
+note = "Bernyanyilah bagi TUHAN dan kabarkanlah keselamatan dari-Nya. Langkah: bersyukurlah kepada Allah karena Ia telah menyelamatkan Anda, dan tuliskan satu kalimat tentang mengapa Anda ingin orang lain mengenal-Nya."
+
+[[days]]
+day = 8
+title = "Hadirlah sepenuhnya"
+passages = ["JHN.4.1-10"]
+note = "Yesus meluangkan waktu bagi seorang perempuan di sumur. Langkah: simpan ponsel Anda selama satu percakapan hari ini dan sungguh-sungguh mendengarkan."
+
+[[days]]
+day = 9
+title = "Ajukan sebuah pertanyaan"
+passages = ["MRK.8.27-29"]
+note = "Yesus bertanya, \"Siapakah aku menurut kalian?\" Langkah: tanyakan kepada seseorang, \"Apa bagian terbaik dan terberat dari minggumu?\""
+
+[[days]]
+day = 10
+title = "Layani seseorang"
+passages = ["MAT.5.14-16"]
+note = "Biarlah terangmu bercahaya supaya orang melihat perbuatanmu yang baik. Langkah: lakukan satu kebaikan yang tak terduga bagi salah satu dari tiga orang Anda."
+
+[[days]]
+day = 11
+title = "Tawarkan untuk mendoakan"
+passages = ["JAS.5.13-16"]
+note = "Saling mendoakanlah. Langkah: saat seseorang menceritakan kekhawatirannya, katakan, \"Boleh saya doakan hal itu untukmu?\""
+
+[[days]]
+day = 12
+title = "Makan bersama"
+passages = ["LUK.19.1-10"]
+note = "Yesus mengundang diri-Nya ke rumah Zakheus. Langkah: ajak salah satu dari tiga orang Anda minum kopi atau makan bersama minggu ini."
+
+[[days]]
+day = 13
+title = "Selesaikan kisah Anda"
+passages = ["ACT.26.12-23"]
+note = "Paulus menceritakan kisahnya kepada seorang raja. Langkah: selesaikan Tulis kisah 3 menit Anda dan bacalah dengan suara keras satu kali."
+
+[[days]]
+day = 14
+title = "Istirahat dan renungkan"
+passages = ["PSA.67"]
+note = "Biarlah semua bangsa memuji Engkau. Langkah: doakan lagi ketiga nama Anda. Apa yang telah Allah tunjukkan kepada Anda minggu ini?"
+
+[[days]]
+day = 15
+title = "Sebutkan iman Anda secara wajar"
+passages = ["1PE.3.13-16"]
+note = "Siaplah menjelaskan pengharapan Anda. Langkah: dalam satu percakapan, sebutkan gereja, doa atau sesuatu dari Alkitab sebagai bagian biasa dari hidup Anda."
+
+[[days]]
+day = 16
+title = "Ajukan pertanyaan rohani"
+passages = ["ACT.17.22-28"]
+note = "Paulus mulai dari apa yang sudah diketahui orang Atena. Langkah: tanyakan, \"Apakah kamu dibesarkan dalam suatu iman?\" atau \"Bagaimana hubunganmu dengan Allah akhir-akhir ini?\""
+
+[[days]]
+day = 17
+title = "Bagikan sesuatu secara daring"
+passages = ["COL.4.5-6"]
+note = "Biarlah perkataanmu ramah. Langkah: pasang kiriman harian untuk WhatsApp atau kartu ayat di status Anda."
+
+[[days]]
+day = 18
+title = "Kirimkan sebuah jawaban"
+passages = ["PRO.15.23"]
+note = "Perkataan yang tepat pada waktunya itu menyenangkan. Langkah: kirimkan kepada seorang teman jawaban dari bagian pertanyaan yang berhubungan dengan sesuatu yang ia pedulikan."
+
+[[days]]
+day = 19
+title = "Ceritakan kisah Anda"
+passages = ["JHN.9.24-25"]
+note = "\"Dulu saya buta, dan sekarang saya dapat melihat.\" Langkah: tanyakan kepada seorang teman, \"Boleh saya cerita bagaimana saya menjadi percaya?\" dan ceritakan dalam tiga menit."
+
+[[days]]
+day = 20
+title = "Hadapi pertanyaan sulit"
+passages = ["2TI.2.24-25"]
+note = "Hamba Tuhan harus ramah dan sabar. Langkah: bacalah pelajaran tentang menjawab pertanyaan sulit, dan berlatihlah berkata, \"Saya tidak tahu, tapi mari kita cari tahu bersama.\""
+
+[[days]]
+day = 21
+title = "Istirahat dan renungkan"
+passages = ["ROM.1.16-17"]
+note = "Injil adalah kuasa Allah yang menyelamatkan. Langkah: tuliskan percakapan-percakapan yang sudah Anda lakukan, dan bersyukurlah kepada Allah untuk masing-masing, sekecil apa pun."
+
+[[days]]
+day = 22
+title = "Ajak membaca"
+passages = ["JHN.1.43-46"]
+note = "Filipus berkata, \"Mari, lihatlah sendiri.\" Langkah: ajak seseorang membaca Mengenal Yesus: 7 hari dalam Yohanes bersama Anda."
+
+[[days]]
+day = 23
+title = "Ajak ke gereja"
+passages = ["LUK.14.16-23"]
+note = "Sang tuan berkata, pergilah ke jalan-jalan dan desaklah orang-orang untuk masuk. Langkah: undanglah seseorang secara pribadi ke ibadah atau acara gereja."
+
+[[days]]
+day = 24
+title = "Jelaskan Injil"
+passages = ["ROM.10.9-15"]
+note = "Bagaimana mereka dapat mendengar tanpa ada yang memberitakan? Langkah: jika seseorang terbuka, ajaklah ia menelusuri Jembatan atau Jalan Roma."
+
+[[days]]
+day = 25
+title = "Bersiaplah untuk jawaban ya"
+passages = ["ACT.8.35-39"]
+note = "Filipus memberitakan kabar baik tentang Yesus kepada pejabat itu. Langkah: bacalah Saat seorang teman berkata \"Saya ingin mengikut Yesus\"."
+
+[[days]]
+day = 26
+title = "Tindak lanjuti"
+passages = ["1TH.2.7-8"]
+note = "Paulus membagikan bukan hanya Injil, tetapi juga hidupnya sendiri. Langkah: hubungi lagi seseorang yang pernah Anda ajak bicara awal bulan ini."
+
+[[days]]
+day = 27
+title = "Ajak seorang teman"
+passages = ["ECC.4.9-10"]
+note = "Berdua lebih baik daripada seorang diri. Langkah: ajak seorang teman Kristen mengikuti tantangan ini bersama Anda bulan depan."
+
+[[days]]
+day = 28
+title = "Teruslah berdoa"
+passages = ["LUK.18.1-8"]
+note = "Selalulah berdoa dan jangan putus asa. Langkah: doakan lagi ketiga orang Anda, dan tambahkan orang keempat jika Allah menaruh seseorang di hati Anda."
+
+[[days]]
+day = 29
+title = "Rencanakan langkah berikutnya"
+passages = ["PHP.1.3-6"]
+note = "Ia yang memulai pekerjaan yang baik akan menyelesaikannya. Langkah: pilih satu kebiasaan untuk dipertahankan: mendoakan teman setiap hari, satu pertanyaan rohani setiap minggu, atau satu undangan setiap bulan."
+
+[[days]]
+day = 30
+title = "Rayakan karya Allah"
+passages = ["ACT.14.26-27"]
+note = "Mereka menceritakan segala sesuatu yang telah Allah lakukan. Langkah: tuliskan apa yang Allah lakukan bulan ini dan bersyukurlah kepada-Nya. Jika Anda mau, bagikan kisah Anda kepada Evangelia."

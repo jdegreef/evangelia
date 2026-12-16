@@ -1,0 +1,53 @@
+kind = "plan"
+slug = "psalms-for-hard-days"
+language = "id"
+title = "Mazmur untuk hari-hari berat: 7 hari"
+summary = "Seminggu dalam tujuh mazmur bagi siapa saja yang cemas, sedih, takut atau lelah: doa-doa jujur yang membawa kembali kepada pengharapan."
+audience = "everyone"
+body = """
+Kitab Mazmur adalah buku doa Alkitab, dan banyak mazmur ditulis pada masa-masa sulit. Mazmur memberi kita kata-kata saat kita tidak punya kata-kata, dan menunjukkan bahwa kita boleh jujur kepada Allah tentang rasa takut, duka dan marah.
+
+Setiap hari, bacalah mazmurnya perlahan, mungkin dengan suara keras. Lalu bacalah catatannya dan berdoalah dengan kata-kata Anda sendiri. Jika Anda sedang bergumul, jawaban kami tentang [kecemasan](/id/questions/anxiety/), [depresi](/id/questions/depression/) dan [duka](/id/questions/grief/) mungkin juga menolong.
+"""
+
+[[days]]
+day = 1
+title = "TUHAN adalah gembalaku"
+passages = ["PSA.23"]
+note = "Mazmur yang paling dikasihi ini menggambarkan Allah sebagai gembala yang menuntun, memberi makan dan melindungi, bahkan melewati lembah yang paling gelap. Di bagian mana Anda membutuhkan pemeliharaan-Nya hari ini?"
+
+[[days]]
+day = 2
+title = "Mengapa engkau tertunduk?"
+passages = ["PSA.42"]
+note = "Pemazmur jujur tentang keputusasaannya, dan ia berbicara kepada jiwanya sendiri: berharaplah kepada Allah. Anda boleh membawa kesedihan Anda kepada Allah apa adanya."
+
+[[days]]
+day = 3
+title = "Allah adalah tempat perlindungan kita"
+passages = ["PSA.46"]
+note = "Sekalipun bumi berguncang dan bangsa-bangsa bergolak, Allah adalah tempat perlindungan dan kekuatan. Menjelang akhir, Allah berkata: berhentilah, dan akuilah bahwa Akulah Allah. Ambillah beberapa menit untuk berdiam diri hari ini."
+
+[[days]]
+day = 4
+title = "Dekat kepada orang yang patah hati"
+passages = ["PSA.34"]
+note = "Daud memuji Allah yang menjawabnya dalam ketakutannya. Ia berkata bahwa TUHAN dekat kepada orang yang patah hati. Tuliskan satu hal yang Anda takutkan, dan serahkan kepada Allah."
+
+[[days]]
+day = 5
+title = "Curahkanlah isi hatimu"
+passages = ["PSA.62"]
+note = "Hanya di hadapan Allah aku tenang, kata pemazmur. Ia mengajak semua orang percaya kepada Allah setiap waktu dan mencurahkan isi hati di hadapan-Nya. Apa yang akan Anda katakan kepada Allah jika Anda sepenuhnya jujur?"
+
+[[days]]
+day = 6
+title = "Pertolonganku datang dari TUHAN"
+passages = ["PSA.121"]
+note = "Nyanyian bagi para peziarah: Allah yang menjadikan langit dan bumi tidak pernah tidur, dan Ia menjaga keluar masukmu. Doakanlah mazmur ini atas hari yang ada di depan Anda."
+
+[[days]]
+day = 7
+title = "Engkau mengenal aku"
+passages = ["PSA.139"]
+note = "Allah mengenal Anda sepenuhnya, setiap pikiran dan setiap langkah, dan tidak ada tempat yang bisa Anda tuju di mana Ia tidak ada. Anda diciptakan dengan penuh perhatian. Bagaimana rasanya dikenal sepenuhnya dan tetap dikasihi?"

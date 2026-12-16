@@ -1,0 +1,139 @@
+kind = "plan"
+slug = "gospel-of-john"
+language = "id"
+title = "Injil Yohanes dalam 21 hari"
+summary = "Satu pasal sehari melalui seluruh Injil Yohanes, dengan catatan singkat dan satu pertanyaan, bagi siapa saja yang ingin mengetahui siapa Yesus."
+audience = "seekers"
+body = """
+Yohanes memberi tahu kita mengapa ia menulis Injilnya: supaya para pembaca percaya bahwa Yesus adalah Kristus, Anak Allah, dan supaya dengan percaya mereka memperoleh hidup dalam nama-Nya ([Yohanes 20:31](owb:JHN.20.31)). Rencana ini mengajak Anda membaca seluruh kitab dalam tiga minggu, satu pasal sehari.
+
+Anda tidak perlu percaya apa pun untuk memulai. Bacalah setiap pasal seperti Anda membaca kisah tentang seorang tokoh yang luar biasa. Lalu bacalah catatannya dan renungkan pertanyaannya. Jika Anda mau, mintalah Allah, jika Ia ada, untuk menunjukkan kepada Anda apakah ini benar.
+
+Jika muncul pertanyaan di tengah jalan, carilah di bagian [Pertanyaan](/id/questions/) kami. Setelah selesai, kursus tentang [kebangkitan](/id/courses/) menelaah bukti-bukti tentang peristiwa yang menjadi puncak Injil Yohanes.
+"""
+
+[[days]]
+day = 1
+title = "Firman itu menjadi manusia"
+passages = ["JHN.1"]
+note = "Yohanes memulai sebelum permulaan, dengan Firman yang bersama-sama dengan Allah dan adalah Allah, dan yang menjadi manusia. Saat Anda membaca seluruh Injil ini, teruslah bertanya: siapakah orang ini?"
+
+[[days]]
+day = 2
+title = "Air menjadi anggur"
+passages = ["JHN.2"]
+note = "Tanda pertama Yesus terjadi di sebuah pesta pernikahan: Ia mengubah air menjadi anggur yang terbaik. Lalu Ia menyucikan Bait Allah. Apa yang dikatakan kedua peristiwa ini tentang apa yang Yesus bawa?"
+
+[[days]]
+day = 3
+title = "Dilahirkan dari atas"
+passages = ["JHN.3"]
+note = "Seorang guru yang dihormati datang kepada Yesus pada malam hari, dan Yesus berkata bahwa ia membutuhkan kelahiran yang sama sekali baru. Bacalah ayat 16 perlahan. Apa yang dikatakannya tentang kasih Allah, dan tentang Anda?"
+
+[[days]]
+day = 4
+title = "Air hidup"
+passages = ["JHN.4"]
+note = "Yesus bercakap-cakap dengan seorang perempuan Samaria yang dihindari orang lain. Ia mengenal seluruh hidupnya, dan menawarinya air hidup. Apa yang Anda dahagakan?"
+
+[[days]]
+day = 5
+title = "Maukah engkau sembuh?"
+passages = ["JHN.5"]
+note = "Yesus menyembuhkan seorang yang sudah sakit selama tiga puluh delapan tahun, lalu membuat pernyataan yang mengejutkan tentang hubungan-Nya dengan Bapa. Perhatikan apa yang Ia katakan tentang hidup dan penghakiman."
+
+[[days]]
+day = 6
+title = "Roti hidup"
+passages = ["JHN.6"]
+note = "Setelah memberi makan lima ribu orang, Yesus berkata bahwa Dia sendirilah roti hidup. Banyak orang pergi meninggalkan-Nya. Petrus bertanya ke mana lagi mereka bisa pergi. Bagaimana Anda akan menjawab?"
+
+[[days]]
+day = 7
+title = "Siapakah Dia?"
+passages = ["JHN.7"]
+note = "Pada suatu hari raya di Yerusalem, orang-orang berdebat tentang Yesus. Ada yang berkata Ia orang baik, yang lain berkata Ia menyesatkan rakyat. Yesus mengundang siapa saja yang haus untuk datang kepada-Nya dan minum."
+
+[[days]]
+day = 8
+title = "Terang dunia"
+passages = ["JHN.8"]
+note = "Yesus melindungi seorang perempuan yang tertangkap berzina, lalu menyebut diri-Nya terang dunia. Di akhir pasal Ia berkata, sebelum Abraham ada, Aku ada. Menurut Anda, mengapa orang banyak bereaksi begitu keras?"
+
+[[days]]
+day = 9
+title = "Dulu aku buta, sekarang aku melihat"
+passages = ["JHN.9"]
+note = "Yesus menyembuhkan seorang yang buta sejak lahir. Orang itu tidak punya semua jawaban, tetapi ia tahu apa yang terjadi padanya. Apa bedanya melihat dengan mata dan melihat siapa Yesus?"
+
+[[days]]
+day = 10
+title = "Gembala yang baik"
+passages = ["JHN.10"]
+note = "Yesus menyebut diri-Nya gembala yang baik yang menyerahkan nyawa-Nya bagi domba-domba-Nya. Ia mengenal domba-domba-Nya, dan mereka mengenal suara-Nya. Pemimpin seperti apakah Yesus itu?"
+
+[[days]]
+day = 11
+title = "Kebangkitan dan hidup"
+passages = ["JHN.11"]
+note = "Lazarus, sahabat Yesus, meninggal. Yesus menangis, lalu membangkitkannya dari antara orang mati. Ia mengajukan kepada Marta pertanyaan yang juga Ia ajukan kepada setiap pembaca: percayakah engkau akan hal ini?"
+
+[[days]]
+day = 12
+title = "Saatnya telah tiba"
+passages = ["JHN.12"]
+note = "Yesus memasuki Yerusalem sebagai raja, menunggang seekor keledai muda. Ia berkata bahwa sebutir biji gandum harus mati supaya berbuah. Menurut Anda, apa maksud-Nya?"
+
+[[days]]
+day = 13
+title = "Ia membasuh kaki mereka"
+passages = ["JHN.13"]
+note = "Pada malam terakhir-Nya, Yesus melakukan pekerjaan seorang hamba dan membasuh kaki murid-murid-Nya, bahkan kaki orang yang akan mengkhianati-Nya. Apa yang ditunjukkan hal ini tentang Allah?"
+
+[[days]]
+day = 14
+title = "Jalan, kebenaran dan hidup"
+passages = ["JHN.14"]
+note = "Yesus menghibur sahabat-sahabat-Nya yang gelisah: Ia pergi untuk menyediakan tempat bagi mereka. Ia berkata bahwa Dialah jalan, kebenaran dan hidup, dan menjanjikan Roh Kudus. Perkataan-Nya yang mana yang paling Anda butuhkan hari ini?"
+
+[[days]]
+day = 15
+title = "Pokok anggur dan ranting-rantingnya"
+passages = ["JHN.15"]
+note = "Yesus berkata bahwa Dialah pokok anggur dan para pengikut-Nya adalah ranting-rantingnya. Hidup dan buah datang dari tetap terhubung dengan Dia. Ia menyebut mereka sahabat, bukan hamba."
+
+[[days]]
+day = 16
+title = "Aku telah mengalahkan dunia"
+passages = ["JHN.16"]
+note = "Yesus terus terang bahwa para pengikut-Nya akan menghadapi kesusahan dan dukacita. Tetapi Ia berjanji bahwa dukacita mereka akan berubah menjadi sukacita, dan bahwa Ia telah mengalahkan dunia."
+
+[[days]]
+day = 17
+title = "Yesus mendoakan kita"
+passages = ["JHN.17"]
+note = "Sebelum ditangkap, Yesus mendoakan murid-murid-Nya, dan setiap orang yang akan percaya melalui pemberitaan mereka. Itu termasuk orang yang membaca hari ini. Apa yang Ia minta kepada Bapa?"
+
+[[days]]
+day = 18
+title = "Ditangkap dan disangkal"
+passages = ["JHN.18"]
+note = "Yesus ditangkap dan diinterogasi. Petrus, yang pernah berjanji mati bagi-Nya, tiga kali menyangkal mengenal Dia. Pilatus bertanya, apakah kebenaran itu? Perhatikan siapa yang sebenarnya memegang kendali."
+
+[[days]]
+day = 19
+title = "Sudah selesai"
+passages = ["JHN.19"]
+note = "Yesus disalibkan. Perkataan terakhir-Nya dalam Injil Yohanes adalah bahwa pekerjaan-Nya sudah selesai. Mengapa Ia harus mati? Bacalah perlahan, dan ingatlah bahwa Ia melakukannya dengan rela, bagi orang-orang seperti kita."
+
+[[days]]
+day = 20
+title = "Ia telah bangkit"
+passages = ["JHN.20"]
+note = "Maria mendapati kubur itu kosong, lalu bertemu dengan Yesus sendiri. Tomas ragu sampai ia melihat, lalu menyembah. Di akhir pasal, Yohanes memberi tahu kita mengapa ia menulis kitab ini. Bacalah ayat 31 dan tanyakan apa artinya bagi Anda."
+
+[[days]]
+day = 21
+title = "Apakah engkau mengasihi Aku?"
+passages = ["JHN.21"]
+note = "Yesus yang telah bangkit menyiapkan sarapan bagi sahabat-sahabat-Nya, dan dengan lembut memulihkan Petrus, yang telah menyangkal-Nya. Tiga kali Ia bertanya, apakah engkau mengasihi Aku? Lalu Ia berkata, ikutlah Aku. Yesus menanyakan hal yang sama kepada Anda."
