@@ -1,0 +1,53 @@
+kind = "plan"
+slug = "psalms-for-hard-days"
+language = "fr"
+title = "Des psaumes pour les jours difficiles : 7 jours"
+summary = "Une semaine en sept psaumes pour tous ceux qui sont anxieux, tristes, effrayés ou épuisés : des prières honnêtes qui ramènent à l’espérance."
+audience = "everyone"
+body = """
+Les Psaumes sont le livre de prières de la Bible, et beaucoup ont été écrits dans des temps difficiles. Ils nous donnent des mots quand nous n’en avons plus, et ils montrent que nous pouvons être honnêtes avec Dieu au sujet de la peur, du chagrin et de la colère.
+
+Chaque jour, lisez le psaume lentement, peut-être à voix haute. Puis lisez la note et priez avec vos propres mots. Si vous traversez une période difficile, nos réponses sur [l’anxiété](/fr/questions/anxiety/), [la dépression](/fr/questions/depression/) et [le deuil](/fr/questions/grief/) peuvent aussi vous aider.
+"""
+
+[[days]]
+day = 1
+title = "Le SEIGNEUR est mon berger"
+passages = ["PSA.23"]
+note = "Le psaume le plus aimé décrit Dieu comme un berger qui conduit, nourrit et protège, même dans la vallée la plus sombre. Où avez-vous besoin de ses soins aujourd’hui ?"
+
+[[days]]
+day = 2
+title = "Pourquoi es-tu si abattue, mon âme ?"
+passages = ["PSA.42"]
+note = "L’auteur parle franchement de son désespoir, et il s’adresse à sa propre âme : espère en Dieu. Vous avez le droit d’apporter votre tristesse à Dieu telle qu’elle est."
+
+[[days]]
+day = 3
+title = "Dieu est pour nous un abri"
+passages = ["PSA.46"]
+note = "Même si la terre s’effondre et que les nations s’agitent, Dieu est un abri et une force. Vers la fin, Dieu dit : cessez, et reconnaissez que je suis Dieu. Prenez quelques minutes de calme aujourd’hui."
+
+[[days]]
+day = 4
+title = "Près de ceux qui ont le cœur brisé"
+passages = ["PSA.34"]
+note = "David loue Dieu qui lui a répondu dans ses peurs. Il dit que le SEIGNEUR reste près de ceux qui ont le cœur brisé. Notez une chose qui vous fait peur, et donnez-la à Dieu."
+
+[[days]]
+day = 5
+title = "Videz votre cœur"
+passages = ["PSA.62"]
+note = "Je me tiens en silence devant Dieu seul, dit le psalmiste. Il invite chacun à compter sur Dieu en toute saison et à vider son cœur devant lui. Que diriez-vous à Dieu si vous étiez tout à fait honnête ?"
+
+[[days]]
+day = 6
+title = "Mon secours vient du SEIGNEUR"
+passages = ["PSA.121"]
+note = "Un chant pour ceux qui sont en route : le Dieu qui a fait le ciel et la terre ne dort jamais, et il veille sur vos allées et venues. Priez ce psaume sur la journée qui vous attend."
+
+[[days]]
+day = 7
+title = "Tu me connais"
+passages = ["PSA.139"]
+note = "Dieu vous connaît entièrement, chaque pensée et chaque pas, et il n’y a aucun endroit où vous pourriez aller sans qu’il y soit. Vous avez été fait avec soin. Qu’est-ce que cela fait d’être pleinement connu, et pourtant aimé ?"

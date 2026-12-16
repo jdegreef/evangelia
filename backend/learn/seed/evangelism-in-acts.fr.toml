@@ -1,0 +1,83 @@
+kind = "plan"
+slug = "evangelism-in-acts"
+language = "fr"
+title = "L’évangélisation dans les Actes : 12 jours"
+summary = "Douze jours, douze vraies conversations tirées des Actes. Découvrez comment les premiers chrétiens ont partagé la bonne nouvelle, et trouvez un modèle à suivre dès cette semaine."
+audience = "everyone"
+body = """
+Douze jours, douze vraies conversations tirées du livre des Actes. Découvrez comment les premiers chrétiens ont partagé la bonne nouvelle avec des foules et des individus, des amis et des inconnus, des sceptiques et des chercheurs. Chaque jour, lisez le passage et la note, puis répondez à la question finale.
+
+Les constantes que vous remarquerez : compter sur l’Esprit, prier pour avoir de l’assurance, partir de là où sont les gens, poser des questions, raconter ce que l’on a vu, mettre au centre Jésus ressuscité, inviter à une réponse, et accueillir dans la communauté. À la fin, essayez [Le défi de 30 jours pour partager votre foi](/fr/plans/30-day-sharing-challenge/) ou [écrivez votre histoire en 3 minutes](/fr/guides/write-your-3-minute-story/).
+"""
+
+[[days]]
+day = 1
+title = "La promesse de la puissance"
+passages = ["ACT.1.1-11"]
+note = "Avant de retourner au ciel, Jésus n’a pas donné une stratégie à ses disciples, mais une promesse : « quand l’Esprit Saint viendra sur vous, vous recevrez une puissance, et vous me rendrez témoignage » (1.8). Un témoin n’a pas besoin d’être un expert, seulement de raconter ce qu’il a vu. Remarquez les cercles : Jérusalem, la Judée, la Samarie, le bout de la terre. Cela commence à la maison. Qui se trouve dans votre Jérusalem, parmi vos proches ?"
+
+[[days]]
+day = 2
+title = "Pierre prêche à une foule"
+passages = ["ACT.2.14-41"]
+note = "Quelques semaines après avoir renié Jésus, Pierre parle avec assurance. Son message tourne autour d’un fait : « C’est ce Jésus que Dieu a ressuscité, et chacun de nous en est témoin » (2.32). Il appelle à une réponse, et environ trois mille personnes croient. Qu’est-ce qui a changé dans votre vie depuis que vous connaissez Jésus ?"
+
+[[days]]
+day = 3
+title = "Une communauté qui attire"
+passages = ["ACT.2.42-47"]
+note = "La première Église partageait les repas, priait, prenait soin des personnes dans le besoin et se réunissait dans les maisons, et chaque jour le Seigneur ajoutait d’autres personnes à leur communauté (2.47). Leur vie commune rendait le message crédible. Comment pourriez-vous inviter quelqu’un dans votre communauté chrétienne ce mois-ci ?"
+
+[[days]]
+day = 4
+title = "L’assurance sous la pression"
+passages = ["ACT.4.1-31"]
+note = "Sommés de ne plus parler de Jésus, Pierre et Jean ont répondu : « nous ne pouvons pas taire ce que nous avons vu et entendu » (4.20). Puis ils ont prié, non pour être en sécurité, mais pour avoir de l’assurance. Priez aujourd’hui pour vous-même la prière de 4.29."
+
+[[days]]
+day = 5
+title = "Des croyants ordinaires, dispersés"
+passages = ["ACT.8.1-8"]
+note = "La persécution a dispersé les croyants, et ceux qui avaient été dispersés passaient d’un endroit à l’autre en annonçant la bonne nouvelle (8.4). Les apôtres, eux, sont restés. L’Évangile s’est répandu grâce à des chrétiens ordinaires. Où Dieu vous a-t-il dispersé : au travail, à l’école, dans votre quartier ?"
+
+[[days]]
+day = 6
+title = "Philippe et le haut fonctionnaire éthiopien"
+passages = ["ACT.8.26-40"]
+note = "Philippe suit l’Esprit, court jusqu’à un char et pose une question simple : « Comprends-tu ce que tu lis ? » (8.30). Il part de là où se trouve l’homme, en Ésaïe 53, et lui annonce la bonne nouvelle de Jésus. Quelle question simple pourriez-vous poser à quelqu’un cette semaine ?"
+
+[[days]]
+day = 7
+title = "Saul rencontre Jésus"
+passages = ["ACT.9.1-22"]
+note = "Le pire ennemi de l’Église devient son plus grand messager. Dieu s’est aussi servi d’Ananias, un croyant ordinaire qui avait peur mais qui a obéi, et qui a appelé Saul « frère ». Y a-t-il quelqu’un que vous avez jugé trop loin de Dieu ?"
+
+[[days]]
+day = 8
+title = "Pierre et Corneille"
+passages = ["ACT.10.1-48"]
+note = "Dieu a dû changer les préjugés de Pierre avant qu’il puisse atteindre Corneille, un officier romain. Pierre a compris que Dieu ne favorise personne, mais que dans toute nation il accueille ceux qui le craignent (10.34-35). Y a-t-il un type de personne avec qui vous avez du mal à partager votre foi ?"
+
+[[days]]
+day = 9
+title = "Lydie au bord de la rivière"
+passages = ["ACT.16.11-15"]
+note = "Paul s’assoit avec un groupe de femmes dans un lieu de prière et parle simplement. « Le Seigneur lui ouvrit le cœur pour qu’elle accueille ce que disait Paul » (16.14), et Lydie ouvre sa maison. Remerciez Dieu, car c’est lui qui ouvre les cœurs, et priez pour une personne en la nommant."
+
+[[days]]
+day = 10
+title = "Le geôlier à minuit"
+passages = ["ACT.16.22-34"]
+note = "Battus et emprisonnés, Paul et Silas chantent. Leur manière d’affronter la souffrance ouvre le cœur du geôlier : « que dois-je faire pour être sauvé ? » « Crois au Seigneur Jésus, et tu seras sauvé » (16.30-31). Comment votre façon de traverser les épreuves pourrait-elle parler aux autres ?"
+
+[[days]]
+day = 11
+title = "Paul à Athènes"
+passages = ["ACT.17.16-34"]
+note = "Paul part de ce que les Athéniens connaissent déjà, leur autel à un dieu inconnu et leurs propres poètes, puis il passe au Créateur, à Jésus et à la résurrection. Certains se moquent, d’autres veulent en entendre davantage, et quelques-uns croient. Qu’est-ce qui compte déjà pour vos amis et pourrait servir de point de départ ?"
+
+[[days]]
+day = 12
+title = "Raconter sa propre histoire"
+passages = ["ACT.26.1-29"]
+note = "Devant le roi Agrippa, Paul raconte sa vie d’avant, sa rencontre avec Jésus et ce qui s’est passé depuis. Puis il invite à une réponse : sa prière est que tous ceux qui l’écoutent deviennent comme lui (26.29). Pouvez-vous raconter votre histoire en trois minutes ?"

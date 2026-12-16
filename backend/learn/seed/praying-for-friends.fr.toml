@@ -1,0 +1,53 @@
+kind = "plan"
+slug = "praying-for-friends"
+language = "fr"
+title = "Prier pour des amis loin de Dieu : 7 jours"
+summary = "Une semaine pour prier la Bible pour les personnes dont vous désirez qu’elles connaissent Jésus, avec un court passage, une note et une prière à faire pour vos amis en les nommant."
+audience = "everyone"
+body = """
+Une semaine pour prier la Bible pour les personnes dont vous désirez qu’elles connaissent Jésus. Chaque jour comporte un court passage, une note et une prière à faire pour vos amis en les nommant : mettez leur nom dans l’espace vide.
+
+Gardez votre liste dans [Prier pour trois amis](/fr/prayer/) et revenez à ces prières quand vous voulez. Priez avant de voir vos amis, et quand Dieu répond, [racontez-nous votre histoire](/fr/testimonies/share/). Ensuite, essayez [Le défi de 30 jours pour partager votre foi](/fr/plans/30-day-sharing-challenge/) ou [L’évangélisation dans les Actes](/fr/plans/evangelism-in-acts/).
+"""
+
+[[days]]
+day = 1
+title = "Dieu veut qu’ils le connaissent"
+passages = ["1TI.2.1-6"]
+note = "Dieu « veut que tous les êtres humains soient sauvés et arrivent à connaître la vérité » (2.4). Quand nous prions pour nos amis, nous prions selon le cœur même de Dieu. Il les aime plus que nous. Priez : Père, merci d’aimer ___ encore plus que moi. Attire-le à toi, s’il te plaît."
+
+[[days]]
+day = 2
+title = "Ouvre leurs yeux"
+passages = ["2CO.4.3-6"]
+note = "Paul dit que beaucoup ne voient pas encore « la lumière qui rayonne de l’Évangile, l’Évangile de la gloire du Christ » (4.4). Seul Dieu peut faire briller la lumière dans un cœur, comme il a fait jaillir la lumière par sa parole à la création. Priez : Dieu, ouvre les yeux de ___ pour qu’il voie qui est vraiment Jésus. Enlève tout ce qui l’aveugle."
+
+[[days]]
+day = 3
+title = "Adoucis leur cœur"
+passages = ["EZK.36.25-27"]
+note = "Dieu promet de retirer le cœur de pierre et de donner un cœur de chair (36.26). Aucun cœur n’est trop dur pour Dieu. Priez : Seigneur, adoucis le cœur de ___. Là où il est dur, blessé ou fermé, donne-lui un cœur nouveau, ouvert à toi."
+
+[[days]]
+day = 4
+title = "Envoie des gens dans leur vie"
+passages = ["MAT.9.35-38"]
+note = "Jésus nous a dit de demander au Seigneur de la moisson d’envoyer des ouvriers. Priez pour que Dieu entoure vos amis de croyants, et soyez prêt à être l’un d’eux. Priez : Seigneur de la moisson, envoie dans la vie de ___ des personnes qui l’aimeront et le conduiront vers Jésus. Sers-toi de moi aussi."
+
+[[days]]
+day = 5
+title = "Donne-moi des mots et du courage"
+passages = ["COL.4.2-6", "EPH.6.19-20"]
+note = "Même Paul demandait qu’on prie pour qu’il parle avec assurance et clarté. Priez pour des portes ouvertes, et pour être vous-même prêt. Priez : Dieu, ouvre-moi une porte pour parler de toi avec ___. Donne-moi du courage, les bons mots et le bon moment."
+
+[[days]]
+day = 6
+title = "Rejoins-les dans leur besoin"
+passages = ["MRK.2.1-12"]
+note = "Quatre amis ont porté un paralysé jusqu’à Jésus, en creusant même le toit, et Jésus a vu leur foi (2.5). Dieu honore les amis qui lui amènent les autres. Priez : Jésus, je t’amène ___. Tu sais ce qu’il traverse en ce moment. Rejoins-le dans ce besoin et montre-lui ton amour."
+
+[[days]]
+day = 7
+title = "Continuer à prier, continuer à espérer"
+passages = ["LUK.18.1-8", "LUK.15.11-24"]
+note = "Jésus a enseigné qu’il faut prier en tout temps sans se décourager (18.1). Certains viennent à la foi rapidement ; pour d’autres, cela prend des années. Le père de Luc 15 guettait la route, et il a aperçu son fils alors qu’il était encore loin (15.20). Priez : Père, je ne cesserai pas de prier pour ___. Garde-moi dans l’espérance. Ramène-le à toi, au moment que tu choisiras."

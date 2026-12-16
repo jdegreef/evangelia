@@ -1,0 +1,304 @@
+kind = "course"
+slug = "the-resurrection"
+language = "fr"
+title = "La résurrection de Jésus"
+summary = "Six leçons sur l’événement sur lequel tout repose : pourquoi il compte, la mort, le tombeau vide, les apparitions, les disciples transformés, et ce qu’il signifie pour vous."
+level = "beginner"
+passages = ["1CO.15.3-8", "1CO.15.12-20"]
+body = """
+Le christianisme tient ou tombe sur une seule affirmation : Jésus de Nazareth, crucifié sous Ponce Pilate, est ressuscité corporellement des morts. Paul a dit que si cela n’était pas arrivé, la foi chrétienne serait vide.
+
+Ce cours examine attentivement cette affirmation. En six leçons, vous verrez pourquoi la résurrection compte tant, puis vous pèserez les preuves : la mort et l’ensevelissement de Jésus, le tombeau vide, les apparitions, et la transformation de ses disciples. Vous examinerez les principales explications alternatives, et enfin ce que la résurrection signifie pour votre vie.
+
+Chaque leçon prend environ quinze minutes. Lisez les passages, parcourez la leçon, puis répondez à quelques questions. Connectez-vous avec votre compte Open Word Bible pour garder votre progression et recevoir un certificat à la fin.
+
+Que vous soyez un croyant qui veut être prêt à rendre compte de son espérance, ou quelqu’un qui n’est pas sûr, vous êtes le bienvenu. Suivez les indices là où ils mènent.
+"""
+
+[[lessons]]
+slug = "why-it-matters"
+title = "Pourquoi c’est si important"
+summary = "Paul a misé toute la foi chrétienne sur un seul événement."
+minutes = 12
+passages = ["1CO.15.12-20"]
+body = """
+## Tout repose sur elle
+
+La plupart des religions pourraient survivre si la vie de leur fondateur se révélait en partie légendaire, parce qu’elles reposent sur des enseignements. Le christianisme est différent. Il repose sur un événement.
+
+Paul l’a dit sans détour : « si le Christ n’a pas été ressuscité, alors ce que nous proclamons est vide, et votre foi aussi est vide » ([1 Corinthiens 15.14](owb:1CO.15.14)). Et encore : « si le Christ n’a pas été ressuscité, votre foi est sans valeur, et vous êtes encore dans vos péchés » ([1 Corinthiens 15.17](owb:1CO.15.17-20)).
+
+C’est une chose remarquable à écrire. Paul invite les gens à vérifier. Si la résurrection est fausse, dit-il, abandonnez la foi.
+
+## Ce que montre la résurrection
+
+Si Jésus est vraiment ressuscité, cela change tout :
+
+- **Elle confirme qui est Jésus.** Il revendiquait l’autorité de pardonner les péchés et parlait de lui-même comme du Fils du Père. La résurrection est la manière dont Dieu donne raison à ces affirmations.
+- **Elle montre que sa mort a accompli quelque chose.** Un Messie mort aurait été un Messie raté. Un Messie ressuscité a vaincu le péché et la mort.
+- **Elle donne une vraie espérance.** « Le Christ a été ressuscité d’entre les morts : il est les prémices de ceux qui sont morts » ([1 Corinthiens 15.20](owb:1CO.15.17-20)). Sa résurrection est la première gerbe d’une moisson qui comprend tous ceux qui lui appartiennent.
+
+## Une question historique
+
+Parce que la résurrection est présentée comme un événement de l’histoire, nous pouvons lui poser des questions historiques. Que disent les sources ? Quels faits la plupart des historiens, chrétiens ou non, acceptent-ils ? Quelle explication rend le mieux compte de ces faits ?
+
+C’est ce que fera la suite de ce cours. Vous n’avez pas besoin d’éteindre votre intelligence pour croire. Vous êtes invité à réfléchir.
+
+**Cette semaine :** lisez 1 Corinthiens 15 d’une traite. Remarquez combien de fois Paul dit « ressuscité ».
+"""
+
+[[lessons.questions]]
+prompt = "D’après Paul en 1 Corinthiens 15, que se passe-t-il si le Christ n’a pas été ressuscité ?"
+choices = ["Les chrétiens devraient simplement suivre ses enseignements", "La foi chrétienne est vide et sans valeur", "Rien d’important ne change"]
+answer = 1
+explanation = "Paul mise tout sur la résurrection : sans elle, la foi est vide et nous sommes encore dans nos péchés."
+
+[[lessons.questions]]
+prompt = "Comment Paul appelle-t-il le Christ ressuscité en 1 Corinthiens 15.20 ?"
+choices = ["Les prémices de ceux qui sont morts", "Un esprit qui est apparu", "Un grand maître"]
+answer = 0
+explanation = "Les prémices étaient la première part de la moisson, la promesse de ce qui allait suivre. La résurrection de Jésus promet la nôtre."
+
+[[lessons.questions]]
+prompt = "Pourquoi pouvons-nous poser des questions historiques au sujet de la résurrection ?"
+choices = ["Parce que ce n’est qu’un symbole", "Parce qu’elle est présentée comme un événement réel de l’histoire", "Parce que la Bible évite les détails"]
+answer = 1
+explanation = "Le christianisme affirme que quelque chose s’est passé en un lieu et un temps réels ; les indices peuvent donc être examinés."
+
+[[lessons]]
+slug = "he-really-died"
+title = "Il est vraiment mort"
+summary = "La crucifixion romaine, la lance et l’ensevelissement."
+minutes = 14
+passages = ["JHN.19.28-42", "MRK.15.42-47"]
+body = """
+## Une exécution publique
+
+Avant qu’il puisse y avoir une résurrection, il faut une mort. Que Jésus ait été crucifié est l’un des faits les mieux établis de l’histoire antique. Les quatre Évangiles le rapportent, Paul y fait sans cesse référence, et des auteurs non chrétiens comme l’historien romain Tacite mentionnent que le Christ « subit le dernier supplice » sous Ponce Pilate.
+
+Les soldats romains étaient des bourreaux professionnels. La crucifixion était conçue pour tuer lentement et publiquement, et la vie des soldats eux-mêmes pouvait dépendre de la certitude que les condamnés étaient bien morts.
+
+## La lance
+
+Jean rapporte que les soldats ont brisé les jambes des deux hommes crucifiés avec Jésus, pour hâter leur mort, mais qu’ils ont trouvé Jésus déjà mort. « Un des soldats lui enfonça une lance dans le côté, et aussitôt du sang et de l’eau s’écoulèrent. » Jean ajoute qu’il l’a vu lui-même : « Celui qui a vu cela en a rendu témoignage, et son témoignage est vrai » ([Jean 19.34-35](owb:JHN.19.34-35)).
+
+## Une mort confirmée, un ensevelissement
+
+Marc nous dit que lorsque Joseph d’Arimathée, membre du conseil, a demandé le corps, « Pilate fut surpris qu’il soit déjà mort. Il fit appeler le centurion et lui demanda s’il était mort depuis un certain temps. Quand le centurion l’eut renseigné, il accorda le corps à Joseph » ([Marc 15.44-45](owb:MRK.15.44-45)). Le corps a été enveloppé dans du lin et déposé dans un tombeau taillé dans le roc, et une pierre a été roulée devant l’entrée.
+
+## L’idée de « l’évanouissement »
+
+Certains ont suggéré que Jésus s’était seulement évanoui sur la croix et qu’il avait repris connaissance dans le tombeau. Presque aucun historien ne l’accepte aujourd’hui. Un homme qui avait été flagellé, crucifié et transpercé, puis laissé sans soins dans un tombeau froid, n’aurait pas poussé une lourde pierre pour apparaître à ses disciples comme le vainqueur de la mort. Tout au plus aurait-il inspiré de la pitié, pas de l’adoration. (Voir [Jésus est-il vraiment mort sur la croix ?](/fr/questions/did-jesus-really-die/))
+
+**Cette semaine :** lisez lentement Jean 19.28-42. Notez chaque détail qui montre que Jésus était vraiment mort et enseveli.
+"""
+
+[[lessons.questions]]
+prompt = "Quel historien romain non chrétien mentionne l’exécution du Christ sous Ponce Pilate ?"
+choices = ["Tacite", "Homère", "Platon"]
+answer = 0
+explanation = "Tacite, qui écrit au début du IIe siècle, mentionne l’exécution du Christ sous Pilate."
+
+[[lessons.questions]]
+prompt = "Qu’a fait Pilate quand Joseph a demandé le corps ?"
+choices = ["Il a refusé", "Il a vérifié auprès du centurion que Jésus était mort", "Il a envoyé son propre médecin"]
+answer = 1
+explanation = "Pilate a été surpris et il a fait confirmer la mort par le centurion avant de remettre le corps (Marc 15.44-45)."
+
+[[lessons.questions]]
+prompt = "Pourquoi les historiens rejettent-ils l’idée que Jésus se serait seulement évanoui ?"
+choices = ["Parce que les Évangiles ne mentionnent jamais la croix", "Parce qu’un homme à moitié mort n’aurait convaincu personne qu’il avait vaincu la mort", "Parce que les tombeaux n’avaient pas de porte"]
+answer = 1
+explanation = "Un survivant gravement blessé aurait inspiré de la pitié, pas la conviction qu’il était ressuscité avec puissance."
+
+[[lessons]]
+slug = "the-empty-tomb"
+title = "Le tombeau vide"
+summary = "Pourquoi le tombeau a été trouvé vide, et pourquoi même les adversaires de Jésus l’ont admis."
+minutes = 15
+passages = ["MRK.16.1-8", "MAT.28.11-15"]
+body = """
+## Des femmes à l’aube
+
+Tôt le dimanche qui a suivi la crucifixion, quelques femmes qui avaient suivi Jésus se sont rendues au tombeau pour achever d’embaumer son corps. Elles ont trouvé la pierre roulée. Un jeune homme vêtu de blanc leur a dit : « Ne soyez pas bouleversées. Vous cherchez Jésus de Nazareth, celui qui a été crucifié. Il a été ressuscité ; il n’est pas ici. Regardez, voici l’endroit où on l’avait déposé » ([Marc 16.6](owb:MRK.16.6)).
+
+## Des raisons de le prendre au sérieux
+
+Beaucoup d’historiens, y compris certains qui ne sont pas chrétiens, admettent que le tombeau a été trouvé vide. Voici quelques-unes des raisons :
+
+- **La nouvelle a été proclamée à Jérusalem.** Les premiers chrétiens ont prêché la résurrection dans la ville même où Jésus avait été enseveli. Si le corps était encore dans le tombeau, il aurait été facile de le montrer.
+- **Les premiers témoins étaient des femmes.** Dans cette culture, le témoignage des femmes avait souvent moins de poids. Si l’histoire avait été inventée, il est peu probable que ses auteurs aient choisi des femmes comme premiers témoins. Les Évangiles le rapportent parce que c’est ce qui s’est passé. Même les apôtres ont d’abord trouvé que le récit des femmes n’était « que du délire » ([Luc 24.11](owb:LUK.24.11)).
+- **Les adversaires l’ont admis.** Matthieu rapporte que les autorités ont payé les gardes pour qu’ils disent : « Ses disciples sont venus pendant la nuit, pendant que nous dormions, et l’ont enlevé » ([Matthieu 28.13](owb:MAT.28.12-15)). Cette explication n’a de sens que si le tombeau était vraiment vide.
+
+## Pas une preuve à lui seul
+
+Un tombeau vide ne prouve pas à lui seul une résurrection. Les disciples n’ont pas cru simplement parce que le tombeau était vide. Ils ont cru parce qu’ils ont rencontré Jésus ressuscité, et c’est le sujet de la leçon suivante. Mais le tombeau vide est un fait solide dont toute explication doit rendre compte. (Voir [Le tombeau était-il vide parce que le corps avait été volé ?](/fr/questions/empty-tomb/))
+
+**Cette semaine :** lisez Marc 16.1-8 et Matthieu 28.11-15. Quelles explications du tombeau vide y trouvez-vous ?
+"""
+
+[[lessons.questions]]
+prompt = "Qui a trouvé le tombeau vide en premier ?"
+choices = ["Les chefs des prêtres", "Quelques femmes qui avaient suivi Jésus", "Des fonctionnaires romains"]
+answer = 1
+explanation = "Les quatre Évangiles nomment des femmes comme premiers témoins, un détail peu susceptible d’être inventé dans cette culture."
+
+[[lessons.questions]]
+prompt = "Quelle histoire les autorités ont-elles racontée, d’après Matthieu 28 ?"
+choices = ["Que Jésus n’était jamais mort", "Que les disciples avaient volé le corps pendant que les gardes dormaient", "Qu’elles avaient déplacé le corps"]
+answer = 1
+explanation = "Leur histoire suppose que le tombeau était vide ; elles contestaient seulement pourquoi."
+
+[[lessons.questions]]
+prompt = "Pourquoi est-il important que la résurrection ait d’abord été prêchée à Jérusalem ?"
+choices = ["Parce que personne là-bas n’avait entendu parler de Jésus", "Parce que le tombeau était tout proche et que l’affirmation pouvait facilement être vérifiée", "Parce qu’il n’y avait pas de tombeaux à Jérusalem"]
+answer = 1
+explanation = "La prêcher près du tombeau invitait à vérifier ; montrer le corps aurait mis fin au mouvement."
+
+[[lessons]]
+slug = "he-appeared"
+title = "Il est apparu à beaucoup"
+summary = "Une liste très ancienne de témoins, et des apparitions à des groupes, à des sceptiques et à des ennemis."
+minutes = 15
+passages = ["1CO.15.1-11", "LUK.24.36-49", "JHN.20.24-29"]
+body = """
+## Une confession de foi très ancienne
+
+En 1 Corinthiens 15, Paul transmet un résumé de la foi qu’il dit avoir « reçu » : « que le Christ est mort pour nos péchés, conformément aux Écritures ; qu’il a été enseveli ; qu’il a été ressuscité le troisième jour, conformément aux Écritures ; et qu’il est apparu à Céphas, et ensuite aux Douze. Puis il est apparu à plus de 500 frères et sœurs en une seule fois. La plupart d’entre eux sont encore vivants aujourd’hui, mais quelques-uns sont morts. Puis il est apparu à Jacques, et après lui à tous les apôtres. Et en tout dernier lieu… il m’est apparu à moi aussi » ([1 Corinthiens 15.3-8](owb:1CO.15.3-8)).
+
+La plupart des spécialistes, y compris les sceptiques, datent cette confession de quelques années seulement après la mort de Jésus. C’est extraordinairement tôt pour une source antique. Ce n’est pas une légende qui aurait grandi pendant des siècles.
+
+Remarquez aussi la remarque de Paul : la plupart des cinq cents étaient encore vivants. En somme, il dit : allez leur demander.
+
+## Des personnes différentes, des lieux différents
+
+Les apparitions n’ont pas eu lieu devant une seule personne, en rêve. Elles ont eu lieu devant des individus et des groupes, à l’intérieur et en plein air, sur plusieurs semaines. Jésus a mangé avec ses disciples, et il les a invités à le toucher : « Regardez mes mains et mes pieds : c’est bien moi. Palpez-moi et voyez. Un esprit n’a ni chair ni os, et vous voyez que j’en ai » ([Luc 24.39](owb:LUK.24.39)).
+
+## Des sceptiques et des ennemis
+
+Certains témoins n’étaient pas des croyants enthousiastes. Thomas refusait de croire sans preuve ; quand il a vu Jésus, il a dit : « Mon Seigneur et mon Dieu ! » ([Jean 20.28](owb:JHN.20.27-29)). Jacques, le frère de Jésus, ne croyait pas en lui pendant son ministère, mais il est devenu l’un des responsables de l’Église de Jérusalem. Paul persécutait les chrétiens jusqu’à sa rencontre avec Jésus ressuscité.
+
+## Des hallucinations ?
+
+Certains suggèrent que les disciples ont eu des hallucinations. Mais les hallucinations sont des expériences individuelles ; un groupe ne partage pas la même. Elles n’expliqueraient ni le tombeau vide, ni la conviction d’un sceptique comme Jacques ou d’un ennemi comme Paul. (Voir [Les disciples ont-ils pu avoir des hallucinations ?](/fr/questions/hallucinations/))
+
+**Cette semaine :** lisez 1 Corinthiens 15.1-11. Faites la liste de tous ceux dont Paul dit qu’ils ont vu Jésus ressuscité.
+"""
+
+[[lessons.questions]]
+prompt = "De quand la plupart des spécialistes datent-ils à peu près la confession de 1 Corinthiens 15.3-8 ?"
+choices = ["De quelques années après la mort de Jésus", "D’environ 300 ans plus tard", "Du Moyen Âge"]
+answer = 0
+explanation = "Même beaucoup de spécialistes sceptiques datent cette confession de quelques années après la crucifixion."
+
+[[lessons.questions]]
+prompt = "Combien de personnes, selon Paul, ont vu Jésus ressuscité en une seule fois ?"
+choices = ["Douze", "Plus de 500", "Trois"]
+answer = 1
+explanation = "Paul ajoute que la plupart étaient encore vivants, invitant ses lecteurs à vérifier."
+
+[[lessons.questions]]
+prompt = "Lequel de ces témoins avait persécuté les chrétiens ?"
+choices = ["Pierre", "Paul", "Marie de Magdala"]
+answer = 1
+explanation = "Paul était un ennemi de l’Église jusqu’à ce que Jésus ressuscité lui apparaisse."
+
+[[lessons]]
+slug = "changed-lives"
+title = "Des peureux devenus audacieux"
+summary = "Ce qui a transformé des disciples effrayés en témoins intrépides, et lancé l’Église."
+minutes = 13
+passages = ["ACT.2.22-36", "ACT.4.1-22"]
+body = """
+## De la cachette à la prédication
+
+Quand Jésus a été arrêté, ses disciples ont fui. Pierre a nié trois fois le connaître. Après la crucifixion, ils se réunissaient derrière des portes verrouillées, pleins de peur. Pourtant, en quelques semaines, les mêmes personnes prêchaient ouvertement à Jérusalem : « C’est ce Jésus que Dieu a ressuscité, et chacun de nous en est témoin » ([Actes 2.32](owb:ACT.2.32)).
+
+Quelque chose les avait transformés. Ils disaient que c’était leur rencontre avec Jésus ressuscité.
+
+## Prêts à souffrir
+
+Les autorités ont arrêté Pierre et Jean et leur ont ordonné de ne plus parler de Jésus. Ils ont répondu : « Quant à nous, nous ne pouvons pas taire ce que nous avons vu et entendu » ([Actes 4.20](owb:ACT.4.20)). Beaucoup d’apôtres ont ensuite subi la prison, les coups et, selon une tradition ancienne, la mort pour leur témoignage.
+
+Il arrive que des gens meurent pour ce qu’ils croient vrai, même s’ils se trompent. Mais les apôtres étaient bien placés pour savoir s’ils avaient vraiment vu Jésus vivant. On ne souffre et on ne meurt généralement pas pour ce qu’on sait être un mensonge. (Voir [Les apôtres seraient-ils morts pour un mensonge ?](/fr/questions/apostles-martyrs/))
+
+## Un mouvement nouveau
+
+La résurrection explique aussi d’autres faits frappants :
+
+- **Le culte du dimanche.** Des croyants juifs ont commencé à se réunir le premier jour de la semaine, le jour de la résurrection, en plus du sabbat.
+- **Un Messie crucifié.** Un Messie mort sur une croix était une contradiction pour la plupart des Juifs de l’époque. Seule la résurrection a pu pousser les premiers croyants à proclamer Seigneur un homme crucifié.
+- **Une croissance rapide.** L’Église s’est répandue dans tout le monde romain en une génération, sans pouvoir, sans richesse et sans armée.
+
+## La meilleure explication
+
+Quand on rassemble les faits, la mort, le tombeau vide, les apparitions et la transformation des disciples, c’est l’explication donnée par les disciples eux-mêmes qui convient le mieux : Dieu a ressuscité Jésus des morts. Les autres explications ont du mal à rendre compte de tous les faits à la fois.
+
+**Cette semaine :** lisez Actes 4.1-22. Qu’est-ce qui a donné du courage à Pierre et Jean ?
+"""
+
+[[lessons.questions]]
+prompt = "Qu’ont dit Pierre et Jean quand on leur a ordonné de ne plus parler de Jésus ?"
+choices = ["Nous nous tairons", "Nous ne pouvons pas taire ce que nous avons vu et entendu", "Nous allons demander aux Romains"]
+answer = 1
+explanation = "Leur assurance venait de ce qu’ils avaient vu et entendu (Actes 4.20)."
+
+[[lessons.questions]]
+prompt = "Pourquoi le fait que les apôtres aient accepté de souffrir est-il important ?"
+choices = ["Ils étaient bien placés pour savoir s’ils avaient vu Jésus vivant", "Ils voulaient devenir riches", "Ils n’avaient rien d’autre à faire"]
+answer = 0
+explanation = "On peut mourir pour une croyance erronée, mais rarement pour quelque chose qu’on sait avoir inventé."
+
+[[lessons.questions]]
+prompt = "Quel changement de pratique renvoie à la résurrection ?"
+choices = ["Le culte le premier jour de la semaine", "La construction d’un nouveau temple", "L’arrêt de toute prière"]
+answer = 0
+explanation = "Le premier jour de la semaine, le dimanche, est devenu le jour du culte chrétien parce que Jésus est ressuscité ce jour-là."
+
+[[lessons]]
+slug = "what-it-means"
+title = "Ce qu’elle signifie pour vous"
+summary = "Une nouvelle naissance, une espérance vivante, et une invitation à croire."
+minutes = 12
+passages = ["JHN.11.17-27", "1PE.1.3-9", "JHN.20.24-31"]
+body = """
+## Une espérance vivante
+
+Si Jésus est ressuscité, ce n’est pas seulement une page d’histoire intéressante. Cela change notre manière de vivre et d’affronter la mort. Pierre a écrit : « Dans sa grande miséricorde, il nous a fait naître de nouveau. Par la résurrection de Jésus Christ d’entre les morts, il nous a fait entrer dans une espérance vivante » ([1 Pierre 1.3](owb:1PE.1.3)).
+
+## La mort n’est pas la fin
+
+Devant la tombe de son ami Lazare, Jésus a dit : « Je suis la résurrection et la vie. Ceux qui croient en moi, même s’ils meurent, vivront, et tous ceux qui vivent et croient en moi ne mourront jamais. Crois-tu cela ? » ([Jean 11.25-26](owb:JHN.11.25-26)). Parce qu’il est ressuscité, ceux qui lui appartiennent ressusciteront aussi. (Voir [Y a-t-il une vie après la mort ?](/fr/questions/life-after-death/))
+
+## Jésus est Seigneur
+
+La résurrection signifie que les affirmations de Jésus sont vraies. Il n’est pas seulement un sage ; il est Seigneur. Cela appelle une réponse. Thomas, celui qui doutait, a répondu en tombant aux pieds de Jésus : « Mon Seigneur et mon Dieu ! » Jésus lui a dit : « Est-ce parce que tu m’as vu que tu as cru ? Bienheureux ceux qui ont cru sans avoir vu » ([Jean 20.28-29](owb:JHN.20.27-29)).
+
+Nous ne pouvons pas voir Jésus comme Thomas l’a vu. Mais nous avons le témoignage de ceux qui l’ont vu, écrit « pour que vous croyiez ».
+
+## Votre réponse
+
+Si vous avez suivi ce cours pour explorer, vous avez examiné les indices. L’étape suivante n’est pas seulement d’être d’accord avec une conclusion, mais de faire confiance à Jésus vivant. Vous pouvez lui parler dès maintenant. (Voir [Comment devenir chrétien ?](/fr/questions/become-a-christian/))
+
+Si vous suivez déjà Jésus, que la résurrection vous donne du courage. Votre foi n’est pas vide. Le travail que vous faites pour lui n’est pas perdu. Et soyez prêt à partager avec d’autres la raison de votre espérance, avec douceur et respect.
+
+**Cette semaine :** dites à une personne ce que vous avez appris dans ce cours, et pourquoi c’est important pour vous.
+"""
+
+[[lessons.questions]]
+prompt = "D’après 1 Pierre 1.3, dans quoi la résurrection nous a-t-elle fait entrer ?"
+choices = ["Dans une espérance vivante", "Dans un ensemble de règles", "Dans une nouvelle religion des œuvres"]
+answer = 0
+explanation = "Pierre parle d’une nouvelle naissance et d’une espérance vivante par la résurrection de Jésus."
+
+[[lessons.questions]]
+prompt = "Qu’a dit Jésus à Marthe avant de ressusciter Lazare ?"
+choices = ["Je suis la résurrection et la vie", "Je suis un prophète", "La mort est la fin"]
+answer = 0
+explanation = "Jésus a promis que ceux qui croient en lui vivront, même s’ils meurent (Jean 11.25-26)."
+
+[[lessons.questions]]
+prompt = "Qu’a dit Thomas quand il a vu Jésus ressuscité ?"
+choices = ["Je doute encore", "Mon Seigneur et mon Dieu !", "Montre-moi d’autres signes"]
+answer = 1
+explanation = "Thomas est passé du doute à l’adoration, reconnaissant Jésus comme Seigneur et Dieu."
