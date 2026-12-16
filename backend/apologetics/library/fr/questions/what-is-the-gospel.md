@@ -1,6 +1,6 @@
 ---
 title: Qu’est-ce que l’Évangile, en termes simples ?
-summary: « Évangile » veut dire « bonne nouvelle ». Dieu nous a faits pour le connaître, mais nous nous sommes détournés de lui. Jésus, le Fils de Dieu, a vécu la vie que nous aurions dû vivre, il est mort pour nos péchés et il est ressuscité. Quiconque se tourne vers lui et lui fait confiance est pardonné et reçoit une vie nouvelle.
+summary: « Évangile » veut dire « bonne nouvelle ». Dieu nous a faits pour le connaître, mais nous nous sommes détournés de lui. Jésus, le Fils de Dieu, a vécu la vie que nous aurions dû vivre, est mort pour nos péchés et est ressuscité. Quiconque se tourne vers lui est pardonné et reçoit une vie nouvelle.
 category: life
 order: 70
 passages: MRK.1.15, JHN.3.16, ROM.5.8, 1CO.15.3-4, 1PE.3.18, 2CO.5.21

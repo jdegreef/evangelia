@@ -1,6 +1,6 @@
 ---
 title: Un chrétien peut-il accepter l’évolution ?
-summary: Les chrétiens ont des avis différents. Beaucoup acceptent l’évolution comme le moyen par lequel Dieu a fait naître la vie ; d’autres la contestent pour des raisons scientifiques ou bibliques. Tous s’accordent : Dieu est le Créateur, l’être humain porte son image, et l’évolution, si elle est vraie, n’écarte pas Dieu.
+summary: Les chrétiens ont des avis différents. Beaucoup voient dans l’évolution le moyen par lequel Dieu a fait naître la vie ; d’autres la contestent pour des raisons scientifiques ou bibliques. Tous s’accordent : Dieu est le Créateur, l’être humain porte son image, et l’évolution n’écarte pas Dieu.
 category: science
 order: 60
 passages: GEN.1.27, GEN.1.31, GEN.2.7, PSA.104.24

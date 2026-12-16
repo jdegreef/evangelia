@@ -1,6 +1,6 @@
 ---
 title: Toutes les religions adorent-elles le même Dieu ?
-summary: Les religions décrivent Dieu de façons très différentes, souvent contradictoires : elles ne peuvent pas toutes le décrire avec justesse. Juifs, chrétiens et musulmans croient en un seul Créateur, mais divergent profondément sur qui il est. Pour les chrétiens, Dieu se fait pleinement connaître en Jésus.
+summary: Les religions décrivent Dieu de façons très différentes, souvent contradictoires : elles ne peuvent pas toutes avoir raison. Juifs, chrétiens et musulmans croient en un seul Créateur, mais divergent profondément sur qui il est. Pour les chrétiens, Dieu se fait pleinement connaître en Jésus.
 category: religions
 order: 110
 passages: JHN.14.6, JHN.5.23, 1JN.2.23, ACT.17.23

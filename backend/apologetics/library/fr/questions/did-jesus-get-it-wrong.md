@@ -1,6 +1,6 @@
 ---
 title: Jésus s’est-il trompé sur la fin du monde ?
-summary: Jésus a dit que certains de ceux qui étaient là verraient le royaume venir avec puissance, et que « cette génération » verrait « tout cela ». Lues dans leur contexte, ces paroles se sont accomplies : la transfiguration, la résurrection et la chute de Jérusalem en 70. Personne ne connaît le jour de son retour.
+summary: Jésus a dit que certains de ceux qui étaient là verraient le royaume venir avec puissance, et que « cette génération » verrait « tout cela ». Lues dans leur contexte, ces paroles se sont accomplies : transfiguration, résurrection, chute de Jérusalem en 70. Nul ne connaît le jour de son retour.
 category: jesus
 order: 140
 passages: MRK.9.1-2, MRK.13.1-2, MAT.25.19, MRK.13.30, MRK.13.32, 2PE.3.8-9

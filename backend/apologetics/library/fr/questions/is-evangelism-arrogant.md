@@ -1,6 +1,6 @@
 ---
 title: N’est-ce pas irrespectueux de chercher à convertir les autres ?
-summary: Partager ce que l’on croit vrai et porteur de vie n’est pas un manque de respect ; garder une bonne nouvelle pour soi serait plus étrange. Ce qui compte, c’est la manière. Les chrétiens sont appelés à partager avec douceur et respect, jamais avec pression ou manipulation, en laissant les gens libres de décider.
+summary: Partager ce que l’on croit vrai et porteur de vie n’est pas un manque de respect ; garder une bonne nouvelle pour soi serait plus étrange. Ce qui compte, c’est la manière : avec douceur et respect, jamais avec pression ou manipulation, en laissant chacun libre de décider.
 category: life
 order: 180
 passages: 1PE.3.15-16, COL.4.5-6, 2CO.5.20, ACT.4.20, 2CO.4.5

@@ -1,6 +1,6 @@
 ---
 title: Et si j’ai été blessé par l’Église ?
-summary: Les blessures causées par l’Église sont réelles, parfois très graves. Dieu n’est pas du côté de ceux qui abusent de leur pouvoir : Jésus réservait ses mots les plus durs aux chefs religieux qui écrasaient les gens. Votre douleur compte pour lui. La guérison prend du temps, et Jésus n’est pas ceux qui vous ont blessé en son nom.
+summary: Les blessures causées par l’Église sont réelles, parfois très graves. Dieu n’est pas du côté de ceux qui abusent de leur pouvoir : Jésus réservait ses mots les plus durs aux chefs religieux qui écrasaient les gens. Votre douleur compte pour lui, et Jésus n’est pas ceux qui vous ont blessé.
 category: suffering
 order: 170
 passages: MAT.23.4, EZK.34.4, MAT.18.6, 1PE.5.2-3, MAT.12.20, PSA.34.19

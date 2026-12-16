@@ -1,6 +1,6 @@
 ---
 title: La religion n’a-t-elle pas causé la plupart des guerres ?
-summary: Les historiens constatent que seule une petite partie des guerres était surtout religieuse. Les régimes les plus meurtriers du XXe siècle étaient ouvertement athées. Quand des chrétiens ont mené des guerres injustes, ils ont contredit l’enseignement de Jésus, qui appelait ses disciples à aimer leurs ennemis.
+summary: Les historiens constatent que seule une petite partie des guerres était surtout religieuse, et les régimes les plus meurtriers du XXe siècle étaient ouvertement athées. Quand des chrétiens ont mené des guerres injustes, ils ont contredit Jésus, qui appelait à aimer ses ennemis.
 category: religions
 order: 70
 passages: MAT.5.9, MAT.5.44, MAT.26.52, JHN.18.36, JAS.4.1

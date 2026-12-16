@@ -1,6 +1,6 @@
 ---
 title: Quel est le sens de la vie ?
-summary: S’il n’y a pas de Dieu, la vie n’a d’autre sens que celui que nous inventons. Le christianisme dit que nous avons été faits par Dieu et pour lui, pour le connaître, l’aimer et aimer les autres. Cela donne à chaque vie dignité et but, et cela s’accomplit en Jésus, venu pour que nous ayons la vie en abondance.
+summary: S’il n’y a pas de Dieu, la vie n’a d’autre sens que celui que nous inventons. Le christianisme dit que nous avons été faits par Dieu et pour lui, pour le connaître, l’aimer et aimer les autres. Cela donne à chaque vie dignité et but, et s’accomplit en Jésus, venu nous donner la vie en abondance.
 category: life
 order: 130
 passages: COL.1.16, ECC.1.2, ECC.3.11, ECC.12.13, MAT.22.37-39, JHN.10.10, MAT.16.26

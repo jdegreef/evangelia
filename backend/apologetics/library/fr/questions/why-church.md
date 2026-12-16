@@ -1,6 +1,6 @@
 ---
 title: Pourquoi aller à l’église ?
-summary: L’Église n’est ni un bâtiment ni un événement, mais la famille de Dieu : ceux qui suivent Jésus. Les chrétiens se réunissent pour adorer Dieu, écouter sa parole, partager la cène, prier et prendre soin les uns des autres. On ne grandit pas bien seul, et l’Église, malgré ses défauts, est le lieu où Dieu veut nous faire grandir.
+summary: L’Église n’est ni un bâtiment ni un événement, mais la famille de Dieu. Les chrétiens se réunissent pour adorer Dieu, écouter sa parole, partager la cène, prier et prendre soin les uns des autres. On ne grandit pas bien seul, et l’Église, malgré ses défauts, est le lieu où Dieu nous fait grandir.
 category: life
 order: 150
 passages: ACT.2.42, HEB.10.24-25, 1CO.12.27, EPH.2.19, 1PE.2.5

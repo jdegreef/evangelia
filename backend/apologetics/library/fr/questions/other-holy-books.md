@@ -1,6 +1,6 @@
 ---
 title: Et le Coran et les autres livres saints ?
-summary: Beaucoup de religions ont des livres sacrés, et les chrétiens peuvent les lire avec respect. Mais ils font des affirmations qui contredisent la Bible, surtout au sujet de Jésus. Le Nouveau Testament a été écrit du vivant de gens qui avaient connu Jésus ; des livres plus tardifs qui le contredisent ne peuvent pas peser plus lourd.
+summary: Beaucoup de religions ont des livres sacrés, et les chrétiens peuvent les lire avec respect. Mais ils contredisent la Bible, surtout au sujet de Jésus. Le Nouveau Testament a été écrit du vivant de témoins qui avaient connu Jésus ; des livres plus tardifs ne peuvent pas peser plus lourd.
 category: religions
 order: 120
 passages: HEB.1.1-2, GAL.1.8, JUD.1.3, 2TI.3.16
