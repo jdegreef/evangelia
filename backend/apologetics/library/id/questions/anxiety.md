@@ -1,6 +1,6 @@
 ---
 title: Bagaimana saya bisa percaya kepada Allah saat saya cemas?
-summary: Yesus memahami kekhawatiran kita dan mengundang kita membawanya kepada-Nya. Ia mengingatkan bahwa Bapa kita tahu dan peduli. Percaya kepada Allah tidak berarti tidak pernah merasa cemas; artinya membawa setiap kekhawatiran kepada-Nya, hari demi hari. Bantuan praktis dan medis bisa menjadi bagian dari cara Allah menolong.
+summary: Yesus memahami kekhawatiran kita dan mengundang kita membawanya kepada-Nya. Bapa kita tahu dan peduli. Percaya kepada Allah tidak berarti tidak pernah cemas; artinya membawa setiap kekhawatiran kepada-Nya, hari demi hari. Bantuan praktis dan medis bisa menjadi bagian dari pertolongan Allah.
 category: suffering
 order: 150
 passages: MAT.6.25-27, MAT.6.34, PHP.4.6-7, 1PE.5.7, PSA.62.9, JHN.16.33

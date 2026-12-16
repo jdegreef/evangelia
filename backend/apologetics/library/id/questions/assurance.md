@@ -1,6 +1,6 @@
 ---
 title: Bagaimana saya bisa yakin bahwa Allah telah menerima saya?
-summary: Kepastian tidak bergantung pada seberapa kuat perasaan atau iman Anda, melainkan pada apa yang telah Yesus lakukan dan apa yang telah Allah janjikan. Alkitab ditulis supaya orang percaya "tahu" bahwa mereka memiliki hidup kekal. Keinginan yang diubahkan dan kesaksian Roh meneguhkannya, tetapi dasarnya adalah Kristus.
+summary: Kepastian tidak bergantung pada kuatnya perasaan atau iman Anda, melainkan pada apa yang telah Yesus lakukan dan Allah janjikan. Alkitab ditulis supaya orang percaya "tahu" bahwa mereka memiliki hidup kekal. Hidup yang diubahkan meneguhkannya, tetapi dasarnya adalah Kristus.
 category: life
 order: 90
 passages: 1JN.5.11-13, JHN.10.27-29, JHN.5.24, ROM.8.38-39, PHP.1.6

@@ -1,6 +1,6 @@
 ---
 title: Bagaimana caranya menjadi orang Kristen?
-summary: Anda menjadi orang Kristen bukan dengan mengusahakannya, melainkan dengan menerimanya. Berbaliklah dari dosa Anda kepada Allah, percayalah bahwa Yesus mati dan bangkit bagi Anda, dan ikutlah Dia sebagai Tuhan. Anda bisa berbicara kepada Allah tentang hal ini sekarang juga, dengan kata-kata Anda sendiri. Lalu ambillah langkah-langkah pertama: baptisan, keluarga gereja dan Alkitab.
+summary: Anda menjadi orang Kristen bukan dengan mengusahakannya, melainkan dengan menerimanya. Berbaliklah dari dosa kepada Allah, percayalah bahwa Yesus mati dan bangkit bagi Anda, dan ikutlah Dia sebagai Tuhan. Anda bisa berbicara kepada Allah tentang hal ini sekarang juga.
 category: life
 order: 80
 passages: JHN.1.12, ROM.10.9-10, MRK.1.15, LUK.18.13-14, ACT.2.38, 2CO.5.17
