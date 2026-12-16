@@ -1,3 +1,2 @@
 # Translations still to write. See editorial/translations.py.
 
-# Indonesian, being translated (claude/add-indonesian)

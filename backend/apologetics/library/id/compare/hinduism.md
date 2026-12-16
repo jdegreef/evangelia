@@ -1,6 +1,6 @@
 ---
 title: Kekristenan dan Hinduisme
-summary: Umat Hindu dan Kristen sama-sama memiliki kesadaran akan yang kudus, kerinduan akan Allah dan panggilan untuk hidup benar. Perbedaannya ada pada apakah Allah berpribadi, pada karma dan kelahiran kembali, dan bagaimana kita dibebaskan: oleh usaha sendiri selama banyak kehidupan, atau oleh anugerah melalui Yesus.
+summary: Umat Hindu dan Kristen sama-sama memiliki kesadaran akan yang kudus, kerinduan akan Allah dan panggilan untuk hidup benar. Perbedaannya ada pada apakah Allah berpribadi, pada karma dan kelahiran kembali, dan bagaimana kita dibebaskan: oleh usaha sendiri, atau oleh anugerah melalui Yesus.
 order: 7
 passages: JHN.1.14, HEB.9.27, EPH.2.8-9, ACT.17.24-25, 1JN.4.8-10, MAT.11.28-30
 related: reincarnation, karma-and-grace, same-god, all-religions-same
