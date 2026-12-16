@@ -5,6 +5,8 @@
 	import { m } from '$lib/paraglide/messages';
 	import { localizeHref } from '$lib/paraglide/runtime';
 	import { resourcePath, type ResourceKind } from '$lib/share';
+	import Icon, { type IconName } from '$lib/components/Icon.svelte';
+	import Cover from '$lib/components/art/Cover.svelte';
 
 	let { data } = $props();
 
@@ -14,13 +16,25 @@
 		['next_steps', m.share_next_steps, m.share_next_steps_intro]
 	];
 	// Everyday tools come after the gospel presentations and guides.
-	const tools = [
-		{ href: '/prayer/', title: m.prayer_link, text: m.prayer_link_text },
-		{ href: '/prayer-wall/', title: m.wall_title, text: m.wall_link_text },
-		{ href: '/share/daily/', title: m.daily_title, text: m.daily_link_text },
-		{ href: '/share/verse-cards/', title: m.cards_title, text: m.cards_link_text }
+	const tools: { href: string; icon: IconName; title: () => string; text: () => string }[] = [
+		{ href: '/prayer/', icon: 'friends', title: m.prayer_link, text: m.prayer_link_text },
+		{ href: '/prayer-wall/', icon: 'prayer', title: m.wall_title, text: m.wall_link_text },
+		{ href: '/share/daily/', icon: 'mail', title: m.daily_title, text: m.daily_link_text },
+		{ href: '/share/verse-cards/', icon: 'saved', title: m.cards_title, text: m.cards_link_text },
+		{ href: '/presentations/', icon: 'presentations', title: m.nav_presentations, text: m.menu_text_presentations }
 	];
 	const ofKind = (kind: ResourceKind) => data.resources.filter((r) => r.kind === kind);
+	// Three steps, in order: start a conversation, explain the good news,
+	// help a next step. Each goes to its group below.
+	const steps = $derived(
+		(
+			[
+				['conversation', m.share_step_talk, m.share_step_talk_text],
+				['presentation', m.share_step_explain, m.share_step_explain_text],
+				['next_steps', m.share_step_next, m.share_step_next_text]
+			] as [ResourceKind, () => string, () => string][]
+		).filter(([kind]) => ofKind(kind).length)
+	);
 </script>
 
 <Seo title={m.share_title()} description={m.share_intro()} />
@@ -31,10 +45,24 @@
 	<Empty />
 {/if}
 
+{#if steps.length}
+	<ol class="share-steps">
+		{#each steps as [kind, title, text], i (kind)}
+			<li>
+				<a class="card" href="#group-{kind}">
+					<span class="share-step-n">{i + 1}</span>
+					<span class="card-title">{title()}</span>
+					<span class="card-summary">{text()}</span>
+				</a>
+			</li>
+		{/each}
+	</ol>
+{/if}
+
 {#each groups as [kind, heading, intro] (kind)}
 	{@const rows = ofKind(kind)}
 	{#if rows.length}
-		<section class="group">
+		<section class="group" id="group-{kind}">
 			<h2>{heading()}</h2>
 			<p class="group-intro">{intro()}</p>
 			<ul class="cards">
@@ -56,7 +84,8 @@
 	<ul>
 		{#each tools as t (t.href)}
 			<li>
-				<a href={localizeHref(t.href)}>
+				<a class="card" href={localizeHref(t.href)}>
+					<span class="icon-badge"><Icon name={t.icon} size={20} /></span>
 					<span class="tool-title">{t.title()}</span>
 					<span class="tool-text">{t.text()}</span>
 				</a>
@@ -65,25 +94,76 @@
 	</ul>
 </section>
 
+{#if data.course}
+	<a class="card course-promo" href={localizeHref(`/courses/${data.course.slug}/`)}>
+		<Cover slug={data.course.slug} title={data.course.title} label={m.nav_courses()} size="sm" />
+		<span class="course-promo-text">
+			<span class="card-kind">{m.nav_courses()} · {m.course_lessons({ count: data.course.lessons })}</span>
+			<span class="card-title">{data.course.title}</span>
+			{#if data.course.summary}<span class="card-summary">{data.course.summary}</span>{/if}
+		</span>
+		<span class="button">{m.course_start()}</span>
+	</a>
+{/if}
+
 <style>
 	.tools ul {
 		display: grid;
-		grid-template-columns: repeat(auto-fill, minmax(16rem, 1fr));
-		gap: 0 1.5rem;
+		grid-template-columns: repeat(auto-fill, minmax(13rem, 1fr));
+		gap: 12px;
 		margin: 1rem 0 0;
 		padding: 0;
 		list-style: none;
-		border-top: 1px solid var(--color-line);
-	}
-	.tools li {
-		border-bottom: 1px solid var(--color-line);
 	}
 	.tools a {
 		display: grid;
-		gap: 2px;
-		padding: 12px 0;
-		color: inherit;
-		text-decoration: none;
+		align-content: start;
+		gap: 4px;
+		height: 100%;
+		box-sizing: border-box;
+	}
+	.tools .icon-badge {
+		margin-bottom: 6px;
+	}
+	.share-steps {
+		display: grid;
+		grid-template-columns: repeat(auto-fit, minmax(min(100%, 15rem), 1fr));
+		gap: 12px;
+		margin: 0 0 1rem;
+		padding: 0;
+		list-style: none;
+	}
+	.share-steps a {
+		height: 100%;
+		box-sizing: border-box;
+	}
+	.share-step-n {
+		font-family: var(--font-display);
+		font-size: 34px;
+		font-weight: 600;
+		line-height: 1;
+		color: var(--gold);
+	}
+	.course-promo {
+		display: flex !important;
+		flex-direction: row !important;
+		align-items: center;
+		gap: 20px;
+		margin-top: 2.5rem;
+	}
+	.course-promo :global(.cover) {
+		flex: none;
+		width: 96px;
+	}
+	.course-promo-text {
+		display: grid;
+		gap: 4px;
+		flex: 1;
+	}
+	@media (max-width: 639.98px) {
+		.course-promo {
+			flex-wrap: wrap;
+		}
 	}
 	.tool-title {
 		font-weight: 600;

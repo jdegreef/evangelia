@@ -815,5 +815,14 @@
 	"questions_most_asked": "Empieza por estas diez",
 	"questions_read": "Leída",
 	"testimony_read": "Leer el testimonio",
-	"testimony_another": "Muéstrame otro"
+	"testimony_another": "Muéstrame otro",
+	"share_step_talk": "Empieza una conversación",
+	"share_step_talk_text": "Guías para personas y situaciones reales, y cómo escuchar bien.",
+	"share_step_explain": "Explica la buena noticia",
+	"share_step_explain_text": "El evangelio en pocos minutos, cada paso unido a la Escritura.",
+	"share_step_next": "Ayuda a dar el siguiente paso",
+	"share_step_next_text": "Qué hacer cuando un amigo dice que sí, o todavía no.",
+	"plans_filter": "Filtrar los planes",
+	"plans_week_or_less": "Una semana o menos",
+	"plans_minutes_day": "unos minutos al día"
 }

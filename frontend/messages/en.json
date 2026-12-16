@@ -815,5 +815,14 @@
 	"questions_most_asked": "Start with these ten",
 	"questions_read": "Read",
 	"testimony_read": "Read the testimony",
-	"testimony_another": "Show me another"
+	"testimony_another": "Show me another",
+	"share_step_talk": "Start a conversation",
+	"share_step_talk_text": "Guides for real people and real situations, and how to listen well.",
+	"share_step_explain": "Explain the good news",
+	"share_step_explain_text": "The gospel in a few minutes, each step tied to Scripture.",
+	"share_step_next": "Help a next step",
+	"share_step_next_text": "What to do when a friend says yes, or not yet.",
+	"plans_filter": "Filter the plans",
+	"plans_week_or_less": "A week or less",
+	"plans_minutes_day": "a few minutes a day"
 }

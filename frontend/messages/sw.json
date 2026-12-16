@@ -815,5 +815,14 @@
 	"questions_most_asked": "Anza na haya kumi",
 	"questions_read": "Umesoma",
 	"testimony_read": "Soma ushuhuda",
-	"testimony_another": "Nionyeshe mwingine"
+	"testimony_another": "Nionyeshe mwingine",
+	"share_step_talk": "Anza mazungumzo",
+	"share_step_talk_text": "Miongozo kwa watu na hali halisi, na jinsi ya kusikiliza vizuri.",
+	"share_step_explain": "Eleza habari njema",
+	"share_step_explain_text": "Injili kwa dakika chache, kila hatua ikiwa na Maandiko.",
+	"share_step_next": "Saidia hatua inayofuata",
+	"share_step_next_text": "Nini cha kufanya rafiki akisema ndiyo, au bado.",
+	"plans_filter": "Chuja mipango",
+	"plans_week_or_less": "Wiki moja au chini",
+	"plans_minutes_day": "dakika chache kwa siku"
 }
