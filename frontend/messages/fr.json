@@ -813,5 +813,7 @@
 	"questions_count": "{count} questions",
 	"questions_read_of": "{done} sur {total} lues",
 	"questions_most_asked": "Commencez par ces dix",
-	"questions_read": "Lue"
+	"questions_read": "Lue",
+	"testimony_read": "Lire le témoignage",
+	"testimony_another": "Un autre, au hasard"
 }

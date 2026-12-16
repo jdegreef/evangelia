@@ -813,5 +813,7 @@
 	"questions_count": "{count} pertanyaan",
 	"questions_read_of": "{done} dari {total} dibaca",
 	"questions_most_asked": "Mulailah dengan sepuluh ini",
-	"questions_read": "Sudah dibaca"
+	"questions_read": "Sudah dibaca",
+	"testimony_read": "Baca kesaksiannya",
+	"testimony_another": "Tunjukkan yang lain"
 }

@@ -813,5 +813,7 @@
 	"questions_count": "Maswali {count}",
 	"questions_read_of": "{done} kati ya {total} yamesomwa",
 	"questions_most_asked": "Anza na haya kumi",
-	"questions_read": "Umesoma"
+	"questions_read": "Umesoma",
+	"testimony_read": "Soma ushuhuda",
+	"testimony_another": "Nionyeshe mwingine"
 }
