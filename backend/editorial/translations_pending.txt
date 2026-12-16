@@ -10,17 +10,7 @@ id apologetics/library/id/compare/judaism.md
 id apologetics/library/id/compare/latter-day-saints.md
 id apologetics/library/id/compare/new-age.md
 id apologetics/library/id/compare/sikhism.md
-id apologetics/library/id/evidence/archaeology.md
-id apologetics/library/id/evidence/historical-sources.md
-id apologetics/library/id/evidence/manuscripts.md
-id apologetics/library/id/evidence/prophecy.md
 id apologetics/library/id/glossary.md
-id apologetics/library/id/path/can-i-trust-the-bible.md
-id apologetics/library/id/path/did-he-rise.md
-id apologetics/library/id/path/honest-questions.md
-id apologetics/library/id/path/is-there-a-god.md
-id apologetics/library/id/path/what-it-means.md
-id apologetics/library/id/path/who-is-jesus.md
 id apologetics/library/id/questions/age-of-the-earth.md
 id apologetics/library/id/questions/aliens.md
 id apologetics/library/id/questions/all-religions-same.md
