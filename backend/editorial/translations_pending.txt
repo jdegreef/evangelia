@@ -2,11 +2,6 @@
 
 
 # Swahili, being translated (claude/add-swahili)
-sw apologetics/library/sw/questions/become-a-christian.md
-sw apologetics/library/sw/questions/bible-contradictions.md
-sw apologetics/library/sw/questions/bible-translations.md
-sw apologetics/library/sw/questions/born-a-christian.md
-sw apologetics/library/sw/questions/can-god-do-anything.md
 sw apologetics/library/sw/questions/can-science-explain-everything.md
 sw apologetics/library/sw/questions/children-who-die.md
 sw apologetics/library/sw/questions/christian-hypocrites.md
