@@ -165,6 +165,21 @@ TEXT = {
         "unsubscribe": "لغو عضویت",
         "credit": "آیات از کتاب‌مقدس آزاد (Open Word Bible، مالکیت عمومی).",
     },
+    "tl": {
+        "confirm_subject": "Kumpirmahin ang lingguhang email ng Evangelia",
+        "confirm_intro": "Pakikumpirma na gusto mong matanggap ang lingguhang email ng Evangelia: isang tanong, isang totoong patotoo at isang talata mula sa Bibliya bawat linggo.",
+        "confirm_button": "Oo, ipadala sa akin",
+        "confirm_ignore": "Kung hindi ikaw ang humiling nito, huwag mo nang pansinin ang email na ito. Wala ka nang matatanggap mula sa amin.",
+        "subject": "Evangelia ngayong linggo",
+        "question": "Ang tanong ngayong linggo",
+        "read_answer": "Basahin ang sagot",
+        "story": "Isang totoong patotoo",
+        "read_story": "Basahin ang patotoo",
+        "verse": "Isang talatang dapat tandaan",
+        "why": "Natatanggap mo ang email na ito dahil nag-sign up ka sa evangelia.life.",
+        "unsubscribe": "Huminto sa pagtanggap",
+        "credit": "Mga talata mula sa Open Word Bible (pampublikong pag-aari).",
+    },
 }
 
 

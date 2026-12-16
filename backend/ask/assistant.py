@@ -87,6 +87,7 @@ LANGUAGE_NAMES = {
     "zh": "Simplified Chinese",
     "ar": "Arabic",
     "fa": "Farsi",
+    "tl": "Tagalog",
 }
 
 

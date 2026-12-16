@@ -85,6 +85,10 @@ ANSWERED_EMAIL = {
         "پاسخ پرسش شما آماده است",
         "سلام{name}،\n\nسپاس که پرسش خود را با Evangelia در میان گذاشتید:\n\n«{question}»\n\nپاسخی برای آن نوشته‌ایم و امیدواریم برایتان مفید باشد:\n{url}\n\nاگر پرسش دیگری دارید، کافی است به همین ایمیل پاسخ دهید.\n\nEvangelia",
     ),
+    "tl": (
+        "Handa na ang sagot sa iyong tanong",
+        "Kumusta{name},\n\nSalamat sa pagbabahagi mo ng iyong tanong sa Evangelia:\n\n\"{question}\"\n\nSumulat kami ng sagot dito, at sana'y makatulong ito sa iyo:\n{url}\n\nKung may iba ka pang tanong, sumagot ka lang sa email na ito.\n\nEvangelia",
+    ),
 }
 
 

@@ -9,7 +9,8 @@ export const LANGUAGE_NAMES: Record<string, string> = {
 	hi: 'हिन्दी',
 	zh: '简体中文',
 	ar: 'العربية',
-	fa: 'فارسی'
+	fa: 'فارسی',
+	tl: 'Tagalog'
 };
 
 /** Languages written right to left: the page gets dir="rtl". */
