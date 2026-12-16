@@ -125,13 +125,3 @@ hi apologetics/library/hi/questions/why-worship.md
 hi apologetics/library/hi/questions/wishful-thinking.md
 hi apologetics/library/hi/questions/women.md
 hi apologetics/library/hi/questions/wrath.md
-hi content/seed/guides/hi/conversation-questions.md
-hi content/seed/guides/hi/easter-invitation.md
-hi content/seed/guides/hi/first-30-days.md
-hi content/seed/guides/hi/i-want-to-follow-jesus.md
-hi content/seed/guides/hi/introverts.md
-hi content/seed/guides/hi/invite-to-church.md
-hi content/seed/guides/hi/scared-to-share.md
-hi content/seed/guides/hi/use-evangelia-with-a-friend.md
-hi content/seed/guides/hi/whatsapp-and-social-media.md
-hi content/seed/guides/hi/write-your-3-minute-story.md
