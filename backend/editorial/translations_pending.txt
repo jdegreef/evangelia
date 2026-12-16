@@ -127,10 +127,6 @@ sw apologetics/library/sw/questions/why-worship.md
 sw apologetics/library/sw/questions/wishful-thinking.md
 sw apologetics/library/sw/questions/women.md
 sw apologetics/library/sw/questions/wrath.md
-sw content/seed/articles/sw/evangelism-apologetics-discipleship.md
-sw content/seed/articles/sw/isnt-evangelism-pushy.md
-sw content/seed/articles/sw/the-great-commission.md
-sw content/seed/articles/sw/what-happens-in-conversion.md
 sw content/seed/guides/sw/conversation-questions.md
 sw content/seed/guides/sw/easter-invitation.md
 sw content/seed/guides/sw/first-30-days.md
