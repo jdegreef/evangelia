@@ -126,4 +126,3 @@ id apologetics/library/id/questions/why-worship.md
 id apologetics/library/id/questions/wishful-thinking.md
 id apologetics/library/id/questions/women.md
 id apologetics/library/id/questions/wrath.md
-id learn/seed/the-resurrection.id.toml
