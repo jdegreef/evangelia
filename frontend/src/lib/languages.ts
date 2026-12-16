@@ -8,7 +8,8 @@ export const LANGUAGE_NAMES: Record<string, string> = {
 	sw: 'Kiswahili',
 	hi: 'हिन्दी',
 	zh: '简体中文',
-	ar: 'العربية'
+	ar: 'العربية',
+	fa: 'فارسی'
 };
 
 /** Languages written right to left: the page gets dir="rtl". */

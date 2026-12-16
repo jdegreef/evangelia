@@ -37,6 +37,7 @@ SCRIPTURE_CREDIT = {
     "hi": "पवित्रशास्त्र: ओपन वर्ड बाइबल (सार्वजनिक डोमेन), openwordbible.org",
     "zh": "经文：开放圣经（Open Word Bible，公有领域），openwordbible.org",
     "ar": "الكتاب المقدس: الكتاب المقدس المفتوح (Open Word Bible، ملكية عامة)، openwordbible.org",
+    "fa": "کتاب‌مقدس: کتاب‌مقدس آزاد (Open Word Bible، مالکیت عمومی)، openwordbible.org",
 }
 
 

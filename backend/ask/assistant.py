@@ -86,6 +86,7 @@ LANGUAGE_NAMES = {
     "hi": "Hindi",
     "zh": "Simplified Chinese",
     "ar": "Arabic",
+    "fa": "Farsi",
 }
 
 
