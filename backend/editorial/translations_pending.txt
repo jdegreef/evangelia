@@ -2,9 +2,6 @@
 
 
 # Swahili, being translated (claude/add-swahili)
-sw apologetics/library/sw/questions/who-chose-the-books.md
-sw apologetics/library/sw/questions/who-made-god.md
-sw apologetics/library/sw/questions/who-wrote-the-gospels.md
 sw apologetics/library/sw/questions/why-church.md
 sw apologetics/library/sw/questions/why-did-jesus-die.md
 sw apologetics/library/sw/questions/why-is-god-hidden.md
