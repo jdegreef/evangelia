@@ -1,12 +1,6 @@
 # Translations still to write. See editorial/translations.py.
 
 # Indonesian, being translated (claude/add-indonesian)
-id apologetics/library/id/questions/can-god-do-anything.md
-id apologetics/library/id/questions/can-science-explain-everything.md
-id apologetics/library/id/questions/children-who-die.md
-id apologetics/library/id/questions/christian-hypocrites.md
-id apologetics/library/id/questions/church-and-science.md
-id apologetics/library/id/questions/copycat-myths.md
 id apologetics/library/id/questions/crusades.md
 id apologetics/library/id/questions/crutch.md
 id apologetics/library/id/questions/denominations.md
