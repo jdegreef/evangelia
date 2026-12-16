@@ -717,5 +717,13 @@
 	"verse_sheet_close": "Close",
 	"questions_filter": "Filter the questions",
 	"questions_topics": "Topics",
-	"questions_no_match": "No question matches “{query}”. Try search, which also looks inside the answers."
+	"questions_no_match": "No question matches “{query}”. Try search, which also looks inside the answers.",
+	"steps_title": "Steps",
+	"step_of": "Step {n} of {total}",
+	"step_next": "Next: {title}",
+	"share_more_tools": "Copy, print and more",
+	"share_hub_tools": "Everyday tools",
+	"testimonies_empty_title": "The first true stories are on their way",
+	"testimonies_empty_body": "We only publish stories that really happened, each with where it comes from, so they take time. Has God done something in your life? Yours could be one of the first.",
+	"testimonies_empty_questions": "Read the questions"
 }

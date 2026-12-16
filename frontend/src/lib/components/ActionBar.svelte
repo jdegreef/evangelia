@@ -30,9 +30,9 @@
 			document.getElementById('share')?.scrollIntoView({ behavior: 'smooth' });
 		}
 	}
-	// The note form lives in the share section further down; open it there.
+	// The note form (SendToFriend) lives further down the page; open it there.
 	function sendNote() {
-		const form = document.querySelector<HTMLDetailsElement>('#share .gift-send');
+		const form = document.querySelector<HTMLDetailsElement>('#share .gift-send') ?? document.querySelector<HTMLDetailsElement>('.gift-send');
 		if (!form) return;
 		form.open = true;
 		form.scrollIntoView({ behavior: 'smooth', block: 'center' });

@@ -717,5 +717,13 @@
 	"verse_sheet_close": "Cerrar",
 	"questions_filter": "Filtra las preguntas",
 	"questions_topics": "Temas",
-	"questions_no_match": "Ninguna pregunta coincide con «{query}». Prueba la búsqueda, que también mira dentro de las respuestas."
+	"questions_no_match": "Ninguna pregunta coincide con «{query}». Prueba la búsqueda, que también mira dentro de las respuestas.",
+	"steps_title": "Pasos",
+	"step_of": "Paso {n} de {total}",
+	"step_next": "Siguiente: {title}",
+	"share_more_tools": "Copiar, imprimir y más",
+	"share_hub_tools": "Herramientas para cada día",
+	"testimonies_empty_title": "Las primeras historias verdaderas están en camino",
+	"testimonies_empty_body": "Solo publicamos historias que de verdad ocurrieron, cada una con su fuente, así que llevan tiempo. ¿Dios ha hecho algo en tu vida? La tuya podría ser de las primeras.",
+	"testimonies_empty_questions": "Lee las preguntas"
 }

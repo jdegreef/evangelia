@@ -3,13 +3,29 @@
 	import { marked } from 'marked';
 	import ShareTools from '$lib/components/ShareTools.svelte';
 	import SendToFriend from '$lib/components/SendToFriend.svelte';
-	import SaveButton from '$lib/components/SaveButton.svelte';
+	import ActionBar from '$lib/components/ActionBar.svelte';
+	import { page } from '$app/state';
+	import { SITE_URL } from '$lib/config';
 	import { m } from '$lib/paraglide/messages';
 	import { getLocale, localizeHref } from '$lib/paraglide/runtime';
 	import { formatRef } from '$lib/scripture';
 	import type { Resource } from '$lib/share';
 
 	let { resource }: { resource: Resource } = $props();
+
+	// The step in view, marked in the step links.
+	let current = $state(1);
+	$effect(() => {
+		const sections = [...document.querySelectorAll<HTMLElement>('.resource .section')];
+		const seen = new IntersectionObserver(
+			(entries) => {
+				for (const e of entries) if (e.isIntersecting) current = sections.indexOf(e.target as HTMLElement) + 1;
+			},
+			{ rootMargin: '-35% 0px -55% 0px' }
+		);
+		sections.forEach((el) => seen.observe(el));
+		return () => seen.disconnect();
+	});
 
 	// Written by the site's editors (or loaded from the repository's seed files), so trusted.
 	const md = (text: string) => marked.parse(text, { async: false }) as string;
@@ -23,16 +39,35 @@
 		<h1>{resource.title}</h1>
 		{#if resource.summary}<p class="dek">{resource.summary}</p>{/if}
 		<ShareTools {resource} />
-		<p class="no-print mt-3"><SaveButton title={resource.title} /></p>
-		<SendToFriend title={resource.title} />
 	</header>
+
+	{#if resource.sections.length > 2}
+		<nav class="steps no-print" aria-label={m.steps_title()}>
+			<ol>
+				{#each resource.sections as section, i (i)}
+					<li>
+						<a
+							href="#step-{i + 1}"
+							title={section.heading}
+							aria-label={m.step_of({ n: i + 1, total: resource.sections.length })}
+							aria-current={current === i + 1 ? 'step' : undefined}>{i + 1}</a
+						>
+					</li>
+				{/each}
+			</ol>
+		</nav>
+	{/if}
 
 	{#if resource.intro}<div class="reading">{@html md(resource.intro)}</div>{/if}
 
 	<ol class="sections">
 		{#each resource.sections as section, i (i)}
-			<li class="section">
-				<h2><span class="num">{i + 1}</span> {section.heading}</h2>
+			<li class="section" id="step-{i + 1}">
+				<h2>
+					<span class="num" aria-hidden="true">{i + 1}</span>
+					<span class="sr-only">{m.step_of({ n: i + 1, total: resource.sections.length })}:</span>
+					{section.heading}
+				</h2>
 				{#each section.passages as passage (passage.ref)}
 					<blockquote class="passage">
 						{#each passage.verses as v (v.verse)}{#if passage.verses.length > 1}<sup>{v.verse}</sup>{/if}{v.text}{' '}{/each}
@@ -40,14 +75,22 @@
 					</blockquote>
 				{/each}
 				<div class="reading">{@html md(section.body)}</div>
+				{#if i + 1 < resource.sections.length && resource.sections.length > 2}
+					<a class="step-next no-print" href="#step-{i + 2}">
+						{m.step_next({ title: resource.sections[i + 1].heading })} ↓
+					</a>
+				{/if}
 			</li>
 		{/each}
 	</ol>
 
 	{#if resource.closing}<div class="panel reading closing">{@html md(resource.closing)}</div>{/if}
 
+	<SendToFriend title={resource.title} />
+
 	<p class="credit">{m.share_scripture_credit()}</p>
 	<p class="tract-url">{m.site_name()} · evangelia.life</p>
+	<ActionBar url={SITE_URL + page.url.pathname} title={resource.title} message={resource.share_text} />
 </article>
 
 <style>
@@ -58,6 +101,54 @@
 	}
 	.section {
 		margin-bottom: 2.25rem;
+		scroll-margin-top: calc(var(--header-h) + 72px);
+	}
+	/* The steps as numbered jump links, kept in view on a phone. */
+	.steps {
+		position: sticky;
+		top: var(--header-h);
+		z-index: 5;
+		margin: 1.25rem -20px 0;
+		padding: 10px 20px;
+		background: var(--color-bg);
+	}
+	.steps ol {
+		display: flex;
+		gap: 8px;
+		margin: 0;
+		padding: 0;
+		list-style: none;
+	}
+	.steps a {
+		display: grid;
+		place-items: center;
+		width: 36px;
+		height: 36px;
+		border: 1px solid var(--color-line-strong);
+		border-radius: 999px;
+		color: var(--color-text);
+		font-weight: 600;
+		text-decoration: none;
+	}
+	.steps a[aria-current] {
+		border-color: var(--color-accent);
+		background: var(--color-accent);
+		color: var(--color-accent-contrast);
+	}
+	.steps a:hover {
+		border-color: var(--color-accent);
+		color: var(--color-accent);
+	}
+	@media (max-width: 767.98px) {
+		.steps {
+			top: 52px;
+		}
+	}
+	.step-next {
+		display: inline-block;
+		margin-top: 0.75rem;
+		font-weight: 600;
+		text-decoration: none;
 	}
 	.section h2 {
 		margin-bottom: 0.75rem;
@@ -77,6 +168,15 @@
 		font-family: var(--font-sans);
 		font-size: 0.95rem;
 		vertical-align: 0.15em;
+	}
+	/* Each stop's key verse stands out as a card. */
+	.section .passage {
+		padding: 16px 18px;
+		border: 1px solid var(--color-line);
+		border-left: 3px solid var(--color-accent);
+		border-radius: var(--radius-sm);
+		background: var(--color-surface);
+		font-size: 1.15rem;
 	}
 	.closing {
 		margin-top: 1rem;
@@ -116,6 +216,11 @@
 			font-weight: 600;
 		}
 		.closing {
+			background: none;
+		}
+		.section .passage {
+			padding: 0 0 0 10px;
+			border-width: 0 0 0 2px;
 			background: none;
 		}
 	}
