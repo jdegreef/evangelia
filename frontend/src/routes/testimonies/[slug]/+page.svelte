@@ -78,7 +78,7 @@
 					allowfullscreen
 				></iframe>
 			{:else}
-				<a class="button ghost" href={t.video_url} rel="noopener">{m.testimony_watch()} →</a>
+				<a class="button ghost" href={t.video_url} rel="noopener">{m.testimony_watch()} <span class="flip">→</span></a>
 			{/if}
 		</section>
 	{/if}

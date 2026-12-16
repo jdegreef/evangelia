@@ -7,7 +7,7 @@
 </script>
 
 {#if data.resource}
-	<p class="mx-auto max-w-2xl no-print"><a class="pill" href={localizeHref('/new/')}>{m.new_link()} →</a></p>
+	<p class="mx-auto max-w-2xl no-print"><a class="pill" href={localizeHref('/new/')}>{m.new_link()} <span class="flip">→</span></a></p>
 	<ResourcePage resource={data.resource} />
 {:else}
 	<h1 class="font-display text-h1 font-semibold">{m.share_next_steps()}</h1>

@@ -22,9 +22,9 @@
 @import '@fontsource-variable/atkinson-hyperlegible-next';
 
 @theme {
-	--font-display: 'Fraunces Variable', 'Gentium Book Plus', 'Noto Serif Devanagari', var(--cjk-serif), Georgia, 'Times New Roman', serif;
-	--font-serif: 'Gentium Book Plus', 'Noto Serif Devanagari', var(--cjk-serif), Georgia, 'Times New Roman', serif;
-	--font-sans: 'Hanken Grotesk Variable', 'Noto Sans Devanagari', var(--cjk-sans), ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+	--font-display: 'Fraunces Variable', 'Gentium Book Plus', 'Noto Serif Devanagari', 'Noto Naskh Arabic', var(--cjk-serif), Georgia, 'Times New Roman', serif;
+	--font-serif: 'Gentium Book Plus', 'Noto Serif Devanagari', 'Noto Naskh Arabic', var(--cjk-serif), Georgia, 'Times New Roman', serif;
+	--font-sans: 'Hanken Grotesk Variable', 'Noto Sans Devanagari', 'Noto Sans Arabic', var(--cjk-sans), ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
 }
 
 /* Semantic tokens as Tailwind utilities (bg-surface, text-muted, border-line…). */
@@ -336,7 +336,7 @@
 	--font-serif: var(--font-sans);
 }
 :root[data-font='readable'] body {
-	--font-serif: 'Atkinson Hyperlegible Next Variable', 'Hanken Grotesk Variable', 'Noto Sans Devanagari', var(--cjk-sans), ui-sans-serif, system-ui, sans-serif;
+	--font-serif: 'Atkinson Hyperlegible Next Variable', 'Hanken Grotesk Variable', 'Noto Sans Devanagari', 'Noto Sans Arabic', var(--cjk-sans), ui-sans-serif, system-ui, sans-serif;
 	--font-sans: var(--font-serif);
 	--font-display: var(--font-serif);
 }
@@ -1389,13 +1389,28 @@ footer.site [aria-current] {
 :lang(zh) {
 	line-break: strict;
 }
-:lang(zh) :is(em, i, cite) {
-	font-style: normal;
+:lang(zh) * {
+	font-style: normal !important;
 }
 :lang(zh) :is(h1, h2, h3, h4, .page-head *) {
 	letter-spacing: 0;
 }
 .reading:lang(zh) {
+	line-height: calc(1.8 * var(--leading));
+}
+/* Arabic script joins its letters, so it takes no tracking anywhere, and
+   reads best a step larger with taller lines; Arabic has no italic. */
+:is(:lang(ar), :lang(fa)) * {
+	letter-spacing: 0 !important;
+}
+:is(:lang(ar), :lang(fa)) * {
+	font-style: normal !important;
+}
+:is(:lang(ar), :lang(fa)) :is(h1, h2, h3, h4) {
+	line-height: 1.5;
+}
+.reading:is(:lang(ar), :lang(fa)) {
+	font-size: calc(1.18rem * 1.1);
 	line-height: calc(1.8 * var(--leading));
 }
 /* Devanagari's headstroke and stacked vowel signs are denser per character
@@ -2573,8 +2588,17 @@ main > .block ~ .block {
 	font-weight: 600;
 	font-size: 3.6em;
 	line-height: 0.84;
-	margin: 0.08em 0.1em 0 0;
+	margin-block: 0.08em 0;
+	margin-inline: 0 0.1em;
 	color: var(--accent);
+}
+/* Joined scripts (Arabic) and Han have no drop capital: a first letter cut
+   from its word breaks the joining or stands as a whole word. */
+.dropcap:is(:lang(ar), :lang(fa), :lang(zh), :lang(ja), :lang(ko)) > p:first-of-type::first-letter {
+	float: none;
+	font: inherit;
+	color: inherit;
+	margin: 0;
 }
 .reading-progress {
 	position: fixed;
@@ -2587,7 +2611,7 @@ main > .block ~ .block {
 .reading-left {
 	position: absolute;
 	top: 8px;
-	right: 12px;
+	inset-inline-end: 12px;
 	padding: 3px 10px;
 	border: 1px solid var(--line);
 	border-radius: 999px;
@@ -3161,7 +3185,7 @@ main > .block ~ .block {
 	margin: 4px 4px 14px;
 	padding: 16px 18px;
 	border: 1px solid var(--line);
-	border-left: 3px solid var(--accent);
+	border-inline-start: 3px solid var(--accent);
 	border-radius: var(--radius-sm);
 	background: var(--surface);
 }
@@ -3328,3 +3352,10 @@ main > .block ~ .block {
 	margin-inline-start: auto;
 }
 
+
+/* Arrows that point along the line of reading turn round in right-to-left
+   languages. */
+[dir='rtl'] .flip {
+	display: inline-block;
+	transform: scaleX(-1);
+}

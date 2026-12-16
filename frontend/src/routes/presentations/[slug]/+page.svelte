@@ -76,13 +76,13 @@
 		</section>
 		<div class="mt-4 flex items-center justify-between">
 			<button class="button ghost disabled:opacity-40" disabled={index === 0} onclick={() => index--}
-				>← {m.presentation_previous()}</button
+				><span class="flip">←</span> {m.presentation_previous()}</button
 			>
 			<span class="text-small text-muted">{m.presentation_slide_of({ number: index + 1, count: slides.length })}</span>
 			<button
 				class="button ghost disabled:opacity-40"
 				disabled={index === slides.length - 1}
-				onclick={() => index++}>{m.presentation_next()} →</button
+				onclick={() => index++}>{m.presentation_next()} <span class="flip">→</span></button
 			>
 		</div>
 		{#if showNotes && slide.notes}

@@ -55,11 +55,11 @@
 		{/each}
 	</div>
 	<div class="friend-nav">
-		<button type="button" class="button ghost" disabled={at === 0} onclick={() => go(at - 1)} aria-label={m.friend_mode_prev()}>←</button>
+		<button type="button" class="button ghost" disabled={at === 0} onclick={() => go(at - 1)} aria-label={m.friend_mode_prev()}><span class="flip">←</span></button>
 		<div class="friend-dots" aria-hidden="true">
 			{#each resource.sections as _, i (i)}<span class:on={i === at}></span>{/each}
 		</div>
-		<button type="button" class="button" disabled={at === total - 1} onclick={() => go(at + 1)} aria-label={m.friend_mode_next()}>→</button>
+		<button type="button" class="button" disabled={at === total - 1} onclick={() => go(at + 1)} aria-label={m.friend_mode_next()}><span class="flip">→</span></button>
 	</div>
 	<p class="friend-hint">{m.friend_mode_hint()}</p>
 </dialog>

@@ -213,8 +213,8 @@
 	}
 	.wall-answer {
 		margin-top: 0.75rem;
-		padding-left: 0.75rem;
-		border-left: 3px solid var(--accent);
+		padding-inline-start: 0.75rem;
+		border-inline-start: 3px solid var(--accent);
 	}
 	.wall-actions {
 		display: flex;

@@ -34,7 +34,7 @@
 		<h1 class="embed-title"><a href={SITE_URL + item.href} target="_blank" rel="noopener">{item.title}</a></h1>
 		{#if item.meta}<p class="embed-meta">{item.meta}</p>{/if}
 		{#if item.summary}<p class="embed-summary">{item.summary}</p>{/if}
-		<a class="button embed-cta" href={SITE_URL + item.href} target="_blank" rel="noopener">{cta} →</a>
+		<a class="button embed-cta" href={SITE_URL + item.href} target="_blank" rel="noopener">{cta} <span class="flip">→</span></a>
 	{:else}
 		<a href={SITE_URL + localizeHref('/')} target="_blank" rel="noopener">{m.site_tagline()}</a>
 	{/if}

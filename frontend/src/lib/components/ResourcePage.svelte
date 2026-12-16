@@ -175,7 +175,7 @@
 		place-items: center;
 		width: 1.8rem;
 		height: 1.8rem;
-		margin-right: 0.35rem;
+		margin-inline-end: 0.35rem;
 		border-radius: 999px;
 		background: var(--color-accent);
 		color: var(--color-accent-contrast);
@@ -187,7 +187,7 @@
 	.section .passage {
 		padding: 16px 18px;
 		border: 1px solid var(--color-line);
-		border-left: 3px solid var(--color-accent);
+		border-inline-start: 3px solid var(--color-accent);
 		border-radius: var(--radius-sm);
 		background: var(--color-surface);
 		font-size: 1.15rem;
