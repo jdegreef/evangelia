@@ -2,9 +2,6 @@
 
 
 # Swahili, being translated (claude/add-swahili)
-sw apologetics/library/sw/questions/miracles.md
-sw apologetics/library/sw/questions/natural-disasters.md
-sw apologetics/library/sw/questions/never-heard.md
 sw apologetics/library/sw/questions/old-testament-laws.md
 sw apologetics/library/sw/questions/old-testament-violence.md
 sw apologetics/library/sw/questions/only-one-way.md
