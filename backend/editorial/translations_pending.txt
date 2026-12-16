@@ -141,10 +141,6 @@ hi content/seed/guides/hi/whatsapp-and-social-media.md
 hi content/seed/guides/hi/write-your-3-minute-story.md
 hi learn/seed/30-day-sharing-challenge.hi.toml
 hi learn/seed/evangelism-in-acts.hi.toml
-hi learn/seed/first-steps.hi.toml
 hi learn/seed/gospel-of-john.hi.toml
-hi learn/seed/meet-jesus.hi.toml
-hi learn/seed/praying-for-friends.hi.toml
-hi learn/seed/psalms-for-hard-days.hi.toml
 hi learn/seed/sharing-your-faith.hi.toml
 hi learn/seed/the-resurrection.hi.toml
