@@ -12,7 +12,7 @@ Banyak orang Kristen yang bergumul dengan depresi juga merasa bersalah, seakan-a
 - **Bahkan nabi pun pernah putus asa.** Elia meminta Allah mengambil nyawanya, dan Allah mengirimkan makanan, istirahat dan perhatian yang lembut ([1 Raja-raja 19:4-8](owb:1KI.19.4-8)).
 - **Allah lembut terhadap yang lemah.** "Ia tidak akan mematahkan buluh yang sudah retak atau memadamkan sumbu yang nyalanya tinggal sedikit" ([Yesaya 42:3](owb:ISA.42.3)).
 - **Ia bersama Anda dalam kegelapan.** "Sekalipun jalanku melewati lembah yang paling gelap... engkau ada di sana bersamaku" ([Mazmur 23:4](owb:PSA.23.4)).
-- **Carilah bantuan.** Dokter, konselor dan obat dapat menjadi karunia Allah. Jika Anda berpikir untuk mengakhiri hidup Anda, hubungi layanan darurat setempat (di Indonesia, 112 atau 119) atau layanan krisis sekarang juga.
+- **Carilah bantuan.** Dokter, konselor dan obat dapat menjadi karunia Allah. Jika Anda berpikir untuk mengakhiri hidup Anda, hubungi layanan darurat setempat (di Indonesia, 112) atau layanan krisis sekarang juga.
 
 <!-- essay -->
 
