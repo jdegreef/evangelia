@@ -2,12 +2,6 @@
 
 
 # Swahili, being translated (claude/add-swahili)
-sw apologetics/library/sw/questions/age-of-the-earth.md
-sw apologetics/library/sw/questions/aliens.md
-sw apologetics/library/sw/questions/all-religions-same.md
-sw apologetics/library/sw/questions/animal-suffering.md
-sw apologetics/library/sw/questions/anxiety.md
-sw apologetics/library/sw/questions/apocrypha.md
 sw apologetics/library/sw/questions/apostles-martyrs.md
 sw apologetics/library/sw/questions/are-the-gospels-reliable.md
 sw apologetics/library/sw/questions/assurance.md
