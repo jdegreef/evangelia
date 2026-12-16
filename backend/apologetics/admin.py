@@ -65,6 +65,10 @@ ANSWERED_EMAIL = {
         "Pertanyaan Anda sudah dijawab",
         'Halo{name},\n\nTerima kasih telah mengirim pertanyaan Anda ke Evangelia:\n\n"{question}"\n\nKami sudah menulis jawabannya dan berharap jawaban ini menolong Anda:\n{url}\n\nJika masih ada pertanyaan lain, cukup balas email ini.\n\nEvangelia',
     ),
+    "sw": (
+        "Swali lako limejibiwa",
+        'Habari{name},\n\nAsante kwa kutuma swali lako kwa Evangelia:\n\n"{question}"\n\nTumeandika jibu na tunatumaini litakusaidia:\n{url}\n\nUkiwa na swali lingine, jibu barua pepe hii tu.\n\nEvangelia',
+    ),
 }
 
 

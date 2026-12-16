@@ -1,0 +1,71 @@
+kind = "plan"
+slug = "first-steps"
+language = "sw"
+title = "Hatua za kwanza: siku 10 kwa waumini wapya"
+summary = "Masomo kumi kwa yeyote aliyeanza hivi karibuni kumfuata Yesu: uhakika, maombi, Biblia, kanisa, ubatizo na kushiriki imani yako."
+audience = "new_believers"
+body = """
+Kama hivi karibuni umeweka tumaini lako kwa Yesu, karibu katika familia ya Mungu. Mpango huu unakupitisha katika misingi kumi ya maisha ya Kikristo, msingi mmoja kila siku.
+
+Soma kila sehemu polepole. Kisha omba kuhusu ulichosoma, kwa maneno yako mwenyewe. Kama unaweza, isome pamoja na Mkristo mwingine na mzungumze kuhusu hilo pamoja.
+"""
+
+[[days]]
+day = 1
+title = "Umesamehewa"
+passages = ["ROM.5.1-11"]
+note = "Kupitia Yesu tuna amani na Mungu. Amani hii haitegemei unavyojisikia leo, bali kile Kristo alichofanya alipokufa kwa ajili yetu tulipokuwa bado wenye dhambi."
+
+[[days]]
+day = 2
+title = "Wewe ni kiumbe kipya"
+passages = ["2CO.5.14-21"]
+note = "Mtu yeyote aliye katika Kristo ni sehemu ya uumbaji mpya. Mambo ya kale yamepita. Mshukuru Mungu kwa uzima mpya aliokupa, na kwa ujumbe wa upatanisho anaokupa sasa uushiriki."
+
+[[days]]
+day = 3
+title = "Hakuna kitu kinachoweza kukutenga"
+passages = ["ROM.8.28-39"]
+note = "Wokovu wako umeshikwa na Mungu, si kwa nguvu zako. Soma tena mistari ya 38 na 39 na uorodheshe vitu ambavyo Paulo anasema haviwezi kukutenga na upendo wa Mungu."
+
+[[days]]
+day = 4
+title = "Kujifunza kuomba"
+passages = ["MAT.6.5-15"]
+note = "Yesu anatufundisha kumwomba Mungu kama Baba yetu, kwa urahisi na kwa uaminifu. Leo omba Sala ya Bwana polepole, mstari mmoja baada ya mwingine, kwa maneno yako mwenyewe."
+
+[[days]]
+day = 5
+title = "Neno la Mungu"
+passages = ["PSA.119.1-16", "2TI.3.14-17"]
+note = "Maandiko yamevuviwa na Mungu na yanafaa kwa kufundisha na kulea. Chagua wakati na mahali pa kusoma Biblia kila siku. Anza na mojawapo ya Injili."
+
+[[days]]
+day = 6
+title = "Maisha pamoja"
+passages = ["ACT.2.36-47"]
+note = "Waumini wa kwanza walikutana pamoja, walijifunza kutoka kwa mitume, walikula pamoja na kuomba. Kumfuata Yesu hakukusudiwi kufanywa peke yako. Tafuta kanisa ambapo Biblia inafundishwa, na uende wiki hii."
+
+[[days]]
+day = 7
+title = "Ubatizo"
+passages = ["ROM.6.1-11", "ACT.8.26-40"]
+note = "Ubatizo ni picha ya kufa na kufufuka pamoja na Kristo, na ishara ya wazi ya kuwa mali yake. Kama hujabatizwa ukiwa muumini, zungumza na mchungaji kuhusu jambo hilo."
+
+[[days]]
+day = 8
+title = "Unapoanguka"
+passages = ["1JN.1.5-10", "1JN.2.1-2"]
+note = "Wakristo bado hutenda dhambi. Unapotenda dhambi, usijifiche: iungame kwa Mungu, aliye mwaminifu kusamehe. Yesu mwenyewe anazungumza na Baba kwa niaba yetu."
+
+[[days]]
+day = 9
+title = "Roho Mtakatifu"
+passages = ["GAL.5.13-26"]
+note = "Roho wa Mungu anaishi ndani ya kila muumini, naye anakuza tunda lake ndani yetu: upendo, furaha, amani na zaidi. Ni tunda lipi kati ya haya ungependa kuona likikua katika maisha yako? Mwombe Mungu akupe."
+
+[[days]]
+day = 10
+title = "Mwambie mtu"
+passages = ["MRK.5.1-20"]
+note = "Yesu alimtuma mtu aliyeponywa nyumbani kuwaambia watu wake yale ambayo Bwana alimtendea. Ni nani unayeweza kumwambia kuhusu imani yako mpya wiki hii? Kozi ya Evangelia \"Kushiriki imani yako\" inaweza kusaidia."

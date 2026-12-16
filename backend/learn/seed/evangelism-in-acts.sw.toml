@@ -1,0 +1,83 @@
+kind = "plan"
+slug = "evangelism-in-acts"
+language = "sw"
+title = "Uinjilisti katika Matendo: siku 12"
+summary = "Siku kumi na mbili, mazungumzo kumi na mawili halisi kutoka kitabu cha Matendo. Ona jinsi Wakristo wa kwanza walivyoshiriki habari njema, na upate mfano unaoweza kuufuata wiki hii."
+audience = "everyone"
+body = """
+Siku kumi na mbili, mazungumzo kumi na mawili halisi kutoka kitabu cha Matendo ya Mitume. Ona jinsi Wakristo wa kwanza walivyoshiriki habari njema na umati na mtu mmoja mmoja, marafiki na wageni, wenye mashaka na wanaotafuta. Kila siku, soma sehemu ya Biblia na maelezo, kisha ujibu swali lililo mwishoni.
+
+Mifumo utakayoiona: kumtegemea Roho, kuomba ujasiri, kuanza pale watu walipo, kuuliza maswali, kusimulia ulichokiona, kumweka Yesu aliyefufuka katikati, kualika jibu, na kuwakaribisha watu katika jumuiya. Ukimaliza, jaribu [changamoto ya siku 30 ya kushiriki imani](/sw/plans/30-day-sharing-challenge/) au [andika hadithi yako ya dakika 3](/sw/guides/write-your-3-minute-story/).
+"""
+
+[[days]]
+day = 1
+title = "Ahadi ya nguvu"
+passages = ["ACT.1.1-11"]
+note = "Kabla Yesu hajarudi mbinguni, hakuwapa wafuasi wake mkakati bali ahadi: \"Roho Mtakatifu atakapowajia, mtapokea nguvu, nanyi mtanishuhudia\" (1:8). Shahidi hahitaji kuwa mtaalamu, bali kusimulia tu alichokiona. Angalia miduara: Yerusalemu, Uyahudi, Samaria, miisho ya dunia. Inaanzia nyumbani. Ni nani walio katika Yerusalemu yako, watu walio karibu nawe zaidi?"
+
+[[days]]
+day = 2
+title = "Petro anahubiri kwa umati"
+passages = ["ACT.2.14-41"]
+note = "Wiki chache baada ya kumkana Yesu, Petro anasema kwa ujasiri. Ujumbe wake umejengwa juu ya ukweli mmoja: \"Ni Yesu huyu ambaye Mungu alimfufua, na kila mmoja wetu ni shahidi wa jambo hilo\" (2:32). Anawaalika watu kujibu, na karibu watu elfu tatu wanaamini. Nini kimebadilika katika maisha yako tangu ulipomjua Yesu?"
+
+[[days]]
+day = 3
+title = "Jumuiya inayovutia"
+passages = ["ACT.2.42-47"]
+note = "Kanisa la kwanza lilikula pamoja, liliomba, liliwatunza wenye shida na kukutana majumbani, na kila siku Bwana aliongeza watu katika kundi lao (2:47). Maisha yao pamoja yaliufanya ujumbe uaminike. Ungewezaje kumkaribisha mtu katika jumuiya yako ya Kikristo mwezi huu?"
+
+[[days]]
+day = 4
+title = "Ujasiri chini ya shinikizo"
+passages = ["ACT.4.1-31"]
+note = "Walipoamriwa waache kusema kuhusu Yesu, Petro na Yohana walijibu, \"Hatuwezi kunyamaza kuhusu mambo tuliyoyaona na kuyasikia\" (4:20). Kisha waliomba, si usalama, bali ujasiri. Leo omba sala ya 4:29 kwa ajili yako mwenyewe."
+
+[[days]]
+day = 5
+title = "Waumini wa kawaida, waliotawanyika"
+passages = ["ACT.8.1-8"]
+note = "Mateso yaliwatawanya waumini, na wale waliotawanyika walikwenda huku na huko wakihubiri habari njema (8:4). Mitume walibaki nyuma. Injili ilienea kupitia Wakristo wa kawaida. Mungu amekutawanya wapi: kazini, shuleni, mtaani kwako?"
+
+[[days]]
+day = 6
+title = "Filipo na afisa wa Ethiopia"
+passages = ["ACT.8.26-40"]
+note = "Filipo anamfuata Roho, anakimbia hadi kwenye gari la farasi na kuuliza swali rahisi: \"Je, unajua ni nini unachosoma?\" (8:30). Anaanza pale mtu huyo alipo, katika Isaya 53, na kumweleza habari njema kuhusu Yesu. Ni swali gani rahisi ungeweza kumuuliza mtu wiki hii?"
+
+[[days]]
+day = 7
+title = "Sauli anakutana na Yesu"
+passages = ["ACT.9.1-22"]
+note = "Adui mkubwa zaidi wa kanisa anakuwa mjumbe wake mkuu. Mungu pia alimtumia Anania, muumini wa kawaida aliyeogopa lakini akatii, na akamwita Sauli \"ndugu\". Je, kuna mtu uliyemkatia tamaa kwamba yuko mbali mno na Mungu?"
+
+[[days]]
+day = 8
+title = "Petro na Kornelio"
+passages = ["ACT.10.1-48"]
+note = "Ilimbidi Mungu abadilishe ubaguzi wa Petro kabla hajaweza kumfikia Kornelio, afisa wa jeshi la Kirumi. Petro alijifunza kwamba Mungu hampendelei mtu mmoja kuliko mwingine, bali katika kila taifa huwakubali wale wanaomcha (10:34-35). Je, kuna aina ya watu ambao unaona vigumu kushiriki nao imani yako?"
+
+[[days]]
+day = 9
+title = "Lidia kando ya mto"
+passages = ["ACT.16.11-15"]
+note = "Paulo anakaa chini na kikundi cha wanawake mahali pa kuomba na kuzungumza nao tu. \"Bwana aliufungua moyo wake ayatilie maanani maneno ya Paulo\" (16:14), na Lidia anafungua nyumba yake. Mshukuru Mungu kwamba yeye ndiye anayefungua mioyo, na umwombee mtu mmoja kwa jina."
+
+[[days]]
+day = 10
+title = "Mlinzi wa gereza usiku wa manane"
+passages = ["ACT.16.22-34"]
+note = "Wakiwa wamepigwa na kufungwa gerezani, Paulo na Sila wanaimba. Jinsi wanavyokabili mateso inaufungua moyo wa mlinzi wa gereza: \"Nifanye nini ili niokolewe?\" \"Mwamini Bwana Yesu, nawe utaokolewa\" (16:30-31). Jinsi unavyokabili magumu inawezaje kuwazungumzia wengine?"
+
+[[days]]
+day = 11
+title = "Paulo huko Athene"
+passages = ["ACT.17.16-34"]
+note = "Paulo anaanzia kwenye kile ambacho Waathene wanakijua tayari, madhabahu yao kwa mungu asiyejulikana na washairi wao wenyewe, kisha anaelekea kwa Muumba, kwa Yesu na kwa ufufuo. Wengine wanadhihaki, wengine wanataka kusikia zaidi, na wengine wanaamini. Ni nini ambacho marafiki zako tayari wanakijali kinachoweza kuwa mahali pa kuanzia?"
+
+[[days]]
+day = 12
+title = "Kusimulia hadithi yake mwenyewe"
+passages = ["ACT.26.1-29"]
+note = "Mbele ya Mfalme Agripa, Paulo anasimulia maisha yake ya zamani, jinsi alivyokutana na Yesu na kilichotokea tangu hapo. Kisha anaalika jibu: ombi lake ni kwamba kila mmoja anayemsikiliza awe kama yeye alivyo (26:29). Je, unaweza kusimulia hadithi yako kwa dakika tatu?"

@@ -1,0 +1,139 @@
+kind = "plan"
+slug = "gospel-of-john"
+language = "sw"
+title = "Injili ya Yohana katika siku 21"
+summary = "Sura moja kila siku katika Injili yote ya Yohana, pamoja na maelezo mafupi na swali, kwa yeyote anayetaka kujua Yesu ni nani."
+audience = "seekers"
+body = """
+Yohana anatuambia kwa nini aliandika Injili yake: ili wasomaji waamini kwamba Yesu ndiye Kristo, Mwana wa Mungu, na kwa kuamini wawe na uzima katika jina lake ([Yohana 20:31](owb:JHN.20.31)). Mpango huu unakupitisha katika kitabu chote kwa wiki tatu, sura moja kila siku.
+
+Huhitaji kuamini chochote ili kuanza. Soma kila sura kama ambavyo ungesoma habari za mtu yeyote wa ajabu. Kisha soma maelezo na ufikiri kuhusu swali. Ukitaka, mwombe Mungu, kama yupo, akuonyeshe kama haya ni kweli.
+
+Swali likitokea njiani, litafute katika sehemu yetu ya [Maswali](/sw/questions/). Ukimaliza, kozi kuhusu [ufufuo](/sw/courses/) inachunguza ushahidi wa tukio ambalo Injili ya Yohana inaelekea kwake.
+"""
+
+[[days]]
+day = 1
+title = "Neno alifanyika mwili"
+passages = ["JHN.1"]
+note = "Yohana anaanza kabla ya mwanzo, na Neno aliyekuwa pamoja na Mungu, naye alikuwa Mungu, na aliyefanyika mwanadamu. Unaposoma Injili yote, endelea kujiuliza: mtu huyu ni nani?"
+
+[[days]]
+day = 2
+title = "Maji kuwa divai"
+passages = ["JHN.2"]
+note = "Ishara ya kwanza ya Yesu ni katika harusi: anageuza maji kuwa divai bora kuliko zote. Kisha anasafisha hekalu. Matukio haya mawili yanasema nini kuhusu kile Yesu alichokuja kuleta?"
+
+[[days]]
+day = 3
+title = "Kuzaliwa kutoka juu"
+passages = ["JHN.3"]
+note = "Mwalimu aliyeheshimiwa anakuja kwa Yesu usiku, na Yesu anamwambia anahitaji kuzaliwa upya kabisa. Soma mstari wa 16 polepole. Unasema nini kuhusu upendo wa Mungu, na kuhusu wewe?"
+
+[[days]]
+day = 4
+title = "Maji ya uzima"
+passages = ["JHN.4"]
+note = "Yesu anazungumza na mwanamke Msamaria ambaye wengine walimkwepa. Anayajua maisha yake yote, naye anampa maji ya uzima. Wewe una kiu ya nini?"
+
+[[days]]
+day = 5
+title = "Je, unataka kuponywa?"
+passages = ["JHN.5"]
+note = "Yesu anamponya mtu aliyekuwa mgonjwa kwa miaka thelathini na minane, kisha anatoa madai ya kushangaza kuhusu uhusiano wake na Baba. Angalia anachosema kuhusu uzima na hukumu."
+
+[[days]]
+day = 6
+title = "Mkate wa uzima"
+passages = ["JHN.6"]
+note = "Baada ya kuwalisha watu elfu tano, Yesu anasema yeye mwenyewe ndiye mkate wa uzima. Wengi wanaondoka. Petro anauliza wangeweza kwenda wapi kwingine. Wewe ungejibuje?"
+
+[[days]]
+day = 7
+title = "Yeye ni nani?"
+passages = ["JHN.7"]
+note = "Katika sikukuu huko Yerusalemu, watu wanabishana kuhusu Yesu. Wengine wanasema ni mtu mwema, wengine kwamba anawadanganya watu. Yesu anamkaribisha yeyote mwenye kiu aje kwake anywe."
+
+[[days]]
+day = 8
+title = "Nuru ya ulimwengu"
+passages = ["JHN.8"]
+note = "Yesu anamlinda mwanamke aliyefumaniwa katika uzinzi, kisha anajiita nuru ya ulimwengu. Mwishoni anasema, kabla Abrahamu hajakuwepo, mimi niko. Unafikiri kwa nini umati uliitikia kwa nguvu hivyo?"
+
+[[days]]
+day = 9
+title = "Nilikuwa kipofu, sasa naona"
+passages = ["JHN.9"]
+note = "Yesu anamponya mtu aliyezaliwa kipofu. Mtu huyo hana majibu yote, lakini anajua kilichomtokea. Kuna tofauti gani kati ya kuona kwa macho na kuona Yesu ni nani?"
+
+[[days]]
+day = 10
+title = "Mchungaji mwema"
+passages = ["JHN.10"]
+note = "Yesu anajiita mchungaji mwema anayeutoa uhai wake kwa ajili ya kondoo. Anawajua kondoo wake, nao wanaijua sauti yake. Yesu ni kiongozi wa aina gani?"
+
+[[days]]
+day = 11
+title = "Ufufuo na uzima"
+passages = ["JHN.11"]
+note = "Lazaro, rafiki wa Yesu, anakufa. Yesu analia, kisha anamfufua kutoka kwa wafu. Anamuuliza Martha swali ambalo anamuuliza kila msomaji pia: je, unaamini hili?"
+
+[[days]]
+day = 12
+title = "Saa imefika"
+passages = ["JHN.12"]
+note = "Yesu anaingia Yerusalemu kama mfalme, akiwa amepanda mwana-punda. Anasema punje ya ngano lazima ife ili izae matunda. Unafikiri anamaanisha nini?"
+
+[[days]]
+day = 13
+title = "Aliwaosha miguu"
+passages = ["JHN.13"]
+note = "Usiku wake wa mwisho, Yesu anafanya kazi ya mtumishi na kuwaosha wanafunzi wake miguu, hata yule atakayemsaliti. Hili linaonyesha nini kuhusu Mungu?"
+
+[[days]]
+day = 14
+title = "Njia, kweli na uzima"
+passages = ["JHN.14"]
+note = "Yesu anawafariji marafiki zake wenye wasiwasi: anakwenda kuwaandalia mahali. Anasema yeye ndiye njia, kweli na uzima, na anaahidi Roho Mtakatifu. Ni maneno yake yapi unayoyahitaji zaidi leo?"
+
+[[days]]
+day = 15
+title = "Mzabibu na matawi"
+passages = ["JHN.15"]
+note = "Yesu anasema yeye ni mzabibu na wafuasi wake ni matawi. Uzima na matunda vinatokana na kubaki umeunganika naye. Anawaita marafiki, si watumishi."
+
+[[days]]
+day = 16
+title = "Nimeushinda ulimwengu"
+passages = ["JHN.16"]
+note = "Yesu anasema wazi kwamba wafuasi wake watakabili taabu na huzuni. Lakini anaahidi kwamba huzuni yao itageuka kuwa furaha, na kwamba yeye ameushinda ulimwengu."
+
+[[days]]
+day = 17
+title = "Yesu anatuombea"
+passages = ["JHN.17"]
+note = "Kabla ya kukamatwa, Yesu anawaombea wanafunzi wake, na kila mtu atakayeamini kupitia ujumbe wao. Hilo linajumuisha watu wanaosoma leo. Anamwomba Baba nini?"
+
+[[days]]
+day = 18
+title = "Akamatwa na kukanwa"
+passages = ["JHN.18"]
+note = "Yesu anakamatwa na kuhojiwa. Petro, aliyeahidi kufa kwa ajili yake, anakana kumjua mara tatu. Pilato anauliza, kweli ni nini? Angalia nani hasa ana mamlaka."
+
+[[days]]
+day = 19
+title = "Imekwisha"
+passages = ["JHN.19"]
+note = "Yesu anasulubishwa. Neno lake la mwisho katika Yohana ni kwamba kazi yake imekwisha. Kwa nini ilimbidi afe? Soma polepole, na ukumbuke kwamba alifanya hivi kwa hiari, kwa ajili ya watu kama sisi."
+
+[[days]]
+day = 20
+title = "Amefufuka"
+passages = ["JHN.20"]
+note = "Maria analikuta kaburi tupu, kisha anakutana na Yesu mwenyewe. Tomaso ana mashaka mpaka anapoona, kisha anaabudu. Mwishoni, Yohana anatuambia kwa nini aliandika kitabu hiki. Soma mstari wa 31 na ujiulize unamaanisha nini kwako."
+
+[[days]]
+day = 21
+title = "Je, unanipenda?"
+passages = ["JHN.21"]
+note = "Yesu aliyefufuka anawapikia marafiki zake kifungua kinywa, na kwa upole anamrejesha Petro, aliyekuwa amemkana. Mara tatu anauliza, je, unanipenda? Kisha anasema, nifuate. Yesu anakuuliza wewe vivyo hivyo."

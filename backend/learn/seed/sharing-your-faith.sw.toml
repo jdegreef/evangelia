@@ -1,0 +1,456 @@
+kind = "course"
+slug = "sharing-your-faith"
+language = "sw"
+title = "Kushiriki imani yako"
+summary = "Masomo manane mafupi kuhusu kuwaambia wengine habari za Yesu: ujumbe, hadithi yako, maombi, maswali mazuri, maswali magumu, watu tofauti na kualika jibu."
+level = "beginner"
+passages = ["MAT.28.18-20", "1PE.3.15-16"]
+body = """
+Wakristo wengi wanataka kuwaambia wengine kuhusu Yesu, na wengi wetu tunahisi hatujui jinsi gani. Kozi hii ni kwa ajili yako kama umewahi kufikiri, *Nisingejua la kusema.*
+
+Katika masomo manane utajifunza ujumbe wa injili kwa maneno rahisi, jinsi ya kusimulia hadithi yako mwenyewe, jinsi ya kuwaombea watu kwa majina, jinsi ya kuanzisha mazungumzo, jinsi ya kujibu maswali magumu kwa upole, jinsi ya kuzungumza na familia, wafanyakazi wenzako na marafiki wa imani nyingine, na jinsi ya kumkaribisha mtu kujibu.
+
+Kila somo linachukua kama dakika kumi na tano. Soma sehemu za Biblia, pitia somo, kisha ujibu maswali machache. Ingia kwa akaunti yako ya Open Word Bible ili kuhifadhi maendeleo yako na kupokea cheti utakapomaliza.
+
+Huhitaji kuwa mtaalamu. Wanafunzi wa kwanza walikuwa wavuvi. Walichokuwa nacho ni Yesu, na hadithi ya kusimulia.
+"""
+
+[[lessons]]
+slug = "why-share"
+title = "Kwa nini kushiriki imani?"
+summary = "Yesu anawatuma watu wake, na upendo kwa wengine unatusukuma kusema."
+minutes = 12
+passages = ["MAT.28.18-20", "2CO.5.14-20", "ROM.10.13-15"]
+body = """
+## Yesu anatutuma
+
+Baada ya ufufuo wake, Yesu aliwakusanya wanafunzi wake na kuwaambia kwamba mamlaka yote mbinguni na duniani yamepewa yeye. Kwa mamlaka hayo aliwatuma: nendeni mkawafanye watu wa mataifa yote kuwa wanafunzi, mkiwabatiza na kuwafundisha kutii kila kitu alichowaamuru. Naye aliahidi kuwa pamoja nao siku zote (Mathayo 28:18–20).
+
+Agizo hilo halikuwa kwa wale kumi na mmoja peke yao. Linapita katika kila kizazi cha wafuasi wake. Kama wewe ni mali ya Yesu, umetumwa.
+
+## Upendo unatusukuma
+
+Paulo anaandika, "Ni upendo wa Kristo unaotusukuma" (2 Wakorintho 5:14). Alikuwa adui wa kanisa, na Mungu akampatanisha naye. Sasa anajiita balozi: mtu anayebeba ujumbe kutoka kwa mfalme.
+
+Tunashiriki injili kwa sababu tumeipokea. Kama ungepata dawa ya ugonjwa unaowaua marafiki zako, usingeificha.
+
+## Lazima mtu aseme
+
+Paulo anauliza mfululizo rahisi wa maswali katika Warumi 10: watu watamwitaje mtu ambaye hawajamwamini? Watamwaminije mtu ambaye hawajawahi kumsikia? Watasikiaje bila mtu wa kuwaambia?
+
+Mungu angeweza kuchagua njia yoyote ya kueneza habari hii. Aliwachagua watu. Mtu alikuambia wewe, au aliandika ulichosoma. Sasa ni zamu yako.
+
+## Si peke yetu, si kwa nguvu zetu wenyewe
+
+Kushiriki imani yako si kazi ya kuuza bidhaa, na matokeo hayakutegemei wewe. Mungu ndiye anayefungua mioyo. Sehemu yetu ni kuwa waaminifu: kuishi, kuomba na kusema. Sehemu inayobaki ya kozi hii itakusaidia katika kila moja ya mambo hayo.
+
+**Wiki hii:** andika majina ya watu watatu hadi watano katika maisha yako ambao bado hawamfuati Yesu. Utaitumia orodha hii katika masomo yanayofuata.
+"""
+
+[[lessons.questions]]
+prompt = "Katika Mathayo 28, Yesu anawatuma wanafunzi wake kwa msingi gani?"
+choices = ["Mafunzo na uzoefu wao", "Mamlaka yote mbinguni na duniani aliyopewa yeye", "Kibali cha viongozi wa dini"]
+answer = 1
+explanation = "Yesu anaanza na mamlaka yake mwenyewe, na kumalizia kwa ahadi ya kuwa pamoja nao siku zote."
+
+[[lessons.questions]]
+prompt = "Katika 2 Wakorintho 5, Paulo anajiita yeye na waumini wengine nini?"
+choices = ["Mahakimu", "Mabalozi wa Kristo", "Wanafalsafa"]
+answer = 1
+explanation = "Balozi hubeba ujumbe kutoka kwa mfalme. Ujumbe huo ni: mpatanishwe na Mungu."
+
+[[lessons.questions]]
+prompt = "Ni nani anayemfanya mtu amwamini Yesu?"
+choices = ["Mungu, anayefungua mioyo; sisi tunakuwa waaminifu kusema", "Sisi, kama hoja zetu ni nzuri vya kutosha", "Hakuna: ni suala la bahati"]
+answer = 0
+explanation = "Sisi tunapanda na kumwagilia; Mungu ndiye anayekuza (1 Wakorintho 3:6–7). Hilo hutuweka huru kutoka kwa shinikizo."
+
+[[lessons]]
+slug = "the-message"
+title = "Ujumbe kwa maneno manne"
+summary = "Mungu, dhambi, Yesu, jibu: injili unayoweza kuieleza kwenye kipande cha karatasi."
+minutes = 15
+passages = ["1CO.15.1-8", "ROM.3.21-26", "ROM.6.23", "EPH.2.8-10"]
+body = """
+Kabla hujaweza kushiriki injili, unahitaji kuweza kusema ni nini. Paulo aliifupisha kama "jambo la kwanza na kuu": Kristo alikufa kwa ajili ya dhambi zetu kama Maandiko yalivyosema, alizikwa, alifufuliwa siku ya tatu, na aliwatokea mashahidi wengi (1 Wakorintho 15:3–8).
+
+Njia moja rahisi ya kukumbuka hadithi nzima ni kwa maneno manne.
+
+## 1. Mungu
+
+Mungu alituumba sisi na kila kitu kilichopo. Yeye ni mwema, mtakatifu na mwenye haki, naye alituumba ili tumjue na kuishi katika upendo wake. Sisi ni mali yake.
+
+## 2. Dhambi
+
+Tumemgeuzia Mungu kisogo. Kila mmoja wetu ameshika njia yake mwenyewe. Kama Paulo anavyosema, "Wote wametenda dhambi, na wote wanaukosa utukufu wa Mungu" (Warumi 3:23). Dhambi si tabia mbaya tu; ni uhusiano uliovunjika. Matokeo yake ni kifo na kutengwa na Mungu (Warumi 6:23).
+
+## 3. Yesu
+
+Mungu hakutuacha hapo. Alimtuma Mwanawe. Yesu aliishi maisha tuliyopaswa kuishi, alikufa msalabani mahali petu, akibeba dhambi zetu, na akafufuka kutoka kwa wafu. Kwa sababu yake, Mungu anaweza kuwa mwenye haki na wakati huo huo kuwa yule anayesamehe (Warumi 3:26).
+
+## 4. Jibu
+
+Wokovu ni zawadi, unaopokelewa kwa neema kupitia imani, si kwa kustahili kupitia matendo mema (Waefeso 2:8–9). Mungu anamwita kila mtu ageuke kutoka dhambini (atubu) na amwamini Yesu kama Mwokozi na Bwana. Yeyote anayefanya hivyo anasamehewa, anafanywa mpya na kuletwa katika familia ya Mungu.
+
+## Mazoezi
+
+Jaribu kusema mambo hayo manne kwa sauti kwa dakika mbili, kwa maneno yako mwenyewe. Yachore kama picha nne rahisi kama inasaidia: taji au jua (Mungu), pengo (dhambi), msalaba unaoziba pengo (Yesu), na mtu anayevuka (jibu).
+
+Mweke Yesu katikati. Watu wanaweza kubishana kuhusu mambo mengi; kiini cha ujumbe wetu ni mtu, aliyekufa na kufufuka.
+
+Ukiwa tayari kumwongoza mtu katika ujumbe huu, tumia mojawapo ya maelezo rahisi ya Evangelia: [Njia ya Warumi](/sw/share/romans-road/), [hadithi kubwa](/sw/share/the-big-story/) au [Yohana 3:16](/sw/share/john-3-16/). Kila moja linaweza kutumwa kama kadi kwenye WhatsApp.
+"""
+
+[[lessons.questions]]
+prompt = "Kwa mujibu wa 1 Wakorintho 15, \"jambo la kwanza na kuu\" ni lipi?"
+choices = ["Kwamba Kristo alikufa kwa ajili ya dhambi zetu, alizikwa, alifufuka siku ya tatu na aliwatokea mashahidi", "Kwamba tushike Sabato", "Kwamba tujiunge na kanisa kabla ya kuamini"]
+answer = 0
+explanation = "Muhtasari wa Paulo umejengwa juu ya kifo na ufufuo wa Yesu."
+
+[[lessons.questions]]
+prompt = "Warumi 6:23 inasema zawadi ya Mungu ni nini?"
+choices = ["Utajiri na afya", "Uzima wa milele katika Kristo Yesu Bwana wetu", "Maisha marefu duniani"]
+answer = 1
+explanation = "Ujira ambao dhambi hulipa ni kifo, lakini zawadi ya bure ya Mungu ni uzima wa milele katika Kristo Yesu."
+
+[[lessons.questions]]
+prompt = "Kwa mujibu wa Waefeso 2:8–9, mtu anaokolewaje?"
+choices = ["Kwa kufanya matendo mema mengi kuliko mabaya", "Kwa neema kupitia imani, kama zawadi ya Mungu", "Kwa kuzaliwa katika familia ya Kikristo"]
+answer = 1
+explanation = "Wokovu hautokani na sisi wenyewe wala matendo yetu, ili mtu yeyote asijisifu. Matendo mema hufuata kama matunda (mstari wa 10)."
+
+[[lessons]]
+slug = "your-story"
+title = "Kusimulia hadithi yako mwenyewe"
+summary = "Jinsi ya kusimulia kwa dakika tatu yale ambayo Yesu amekutendea."
+minutes = 15
+passages = ["ACT.26.1-29", "MRK.5.18-20", "1PE.3.15-16"]
+body = """
+Yesu alipomponya yule mtu wa nchi ya Wagerasi, mtu huyo alimsihi aende pamoja naye. Yesu alikataa: "Nenda nyumbani kwa watu wako, ukawajulishe yote ambayo Bwana amekutendea" (Marko 5:19). Hakuhitaji shahada ya theolojia. Alikuwa na hadithi.
+
+Hadithi yako ni mojawapo ya njia za kawaida zaidi za kuzungumza kuhusu Yesu. Watu wanaweza kubishana na wazo; ni vigumu zaidi kubishana na kilichokutokea.
+
+## Muundo rahisi
+
+Paulo aliposimama mbele ya Mfalme Agripa (Matendo 26), alisimulia hadithi yake katika sehemu tatu. Unaweza kutumia muundo huo huo:
+
+1. **Kabla:** maisha yako yalikuwaje, ulikuwa ukitafuta nini au ukitegemea nini.
+2. **Jinsi gani:** jinsi ulivyofika kumwamini Yesu. Mungu alimtumia nani au nini.
+3. **Baada:** nini ni tofauti sasa. Kuwa mkweli: si "matatizo yangu yote yalitoweka," bali Yesu ana maana gani kwako leo.
+
+Kama ulimwamini Yesu ukiwa mtoto, sehemu yako ya "kabla" inaweza kuwa fupi. Hiyo ni sawa. Badala yake zungumza kuhusu wakati imani yako ilipokuwa yako mwenyewe, au wakati Yesu alipokupitisha katika jambo gumu.
+
+## Vidokezo kadhaa
+
+- **Iweke kama dakika tatu.** Unaweza kusema zaidi kila wakati wakiuliza.
+- **Mfanye Yesu kuwa shujaa.** Hadithi yako inaelekeza kwake, si kwako.
+- **Epuka maneno ya kanisani.** Maneno kama "kuokoka," "kuzaliwa mara ya pili" au "kutakaswa" huenda hayana maana yoyote kwa rafiki yako. Sema unachomaanisha kwa maneno ya kila siku.
+- **Kuwa mkweli.** Usitie chumvi. Hadithi ya kweli ya kawaida ni bora kuliko ya kusisimua isiyo ya kweli kabisa.
+- **Malizia kwa daraja.** Kwa mfano: "Je, jambo kama hilo limewahi kukutokea?" au "Wewe uko wapi katika mambo haya?"
+
+## Mazoezi
+
+Andika hadithi yako kwa takriban maneno 300, ukitumia kabla, jinsi gani na baada. Kisha msimulie rafiki Mkristo na umuulize nini kilikuwa wazi na nini kilichanganya.
+
+Petro anatuambia tuwe tayari kutoa sababu ya tumaini lililo ndani yetu, kwa upole na heshima (1 Petro 3:15–16). Hadithi yako ni sehemu ya sababu hiyo.
+"""
+
+[[lessons.questions]]
+prompt = "Katika Marko 5, Yesu alimwambia yule mtu aliyeponywa afanye nini?"
+choices = ["Amfuate hadi mji unaofuata", "Aende nyumbani akawaambie marafiki zake mambo makuu ambayo Bwana alimtendea", "Alifiche jambo hilo kwa kila mtu"]
+answer = 1
+explanation = "Yesu alimtuma nyumbani akiwa na hadithi ya kusimulia, na mtu huyo aliisimulia kote katika Dekapoli."
+
+[[lessons.questions]]
+prompt = "Ni muundo upi rahisi wa sehemu tatu kwa hadithi yako?"
+choices = ["Kabla, jinsi gani, baada", "Tatizo, hoja, hitimisho", "Zamani, sasa na baadaye ya kanisa"]
+answer = 0
+explanation = "Kabla hujamwamini Yesu, jinsi ulivyofika kumwamini, na nini ni tofauti baadaye."
+
+[[lessons.questions]]
+prompt = "Nani anapaswa kuwa shujaa wa hadithi yako?"
+choices = ["Wewe", "Mtu aliyekuleta kanisani", "Yesu"]
+answer = 2
+explanation = "Hadithi yako ni kiashiria kinachoelekeza kwa Yesu."
+
+[[lessons]]
+slug = "prayer-and-the-spirit"
+title = "Maombi na Roho Mtakatifu"
+summary = "Waombee watu kwa majina, na umtegemee Roho anayekutangulia."
+minutes = 12
+passages = ["COL.4.2-6", "JHN.16.7-11", "ACT.1.8", "1TI.2.1-6"]
+body = """
+## Zungumza na Mungu kuhusu watu kabla ya kuzungumza na watu kuhusu Mungu
+
+Paulo aliwaomba Wakolosai waombe kwamba Mungu afungue mlango kwa ajili ya ujumbe, na kwamba yeye auweke wazi (Wakolosai 4:3–4). Uinjilisti huanza katika maombi.
+
+Chukua orodha ya majina uliyoandika katika somo la 1. Mwombee kila mtu, kwa jina, kila siku wiki hii. Mambo kadhaa ya kuomba:
+
+- Kwamba Mungu amvute kwake (Yohana 6:44).
+- Kwamba aone hitaji lake, na amwone Yesu waziwazi.
+- Kwamba Mungu akupe nafasi, na ujasiri wa kuzitumia.
+- Kwa ajili ya mahitaji yake ya kila siku: kazi, afya, familia. Kisha umuulize mambo hayo yanakwendaje.
+
+## Roho anakutangulia
+
+Yesu aliwaambia wanafunzi wake kwamba Roho Mtakatifu atakapokuja, atauthibitishia ulimwengu kuhusu dhambi, haki na hukumu (Yohana 16:8). Hiyo si kazi yetu. Hatuwezi kumfanya mtu yeyote ahisi hitaji lake la Mungu; Roho anaweza.
+
+Kabla ya kupaa, Yesu aliahidi: "Roho Mtakatifu atakapowajia, mtapokea nguvu, nanyi mtanishuhudia" (Matendo 1:8). Roho yule yule aliyemfufua Yesu anaishi ndani ya kila muumini. Huendi peke yako.
+
+## Kusikiliza unapoendelea
+
+Mwombe Mungu mchana kutwa akuonyeshe ni nani ambaye tayari anafanya kazi ndani yake. Mara nyingi ni rafiki anayeuliza swali kuhusu mwisho wako wa wiki, mfanyakazi mwenzako anayepitia wakati mgumu, au jirani anayetaja msiba. Watambue.
+
+## Kuomba pamoja na watu
+
+Mojawapo ya mambo rahisi na yenye nguvu zaidi unayoweza kufanya ni kujitolea kumwombea mtu, papo hapo. "Pole sana kwa unayopitia. Naweza kukuombea?" Watu wachache husema hapana, na wengi huguswa kwamba mtu alijali. Ifanye fupi na rahisi, na ufuatilie baadaye: "Mama yako anaendeleaje?"
+
+**Wiki hii:** waombee kila siku watu walio kwenye orodha yako, na ujitolee kumwombea mtu mmoja ana kwa ana.
+"""
+
+[[lessons.questions]]
+prompt = "Paulo aliwaomba Wakolosai waombe nini?"
+choices = ["Kwamba Mungu afungue mlango kwa ajili ya ujumbe na auweke wazi", "Kwamba ashinde kila mjadala", "Kwamba mateso yakome"]
+answer = 0
+explanation = "Wakolosai 4:3–4. Paulo alitegemea maombi, si mbinu."
+
+[[lessons.questions]]
+prompt = "Kwa mujibu wa Yohana 16, ni nani anayeuthibitishia ulimwengu kuhusu dhambi?"
+choices = ["Mhubiri", "Roho Mtakatifu", "Serikali"]
+answer = 1
+explanation = "Kazi hiyo ni ya Roho. Sehemu yetu ni kusema na kupenda."
+
+[[lessons.questions]]
+prompt = "Ni njia ipi rahisi ya kuanza kuomba pamoja na mtu?"
+choices = ["Kusubiri mpaka aje kanisani", "Kujitolea kumwombea papo hapo anaposhiriki hitaji", "Kuwaombea watu faraghani tu"]
+answer = 1
+explanation = "Sala fupi wakati huo huo huonyesha kujali, na hufungua mlango kwa zaidi."
+
+[[lessons]]
+slug = "starting-conversations"
+title = "Kuanzisha mazungumzo"
+summary = "Jifunze kutoka jinsi Yesu alivyozungumza na mwanamke kisimani: tambua, uliza, sikiliza."
+minutes = 15
+passages = ["JHN.4.1-42", "COL.4.5-6"]
+body = """
+Wakristo wengi hukwama si kwenye cha kusema kuhusu Yesu, bali jinsi ya kufika hapo. Mazungumzo ya Yesu na mwanamke Msamaria katika Yohana 4 ni mfano.
+
+## Yesu alianza na jambo la kawaida
+
+Alikuwa amechoka na mwenye kiu, naye akaomba maji ya kunywa (Yohana 4:7). Alivuka mipaka ya kijamii ili kufanya hivyo: Wayahudi waliwaepuka Wasamaria, na wanaume kwa kawaida hawakuzungumza hadharani na wanawake wasiowajua. Alianza na wakati waliokuwa nao pamoja.
+
+Unaweza kufanya hivyo hivyo. Uliza kuhusu siku ya mtu, kazi yake, familia yake, anachosoma au kutazama. Wajali watu, si kufika tu kwenye "hoja."
+
+## Alitoka kwenye jambo la kawaida hadi la kiroho
+
+Kutoka kwenye maji, Yesu alielekea kwenye "maji ya uzima" (mstari wa 10). Alitumia kilichokuwa mbele yao kuelekeza kwenye jambo la ndani zaidi. Tafuta madaraja ya kawaida:
+
+- Baada ya kusikia kuhusu wiki ngumu: "Unawezaje kuendelea mambo yanapokuwa hivyo?"
+- Mtu anapotaja msiba: "Unafikiri nini hutokea tunapokufa?"
+- Wanapouliza kuhusu mwisho wako wa wiki: taja kanisa, na ulichosikia huko.
+
+## Aliuliza maswali na kusikiliza
+
+Yesu alimwacha mwanamke yule azungumze, naye akajibu pingamizi zake. Maswali mazuri huwafungua watu. Baadhi ya kujaribu:
+
+- "Je, una imani yoyote ya kiroho?"
+- "Unafikiri Yesu alikuwa nani?"
+- "Kama ungeweza kumuuliza Mungu swali moja, lingekuwa lipi?"
+- "Ni nini kingehitaji kuwa kweli ili ufikirie kumfuata Yesu?"
+
+Kisha sikiliza. Sikiliza kweli. Utajifunza kile kilicho muhimu kwao, na kupata haki ya kusema.
+
+## Alizungumza kwa uaminifu kuhusu maisha yake, na kuhusu yeye mwenyewe
+
+Yesu kwa upole aliyagusa maisha yake (mistari ya 16–18), kisha akamwambia waziwazi yeye ni nani: Masihi (mstari wa 26). Baada ya muda, mazungumzo yanahitaji kufika kwa Yesu mwenyewe.
+
+## Maneno yako yawe ya neema
+
+Paulo anasema tutumie vizuri kila nafasi, na mazungumzo yetu yawe siku zote "ya upole na ya kupendeza, yamekolezwa kwa chumvi" (Wakolosai 4:5–6). Ya wema, ya kuvutia, ya kweli.
+
+**Wiki hii:** muulize mtu mmoja aliye kwenye orodha yako mojawapo ya maswali hapo juu, na usikilize.
+"""
+
+[[lessons.questions]]
+prompt = "Yesu alianzaje mazungumzo yake na mwanamke Msamaria?"
+choices = ["Kwa kumwambia kwamba yeye ni mwenye dhambi", "Kwa kumwomba maji ya kunywa", "Kwa kunukuu sheria ya Musa"]
+answer = 1
+explanation = "Alianza na wakati wa kawaida walioushiriki, na akavuka vizuizi vya kijamii ili kufanya hivyo."
+
+[[lessons.questions]]
+prompt = "Yesu alitumia nini kama daraja kwa mambo ya kiroho?"
+choices = ["Maji, yaliyogeuka kuwa \"maji ya uzima\"", "Hali ya hewa", "Muujiza wa mikate"]
+answer = 0
+explanation = "Alitoka kwenye maji ya kisimani hadi kwenye maji ya uzima anayoyatoa."
+
+[[lessons.questions]]
+prompt = "Kwa mujibu wa Wakolosai 4:6, mazungumzo yetu yanapaswa kuwa ya namna gani?"
+choices = ["Ya werevu na ya kushinda kila bishano", "Ya upole na yamekolezwa kwa chumvi", "Mafupi na ya moja kwa moja"]
+answer = 1
+explanation = "Ya wema na ya kuvutia, ili tujue jinsi ya kumjibu kila mtu."
+
+[[lessons]]
+slug = "hard-questions"
+title = "Kujibu maswali magumu"
+summary = "Upole, heshima, uaminifu, na kuelekeza tena kwa Yesu."
+minutes = 15
+passages = ["1PE.3.15-16", "2TI.2.24-26", "ACT.17.16-34", "JUD.1.22"]
+body = """
+Mapema au baadaye, mtu atauliza swali gumu. Vipi kuhusu mateso? Vipi kuhusu dini nyingine? Je, Biblia haijajaa makosa? Unajuaje kwamba Yesu alifufuka kutoka kwa wafu?
+
+## Kuwa tayari, na kuwa mpole
+
+Petro anaandika: kuweni tayari siku zote kutoa sababu ya tumaini lililo ndani yenu, lakini fanyeni hivyo kwa upole na heshima (1 Petro 3:15–16). Nusu zote mbili ni muhimu. Jibu la kweli linalotolewa kwa dharau si jibu la Kikristo.
+
+Paulo anamwambia Timotheo kwamba mtumishi wa Bwana hapaswi kuwa mgomvi, bali mwema kwa kila mtu, akiwasahihisha wapinzani kwa uvumilivu na upole (2 Timotheo 2:24–25). Lengo si kushinda bishano bali kumpata mtu.
+
+## Uliza ni nini kilicho nyuma ya swali
+
+Maswali mengine ni ya kiakili; mengine yanatoka kwenye maumivu. "Mungu mwema anawezaje kuruhusu mateso?" huenda inamaanisha "Kwa nini mtoto wangu alikufa?" Uliza: "Hilo ni swali kubwa. Ni nini kinakufanya uulize?" Kisha usikilize. Jibu linaweza kuongoza kila kitu utakachosema.
+
+## Ni sawa kusema "Sijui"
+
+Huhitaji kuwa na kila jibu. Sema: "Hilo ni swali zuri. Sijui, lakini ningependa kujua. Tunaweza kulizungumzia tena wiki ijayo?" Kisha fanya utafiti wako. Sehemu ya Maswali ya Evangelia ni mahali pa kuanzia.
+
+## Elekeza tena kwa Yesu
+
+Maswali mengi mwishowe yanarudi kwenye swali moja: Yesu ni nani, na je, alifufuka kutoka kwa wafu? Kama Yesu alifufuka, yeye ndiye aliyesema alikuwa, na hilo linabadilisha jinsi tunavyokabili kila swali lingine. Huko Athene, Paulo aliongea na wanafalsafa kwa namna waliyoielewa, lakini alimalizia na ufufuo (Matendo 17:31).
+
+## Maswali matatu ya kawaida, kwa ufupi
+
+- **"Je, dini zote si sawa?"** Zinatoa madai tofauti kabisa kuhusu Mungu, dhambi na wokovu. Dai la Yesu ni la kipekee: kwamba Mungu mwenyewe alikuja kutuokoa, kwa neema, si kwa juhudi zetu.
+- **"Kwa nini kuna mateso?"** Biblia haiyafichi. Mungu aliingia katika mateso yetu ndani ya Yesu na anaahidi kuyakomesha. Msalaba unaonyesha kwamba hayuko mbali.
+- **"Je, naweza kuiamini Biblia?"** Tuna nakala za kale za Agano Jipya nyingi zaidi kuliko za kazi nyingine za kale, na habari zake kuhusu Yesu ziliandikwa wakati watu walioshuhudia matukio hayo bado walikuwa hai.
+
+Wahurumieni wale wanaositasita (Yuda 22). Shaka si mwisho wa imani; mara nyingi ni njia ya kuifikia.
+"""
+
+[[lessons.questions]]
+prompt = "Katika 1 Petro 3:15–16, tunapaswa kutoaje sababu ya tumaini letu?"
+choices = ["Kwa sauti kubwa na kwa kujiamini", "Kwa upole na heshima", "Ikiwa tu sisi ni wachungaji"]
+answer = 1
+explanation = "Petro anaunganisha kuwa tayari na upole na heshima."
+
+[[lessons.questions]]
+prompt = "Ni jibu gani la kwanza zuri kwa swali gumu?"
+choices = ["Kutoa jibu refu mara moja", "Kuuliza ni nini kilicho nyuma ya swali, na kusikiliza", "Kubadilisha mada"]
+answer = 1
+explanation = "Maswali mengi hubeba maumivu au hadithi ya binafsi. Kuelewa huja kabla ya kujibu."
+
+[[lessons.questions]]
+prompt = "Ufanye nini kama hujui jibu?"
+choices = ["Kubuni kitu", "Kukiri, na kujitolea kutafuta jibu na kuzungumza tena", "Kumaliza urafiki"]
+answer = 1
+explanation = "Uaminifu hujenga imani, na mazungumzo ya kufuatilia huweka mlango wazi."
+
+[[lessons]]
+slug = "different-people"
+title = "Watu tofauti, mazungumzo tofauti"
+summary = "Familia, wafanyakazi wenzako na marafiki wa imani nyingine: injili ile ile, mahali tofauti pa kuanzia."
+minutes = 15
+passages = ["1CO.9.19-23", "ACT.17.22-31"]
+body = """
+Paulo aliandika, "Kwa watu wote nimekuwa kila kitu, ili kwa njia moja au nyingine niwaokoe baadhi yao" (1 Wakorintho 9:22). Hakubadilisha ujumbe kamwe. Alibadilisha mahali alipoanzia, ili watu waweze kuusikia.
+
+## Familia
+
+Mara nyingi familia hutuona tukiwa katika hali yetu mbaya zaidi, kwa hiyo maisha yetu husema kwa sauti kubwa zaidi hapa. Kuwa mvumilivu. Omba msamaha unapokosea. Hudumia bila ajenda iliyofichika. Tafuta nyakati za kweli badala ya kulazimisha mazungumzo katika mlo wa sikukuu. Waombee kwa muda mrefu. Tazama mwongozo wa [Kuzungumza kuhusu imani na familia yako](/sw/share/talking-with-family/).
+
+## Wafanyakazi wenzako
+
+Kazini, kuaminiana hujengwa polepole kupitia kazi nzuri, wema na uaminifu. Heshimu kanuni za mahali pako pa kazi na muda wa wenzako. Kuwa wazi unapoulizwa kuhusu mwisho wako wa wiki au jinsi unavyokabili msongo, na uwe tayari kusimulia hadithi yako kwa ufupi. Tazama [Kuzungumza kuhusu imani na mfanyakazi mwenzako](/sw/share/talking-with-a-coworker/).
+
+## Marafiki wa imani nyingine
+
+Anza kwa kujifunza. Muulize rafiki yako anaamini nini na ina maana gani kwake, na usikilize kwa makini. Mheshimu kama mtu hata pale msipokubaliana. Tafuteni mambo mnayokubaliana, kisha sema waziwazi kuhusu Yesu: yeye ni nani, kifo chake na ufufuo wake. Huko Athene, Paulo alianza na madhabahu yenye maandishi "Kwa mungu asiyejulikana" na akamalizia na Yesu aliyefufuka (Matendo 17:23, 31). Tazama [Kuzungumza kuhusu Yesu na rafiki Mwislamu](/sw/share/talking-with-a-muslim-friend/) kwa mfano kamili.
+
+## Marafiki wasio na imani
+
+Watu wengi hawajawahi kufikiri kwa uzito kuhusu Mungu. Maswali ni rafiki yako hapa: "Unafikiri ni nini kinachoyapa maisha maana?" "Unafikiri Yesu alikuwa nani?" Wakaribishe wasome mojawapo ya Injili pamoja nawe. Mpango wa Evangelia [Kutana na Yesu: siku 7 katika Yohana](/sw/plans/meet-jesus/) ni mahali pazuri pa kuanzia.
+
+## Ujumbe mmoja, milango mingi
+
+Yeyote unayezungumza naye, kiini cha ujumbe kinabaki kile kile: Mungu, dhambi, Yesu, jibu. Mpende mtu aliye mbele yako, na uyaache mazungumzo yamfae.
+
+**Wiki hii:** chagua mwongozo mmoja unaomfaa mtu aliye kwenye orodha yako, na uusome mara mbili.
+"""
+
+[[lessons.questions]]
+prompt = "Paulo alibadilisha nini alipozungumza na watu tofauti?"
+choices = ["Ujumbe wenyewe", "Mahali alipoanzia, ili watu wausikie ujumbe ule ule", "Hakuna kitu: alisema maneno yale yale kwa kila mtu"]
+answer = 1
+explanation = "Alikuwa kila kitu kwa watu wote, lakini injili aliyoihubiri ilibaki ile ile."
+
+[[lessons.questions]]
+prompt = "Paulo alianzaje kuzungumza na watu wa Athene?"
+choices = ["Kwa kudhihaki sanamu zao", "Kwa madhabahu aliyoiona, yenye maandishi \"Kwa mungu asiyejulikana\"", "Kwa kunukuu sheria ya Musa"]
+answer = 1
+explanation = "Alianzia kwenye jambo walilolijua na akamalizia na ufufuo wa Yesu (Matendo 17:23, 31)."
+
+[[lessons.questions]]
+prompt = "Ni hatua gani ya kwanza nzuri pamoja na rafiki wa imani nyingine?"
+choices = ["Kumuuliza anaamini nini na kusikiliza kwa makini", "Kumwambia amekosea", "Kuepuka mada hiyo kabisa"]
+answer = 0
+explanation = "Kusikiliza huonyesha heshima na hukusaidia kusema waziwazi kuhusu Yesu baadaye."
+
+[[lessons]]
+slug = "inviting-a-response"
+title = "Kualika jibu"
+summary = "Jinsi ya kumuuliza mtu kama anataka kumfuata Yesu, na nini kinafuata."
+minutes = 15
+passages = ["ROM.10.9-13", "ACT.2.36-42", "MAT.28.19-20", "LUK.15.1-10"]
+body = """
+## Usiogope kuuliza
+
+Wakati fulani, jambo la upendo zaidi unaloweza kufanya ni kuuliza: "Je, kuna kitu chochote kinachokuzuia kumwamini Yesu leo?" Watu wengi hawajawahi kuulizwa.
+
+Petro alipohubiri siku ya Pentekoste, umati uliuliza, "Tufanye nini?" Alijibu waziwazi: tubuni na mbatizwe kwa jina la Yesu Kristo ili msamehewe dhambi zenu (Matendo 2:37–38).
+
+## Kujibu kunamaanisha nini
+
+Paulo anaandika kwamba ukikiri kwa kinywa chako kwamba Yesu ni Bwana na kuamini moyoni mwako kwamba Mungu alimfufua kutoka kwa wafu, utaokolewa (Warumi 10:9). Kumjibu Yesu kunamaanisha:
+
+- **Kukiri** kwamba tumetenda dhambi na tunahitaji msamaha.
+- **Kuamini** kwamba Yesu alikufa kwa ajili ya dhambi zetu na akafufuka.
+- **Kugeuka** kutoka njia yetu wenyewe na kumwamini Yesu kama Bwana.
+
+Hakuna maneno ya kichawi. Lakini mara nyingi inasaidia kuomba pamoja. Unaweza kusema: "Ungependa kuomba sasa na kumwambia Mungu hivyo? Unaweza kutumia maneno yako mwenyewe, au naweza kuomba nawe ukarudia kama inasema unachomaanisha."
+
+## Akisema "bado"
+
+Hiyo ni sawa. Mshukuru kwa kuwa mkweli. Muulize ni nini kinachomzuia, endelea kuomba, endelea kuwa rafiki. Watu wengi huchukua miaka. Kamwe usiruhusu urafiki wenu utegemee jibu lake.
+
+## Akisema ndiyo
+
+Mbingu inashangilia (Luka 15:7, 10), nawe pia ushangilie. Kisha msaidie kuchukua hatua zinazofuata ambazo Yesu alizitoa katika Mathayo 28: kuwa mwanafunzi, kubatizwa, na kujifunza kumtii. Kwa vitendo:
+
+- **Someni Biblia pamoja.** Anzeni na Injili ya Yohana. Mipango ya kusoma ya Evangelia inaweza kusaidia.
+- **Mtambulishe kwa kanisa**, na uende pamoja naye mara ya kwanza.
+- **Zungumzeni kuhusu ubatizo** na mchungaji.
+- **Mfundishe kuomba**, kwa urahisi na kwa uaminifu.
+- **Msaidie amwambie mtu mwingine.** Mara nyingi waumini wapya ndio wainjilisti bora zaidi.
+
+Ukurasa wa Evangelia wa [Hatua zinazofuata](/sw/next-steps/) na mpango wa [Hatua za kwanza: siku 10 kwa waumini wapya](/sw/plans/first-steps/) vimeandaliwa kwa ajili ya hili.
+
+## Endelea
+
+Umemaliza kozi hii, lakini huu ni mwanzo tu. Endelea kuwaombea watu walio kwenye orodha yako. Weka hadithi yako tayari. Endelea kuuliza maswali mazuri. Na kumbuka ahadi ya Yesu: "Mimi mwenyewe niko pamoja nanyi kila siku, mpaka mwisho wa enzi" (Mathayo 28:20).
+"""
+
+[[lessons.questions]]
+prompt = "Petro aliuambia umati ufanye nini siku ya Pentekoste?"
+choices = ["Tubuni na mbatizwe kwa jina la Yesu Kristo", "Nendeni nyumbani mkafikiri kuhusu jambo hili kwa mwaka mmoja", "Toeni dhabihu hekaluni"]
+answer = 0
+explanation = "Matendo 2:38. Jibu kwa injili ni toba na imani, inayoonyeshwa katika ubatizo."
+
+[[lessons.questions]]
+prompt = "Kwa mujibu wa Warumi 10:9, mtu lazima aamini nini moyoni mwake?"
+choices = ["Kwamba yeye ni mtu mwema", "Kwamba Mungu alimfufua Yesu kutoka kwa wafu", "Kwamba dini zote zinaelekea kwa Mungu"]
+answer = 1
+explanation = "Kumkiri Yesu kuwa Bwana na kuamini kwamba Mungu alimfufua kutoka kwa wafu."
+
+[[lessons.questions]]
+prompt = "Unapaswa kujibuje rafiki yako akisema \"bado\"?"
+choices = ["Kuacha kuwa rafiki yake", "Kumshinikiza mpaka akubali", "Kumshukuru, kuendelea kuomba na kuendelea kuwa rafiki"]
+answer = 2
+explanation = "Urafiki wetu si mkakati. Mungu hufanya kazi kwa wakati wake."

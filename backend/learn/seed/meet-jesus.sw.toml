@@ -1,0 +1,53 @@
+kind = "plan"
+slug = "meet-jesus"
+language = "sw"
+title = "Kutana na Yesu: siku 7 katika Yohana"
+summary = "Wiki moja ya masomo mafupi kutoka Injili ya Yohana kwa yeyote anayetaka kujua Yesu ni nani."
+audience = "seekers"
+body = """
+Yohana aliandika Injili yake "ili mwamini kwamba Yesu ndiye Kristo, Mwana wa Mungu, na kwa njia ya kuamini muwe na uzima katika jina lake" (Yohana 20:31). Mpango huu unakupitisha katika matukio yake saba muhimu kwa wiki moja. Kila siku, soma sehemu ya Biblia, kisha maelezo mafupi, na ujiulize swali moja: *Yesu anasema yeye ni nani?*
+
+Huhitaji kuamini chochote ili kuanza. Soma tu kwa uaminifu, na umwombe Mungu, kama yupo, akuonyeshe.
+"""
+
+[[days]]
+day = 1
+title = "Neno alifanyika mwili"
+passages = ["JHN.1.1-18"]
+note = "Yohana anaanza kabla ya mwanzo. Neno aliyekuwa pamoja na Mungu, naye alikuwa Mungu, alifanyika mwanadamu na akaishi kati yetu. Angalia kile Yohana anachosema tunaweza kupokea kupitia yeye."
+
+[[days]]
+day = 2
+title = "Kuzaliwa upya"
+passages = ["JHN.3.1-21"]
+note = "Nikodemo alikuwa mwalimu wa dini aliyeheshimiwa, na Yesu alimwambia anahitaji mwanzo mpya kabisa. Kwa mujibu wa sehemu hii, unafikiri kwa nini Mungu alimtuma Mwanawe?"
+
+[[days]]
+day = 3
+title = "Maji ya uzima"
+passages = ["JHN.4.1-30"]
+note = "Yesu anazungumza na mwanamke ambaye wengine walimkwepa, naye anayajua maisha yake yote. Hata hivyo hampi hukumu, bali maji ya uzima. Wewe una kiu ya nini?"
+
+[[days]]
+day = 4
+title = "Mtu aliyezaliwa kipofu"
+passages = ["JHN.9.1-41"]
+note = "Yesu anamponya mtu ambaye hakuwahi kuona, na viongozi wa dini wanakataa kuamini. Jibu la mtu huyo ni rahisi: nilikuwa kipofu, na sasa naona. Katika hadithi hii, ni nani kipofu kweli?"
+
+[[days]]
+day = 5
+title = "Ufufuo na uzima"
+passages = ["JHN.11.1-44"]
+note = "Yesu analia kwenye kaburi la rafiki yake, kisha anamwita atoke humo. Anamuuliza Martha swali analomuuliza kila msomaji: je, unaamini hili?"
+
+[[days]]
+day = 6
+title = "Imekwisha"
+passages = ["JHN.19.16-42"]
+note = "Yesu anasulubishwa. Yohana alikuwepo, naye anatuambia anatoa ushuhuda wa kweli ili tuamini. Yesu anamaanisha nini anaposema kazi yake imekwisha?"
+
+[[days]]
+day = 7
+title = "Amefufuka"
+passages = ["JHN.20.1-31"]
+note = "Kaburi ni tupu. Maria, wanafunzi na mwishowe Tomaso mwenye mashaka wanakutana na Yesu aliyefufuka. Tomaso anajibu, \"Bwana wangu na Mungu wangu!\" Ingemaanisha nini kwako kusema hivyo hivyo?"
