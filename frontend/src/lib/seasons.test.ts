@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { easter, seasonOn } from './seasons';
+import { SEASON_LINKS, easter, seasonOn } from './seasons';
 
 const day = (s: string) => new Date(s + 'T12:00:00');
 
@@ -23,5 +23,10 @@ describe('the Christian year', () => {
 		expect(seasonOn(day('2027-01-06'))).toBe('christmas');
 		expect(seasonOn(day('2027-01-07'))).toBeNull();
 		expect(seasonOn(day('2027-07-01'))).toBeNull();
+	});
+	it('points to the Easter invitation guide from early March 2027', () => {
+		expect(seasonOn(day('2027-03-01'))).toBe('lent');
+		expect(SEASON_LINKS.lent.pages).toContain('/guides/easter-invitation/');
+		expect(SEASON_LINKS.holy_week.pages).toContain('/guides/easter-invitation/');
 	});
 });

@@ -1,0 +1,53 @@
+kind = "plan"
+slug = "praying-for-friends"
+language = "en"
+title = "Praying for friends far from God: 7 days"
+summary = "A week of praying the Bible for the people you long to know Jesus, with a short passage, a note and a prayer to pray for your friends by name."
+audience = "everyone"
+body = """
+A week of praying the Bible for the people you long to know Jesus. Each day has a short passage, a note and a prayer to pray for your friends by name: put their name in the gap.
+
+Keep your list in [Pray for three friends](/prayer/) and come back to these prayers any time. Pray before you meet your friends, and when God answers, [tell us your story](/testimonies/share/). Next, try the [30-day sharing challenge](/plans/30-day-sharing-challenge/) or [Evangelism in Acts](/plans/evangelism-in-acts/).
+"""
+
+[[days]]
+day = 1
+title = "God wants them to know him"
+passages = ["1TI.2.1-6"]
+note = "God \"wants everyone to be saved and to come to know the truth\" (2:4). When we pray for our friends, we pray in line with God's own heart. He loves them more than we do. Pray: Father, thank you that you love ___ even more than I do. Please draw them to yourself."
+
+[[days]]
+day = 2
+title = "Open their eyes"
+passages = ["2CO.4.3-6"]
+note = "Paul says many cannot yet see \"the light that shines out from the gospel, the gospel of the glory of Christ\" (4:4). Only God can let light shine into a heart, as he spoke light into being at creation. Pray: God, open ___'s eyes to see who Jesus really is. Remove whatever is blinding them."
+
+[[days]]
+day = 3
+title = "Soften their hearts"
+passages = ["EZK.36.25-27"]
+note = "God promises to take out the heart of stone and give a heart of flesh (36:26). No heart is too hard for God. Pray: Lord, soften ___'s heart. Where they are hard, hurt or closed, give them a new heart that is open to you."
+
+[[days]]
+day = 4
+title = "Send people into their lives"
+passages = ["MAT.9.35-38"]
+note = "Jesus told us to ask the Lord of the harvest to send out workers. Pray that God will surround your friends with believers, and be ready to be one of them. Pray: Lord of the harvest, send people into ___'s life who will love them and point them to Jesus. Use me too."
+
+[[days]]
+day = 5
+title = "Give me words and courage"
+passages = ["COL.4.2-6", "EPH.6.19-20"]
+note = "Even Paul asked for prayer to speak boldly and clearly. Pray for open doors, and for yourself to be ready. Pray: God, open a door for me to talk with ___ about you. Give me courage, the right words and the right timing."
+
+[[days]]
+day = 6
+title = "Meet them in their need"
+passages = ["MRK.2.1-12"]
+note = "Four friends carried a paralyzed man to Jesus, even digging through a roof, and Jesus saw their faith (2:5). God honors friends who bring others to him. Pray: Jesus, I bring ___ to you. You know what they are facing right now. Meet them in that need and show them your love."
+
+[[days]]
+day = 7
+title = "Keep praying, keep hoping"
+passages = ["LUK.18.1-8", "LUK.15.11-24"]
+note = "Jesus taught that we should always pray and not lose heart (18:1). Some people come to faith quickly; others take years. The father in Luke 15 kept watching the road and saw his son while he was still far away (15:20). Pray: Father, I won't give up praying for ___. Keep me hopeful. Bring them home to you, in your time."

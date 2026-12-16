@@ -20,6 +20,7 @@
 	const pageNames: Record<string, () => string> = {
 		'/share/the-big-story/': m.season_page_story,
 		'/plans/meet-jesus/': m.season_page_meet_jesus,
+		'/guides/easter-invitation/': m.season_page_easter_invite,
 		'/evidence/': m.hubs_page_evidence,
 		'/new/': m.new_title,
 		'/share/': m.share_title,

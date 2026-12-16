@@ -19,8 +19,11 @@ export interface SeasonLink {
 export const SEASON_LINKS: Record<Season, { questions: string[]; pages: string[] }> = {
 	advent: { questions: ['did-jesus-exist', 'did-jesus-claim-to-be-god'], pages: ['/share/the-big-story/'] },
 	christmas: { questions: ['did-jesus-exist', 'trinity'], pages: ['/share/the-big-story/'] },
-	lent: { questions: ['why-did-jesus-die', 'good-enough'], pages: ['/plans/meet-jesus/'] },
-	holy_week: { questions: ['why-did-jesus-die', 'did-jesus-rise'], pages: ['/evidence/'] },
+	lent: {
+		questions: ['why-did-jesus-die', 'good-enough'],
+		pages: ['/plans/meet-jesus/', '/guides/easter-invitation/']
+	},
+	holy_week: { questions: ['why-did-jesus-die', 'did-jesus-rise'], pages: ['/evidence/', '/guides/easter-invitation/'] },
 	easter: { questions: ['did-jesus-rise', 'miracles'], pages: ['/evidence/', '/new/'] },
 	pentecost: { questions: ['doubt'], pages: ['/share/', '/courses/sharing-your-faith/'] }
 };

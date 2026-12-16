@@ -5,6 +5,7 @@
 	import SendToFriend from '$lib/components/SendToFriend.svelte';
 	import ActionBar from '$lib/components/ActionBar.svelte';
 	import ShowAFriend from '$lib/components/ShowAFriend.svelte';
+	import GospelDiagram, { hasDiagram } from '$lib/components/art/GospelDiagram.svelte';
 	import { page } from '$app/state';
 	import { SITE_URL } from '$lib/config';
 	import { m } from '$lib/paraglide/messages';
@@ -78,6 +79,9 @@
 					<span class="sr-only">{m.step_of({ n: i + 1, total: resource.sections.length })}:</span>
 					{section.heading}
 				</h2>
+				{#if hasDiagram(resource.slug)}
+					<GospelDiagram slug={resource.slug} step={i} label={section.heading} />
+				{/if}
 				{#each section.passages as passage (passage.ref)}
 					<blockquote class="passage">
 						{#each passage.verses as v (v.verse)}{#if passage.verses.length > 1}<sup>{v.verse}</sup>{/if}{v.text}{' '}{/each}

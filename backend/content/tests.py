@@ -8,6 +8,7 @@ from rest_framework.test import APIClient
 
 from .models import (
     Article,
+    Guide,
     Story,
     TestimonyCollection,
     TestimonyCollectionTranslation,
@@ -257,3 +258,44 @@ class TestimonyDraftTests(TestCase):
         for story in Story.objects.all():
             story.status = "published"
             story.full_clean()  # source given, verification "published": no consent needed
+
+
+class ContentSeedTests(TestCase):
+    def test_loads_bundled_articles_and_guides_published_once(self):
+        from io import StringIO
+
+        from django.core.management import call_command
+
+        from content.management.commands.load_content_seed import read
+
+        seeds = read()
+        self.assertTrue(seeds)
+        call_command("load_content_seed", stdout=StringIO())
+        total = Article.objects.count() + Guide.objects.count()
+        self.assertEqual(total, len(seeds))
+        self.assertFalse(Article.objects.exclude(status="published").exists())
+        self.assertFalse(Guide.objects.exclude(status="published").exists())
+        self.assertFalse(
+            Guide.objects.filter(language="en").exclude(source_type="original").exists()
+        )
+        self.assertFalse(
+            Guide.objects.exclude(language="en")
+            .exclude(source_type="ai_translation")
+            .exists()
+        )
+        # Every language has the same slugs (no English fallback on the site).
+        for model in (Article, Guide):
+            en = set(model.objects.filter(language="en").values_list("slug", flat=True))
+            for lang in ("es", "pt"):
+                other = set(
+                    model.objects.filter(language=lang).values_list("slug", flat=True)
+                )
+                self.assertEqual(en, other, f"{model.__name__} {lang}")
+
+        row = Guide.objects.first()
+        row.title = "Edited"
+        row.save()
+        call_command("load_content_seed", stdout=StringIO())
+        self.assertEqual(Article.objects.count() + Guide.objects.count(), total)
+        row.refresh_from_db()
+        self.assertEqual(row.title, "Edited")

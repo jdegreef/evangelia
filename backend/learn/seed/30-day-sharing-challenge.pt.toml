@@ -1,0 +1,191 @@
+kind = "plan"
+slug = "30-day-sharing-challenge"
+language = "pt"
+title = "Desafio de 30 dias para compartilhar a fé"
+summary = "Um pequeno passo por dia durante trinta dias: uma leitura curta e uma ação de cinco minutos. Ore pelos amigos, escreva a sua história, converse e convide alguém a conhecer Jesus."
+audience = "everyone"
+body = """
+Um pequeno passo por dia durante trinta dias. Cada dia tem uma leitura bíblica curta e uma ação simples de uns cinco minutos. No fim, você terá orado pelos seus amigos todos os dias, escrito a sua história, tido conversas reais sobre a fé e talvez convidado alguém a conhecer Jesus. Faça sozinho ou em grupo: compartilhem o passo de cada dia no grupo e orem pelos nomes uns dos outros.
+
+A semana 1 é orar e se preparar; a 2, perceber e se aproximar; a 3, falar; e a 4, convidar. Ferramentas que você vai usar: [Ore por três amigos](/pt/prayer/), [O Caminho de Romanos](/pt/share/romans-road/), [Escreva a sua história de 3 minutos](/pt/guides/write-your-3-minute-story/), [10 perguntas que abrem conversas espirituais](/pt/guides/conversation-questions/), o [post diário para WhatsApp](/pt/share/daily/), [Como convidar um amigo para a igreja](/pt/guides/invite-to-church/) e [Quando um amigo diz "Quero seguir Jesus"](/pt/guides/i-want-to-follow-jesus/).
+"""
+
+[[days]]
+day = 1
+title = "Peça amor a Deus"
+passages = ["MAT.9.35-38"]
+note = "Jesus viu as multidões e teve compaixão. Passo: peça a Deus que dê a você o coração dele pelas pessoas ao seu redor."
+
+[[days]]
+day = 2
+title = "Escolha três nomes"
+passages = ["1TI.2.1-4"]
+note = "Deus quer que todos sejam salvos. Passo: escreva três pessoas que você adoraria que conhecessem Jesus e acrescente-as em Ore por três amigos."
+
+[[days]]
+day = 3
+title = "Ore por corações abertos"
+passages = ["ACT.16.11-15"]
+note = "O Senhor abriu o coração de Lídia. Passo: ore por cada um dos seus três pelo nome, para que Deus abra o coração deles."
+
+[[days]]
+day = 4
+title = "Ore por portas abertas"
+passages = ["COL.4.2-4"]
+note = "Paulo pediu que uma porta se abrisse para a mensagem. Passo: peça a Deus uma oportunidade de falar de Jesus, e que você perceba quando ela chegar."
+
+[[days]]
+day = 5
+title = "Aprenda a mensagem"
+passages = ["1CO.15.1-4"]
+note = "Este é o coração do evangelho. Passo: leia O Caminho de Romanos e pratique explicá-lo com as suas palavras."
+
+[[days]]
+day = 6
+title = "Lembre a sua história"
+passages = ["MRK.5.18-20"]
+note = "Jesus mandou o homem para casa contar o que o Senhor tinha feito. Passo: anote como era a sua vida antes de Jesus, como você o conheceu e o que mudou."
+
+[[days]]
+day = 7
+title = "Descanse e reflita"
+passages = ["PSA.96"]
+note = "Cantem ao Senhor e anunciem a sua salvação. Passo: agradeça a Deus por ter salvado você e escreva uma frase sobre por que você quer que outros o conheçam."
+
+[[days]]
+day = 8
+title = "Esteja presente"
+passages = ["JHN.4.1-10"]
+note = "Jesus dedicou tempo a uma mulher junto a um poço. Passo: guarde o celular durante uma conversa hoje e ouça de verdade."
+
+[[days]]
+day = 9
+title = "Faça uma pergunta"
+passages = ["MRK.8.27-29"]
+note = "Jesus perguntou: \"Quem vocês dizem que eu sou?\" Passo: pergunte a alguém: \"Qual foi a melhor e a mais difícil parte da sua semana?\""
+
+[[days]]
+day = 10
+title = "Sirva alguém"
+passages = ["MAT.5.14-16"]
+note = "Que a luz de vocês brilhe para que vejam as suas boas obras. Passo: faça algo gentil e inesperado por um dos seus três."
+
+[[days]]
+day = 11
+title = "Ofereça oração"
+passages = ["JAS.5.13-16"]
+note = "Orem uns pelos outros. Passo: quando alguém contar uma preocupação, diga: \"Posso orar por você sobre isso?\""
+
+[[days]]
+day = 12
+title = "Compartilhe uma refeição"
+passages = ["LUK.19.1-10"]
+note = "Jesus se convidou para a casa de Zaqueu. Passo: convide um dos seus três para um café ou uma refeição esta semana."
+
+[[days]]
+day = 13
+title = "Termine a sua história"
+passages = ["ACT.26.12-23"]
+note = "Paulo contou a sua história a um rei. Passo: complete Escreva a sua história de 3 minutos e leia em voz alta uma vez."
+
+[[days]]
+day = 14
+title = "Descanse e reflita"
+passages = ["PSA.67"]
+note = "Que todos os povos te louvem. Passo: ore de novo pelos seus três nomes. O que Deus mostrou a você esta semana?"
+
+[[days]]
+day = 15
+title = "Mencione a sua fé com naturalidade"
+passages = ["1PE.3.13-16"]
+note = "Estejam prontos para dar a razão da sua esperança. Passo: numa conversa, mencione a igreja, a oração ou algo da Bíblia como parte normal da sua vida."
+
+[[days]]
+day = 16
+title = "Faça uma pergunta espiritual"
+passages = ["ACT.17.22-28"]
+note = "Paulo partiu do que os atenienses já conheciam. Passo: pergunte: \"Você cresceu com alguma fé?\" ou \"Como você está com Deus hoje em dia?\""
+
+[[days]]
+day = 17
+title = "Compartilhe algo on-line"
+passages = ["COL.4.5-6"]
+note = "Que a sua conversa seja agradável. Passo: poste no seu status o post diário para WhatsApp ou um card com versículo."
+
+[[days]]
+day = 18
+title = "Mande uma resposta"
+passages = ["PRO.15.23"]
+note = "A palavra certa na hora certa é uma alegria. Passo: mande a um amigo uma resposta das perguntas que tenha a ver com algo de que ele gosta."
+
+[[days]]
+day = 19
+title = "Conte a sua história"
+passages = ["JHN.9.24-25"]
+note = "\"Eu era cego e agora enxergo.\" Passo: pergunte a um amigo: \"Posso contar como cheguei à fé?\" e conte em três minutos."
+
+[[days]]
+day = 20
+title = "Enfrente uma pergunta difícil"
+passages = ["2TI.2.24-25"]
+note = "O servo do Senhor deve ser gentil e paciente. Passo: leia a lição sobre responder perguntas difíceis e pratique dizer: \"Não sei, mas vamos descobrir juntos.\""
+
+[[days]]
+day = 21
+title = "Descanse e reflita"
+passages = ["ROM.1.16-17"]
+note = "O evangelho é o poder de Deus para salvar. Passo: anote as conversas que você teve e agradeça a Deus por cada uma, por menor que seja."
+
+[[days]]
+day = 22
+title = "Convide para ler"
+passages = ["JHN.1.43-46"]
+note = "Filipe disse: \"Venha e veja.\" Passo: convide alguém para ler com você Conheça Jesus: 7 dias em João."
+
+[[days]]
+day = 23
+title = "Convide para a igreja"
+passages = ["LUK.14.16-23"]
+note = "O senhor mandou sair pelas estradas e insistir com as pessoas para que entrassem. Passo: convide pessoalmente alguém para um culto ou um evento da igreja."
+
+[[days]]
+day = 24
+title = "Explique o evangelho"
+passages = ["ROM.10.9-15"]
+note = "Como vão ouvir sem alguém que proclame? Passo: se alguém estiver aberto, explique A ponte ou O Caminho de Romanos."
+
+[[days]]
+day = 25
+title = "Esteja pronto para um sim"
+passages = ["ACT.8.35-39"]
+note = "Filipe anunciou ao oficial a boa notícia de Jesus. Passo: leia Quando um amigo diz \"Quero seguir Jesus\"."
+
+[[days]]
+day = 26
+title = "Acompanhe"
+passages = ["1TH.2.7-8"]
+note = "Paulo compartilhou não só o evangelho, mas a própria vida. Passo: mande uma mensagem a alguém com quem você conversou no começo do mês."
+
+[[days]]
+day = 27
+title = "Chame um amigo"
+passages = ["ECC.4.9-10"]
+note = "Melhor dois do que um. Passo: convide um amigo cristão para fazer este desafio com você no mês que vem."
+
+[[days]]
+day = 28
+title = "Continue orando"
+passages = ["LUK.18.1-8"]
+note = "Orem sempre e não desanimem. Passo: ore de novo pelos seus três e acrescente um quarto se Deus colocar alguém no seu coração."
+
+[[days]]
+day = 29
+title = "Planeje o próximo passo"
+passages = ["PHP.1.3-6"]
+note = "Aquele que começou a boa obra vai completá-la. Passo: escolha um hábito para manter: orar todo dia pelos amigos, uma pergunta espiritual por semana ou um convite por mês."
+
+[[days]]
+day = 30
+title = "Celebre a obra de Deus"
+passages = ["ACT.14.26-27"]
+note = "Contaram tudo o que Deus tinha feito. Passo: anote o que Deus fez este mês e agradeça. Se quiser, compartilhe a sua história com o Evangelia."

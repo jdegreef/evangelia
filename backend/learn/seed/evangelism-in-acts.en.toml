@@ -1,0 +1,83 @@
+kind = "plan"
+slug = "evangelism-in-acts"
+language = "en"
+title = "Evangelism in Acts: 12 days"
+summary = "Twelve days, twelve real conversations from Acts. See how the first Christians shared the good news, and find a pattern you can follow this week."
+audience = "everyone"
+body = """
+Twelve days, twelve real conversations from the book of Acts. See how the first Christians shared the good news with crowds and individuals, friends and strangers, skeptics and seekers. Each day, read the passage and the note, then answer the question at the end.
+
+The patterns you will see: depend on the Spirit, pray for boldness, start where people are, ask questions, tell what you have seen, center on the risen Jesus, invite a response, and welcome people into community. When you finish, try the [30-day sharing challenge](/plans/30-day-sharing-challenge/) or [write your 3-minute story](/guides/write-your-3-minute-story/).
+"""
+
+[[days]]
+day = 1
+title = "The promise of power"
+passages = ["ACT.1.1-11"]
+note = "Before Jesus returned to heaven, he didn't give his followers a strategy but a promise: \"When the Holy Spirit comes upon you, you will receive power, and you will bear witness to me\" (1:8). A witness doesn't need to be an expert, only to tell what they have seen. Notice the circles: Jerusalem, Judea, Samaria, the ends of the earth. It starts at home. Who is in your Jerusalem, the people closest to you?"
+
+[[days]]
+day = 2
+title = "Peter preaches to a crowd"
+passages = ["ACT.2.14-41"]
+note = "Weeks after denying Jesus, Peter speaks boldly. His message centers on one fact: \"It is this Jesus whom God raised up, and every one of us is a witness to it\" (2:32). He calls for a response, and about three thousand believe. What has changed in your life since you came to know Jesus?"
+
+[[days]]
+day = 3
+title = "A community that attracts"
+passages = ["ACT.2.42-47"]
+note = "The first church shared meals, prayed, cared for those in need and met in homes, and each day the Lord added to their number (2:47). Their life together made the message believable. How could you invite someone into your Christian community this month?"
+
+[[days]]
+day = 4
+title = "Boldness under pressure"
+passages = ["ACT.4.1-31"]
+note = "Ordered to stop speaking about Jesus, Peter and John answered, \"We cannot stay silent about the things we have seen and heard\" (4:20). Then they prayed, not for safety, but for boldness. Pray the prayer of 4:29 for yourself today."
+
+[[days]]
+day = 5
+title = "Ordinary believers, scattered"
+passages = ["ACT.8.1-8"]
+note = "Persecution scattered the believers, and those who were scattered went from place to place announcing the good news (8:4). The apostles stayed behind. The gospel spread through ordinary Christians. Where has God scattered you: work, school, your neighborhood?"
+
+[[days]]
+day = 6
+title = "Philip and the Ethiopian official"
+passages = ["ACT.8.26-40"]
+note = "Philip follows the Spirit, runs up to a chariot and asks a simple question: \"Do you know what it is you are reading?\" (8:30). He starts where the man is, in Isaiah 53, and tells him the good news about Jesus. What simple question could you ask someone this week?"
+
+[[days]]
+day = 7
+title = "Saul meets Jesus"
+passages = ["ACT.9.1-22"]
+note = "The church's greatest enemy becomes its greatest messenger. God also used Ananias, an ordinary believer who was afraid but obeyed, and called Saul \"brother\". Is there someone you have written off as too far from God?"
+
+[[days]]
+day = 8
+title = "Peter and Cornelius"
+passages = ["ACT.10.1-48"]
+note = "God had to change Peter's prejudices before he could reach Cornelius, a Roman officer. Peter learned that God does not favor one person over another, but accepts people from every nation who fear him (10:34-35). Is there a kind of person you find it hard to share with?"
+
+[[days]]
+day = 9
+title = "Lydia by the river"
+passages = ["ACT.16.11-15"]
+note = "Paul sits down with a group of women at a place of prayer and simply talks. \"The Lord opened her heart to heed what Paul was saying\" (16:14), and Lydia opens her home. Thank God that he is the one who opens hearts, and pray for one person by name."
+
+[[days]]
+day = 10
+title = "The jailer at midnight"
+passages = ["ACT.16.22-34"]
+note = "Beaten and imprisoned, Paul and Silas sing. The way they face suffering opens the jailer's heart: \"What must I do to be saved?\" \"Believe in the Lord Jesus, and you will be saved\" (16:30-31). How might the way you handle hardship speak to others?"
+
+[[days]]
+day = 11
+title = "Paul in Athens"
+passages = ["ACT.17.16-34"]
+note = "Paul starts from what the Athenians already know, their altar to an unknown god and their own poets, then moves to the Creator, to Jesus and to the resurrection. Some mock, some want to hear more, and some believe. What do your friends already care about that could be a starting point?"
+
+[[days]]
+day = 12
+title = "Telling his own story"
+passages = ["ACT.26.1-29"]
+note = "Before King Agrippa, Paul tells his life before, how he met Jesus and what has happened since. Then he invites a response: his prayer is that everyone listening would become as he is (26:29). Can you tell your story in three minutes?"

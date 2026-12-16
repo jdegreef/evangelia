@@ -1,0 +1,191 @@
+kind = "plan"
+slug = "30-day-sharing-challenge"
+language = "en"
+title = "30-day sharing challenge"
+summary = "One small step a day for thirty days: a short reading and a five-minute action. Pray for friends, write your story, have real conversations, and invite someone to meet Jesus."
+audience = "everyone"
+body = """
+One small step a day for thirty days. Each day has a short Bible reading and one simple action that takes about five minutes. By the end you will have prayed for friends every day, written your story, had real conversations about faith, and maybe invited someone to meet Jesus. Do it alone or with a group: share each day's step in your group chat and pray for each other's names.
+
+Week 1 is pray and prepare, week 2 notice and connect, week 3 speak, and week 4 invite. Tools you will use: [Pray for three friends](/prayer/), [The Romans Road](/share/romans-road/), [Write your 3-minute story](/guides/write-your-3-minute-story/), [10 questions that open spiritual conversations](/guides/conversation-questions/), the [daily post for WhatsApp](/share/daily/), [How to invite a friend to church](/guides/invite-to-church/) and [When a friend says "I want to follow Jesus"](/guides/i-want-to-follow-jesus/).
+"""
+
+[[days]]
+day = 1
+title = "Ask God for love"
+passages = ["MAT.9.35-38"]
+note = "Jesus saw the crowds and had compassion on them. Step: ask God to give you his heart for the people around you."
+
+[[days]]
+day = 2
+title = "Choose three names"
+passages = ["1TI.2.1-4"]
+note = "God wants everyone to be saved. Step: write down three people you would love to know Jesus, and add them to Pray for three friends."
+
+[[days]]
+day = 3
+title = "Pray for open hearts"
+passages = ["ACT.16.11-15"]
+note = "The Lord opened Lydia's heart. Step: pray for each of your three by name, that God would open their hearts."
+
+[[days]]
+day = 4
+title = "Pray for open doors"
+passages = ["COL.4.2-4"]
+note = "Paul asked for a door to open for the message. Step: ask God for an opportunity to talk about Jesus, and to notice it when it comes."
+
+[[days]]
+day = 5
+title = "Learn the message"
+passages = ["1CO.15.1-4"]
+note = "This is the heart of the gospel. Step: read The Romans Road and practice explaining it in your own words."
+
+[[days]]
+day = 6
+title = "Remember your story"
+passages = ["MRK.5.18-20"]
+note = "Jesus sent the man home to tell what the Lord had done. Step: write notes on your life before Jesus, how you met him, and what has changed."
+
+[[days]]
+day = 7
+title = "Rest and reflect"
+passages = ["PSA.96"]
+note = "Sing to the Lord and tell of his salvation. Step: thank God for saving you, and write one sentence about why you want others to know him."
+
+[[days]]
+day = 8
+title = "Be present"
+passages = ["JHN.4.1-10"]
+note = "Jesus took time with one woman at a well. Step: put your phone away for one conversation today and really listen."
+
+[[days]]
+day = 9
+title = "Ask a question"
+passages = ["MRK.8.27-29"]
+note = "Jesus asked, \"Who do you say I am?\" Step: ask someone, \"What has been the best and hardest part of your week?\""
+
+[[days]]
+day = 10
+title = "Serve someone"
+passages = ["MAT.5.14-16"]
+note = "Let your light shine so that people see your good deeds. Step: do one unexpected kind thing for one of your three."
+
+[[days]]
+day = 11
+title = "Offer to pray"
+passages = ["JAS.5.13-16"]
+note = "Pray for one another. Step: when someone shares a worry, say, \"Can I pray for you about that?\""
+
+[[days]]
+day = 12
+title = "Share a meal"
+passages = ["LUK.19.1-10"]
+note = "Jesus invited himself to Zacchaeus's house. Step: invite one of your three for coffee or a meal this week."
+
+[[days]]
+day = 13
+title = "Finish your story"
+passages = ["ACT.26.12-23"]
+note = "Paul told his story to a king. Step: complete Write your 3-minute story and read it aloud once."
+
+[[days]]
+day = 14
+title = "Rest and reflect"
+passages = ["PSA.67"]
+note = "May all the peoples praise you. Step: pray through your three names again. What has God shown you this week?"
+
+[[days]]
+day = 15
+title = "Mention your faith naturally"
+passages = ["1PE.3.13-16"]
+note = "Be ready to give the reason for your hope. Step: in one conversation, mention church, prayer or something from the Bible as a normal part of your life."
+
+[[days]]
+day = 16
+title = "Ask a spiritual question"
+passages = ["ACT.17.22-28"]
+note = "Paul started from what the Athenians already knew. Step: ask, \"Did you grow up with any faith?\" or \"Where are you with God these days?\""
+
+[[days]]
+day = 17
+title = "Share something online"
+passages = ["COL.4.5-6"]
+note = "Let your conversation be gracious. Step: post the daily post for WhatsApp or a verse card on your status."
+
+[[days]]
+day = 18
+title = "Send an answer"
+passages = ["PRO.15.23"]
+note = "A word at the right time is a joy. Step: send a friend an answer from the questions that connects with something they care about."
+
+[[days]]
+day = 19
+title = "Tell your story"
+passages = ["JHN.9.24-25"]
+note = "\"I used to be blind, and now I can see.\" Step: ask a friend, \"Can I tell you how I came to faith?\" and tell it in three minutes."
+
+[[days]]
+day = 20
+title = "Handle a hard question"
+passages = ["2TI.2.24-25"]
+note = "The Lord's servant must be kind and patient. Step: read the lesson on answering hard questions, and practice saying, \"I don't know, but let's find out together.\""
+
+[[days]]
+day = 21
+title = "Rest and reflect"
+passages = ["ROM.1.16-17"]
+note = "The gospel is God's power to save. Step: write down the conversations you have had, and thank God for each one, however small."
+
+[[days]]
+day = 22
+title = "Invite to read"
+passages = ["JHN.1.43-46"]
+note = "Philip said, \"Come and see.\" Step: invite someone to read Meet Jesus: 7 days in John with you."
+
+[[days]]
+day = 23
+title = "Invite to church"
+passages = ["LUK.14.16-23"]
+note = "The master said, go out to the roads and press people to come in. Step: personally invite someone to a church service or event."
+
+[[days]]
+day = 24
+title = "Explain the gospel"
+passages = ["ROM.10.9-15"]
+note = "How will they hear without someone proclaiming? Step: if someone is open, walk them through The Bridge or The Romans Road."
+
+[[days]]
+day = 25
+title = "Be ready for a yes"
+passages = ["ACT.8.35-39"]
+note = "Philip told the official the good news about Jesus. Step: read When a friend says \"I want to follow Jesus\"."
+
+[[days]]
+day = 26
+title = "Follow up"
+passages = ["1TH.2.7-8"]
+note = "Paul shared not only the gospel but his own life. Step: check in with someone you talked with earlier this month."
+
+[[days]]
+day = 27
+title = "Bring a friend along"
+passages = ["ECC.4.9-10"]
+note = "Two are better than one. Step: invite a Christian friend to take this challenge with you next month."
+
+[[days]]
+day = 28
+title = "Keep praying"
+passages = ["LUK.18.1-8"]
+note = "Pray always and don't lose heart. Step: pray for your three again, and add a fourth if God puts someone on your heart."
+
+[[days]]
+day = 29
+title = "Plan your next step"
+passages = ["PHP.1.3-6"]
+note = "He who began a good work will complete it. Step: choose one habit to keep: daily prayer for friends, one spiritual question a week, or a monthly invitation."
+
+[[days]]
+day = 30
+title = "Celebrate God's work"
+passages = ["ACT.14.26-27"]
+note = "They reported all that God had done. Step: write down what God did this month and thank him. If you like, share your story with Evangelia."
