@@ -776,5 +776,11 @@
 	"sg_display": "Fraunces · headings",
 	"sg_interface": "Hanken Grotesk · interface",
 	"sg_reading": "Gentium Book Plus · reading and Scripture",
-	"sg_selected": "Selected"
+	"sg_selected": "Selected",
+	"diagram_us": "Us",
+	"diagram_god": "God",
+	"diagram_sin": "Sin",
+	"diagram_jesus": "Jesus",
+	"diagram_efforts": "good works · religion · trying harder",
+	"season_page_easter_invite": "Inviting friends at Easter"
 }

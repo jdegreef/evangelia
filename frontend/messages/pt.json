@@ -749,5 +749,11 @@
 	"sg_display": "Fraunces · títulos",
 	"sg_interface": "Hanken Grotesk · interface",
 	"sg_reading": "Gentium Book Plus · leitura e Escritura",
-	"sg_selected": "Selecionado"
+	"sg_selected": "Selecionado",
+	"diagram_us": "Nós",
+	"diagram_god": "Deus",
+	"diagram_sin": "Pecado",
+	"diagram_jesus": "Jesus",
+	"diagram_efforts": "boas obras · religião · esforçar-se mais",
+	"season_page_easter_invite": "Convidando amigos na Páscoa"
 }

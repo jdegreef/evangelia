@@ -23,7 +23,12 @@ SOURCE = "en"
 
 def _folder_seeds():
     """(english path, path for a language) for folder-per-language seeds."""
-    for root in ("apologetics/library", "share/seed"):
+    for root in (
+        "apologetics/library",
+        "share/seed",
+        "content/seed/articles",
+        "content/seed/guides",
+    ):
         en_root = BASE / root / SOURCE
         for path in sorted(en_root.rglob("*.md")):
             rel = path.relative_to(en_root)
