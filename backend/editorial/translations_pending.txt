@@ -2,9 +2,6 @@
 
 
 # Swahili, being translated (claude/add-swahili)
-sw apologetics/library/sw/questions/good-without-god.md
-sw apologetics/library/sw/questions/grief.md
-sw apologetics/library/sw/questions/hallucinations.md
 sw apologetics/library/sw/questions/has-the-bible-changed.md
 sw apologetics/library/sw/questions/heaven.md
 sw apologetics/library/sw/questions/hell.md
