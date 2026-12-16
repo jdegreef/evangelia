@@ -87,11 +87,11 @@ ANSWERED_EMAIL = {
     ),
     "tl": (
         "Handa na ang sagot sa iyong tanong",
-        "Kumusta{name},\n\nSalamat sa pagbabahagi mo ng iyong tanong sa Evangelia:\n\n\"{question}\"\n\nSumulat kami ng sagot dito, at sana'y makatulong ito sa iyo:\n{url}\n\nKung may iba ka pang tanong, sumagot ka lang sa email na ito.\n\nEvangelia",
+        'Kumusta{name},\n\nSalamat sa pagbabahagi mo ng iyong tanong sa Evangelia:\n\n"{question}"\n\nSumulat kami ng sagot dito, at sana\'y makatulong ito sa iyo:\n{url}\n\nKung may iba ka pang tanong, sumagot ka lang sa email na ito.\n\nEvangelia',
     ),
     "ko": (
         "질문에 대한 답변이 준비되었습니다",
-        "안녕하세요{name},\n\nEvangelia에 질문을 보내 주셔서 감사합니다.\n\n\"{question}\"\n\n이 질문에 대한 답변을 썼습니다. 도움이 되기를 바랍니다.\n{url}\n\n다른 질문이 있으시면 이 이메일에 답장해 주세요.\n\nEvangelia",
+        '안녕하세요{name},\n\nEvangelia에 질문을 보내 주셔서 감사합니다.\n\n"{question}"\n\n이 질문에 대한 답변을 썼습니다. 도움이 되기를 바랍니다.\n{url}\n\n다른 질문이 있으시면 이 이메일에 답장해 주세요.\n\nEvangelia',
     ),
     "ru": (
         "Ответ на ваш вопрос готов",
