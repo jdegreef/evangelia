@@ -782,5 +782,14 @@
 	"diagram_sin": "Sin",
 	"diagram_jesus": "Jesus",
 	"diagram_efforts": "good works · religion · trying harder",
-	"season_page_easter_invite": "Inviting friends at Easter"
+	"season_page_easter_invite": "Inviting friends at Easter",
+	"friend_mode_open": "Show a friend",
+	"friend_mode_label": "Show a friend: one step per screen",
+	"friend_mode_hint": "Swipe or use the arrows",
+	"friend_mode_prev": "Previous step",
+	"friend_mode_next": "Next step",
+	"friend_mode_close": "Close",
+	"verse_copied": "Verse copied",
+	"verse_share": "Share this verse",
+	"reading_left": "{minutes} min left"
 }

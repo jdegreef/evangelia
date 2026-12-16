@@ -2,7 +2,7 @@
 	import Seo from '$lib/components/Seo.svelte';
 	import { auth } from '$lib/auth.svelte';
 	import PageHead from '$lib/components/PageHead.svelte';
-	import Cover from '$lib/components/art/Cover.svelte';
+	import Cover, { coverStyle } from '$lib/components/art/Cover.svelte';
 	import Empty from '$lib/components/Empty.svelte';
 	import { myLearning } from '$lib/learn';
 	import { m } from '$lib/paraglide/messages';
@@ -21,6 +21,21 @@
 		if (auth.token) myLearning().then((found) => (mine = found));
 	});
 	const progress = (slug: string) => mine?.courses.find((c) => c.slug === slug);
+	// Shift a cover whose colour or pattern repeats one already on the shelf.
+	const offsets = $derived.by(() => {
+		const used: { tone: number; pattern: number }[] = [];
+		return data.courses.map((course) => {
+			const base = coverStyle(course.slug);
+			let offset = 0;
+			while (
+				offset < 12 &&
+				used.some((u) => u.tone === (base.tone + offset) % 6 || u.pattern === (base.pattern + offset) % 4)
+			)
+				offset++;
+			used.push({ tone: (base.tone + offset) % 6, pattern: (base.pattern + offset) % 4 });
+			return offset;
+		});
+	});
 </script>
 
 <Seo title={m.courses_title()} description={m.courses_intro()} />
@@ -30,12 +45,13 @@
 {#if data.courses.length === 0}
 	<Empty />
 {:else}
-	<ul class="shelf">
-		{#each data.courses as course (course.slug)}
+	<ul class="shelf shelf-courses">
+		{#each data.courses as course, i (course.slug)}
 			{@const mineHere = progress(course.slug)}
 			<li>
 				<a href={localizeHref(`/courses/${course.slug}/`)} class="cover-item">
-					<Cover slug={course.slug} title={course.title} label={m.nav_courses()} />
+					<Cover slug={course.slug} title={course.title} label={m.nav_courses()} offset={offsets[i]} />
+					<span class="cover-item-text">
 					<span class="card-kind">{levels[course.level]?.() ?? course.level}</span>
 					<span class="card-title">{course.title}</span>
 					{#if course.summary}<span class="card-summary">{course.summary}</span>{/if}
@@ -49,6 +65,8 @@
 					<span class="card-meta"
 						>{m.course_lessons({ count: course.lessons })} · {m.course_minutes({ minutes: course.minutes })}</span
 					>
+					<span class="button course-go">{mineHere ? m.course_continue() : m.course_start()}</span>
+					</span>
 				</a>
 			</li>
 		{/each}

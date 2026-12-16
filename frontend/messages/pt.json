@@ -755,5 +755,14 @@
 	"diagram_sin": "Pecado",
 	"diagram_jesus": "Jesus",
 	"diagram_efforts": "boas obras · religião · esforçar-se mais",
-	"season_page_easter_invite": "Convidando amigos na Páscoa"
+	"season_page_easter_invite": "Convidando amigos na Páscoa",
+	"friend_mode_open": "Mostrar a um amigo",
+	"friend_mode_label": "Mostrar a um amigo: um passo por tela",
+	"friend_mode_hint": "Deslize ou use as setas",
+	"friend_mode_prev": "Passo anterior",
+	"friend_mode_next": "Próximo passo",
+	"friend_mode_close": "Fechar",
+	"verse_copied": "Versículo copiado",
+	"verse_share": "Compartilhar este versículo",
+	"reading_left": "Faltam {minutes} min"
 }
