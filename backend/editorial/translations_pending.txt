@@ -2,9 +2,6 @@
 
 
 # Swahili, being translated (claude/add-swahili)
-sw apologetics/library/sw/questions/inspiration.md
-sw apologetics/library/sw/questions/interpretation.md
-sw apologetics/library/sw/questions/is-evangelism-arrogant.md
 sw apologetics/library/sw/questions/is-faith-blind.md
 sw apologetics/library/sw/questions/is-hell-fair.md
 sw apologetics/library/sw/questions/is-suffering-punishment.md
