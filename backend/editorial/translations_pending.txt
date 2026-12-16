@@ -126,10 +126,6 @@ id apologetics/library/id/questions/why-worship.md
 id apologetics/library/id/questions/wishful-thinking.md
 id apologetics/library/id/questions/women.md
 id apologetics/library/id/questions/wrath.md
-id content/seed/articles/id/evangelism-apologetics-discipleship.md
-id content/seed/articles/id/isnt-evangelism-pushy.md
-id content/seed/articles/id/the-great-commission.md
-id content/seed/articles/id/what-happens-in-conversion.md
 id learn/seed/30-day-sharing-challenge.id.toml
 id learn/seed/evangelism-in-acts.id.toml
 id learn/seed/first-steps.id.toml

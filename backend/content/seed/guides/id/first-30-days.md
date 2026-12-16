@@ -35,7 +35,7 @@ Yesus bercerita tentang benih yang cepat tumbuh lalu layu karena tidak berakar (
 ## Pertanyaan yang sering diajukan orang percaya baru
 - **"Saya tidak merasa berbeda."** Perasaan datang dan pergi. Janji Allah tidak.
 - **"Saya sudah gagal."** Setiap orang percaya mengalaminya. Akuilah dan teruslah berjalan.
-- **"Keluarga saya marah."** Bersabarlah dan bersikaplah baik. Lihat [Berbicara tentang iman dengan keluarga](/id/share/talking-with-family/).
+- **"Keluarga saya marah."** Bersabarlah dan bersikaplah baik. Lihat [Berbicara tentang iman dengan keluarga Anda](/id/share/talking-with-family/).
 - **"Apakah saya harus mengubah semuanya sekaligus?"** Allah mengubah kita dari waktu ke waktu. Mulailah dari hal yang Ia tunjukkan.
 
 ## Waspadai
