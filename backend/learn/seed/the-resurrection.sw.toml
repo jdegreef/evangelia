@@ -1,0 +1,304 @@
+kind = "course"
+slug = "the-resurrection"
+language = "sw"
+title = "Ufufuo wa Yesu"
+summary = "Masomo sita kuhusu tukio ambalo kila kitu kinategemea: kwa nini ni muhimu, kifo, kaburi tupu, kutokea kwake, wanafunzi waliobadilika, na maana yake kwako."
+level = "beginner"
+passages = ["1CO.15.3-8", "1CO.15.12-20"]
+body = """
+Ukristo unasimama au kuanguka kwa dai moja: kwamba Yesu wa Nazareti, aliyesulubiwa chini ya Pontio Pilato, alifufuka kimwili kutoka kwa wafu. Paulo alisema kwamba kama jambo hili halikutokea, imani ya Kikristo ni bure.
+
+Kozi hii inalichunguza dai hilo kwa makini. Katika masomo sita utaona kwa nini ufufuo ni muhimu sana, kisha utapima ushahidi: kifo na kuzikwa kwa Yesu, kaburi tupu, kutokea kwake, na kubadilika kwa wafuasi wake. Utaangalia maelezo mengine makuu yanayotolewa, na mwishowe maana ya ufufuo kwa maisha yako.
+
+Kila somo linachukua kama dakika kumi na tano. Soma sehemu za Biblia, pitia somo, kisha ujibu maswali machache. Ingia kwa akaunti yako ya Open Word Bible ili kuhifadhi maendeleo yako na kupokea cheti utakapomaliza.
+
+Kama wewe ni muumini unayetaka kuwa tayari kutoa sababu ya tumaini lako, au mtu ambaye bado hana uhakika, karibu. Fuata ushahidi popote unapoelekea.
+"""
+
+[[lessons]]
+slug = "why-it-matters"
+title = "Kwa nini ni muhimu sana"
+summary = "Paulo aliiweka imani yote ya Kikristo juu ya tukio moja."
+minutes = 12
+passages = ["1CO.15.12-20"]
+body = """
+## Kila kitu kinategemea hilo
+
+Dini nyingi zingeweza kuendelea kuwepo hata kama habari za maisha ya mwanzilishi wao zingeonekana kuwa kwa sehemu ni hekaya, kwa sababu zinategemea mafundisho. Ukristo ni tofauti. Unategemea tukio.
+
+Paulo alisema waziwazi: "ikiwa Kristo hajafufuliwa, basi tunachohubiri ni bure, na imani yenu pia ni bure" ([1 Wakorintho 15:14](owb:1CO.15.14)). Na tena: "ikiwa Kristo hajafufuliwa, imani yenu haina maana, nanyi bado mko katika dhambi zenu" ([1 Wakorintho 15:17](owb:1CO.15.17-20)).
+
+Ni jambo la ajabu kuandika hivyo. Paulo anawaalika watu kuchunguza. Kama ufufuo si kweli, anasema, iacheni imani hii.
+
+## Ufufuo unaonyesha nini
+
+Kama Yesu kweli alifufuka, unabadilisha kila kitu:
+
+- **Unathibitisha Yesu ni nani.** Alidai mamlaka ya kusamehe dhambi na alijizungumzia kama Mwana wa Baba. Ufufuo ni uthibitisho wa Mungu wa madai hayo.
+- **Unaonyesha kwamba kifo chake kilitimiza jambo.** Masihi aliyekufa angekuwa Masihi aliyeshindwa. Masihi aliyefufuka ameshinda dhambi na mauti.
+- **Unatoa tumaini la kweli.** "Kristo amefufuliwa kutoka kwa wafu. Yeye ni malimbuko ya wale waliofariki" ([1 Wakorintho 15:20](owb:1CO.15.17-20)). Ufufuo wake ni mganda wa kwanza wa mavuno yanayowajumuisha wote walio wake.
+
+## Swali la kihistoria
+
+Kwa sababu ufufuo unadaiwa kuwa tukio katika historia, tunaweza kuuliza maswali ya kihistoria kuuhusu. Vyanzo vinasema nini? Ni ukweli upi ambao wanahistoria wengi, Wakristo au wasio Wakristo, wanaukubali? Ni maelezo gani yanayoufaa ukweli huo vizuri zaidi?
+
+Hilo ndilo sehemu inayobaki ya kozi hii itakalofanya. Huhitaji kuzima akili yako ili kuamini. Unakaribishwa kufikiri.
+
+**Wiki hii:** soma 1 Wakorintho 15 kwa mara moja. Angalia ni mara ngapi Paulo anasema "amefufuliwa".
+"""
+
+[[lessons.questions]]
+prompt = "Kwa mujibu wa Paulo katika 1 Wakorintho 15, nini kinafuata ikiwa Kristo hajafufuliwa?"
+choices = ["Wakristo wanapaswa tu kufuata mafundisho yake", "Imani ya Kikristo ni bure na haina maana", "Hakuna jambo muhimu linalobadilika"]
+answer = 1
+explanation = "Paulo anaweka kila kitu juu ya ufufuo: bila huo, imani ni bure na bado tuko katika dhambi zetu."
+
+[[lessons.questions]]
+prompt = "Katika 1 Wakorintho 15:20, Paulo anamwita Kristo aliyefufuka nini?"
+choices = ["Malimbuko ya wale waliofariki", "Roho aliyetokea", "Mwalimu mkuu"]
+answer = 0
+explanation = "Malimbuko yalikuwa sehemu ya kwanza ya mavuno, ahadi ya mengi zaidi yatakayofuata. Ufufuo wa Yesu unaahidi ufufuo wetu."
+
+[[lessons.questions]]
+prompt = "Kwa nini tunaweza kuuliza maswali ya kihistoria kuhusu ufufuo?"
+choices = ["Kwa sababu ni ishara tu", "Kwa sababu unadaiwa kuwa tukio halisi katika historia", "Kwa sababu Biblia inaepuka maelezo ya kina"]
+answer = 1
+explanation = "Ukristo unadai kwamba jambo fulani lilitokea mahali na wakati halisi, kwa hiyo ushahidi unaweza kuchunguzwa."
+
+[[lessons]]
+slug = "he-really-died"
+title = "Alikufa kweli"
+summary = "Kusulubiwa kwa Kirumi, mkuki, na kuzikwa."
+minutes = 14
+passages = ["JHN.19.28-42", "MRK.15.42-47"]
+body = """
+## Kunyongwa hadharani
+
+Kabla hakujawa na ufufuo, lazima kuwe na kifo. Kwamba Yesu alisulubiwa ni mojawapo ya ukweli uliothibitishwa vizuri zaidi katika historia ya kale. Injili zote nne zinaripoti jambo hilo, Paulo analitaja kila mara, na waandishi wasio Wakristo kama mwanahistoria wa Kirumi Tacitus wanataja kwamba Kristo "aliteseka adhabu kuu kuliko zote" chini ya Pontio Pilato.
+
+Askari wa Kirumi walikuwa wauaji wa kitaaluma. Kusulubiwa kulikusudiwa kuua polepole na hadharani, na maisha ya askari wenyewe yangeweza kutegemea kuhakikisha kwamba waliohukumiwa wamekufa.
+
+## Mkuki
+
+Yohana anaandika kwamba askari waliivunja miguu ya watu wawili waliosulubiwa pamoja na Yesu, ili kuharakisha kifo chao, lakini walimkuta Yesu amekwisha kufa. "Hata hivyo mmoja wa askari alimdunga mkuki ubavuni, na papo hapo damu na maji vikatiririka." Yohana anaongeza kwamba aliliona jambo hili mwenyewe: "Mtu aliyeyaona mambo haya ametoa ushuhuda juu yake, na ushuhuda wake ni wa kweli" ([Yohana 19:34-35](owb:JHN.19.34-35)).
+
+## Kuthibitishwa na kuzikwa
+
+Marko anatuambia kwamba Yosefu wa Arimathaya, mjumbe wa baraza, alipoomba mwili, "Pilato alishangaa kusikia kwamba alikuwa amekwisha kufa. Akamwita kamanda wa askari mia, akamwuliza kama alikuwa amekufa kitambo. Kamanda alipomthibitishia, Pilato akampa Yosefu mwili" ([Marko 15:44-45](owb:MRK.15.44-45)). Mwili ulifungwa kwa kitani na kulazwa katika kaburi lililochongwa mwambani, na jiwe likavingirishwa mlangoni.
+
+## Wazo la "kuzimia"
+
+Wengine wamedai kwamba Yesu alizimia tu msalabani na akazinduka kaburini. Karibu hakuna mwanahistoria anayekubali jambo hili leo. Mtu aliyechapwa mijeledi, kusulubiwa na kudungwa mkuki, kisha kuachwa katika kaburi la baridi bila huduma, asingeweza kulisukuma jiwe zito na kuwatokea wafuasi wake kama mshindi wa mauti. Angalau angeamsha huruma, si ibada. (Tazama [Je, Yesu alikufa kweli msalabani?](/sw/questions/did-jesus-really-die/))
+
+**Wiki hii:** soma Yohana 19:28-42 polepole. Andika kila jambo linaloonyesha kwamba Yesu alikufa kweli na kuzikwa.
+"""
+
+[[lessons.questions]]
+prompt = "Ni mwanahistoria gani wa Kirumi asiye Mkristo anayetaja kunyongwa kwa Kristo chini ya Pontio Pilato?"
+choices = ["Tacitus", "Homeri", "Plato"]
+answer = 0
+explanation = "Tacitus, aliyeandika mwanzoni mwa karne ya pili, anataja kunyongwa kwa Kristo chini ya Pilato."
+
+[[lessons.questions]]
+prompt = "Pilato alifanya nini Yosefu alipoomba mwili?"
+choices = ["Alikataa", "Alithibitisha kwa kamanda wa askari mia kwamba Yesu amekufa", "Alimtuma daktari wake mwenyewe"]
+answer = 1
+explanation = "Pilato alishangaa na akathibitisha kifo kwa kamanda kabla ya kuutoa mwili (Marko 15:44-45)."
+
+[[lessons.questions]]
+prompt = "Kwa nini wanahistoria wanakataa wazo kwamba Yesu alizimia tu?"
+choices = ["Kwa sababu Injili hazitaji msalaba kamwe", "Kwa sababu mtu aliye nusu mfu asingeweza kumshawishi mtu yeyote kwamba ameshinda mauti", "Kwa sababu makaburi hayakuwa na milango"]
+answer = 1
+explanation = "Mtu aliyenusurika akiwa na majeraha makubwa angeamsha huruma, si imani kwamba amefufuka kwa nguvu."
+
+[[lessons]]
+slug = "the-empty-tomb"
+title = "Kaburi tupu"
+summary = "Kwa nini kaburi lilikutwa tupu, na kwa nini hata wapinzani wa Yesu walikubali jambo hilo."
+minutes = 15
+passages = ["MRK.16.1-8", "MAT.28.11-15"]
+body = """
+## Wanawake alfajiri
+
+Asubuhi na mapema Jumapili baada ya kusulubiwa, baadhi ya wanawake waliokuwa wamemfuata Yesu walikwenda kaburini kumaliza kuupaka mwili wake manukato. Walikuta jiwe limevingirishwa. Kijana aliyevaa nguo nyeupe aliwaambia, "Msitishike. Mnamtafuta Yesu wa Nazareti, aliyesulubiwa. Amefufuliwa; hayuko hapa. Angalieni, hapa ndipo mahali walipomlaza" ([Marko 16:6](owb:MRK.16.6)).
+
+## Sababu za kulichukulia kwa uzito
+
+Wanahistoria wengi, wakiwemo baadhi wasio Wakristo, wanakubali kwamba kaburi lilikutwa tupu. Hizi ni baadhi ya sababu:
+
+- **Lilitangazwa Yerusalemu.** Wakristo wa kwanza waliuhubiri ufufuo katika mji ule ule ambamo Yesu alizikwa. Kama mwili ungekuwa bado kaburini, ingekuwa rahisi kuuonyesha.
+- **Mashahidi wa kwanza walikuwa wanawake.** Katika utamaduni ule, ushuhuda wa wanawake mara nyingi ulipewa uzito mdogo. Kama hadithi ingekuwa imebuniwa, si rahisi kwamba waliobuni wangewafanya wanawake kuwa mashahidi wa kwanza. Injili zinalitaja kwa sababu ndivyo ilivyotokea. Hata mitume mwanzoni waliona habari ya wanawake "kama upuuzi" ([Luka 24:11](owb:LUK.24.11)).
+- **Wapinzani walikubali.** Mathayo anaandika kwamba viongozi waliwalipa walinzi waseme, "Wanafunzi wake walikuja usiku tulipokuwa tumelala, wakamchukua kwa kuiba" ([Mathayo 28:13](owb:MAT.28.12-15)). Maelezo hayo yana maana tu kama kaburi kweli lilikuwa tupu.
+
+## Si uthibitisho peke yake
+
+Kaburi tupu peke yake halithibitishi ufufuo. Wanafunzi hawakuamini kwa sababu tu kaburi lilikuwa tupu. Waliamini kwa sababu walikutana na Yesu aliyefufuka, ambalo ndilo somo linalofuata. Lakini kaburi tupu ni ukweli thabiti ambao maelezo yoyote lazima yauzingatie. (Tazama [Je, kaburi lilikuwa tupu kwa sababu mwili uliibwa?](/sw/questions/empty-tomb/))
+
+**Wiki hii:** soma Marko 16:1-8 na Mathayo 28:11-15. Unapata maelezo gani kuhusu kaburi tupu humo?
+"""
+
+[[lessons.questions]]
+prompt = "Ni nani walikuwa wa kwanza kulikuta kaburi tupu?"
+choices = ["Makuhani wakuu", "Baadhi ya wanawake waliokuwa wamemfuata Yesu", "Maafisa wa Kirumi"]
+answer = 1
+explanation = "Injili zote nne zinawataja wanawake kama mashahidi wa kwanza, jambo ambalo si rahisi kubuniwa katika utamaduni ule."
+
+[[lessons.questions]]
+prompt = "Kwa mujibu wa Mathayo 28, viongozi walieneza hadithi gani?"
+choices = ["Kwamba Yesu hakufa kamwe", "Kwamba wanafunzi waliuiba mwili walinzi walipokuwa wamelala", "Kwamba wao waliuhamisha mwili"]
+answer = 1
+explanation = "Hadithi yao inakubali kwamba kaburi lilikuwa tupu; walibishana tu kuhusu sababu yake."
+
+[[lessons.questions]]
+prompt = "Kwa nini ni muhimu kwamba ufufuo ulihubiriwa kwanza Yerusalemu?"
+choices = ["Kwa sababu hakuna mtu huko aliyewahi kumsikia Yesu", "Kwa sababu kaburi lilikuwa karibu na dai hilo lingeweza kuchunguzwa kwa urahisi", "Kwa sababu Yerusalemu haikuwa na makaburi"]
+answer = 1
+explanation = "Kulihubiri karibu na kaburi kulialika uchunguzi; kuuonyesha mwili kungeimaliza harakati hiyo."
+
+[[lessons]]
+slug = "he-appeared"
+title = "Aliwatokea wengi"
+summary = "Orodha ya mapema ya mashahidi, na kutokea kwake kwa vikundi, wenye mashaka na maadui."
+minutes = 15
+passages = ["1CO.15.1-11", "LUK.24.36-49", "JHN.20.24-29"]
+body = """
+## Kanuni ya imani ya mapema sana
+
+Katika 1 Wakorintho 15, Paulo anapitisha muhtasari wa imani ambao anasema yeye "mwenyewe alikuwa amekipokea": "kwamba Kristo alikufa kwa ajili ya dhambi zetu, kama Maandiko yalivyosema; kwamba alizikwa; kwamba amefufuliwa siku ya tatu, kama Maandiko yalivyosema; na kwamba alimtokea Kefa, kisha wale Kumi na Wawili. Kisha akawatokea ndugu zaidi ya mia tano kwa pamoja. Wengi wao bado wako hai hadi leo, ingawa wengine wamefariki. Kisha akamtokea Yakobo, na baadaye mitume wote. Mwisho wa wote... alinitokea na mimi pia" ([1 Wakorintho 15:3-8](owb:1CO.15.3-8)).
+
+Wasomi wengi, wakiwemo wale wenye mashaka, wanaweka tarehe ya kanuni hii ya imani ndani ya miaka michache baada ya kifo cha Yesu. Hiyo ni mapema mno kwa chanzo cha kale. Si hekaya iliyokua kwa karne nyingi.
+
+Angalia pia maneno ya Paulo kwamba wengi wa wale mia tano bado walikuwa hai. Kwa kweli anasema: nendeni mkawaulize.
+
+## Watu tofauti, mahali tofauti
+
+Kutokea kwake hakukuwa kwa mtu mmoja katika ndoto. Kulikuwa kwa mtu mmoja mmoja na kwa vikundi, ndani na nje, kwa wiki kadhaa. Yesu alikula pamoja na wanafunzi wake, na akawaalika wamguse: "Tazameni mikono yangu na miguu yangu, mjue kwamba ni mimi kweli. Nipapaseni muone. Roho haina nyama na mifupa, lakini mnaona kwamba mimi nina nyama na mifupa" ([Luka 24:39](owb:LUK.24.39)).
+
+## Wenye mashaka na maadui
+
+Baadhi ya mashahidi hawakuwa watu wenye hamu ya kuamini. Tomaso alikataa kuamini bila ushahidi; alipomwona Yesu alisema, "Bwana wangu na Mungu wangu!" ([Yohana 20:28](owb:JHN.20.27-29)). Yakobo, ndugu yake Yesu, hakumwamini wakati wa huduma yake, lakini akawa kiongozi wa kanisa la Yerusalemu. Paulo alikuwa mtesaji wa Wakristo mpaka alipokutana na Yesu aliyefufuka.
+
+## Maono ya kufikirika?
+
+Wengine wanadai kwamba wanafunzi waliona maono ya kufikirika. Lakini maono ya kufikirika ni uzoefu wa mtu binafsi; vikundi haviwezi kushiriki maono yale yale. Pia yasingeeleza kaburi tupu, wala kumshawishi mtu mwenye mashaka kama Yakobo au adui kama Paulo. (Tazama [Je, wanafunzi wangeweza kuwa walikuwa wakiona maono ya kufikirika?](/sw/questions/hallucinations/))
+
+**Wiki hii:** soma 1 Wakorintho 15:1-11. Andika orodha ya kila mtu ambaye Paulo anasema alimwona Yesu aliyefufuka.
+"""
+
+[[lessons.questions]]
+prompt = "Wasomi wengi wanaweka tarehe ya kanuni ya imani ya 1 Wakorintho 15:3-8 mapema kiasi gani?"
+choices = ["Ndani ya miaka michache baada ya kifo cha Yesu", "Kama miaka 300 baadaye", "Katika Zama za Kati"]
+answer = 0
+explanation = "Hata wasomi wengi wenye mashaka wanaweka tarehe ya kanuni hii ndani ya miaka michache baada ya kusulubiwa."
+
+[[lessons.questions]]
+prompt = "Paulo anasema watu wangapi walimwona Yesu aliyefufuka kwa pamoja?"
+choices = ["Kumi na wawili", "Zaidi ya 500", "Watatu"]
+answer = 1
+explanation = "Paulo anaongeza kwamba wengi wao bado walikuwa hai, akiwaalika wasomaji wake kuchunguza."
+
+[[lessons.questions]]
+prompt = "Ni yupi kati ya mashahidi hawa aliyekuwa mtesaji wa Wakristo?"
+choices = ["Petro", "Paulo", "Maria Magdalene"]
+answer = 1
+explanation = "Paulo alikuwa adui wa kanisa mpaka Yesu aliyefufuka alipomtokea."
+
+[[lessons]]
+slug = "changed-lives"
+title = "Watu waoga wakawa jasiri"
+summary = "Ni nini kiliwageuza wanafunzi waliokuwa na hofu kuwa mashahidi wasioogopa, na kulianzisha kanisa."
+minutes = 13
+passages = ["ACT.2.22-36", "ACT.4.1-22"]
+body = """
+## Kutoka mafichoni hadi kuhubiri
+
+Yesu alipokamatwa, wanafunzi wake walikimbia. Petro alikana kumjua mara tatu. Baada ya kusulubiwa walikutana nyuma ya milango iliyofungwa, wakiogopa. Lakini ndani ya wiki chache watu hao hao walikuwa wakihubiri waziwazi Yerusalemu: "Ni Yesu huyu ambaye Mungu alimfufua, na kila mmoja wetu ni shahidi wa jambo hilo" ([Matendo 2:32](owb:ACT.2.32)).
+
+Kuna kitu kiliwabadilisha. Walisema ni kukutana na Yesu aliyefufuka.
+
+## Tayari kuteseka
+
+Viongozi waliwakamata Petro na Yohana na kuwaamuru waache kusema kuhusu Yesu. Walijibu, "Kwa upande wetu, hatuwezi kunyamaza kuhusu mambo tuliyoyaona na kuyasikia" ([Matendo 4:20](owb:ACT.4.20)). Mitume wengi baadaye waliteseka kwa kufungwa gerezani, kupigwa na, kwa mujibu wa mapokeo ya mapema, kifo kwa sababu ya ushuhuda wao.
+
+Wakati mwingine watu hufa kwa ajili ya mambo wanayoamini ni ya kweli, hata kama wamekosea. Lakini mitume walikuwa katika nafasi ya kujua kama kweli walimwona Yesu akiwa hai. Watu kwa kawaida hawateseki na kufa kwa ajili ya kitu wanachojua ni uongo. (Tazama [Je, mitume wangekufa kwa ajili ya uongo?](/sw/questions/apostles-martyrs/))
+
+## Harakati mpya
+
+Ufufuo pia unaeleza mambo mengine ya kushangaza:
+
+- **Ibada ya Jumapili.** Waumini Wayahudi walianza kukusanyika siku ya kwanza ya juma, siku ya ufufuo, pamoja na Sabato.
+- **Masihi aliyesulubiwa.** Masihi aliyekufa msalabani lilikuwa jambo linalojipinga kwa Wayahudi wengi wa wakati ule. Ufufuo peke yake ndio ungeweza kuwafanya waumini wa kwanza kumtangaza mtu aliyesulubiwa kuwa Bwana.
+- **Kukua kwa haraka.** Kanisa lilienea katika ulimwengu wa Kirumi ndani ya kizazi kimoja, ingawa halikuwa na mamlaka, mali wala jeshi.
+
+## Maelezo bora zaidi
+
+Tunapoyaweka mambo pamoja, kifo, kaburi tupu, kutokea kwake na kubadilika kwa wanafunzi, maelezo ambayo wanafunzi wenyewe waliyatoa yanafaa zaidi: Mungu alimfufua Yesu kutoka kwa wafu. Maelezo mengine yanashindwa kueleza mambo yote kwa pamoja.
+
+**Wiki hii:** soma Matendo 4:1-22. Ni nini kiliwapa Petro na Yohana ujasiri wao?
+"""
+
+[[lessons.questions]]
+prompt = "Petro na Yohana walisema nini walipoamriwa waache kusema kuhusu Yesu?"
+choices = ["Tutanyamaza", "Hatuwezi kunyamaza kuhusu tuliyoyaona na kuyasikia", "Tutawauliza Warumi"]
+answer = 1
+explanation = "Ujasiri wao ulitokana na yale waliyoyaona na kuyasikia (Matendo 4:20)."
+
+[[lessons.questions]]
+prompt = "Kwa nini utayari wa mitume kuteseka ni muhimu?"
+choices = ["Walikuwa katika nafasi ya kujua kama walimwona Yesu akiwa hai", "Walitaka kuwa matajiri", "Hawakuwa na kitu kingine cha kufanya"]
+answer = 0
+explanation = "Watu wanaweza kufa kwa ajili ya imani isiyo sahihi, lakini ni nadra kufa kwa ajili ya kitu wanachojua walikibuni."
+
+[[lessons.questions]]
+prompt = "Ni badiliko gani la desturi linaloelekeza kwenye ufufuo?"
+choices = ["Ibada siku ya kwanza ya juma", "Kujenga hekalu jipya", "Kuacha maombi yote"]
+answer = 0
+explanation = "Siku ya kwanza ya juma, Jumapili, ikawa siku ya ibada ya Kikristo kwa sababu Yesu alifufuka siku hiyo."
+
+[[lessons]]
+slug = "what-it-means"
+title = "Maana yake kwako"
+summary = "Kuzaliwa upya, tumaini lenye uzima, na mwaliko wa kuamini."
+minutes = 12
+passages = ["JHN.11.17-27", "1PE.1.3-9", "JHN.20.24-31"]
+body = """
+## Tumaini lenye uzima
+
+Kama Yesu amefufuka, hii si historia ya kuvutia tu. Inabadilisha jinsi tunavyoishi na jinsi tunavyokabili kifo. Petro aliandika: "Kwa rehema yake kuu ametupa kuzaliwa upya. Kupitia kufufuka kwa Yesu Kristo kutoka kwa wafu ametuleta katika tumaini lenye uzima" ([1 Petro 1:3](owb:1PE.1.3)).
+
+## Kifo si mwisho
+
+Akiwa amesimama kando ya kaburi la rafiki yake Lazaro, Yesu alisema: "Mimi ni ufufuo na uzima. Wanaoniamini, hata wakifa, wataishi, na wote walio hai na kuniamini hawatakufa kamwe. Je, unaamini hili?" ([Yohana 11:25-26](owb:JHN.11.25-26)). Kwa sababu yeye alifufuka, wale walio wake watafufuka pia. (Tazama [Je, kuna uhai baada ya kifo?](/sw/questions/life-after-death/))
+
+## Yesu ni Bwana
+
+Ufufuo unamaanisha kwamba madai ya Yesu ni ya kweli. Yeye si mwalimu mwenye hekima tu; yeye ni Bwana. Hilo linahitaji jibu. Tomaso, yule mwenye mashaka, alijibu kwa kuanguka miguuni pa Yesu: "Bwana wangu na Mungu wangu!" Yesu akamwambia, "Je, umeamini kwa sababu umeniona? Heri wale walioamini bila kuona" ([Yohana 20:28-29](owb:JHN.20.27-29)).
+
+Hatuwezi kumwona Yesu kama Tomaso alivyomwona. Lakini tuna ushuhuda wa wale waliomwona, ulioandikwa "ili mwamini".
+
+## Jibu lako
+
+Kama umefuata kozi hii ukiwa mtu anayechunguza, umeuangalia ushahidi. Hatua inayofuata si kukubali tu hitimisho, bali kumwamini Yesu aliye hai. Unaweza kuzungumza naye sasa. (Tazama [Ninawezaje kuwa Mkristo?](/sw/questions/become-a-christian/))
+
+Kama tayari unamfuata Yesu, acha ufufuo ukupe ujasiri. Imani yako si bure. Kazi yako kwa ajili yake haipotei. Na uwe tayari kuwashirikisha wengine sababu ya tumaini lako, kwa upole na heshima.
+
+**Wiki hii:** mwambie mtu mmoja kile ulichojifunza katika kozi hii, na kwa nini ni muhimu kwako.
+"""
+
+[[lessons.questions]]
+prompt = "Kwa mujibu wa 1 Petro 1:3, ufufuo umetuleta katika nini?"
+choices = ["Tumaini lenye uzima", "Orodha ya kanuni", "Dini mpya ya matendo"]
+answer = 0
+explanation = "Petro anazungumza juu ya kuzaliwa upya na tumaini lenye uzima kupitia ufufuo wa Yesu."
+
+[[lessons.questions]]
+prompt = "Yesu alimwambia Martha nini kabla ya kumfufua Lazaro?"
+choices = ["Mimi ni ufufuo na uzima", "Mimi ni nabii", "Kifo ni mwisho"]
+answer = 0
+explanation = "Yesu aliahidi kwamba wanaomwamini wataishi, hata wakifa (Yohana 11:25-26)."
+
+[[lessons.questions]]
+prompt = "Tomaso alisema nini alipomwona Yesu aliyefufuka?"
+choices = ["Bado nina mashaka", "Bwana wangu na Mungu wangu!", "Nionyeshe ishara zaidi"]
+answer = 1
+explanation = "Tomaso alitoka kwenye shaka hadi kwenye ibada, akimtambua Yesu kuwa Bwana na Mungu."

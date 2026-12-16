@@ -127,4 +127,3 @@ sw apologetics/library/sw/questions/why-worship.md
 sw apologetics/library/sw/questions/wishful-thinking.md
 sw apologetics/library/sw/questions/women.md
 sw apologetics/library/sw/questions/wrath.md
-sw learn/seed/the-resurrection.sw.toml
