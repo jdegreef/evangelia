@@ -21,7 +21,7 @@ Usa [Por qué creo](/es/why-i-believe/) y [la evidencia](/es/evidence/): pasos d
 Usa [El cristianismo y otras creencias](/es/compare/) y las guías de conversación de [Compartir](/es/share/). Describen otras creencias con justicia y explican en qué se diferencia la fe cristiana. Léelas primero para entender mejor a tu amigo.
 
 ## Cuando un amigo pasa por algo difícil
-Usa [Salmos para días difíciles](/es/plans/psalms-for-hard-days/) y preguntas como [¿Dónde está Dios cuando sufro?](/es/questions/where-is-god-in-suffering/) Envíale un salmo con "Hoy pensé en ti." No discutas; acompaña. También puedes poner su necesidad en el [muro de oración](/es/prayer-wall/), sin nombres ni detalles privados.
+Usa [Salmos para días difíciles](/es/plans/psalms-for-hard-days/) y preguntas como [¿Dónde está Dios cuando sufro?](/es/questions/where-is-god-in-suffering/) Envíale un salmo con "Hoy pensé en ti." No discutas; acompaña.
 
 ## Cuando un amigo llega a la fe
 Usa [Primeros pasos para nuevos creyentes](/es/next-steps/) y [Primeros pasos](/es/plans/first-steps/), y lee [Acompañar a un nuevo creyente: los primeros 30 días](/es/guides/first-30-days/).

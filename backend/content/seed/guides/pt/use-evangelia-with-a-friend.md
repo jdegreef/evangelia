@@ -21,7 +21,7 @@ Use [Por que eu creio](/pt/why-i-believe/) e [as evidências](/pt/evidence/): pa
 Use [O cristianismo e outras crenças](/pt/compare/) e os guias de conversa em [Compartilhar](/pt/share/). Eles descrevem outras crenças com justiça e explicam em que a fé cristã é diferente. Leia primeiro para entender melhor o seu amigo.
 
 ## Quando um amigo está passando por algo difícil
-Use [Salmos para dias difíceis](/pt/plans/psalms-for-hard-days/) e perguntas como [Onde está Deus quando estou sofrendo?](/pt/questions/where-is-god-in-suffering/) Mande um salmo com "Pensei em você hoje." Não discuta; esteja presente. Você também pode colocar o pedido no [mural de oração](/pt/prayer-wall/), sem nomes nem detalhes particulares.
+Use [Salmos para dias difíceis](/pt/plans/psalms-for-hard-days/) e perguntas como [Onde está Deus quando estou sofrendo?](/pt/questions/where-is-god-in-suffering/) Mande um salmo com "Pensei em você hoje." Não discuta; esteja presente.
 
 ## Quando um amigo chega à fé
 Use [Próximos passos para novos cristãos](/pt/next-steps/) e [Primeiros passos](/pt/plans/first-steps/), e leia [Acompanhando um novo cristão: os primeiros 30 dias](/pt/guides/first-30-days/).

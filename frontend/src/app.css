@@ -1829,10 +1829,10 @@ footer.site .foot-link:hover {
 }
 
 /* The weekly email signup. */
-/* The footer's two cards: the weekly email, and a way to ask for prayer. */
+/* The footer's card: the weekly email. */
 .foot-cards {
 	display: grid;
-	grid-template-columns: minmax(0, 3fr) minmax(0, 2fr);
+	grid-template-columns: minmax(0, 1fr);
 	gap: 16px;
 	align-items: start;
 	margin-bottom: 44px;
@@ -1840,41 +1840,9 @@ footer.site .foot-link:hover {
 .foot-cards .card {
 	padding: 20px 22px;
 }
-.foot-prayer {
-	display: flex;
-	flex-direction: row;
-	align-items: center;
-	align-self: stretch;
-	gap: 14px;
-	color: var(--text);
-	text-decoration: none;
-}
-.foot-prayer:hover {
-	border-color: var(--accent);
-}
-.foot-prayer-icon {
-	display: grid;
-	place-items: center;
-	flex: none;
-	width: 44px;
-	height: 44px;
-	border-radius: 50%;
-	background: var(--accent-soft);
-	color: var(--accent);
-}
-.foot-prayer-text {
-	display: grid;
-	gap: 2px;
-	flex: 1;
-}
-.foot-prayer-text span,
 .foot-family span {
 	color: var(--muted);
 	font-size: 14px;
-}
-.foot-arrow {
-	color: var(--accent);
-	font-size: 18px;
 }
 /* The family: Open Word Bible, Logia and Ochorus, each with one line. */
 .foot-family {

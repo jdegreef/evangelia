@@ -23,7 +23,6 @@ const SECTIONS = [
 	'/verses/',
 	'/new/',
 	'/prayer/',
-	'/prayer-wall/',
 	'/share/daily/',
 	'/share/verse-cards/',
 	'/churches/',

@@ -1,4 +1,4 @@
-/** Small helpers for the prayer wall (/prayer-wall/). */
+/** Date helpers. */
 
 /** A wall date (YYYY-MM-DD) as "15 Dec" in the reader's language. */
 export function formatDate(iso: string, locale: string): string {

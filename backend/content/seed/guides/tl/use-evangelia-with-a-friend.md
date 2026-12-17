@@ -21,7 +21,7 @@ Gamitin ang [Kung bakit ako naniniwala](/tl/why-i-believe/) at [ang ebidensya](/
 Gamitin ang [Ang Kristiyanismo at iba pang paniniwala](/tl/compare/) at ang mga gabay sa pakikipag-usap sa [Ibahagi ang pananampalataya mo](/tl/share/). Inilalarawan nila nang patas ang ibang paniniwala at ipinapaliwanag kung paano naiiba ang pananampalatayang Kristiyano. Basahin mo muna ang mga ito para mas maunawaan mo ang kaibigan mo.
 
 ## Kapag may pinagdadaanang mahirap ang isang kaibigan
-Gamitin ang [Mga Awit para sa mahihirap na araw](/tl/plans/psalms-for-hard-days/) at mga tanong gaya ng [Nasaan ang Diyos kapag ako'y naghihirap?](/tl/questions/where-is-god-in-suffering/) Magpadala ng isang awit kasama ang "Iniisip kita ngayon." Huwag makipagtalo; samahan mo lang siya. Puwede mo ring idagdag ang pangangailangan niya sa [pader ng panalangin](/tl/prayer-wall/), nang walang pangalan o pribadong detalye.
+Gamitin ang [Mga Awit para sa mahihirap na araw](/tl/plans/psalms-for-hard-days/) at mga tanong gaya ng [Nasaan ang Diyos kapag ako'y naghihirap?](/tl/questions/where-is-god-in-suffering/) Magpadala ng isang awit kasama ang "Iniisip kita ngayon." Huwag makipagtalo; samahan mo lang siya.
 
 ## Kapag sumampalataya ang isang kaibigan
 Gamitin ang [Mga susunod na hakbang para sa mga bagong mananampalataya](/tl/next-steps/) at [Mga unang hakbang](/tl/plans/first-steps/), at basahin ang [Pagsama sa isang bagong mananampalataya: ang unang 30 araw](/tl/guides/first-30-days/).

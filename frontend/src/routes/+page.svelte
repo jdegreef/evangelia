@@ -64,8 +64,8 @@
 
 	// Three front doors, by where the reader is.
 	// Four front doors, by where the reader is. "I need hope" goes to the
-	// psalms plan where this language has it, else to the prayer wall.
-	const hopeHref = $derived(data.plans.some((p) => p.slug === 'psalms-for-hard-days') ? '/plans/psalms-for-hard-days/' : '/prayer-wall/');
+	// psalms plan where this language has it, else to the questions.
+	const hopeHref = $derived(data.plans.some((p) => p.slug === 'psalms-for-hard-days') ? '/plans/psalms-for-hard-days/' : '/questions/');
 	const paths = $derived<[IconName, string, () => string, () => string][]>([
 		['questions', '/why-i-believe/', m.home_path_questions, m.home_path_questions_text],
 		['about', '/new/', m.home_path_new, m.home_path_new_text],

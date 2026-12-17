@@ -21,7 +21,7 @@ Pakailah [Mengapa saya percaya](/id/why-i-believe/) dan [bukti-bukti](/id/eviden
 Pakailah [Kekristenan dan keyakinan lain](/id/compare/) dan panduan percakapan di [Bagikan](/id/share/). Panduan itu menggambarkan keyakinan lain dengan adil dan menjelaskan perbedaan iman Kristen. Bacalah lebih dulu supaya Anda lebih memahami teman Anda.
 
 ## Saat teman sedang mengalami masa sulit
-Pakailah [Mazmur untuk hari-hari berat](/id/plans/psalms-for-hard-days/) dan pertanyaan seperti [Di mana Allah ketika saya menderita?](/id/questions/where-is-god-in-suffering/) Kirim satu mazmur dengan pesan "Saya ingat kamu hari ini." Jangan berdebat; hadirlah. Anda juga bisa menuliskan kebutuhan mereka di [dinding doa](/id/prayer-wall/), tanpa nama atau hal pribadi.
+Pakailah [Mazmur untuk hari-hari berat](/id/plans/psalms-for-hard-days/) dan pertanyaan seperti [Di mana Allah ketika saya menderita?](/id/questions/where-is-god-in-suffering/) Kirim satu mazmur dengan pesan "Saya ingat kamu hari ini." Jangan berdebat; hadirlah.
 
 ## Saat teman menjadi percaya
 Pakailah [Langkah selanjutnya bagi orang percaya baru](/id/next-steps/) dan [Langkah pertama](/id/plans/first-steps/), dan bacalah [Mendampingi orang percaya baru: 30 hari pertama Anda](/id/guides/first-30-days/).

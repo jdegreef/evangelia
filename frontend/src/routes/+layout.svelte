@@ -73,7 +73,6 @@
 		library: [m.nav_library, m.menu_text_library],
 		share: [m.share_title, m.menu_text_share],
 		testimonies: [m.nav_testimonies, m.menu_text_testimonies],
-		wall: [m.wall_title, m.menu_text_wall],
 		prayer: [m.prayer_title, m.menu_text_prayer],
 		saved: [m.saved_title, m.menu_text_saved],
 		newsletter: [m.newsletter_title, m.menu_text_newsletter],
@@ -361,14 +360,9 @@
 				<VerseArt passage={data.footerVerse} compact />
 			</section>
 		{/if}
-		<div class="foot-cards">
-			{#if !here.startsWith('/newsletter/')}<div class="card foot-signup"><NewsletterSignup compact /></div>{/if}
-			<a class="card foot-prayer" href={localizeHref('/prayer-wall/')}>
-				<span class="foot-prayer-icon"><Icon name="prayer" size={22} /></span>
-				<span class="foot-prayer-text"><strong>{m.footer_prayer_title()}</strong><span>{m.footer_prayer_text()}</span></span>
-				<span class="foot-arrow" aria-hidden="true"><span class="flip">→</span></span>
-			</a>
-		</div>
+		{#if !here.startsWith('/newsletter/')}
+			<div class="foot-cards"><div class="card foot-signup"><NewsletterSignup compact /></div></div>
+		{/if}
 		<div class="foot-grid">
 			<div class="foot-about">
 				<a class="brand" href={localizeHref('/')}><Mark /><span class="brand-name">{m.site_name()}</span></a>

@@ -18,7 +18,6 @@
 	// Everyday tools come after the gospel presentations and guides.
 	const tools: { href: string; icon: IconName; title: () => string; text: () => string }[] = [
 		{ href: '/prayer/', icon: 'friends', title: m.prayer_link, text: m.prayer_link_text },
-		{ href: '/prayer-wall/', icon: 'prayer', title: m.wall_title, text: m.wall_link_text },
 		{ href: '/share/daily/', icon: 'mail', title: m.daily_title, text: m.daily_link_text },
 		{ href: '/share/verse-cards/', icon: 'saved', title: m.cards_title, text: m.cards_link_text },
 		{ href: '/presentations/', icon: 'presentations', title: m.nav_presentations, text: m.menu_text_presentations }
