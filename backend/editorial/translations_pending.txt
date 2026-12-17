@@ -219,8 +219,6 @@ tl learn/seed/can-i-trust-the-bible.tl.toml
 ko learn/seed/can-i-trust-the-bible.ko.toml
 ru learn/seed/can-i-trust-the-bible.ru.toml
 ja learn/seed/can-i-trust-the-bible.ja.toml
-es learn/seed/who-is-jesus.es.toml
-pt learn/seed/who-is-jesus.pt.toml
 fr learn/seed/who-is-jesus.fr.toml
 id learn/seed/who-is-jesus.id.toml
 sw learn/seed/who-is-jesus.sw.toml

@@ -1,0 +1,305 @@
+kind = "course"
+slug = "who-is-jesus"
+language = "es"
+title = "¿Quién es Jesús?"
+summary = "Seis lecciones sobre la persona más importante de la historia: si existió, qué afirmó, cómo el Antiguo Testamento apunta a Él, por qué murió, si resucitó y qué nos pide."
+level = "beginner"
+passages = ["MRK.8.27-30", "JHN.20.30-31"]
+body = """
+Jesús preguntó una vez a Sus amigos: «Y ustedes, ¿quién dicen que soy yo?». Sigue siendo la pregunta más importante que alguien puede responder. ¿Fue un buen maestro, un profeta, una leyenda, o Dios mismo venido entre nosotros?
+
+Este curso examina la evidencia. En seis lecciones verás si Jesús existió de verdad, qué dijo de Sí mismo, cómo el Antiguo Testamento preparó Su llegada, por qué murió, si resucitó y qué significa seguirle.
+
+Cada lección dura entre diez y quince minutos. Si puedes, lee primero los pasajes. Inicia sesión con tu cuenta de Open Word Bible para guardar tu progreso y recibir un certificado al terminar.
+
+Es un buen curso para hacer con un amigo que tiene curiosidad por Jesús. Puedes empezarlo creas o no.
+"""
+
+[[lessons]]
+slug = "did-he-exist"
+title = "¿Existió Jesús de verdad?"
+summary = "En qué coinciden los historiadores de todas las creencias."
+minutes = 11
+passages = ["LUK.3.1-2", "LUK.1.1-4"]
+body = """
+## No es una duda seria entre los historiadores
+
+Algunas personas en internet afirman que Jesús nunca existió. Casi ningún historiador que estudia el mundo antiguo está de acuerdo, sean cuales sean sus creencias. La evidencia de que un maestro judío llamado Jesús vivió en Galilea, reunió seguidores y fue crucificado bajo Poncio Pilato es tan sólida como la de casi cualquier figura de su época.
+
+## La evidencia
+
+- **El Nuevo Testamento.** Las cartas de Pablo se escribieron entre veinte y treinta años después de la muerte de Jesús, y los Evangelios dentro de la memoria viva. Pablo incluso conoció a Santiago, el hermano de Jesús, y al apóstol Pedro.
+- **Fuentes externas.** El historiador romano Tácito y el historiador judío Josefo mencionan a Jesús, y Josefo nombra a Su hermano Santiago.
+- **El surgimiento de la iglesia.** Un movimiento que se extendió por el imperio en pocos años, adorando a un judío crucificado, necesita un Jesús real para explicarse.
+
+Lucas sitúa con precisión el comienzo del ministerio de Juan el Bautista: «Era el año quince del reinado de Tiberio César. Poncio Pilato era gobernador de Judea» ([Lucas 3:1](owb:LUK.3.1)). Los mitos no suelen fecharse así.
+
+## ¿No fue copiado de dioses paganos?
+
+La afirmación de que Jesús fue una copia de dioses como Horus o Mitra no se sostiene. Los paralelos suelen estar exagerados o proceden de fuentes escritas después de los Evangelios. Mira [¿No se copió a Jesús de mitos paganos?](/questions/copycat-myths/)
+
+La verdadera pregunta no es si Jesús vivió, sino quién era.
+
+Lee más: [¿Existió Jesús realmente?](/questions/did-jesus-exist/) y [Escritores antiguos sobre Jesús](/evidence/historical-sources/)
+"""
+
+[[lessons.questions]]
+prompt = "¿En qué coinciden casi todos los historiadores del mundo antiguo?"
+choices = ["Jesús nunca existió", "Jesús vivió y fue crucificado bajo Poncio Pilato", "Jesús vivió en Roma"]
+answer = 1
+explanation = "Que Jesús vivió y fue crucificado lo aceptan historiadores de todas las creencias."
+
+[[lessons.questions]]
+prompt = "¿Qué historiador judío menciona a Jesús y a Su hermano Santiago?"
+choices = ["Josefo", "Heródoto", "Platón"]
+answer = 0
+explanation = "Josefo menciona a Jesús y a Su hermano Santiago."
+
+[[lessons.questions]]
+prompt = "¿Cómo fecha Lucas el comienzo del ministerio de Juan el Bautista?"
+choices = ["Érase una vez", "En el año quince de Tiberio César, cuando Pilato gobernaba Judea", "No da ninguna fecha"]
+answer = 1
+explanation = "Lucas ancla su relato en la historia real."
+
+[[lessons]]
+slug = "what-he-claimed"
+title = "Lo que Jesús afirmó"
+summary = "Perdonar pecados, el «yo soy» y Su respuesta en el juicio."
+minutes = 13
+passages = ["MRK.2.1-12", "JHN.8.56-59", "MRK.14.60-64"]
+body = """
+## Más que un buen maestro
+
+Mucha gente respeta a Jesús como un sabio maestro moral. Pero Jesús dijo e hizo cosas que ningún simple maestro haría.
+
+## Perdonó pecados
+
+Cuando bajaron a un paralítico por el techo, Jesús le dijo: «Hijo mío, tus pecados son perdonados». Los maestros religiosos se escandalizaron: «¿Por qué habla así este individuo? ¡Es una blasfemia! ¿Quién puede perdonar pecados sino solo Dios?» ([Marcos 2:5-7](owb:MRK.2.1-12)). Entendieron exactamente lo que afirmaba. Entonces Jesús sanó al hombre para que supieran «que el Hijo del Hombre tiene autoridad en la tierra para perdonar pecados» ([Marcos 2:10](owb:MRK.2.10)).
+
+## «Antes que Abraham existiera, yo soy»
+
+En una discusión sobre Abraham, Jesús dijo: «En verdad, en verdad les digo que antes que Abraham existiera, yo soy» ([Juan 8:58](owb:JHN.8.56-59)). «Yo soy» era el nombre que Dios se dio a Sí mismo en la zarza ardiente. Sus oyentes tomaron piedras para matarle por blasfemia.
+
+## En Su juicio
+
+Cuando el sumo sacerdote Le preguntó: «¿Eres Tú el Cristo, el Hijo del Bendito?», Jesús dijo: «Yo soy. Y verán al Hijo del Hombre sentado a la derecha del Poder» ([Marcos 14:62](owb:MRK.14.60-64)). Esa respuesta Le valió la condena a muerte.
+
+## Tres opciones
+
+C. S. Lewis señaló que un hombre que dijera estas cosas no sería simplemente un gran maestro moral. O estaría trastornado, o mentiría, o sería quien decía ser. La sabiduría, la bondad y la cordura de Jesús hacen difícil creer las dos primeras.
+
+Lee más: [¿Afirmó Jesús ser Dios?](/questions/did-jesus-claim-to-be-god/) y [¿No fue Jesús solo un buen maestro moral?](/questions/good-teacher/)
+"""
+
+[[lessons.questions]]
+prompt = "¿Por qué se escandalizaron los escribas cuando Jesús perdonó pecados?"
+choices = ["Porque solo Dios puede perdonar pecados", "Porque habló demasiado bajo", "Porque el hombre no estaba enfermo"]
+answer = 0
+explanation = "Entendieron que Jesús reclamaba la autoridad de Dios mismo."
+
+[[lessons.questions]]
+prompt = "¿Qué dijo Jesús sobre Abraham en Juan 8:58?"
+choices = ["Que Abraham era mayor que Él", "Antes que Abraham existiera, yo soy", "Que nunca había oído hablar de Abraham"]
+answer = 1
+explanation = "Jesús usó para Sí el nombre divino «Yo soy»."
+
+[[lessons.questions]]
+prompt = "¿Cuáles son las tres opciones que describió C. S. Lewis?"
+choices = ["Maestro, profeta o sacerdote", "Trastornado, mentiroso, o quien decía ser", "Judío, romano o griego"]
+answer = 1
+explanation = "Las afirmaciones de Jesús no dejan lugar para «solo un buen maestro»."
+
+[[lessons]]
+slug = "promised-long-before"
+title = "Prometido mucho antes"
+summary = "Cómo el Antiguo Testamento apunta a Jesús."
+minutes = 12
+passages = ["LUK.24.25-27", "ISA.53.3-6", "MIC.5.2"]
+body = """
+## Toda la historia habla de Él
+
+Después de resucitar, Jesús caminó con dos discípulos hacia Emaús. «Luego, comenzando por Moisés y siguiendo por todos los profetas, les explicó lo que se decía acerca de Él en todas las Escrituras» ([Lucas 24:27](owb:LUK.24.25-27)). Jesús veía todo el Antiguo Testamento como algo que apuntaba a Él.
+
+## Algunas de las promesas
+
+- **Un rey del linaje de David**, que reinaría para siempre (2 Samuel 7).
+- **Nacido en Belén**: «de ti Me saldrá el que ha de gobernar a Israel, cuyos orígenes vienen desde antiguo» ([Miqueas 5:2](owb:MIC.5.2)).
+- **Un niño que es Dios**: «Ha sido llamado Autor de planes maravillosos, Dios Guerrero Poderoso» ([Isaías 9:6](owb:ISA.9.6)).
+- **Un siervo que sufre**: escrito unos setecientos años antes, Isaías 53 describe a alguien rechazado, atravesado y quebrantado por los pecados de otros. «El SEÑOR hizo que toda nuestra culpa cayera sobre él» ([Isaías 53:6](owb:ISA.53.3-6)).
+
+## Patrones además de predicciones
+
+El Antiguo Testamento también prepara para Jesús por medio de patrones: el cordero de la Pascua cuya sangre salvó a Israel, los sacrificios por el pecado, el templo donde Dios vivía entre Su pueblo. Cuando Juan el Bautista vio a Jesús, dijo: «¡Ahí está el Cordero de Dios, que se lleva el pecado del mundo!» ([Juan 1:29](owb:JHN.1.29)).
+
+## Por qué importa
+
+Jesús no apareció de la nada. Es el punto culminante de una historia que Dios llevaba siglos contando. Eso forma parte de la evidencia de que es quien afirmó ser.
+
+Lee más: [¿Está Jesús en el Antiguo Testamento?](/questions/jesus-in-the-old-testament/) y [La profecía](/evidence/prophecy/)
+"""
+
+[[lessons.questions]]
+prompt = "En el camino de Emaús, ¿qué explicó Jesús a partir de las Escrituras?"
+choices = ["Lo que se decía acerca de Él", "La historia de Roma", "Las leyes de la naturaleza"]
+answer = 0
+explanation = "Jesús mostró cómo las Escrituras apuntan a Él."
+
+[[lessons.questions]]
+prompt = "¿Qué profeta nombró a Belén como lugar de nacimiento del gobernante?"
+choices = ["Miqueas", "Jonás", "Amós"]
+answer = 0
+explanation = "Miqueas 5:2 nombra a Belén."
+
+[[lessons.questions]]
+prompt = "¿Qué describe Isaías 53?"
+choices = ["Un general conquistador", "Un siervo que sufre por los pecados de otros", "La creación del mundo"]
+answer = 1
+explanation = "Isaías 53 describe al siervo sufriente, cumplido en Jesús."
+
+[[lessons]]
+slug = "why-he-died"
+title = "Por qué murió"
+summary = "La cruz: no una tragedia, sino un rescate."
+minutes = 13
+passages = ["MRK.10.45", "ROM.5.6-8", "1PE.3.18"]
+body = """
+## El centro de la historia
+
+Los Evangelios dedican mucho más espacio a la última semana de Jesús que a cualquier otra cosa. Los cristianos siempre han visto Su muerte como el corazón de Su misión, no como un final desafortunado.
+
+## Vino a morir
+
+Jesús dijo: «El Hijo del Hombre mismo no vino para que otros Le sirvieran, sino para servirles a ellos y dar Su vida como precio de rescate por muchos» ([Marcos 10:45](owb:MRK.10.45)). Un rescate es un precio que se paga para liberar a alguien.
+
+## Nuestro problema
+
+La Biblia dice que el problema humano más profundo es el pecado: nos hemos apartado de Dios y hemos seguido nuestro propio camino. Eso rompe nuestra relación con Él y nos deja culpables ante un Dios santo. No podemos arreglarlo esforzándonos más.
+
+## La respuesta de Dios
+
+En la cruz, Jesús ocupó nuestro lugar. «Porque también Cristo sufrió por los pecados una vez para siempre, el justo por los injustos, para conducirlos a Dios» ([1 Pedro 3:18](owb:1PE.3.18)). Cargó con el castigo que merecíamos para que pudiéramos ser perdonados.
+
+Y fue el amor lo que lo hizo: «Pero Dios prueba cuánto nos ama: Cristo murió por nosotros cuando todavía éramos pecadores» ([Romanos 5:8](owb:ROM.5.6-8)). No cuando ya nos habíamos arreglado, sino cuando todavía estábamos en contra de Él.
+
+## Un regalo para recibir
+
+Como Jesús lo pagó todo, el perdón es un regalo, no un salario. Se recibe confiando en Él.
+
+Lee más: [¿Por qué tuvo que morir Jesús?](/questions/why-did-jesus-die/), [¿Qué es el pecado y por qué importa?](/questions/what-is-sin/) y [¿No me aceptará Dios si soy buena persona?](/questions/good-enough/)
+"""
+
+[[lessons.questions]]
+prompt = "Según Marcos 10:45, ¿para qué vino Jesús?"
+choices = ["Para que Le sirvieran", "Para servir y dar Su vida como rescate", "Para ser rey en Roma"]
+answer = 1
+explanation = "Jesús vino a dar Su vida como rescate por muchos."
+
+[[lessons.questions]]
+prompt = "¿Cómo llama la Biblia a nuestro problema más profundo?"
+choices = ["Ignorancia", "Pecado", "Pobreza"]
+answer = 1
+explanation = "El pecado nos separa de Dios."
+
+[[lessons.questions]]
+prompt = "Según Romanos 5:8, ¿cuándo murió Cristo por nosotros?"
+choices = ["Cuando todavía éramos pecadores", "Después de que nos hicimos buenos", "Solo por la gente religiosa"]
+answer = 0
+explanation = "El amor de Dios nos alcanzó cuando todavía éramos pecadores."
+
+[[lessons]]
+slug = "he-is-risen"
+title = "Ha resucitado"
+summary = "Por qué la resurrección es la mejor explicación de los hechos."
+minutes = 12
+passages = ["1CO.15.3-8", "LUK.24.1-12"]
+body = """
+## Todo depende de ello
+
+«Y si Cristo no ha sido resucitado, lo que predicamos no tiene contenido, y la fe de ustedes tampoco» ([1 Corintios 15:14](owb:1CO.15.14)). Pablo apostó toda la fe a un solo hecho.
+
+## Los hechos
+
+La mayoría de los historiadores que estudian la época, incluidos muchos que no son cristianos, aceptan estos hechos:
+
+1. Jesús murió crucificado.
+2. Un grupo de mujeres encontró Su tumba vacía.
+3. Sus seguidores creyeron sinceramente que Le habían visto vivo de nuevo, por separado y en grupos.
+4. Esos seguidores pasaron de ser gente asustada a testigos valientes dispuestos a morir.
+5. Escépticos como Santiago, el hermano de Jesús, y Pablo, un perseguidor, se hicieron creyentes tras experiencias que describieron como encuentros con Jesús resucitado.
+
+## Las explicaciones
+
+¿Robaron el cuerpo? ¿Quién, y por qué morirían luego los discípulos por una mentira? ¿Fueron las mujeres a la tumba equivocada? Entonces las autoridades habrían podido mostrar el cuerpo. ¿Fueron alucinaciones las apariciones? Los grupos no comparten alucinaciones, y las alucinaciones no vacían tumbas.
+
+La explicación que dieron los primeros cristianos es que Dios resucitó a Jesús de entre los muertos. Encaja con todos los hechos. La razón principal para rechazarla es la creencia de que los milagros no pueden ocurrir. Pero si Dios existe, puede resucitar a los muertos.
+
+Esta lección es una versión breve de un curso completo: [La resurrección de Jesús](/courses/the-resurrection/).
+
+Lee más: [¿Resucitó Jesús de entre los muertos?](/questions/did-jesus-rise/) y [¿Pudieron alucinar los discípulos?](/questions/hallucinations/)
+"""
+
+[[lessons.questions]]
+prompt = "¿Qué dijo Pablo que pasa si Cristo no ha resucitado?"
+choices = ["Nuestra fe no tiene contenido", "No cambia nada", "Debemos seguir Su enseñanza de todos modos"]
+answer = 0
+explanation = "Pablo lo apostó todo a la resurrección."
+
+[[lessons.questions]]
+prompt = "¿Quiénes fueron las primeras en encontrar la tumba vacía?"
+choices = ["Un grupo de mujeres", "Soldados romanos", "El sumo sacerdote"]
+answer = 0
+explanation = "Los cuatro Evangelios dicen que unas mujeres encontraron la tumba vacía."
+
+[[lessons.questions]]
+prompt = "¿Por qué es débil la teoría de las alucinaciones?"
+choices = ["Los grupos no comparten alucinaciones, y estas no vacían tumbas", "Las alucinaciones son muy comunes", "Nadie afirmó ver a Jesús"]
+answer = 0
+explanation = "No puede explicar las apariciones en grupo ni la tumba vacía."
+
+[[lessons]]
+slug = "what-he-asks"
+title = "Lo que Jesús te pide"
+summary = "¿Quién dices tú que es?"
+minutes = 11
+passages = ["MRK.8.27-38", "JHN.20.24-31"]
+body = """
+## Su pregunta para ti
+
+En un momento decisivo de Su ministerio, Jesús preguntó a Sus discípulos qué decía la gente de Él. Luego lo hizo personal: «Y ustedes, ¿quién dicen que soy yo?» ([Mateo 16:15](owb:MAT.16.15)).
+
+Todos tenemos que responder esa pregunta, de una u otra forma.
+
+## La respuesta de Tomás
+
+Tomás dudó de la resurrección hasta que vio a Jesús con sus propios ojos. Entonces dijo: «¡Señor mío y Dios mío!» ([Juan 20:28](owb:JHN.20.28)). Esa es la respuesta adecuada ante Jesús resucitado: no solo admiración, sino adoración y confianza.
+
+## Cómo es seguirle
+
+Jesús no pide un simple gesto de acuerdo. «El que quiera venir detrás de Mí tiene que negarse a sí mismo, cargar su cruz cada día y seguirme» ([Lucas 9:23](owb:LUK.9.23)). Seguirle significa dejar nuestro propio camino, confiar en Él para el perdón y vivir para Él.
+
+Cuesta. Pero Jesús promete mucho más de lo que pide: perdón, una vida nueva, Su presencia cada día y una vida que la muerte no puede terminar.
+
+## Tu siguiente paso
+
+Si estás listo para confiar en Jesús, puedes decírselo ahora con tus propias palabras. Mira [¿Cómo llego a ser cristiano?](/questions/become-a-christian/) y después [Primeros pasos para nuevos creyentes](/next-steps/).
+
+Si todavía no estás listo, sigue buscando. Lee un Evangelio; el plan de 21 días [El Evangelio de Juan en 21 días](/plans/gospel-of-john/) es un buen lugar para empezar. Trae tus preguntas con sinceridad; Jesús recibía bien a quienes hacían preguntas difíciles.
+"""
+
+[[lessons.questions]]
+prompt = "¿Qué pregunta hizo Jesús a Sus discípulos?"
+choices = ["¿Quién dicen que soy yo?", "¿Cuántos años tienen?", "¿Dónde viven?"]
+answer = 0
+explanation = "Es la pregunta que todos tenemos que responder."
+
+[[lessons.questions]]
+prompt = "¿Qué dijo Tomás cuando vio a Jesús resucitado?"
+choices = ["¡Señor mío y Dios mío!", "Sigo sin creer", "Eres un buen maestro"]
+answer = 0
+explanation = "Tomás adoró a Jesús como Señor y Dios."
+
+[[lessons.questions]]
+prompt = "Según Lucas 9:23, ¿qué implica seguir a Jesús?"
+choices = ["Negarnos a nosotros mismos y seguirle cada día", "Ir a la iglesia solo en Navidad", "Aceptar que existió"]
+answer = 0
+explanation = "Seguir a Jesús significa confiar y obedecer cada día."
