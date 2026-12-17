@@ -230,8 +230,6 @@ tl learn/seed/who-is-jesus.tl.toml
 ko learn/seed/who-is-jesus.ko.toml
 ru learn/seed/who-is-jesus.ru.toml
 ja learn/seed/who-is-jesus.ja.toml
-es learn/seed/where-is-god-in-suffering.es.toml
-pt learn/seed/where-is-god-in-suffering.pt.toml
 fr learn/seed/where-is-god-in-suffering.fr.toml
 id learn/seed/where-is-god-in-suffering.id.toml
 sw learn/seed/where-is-god-in-suffering.sw.toml

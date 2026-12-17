@@ -1,0 +1,266 @@
+kind = "course"
+slug = "where-is-god-in-suffering"
+language = "pt"
+title = "Onde está Deus no sofrimento?"
+summary = "Cinco lições sobre a pergunta mais difícil da fé: o lamento sincero, de onde vem o mal, o Deus que sofre conosco, como Ele tira o bem do mal e o dia em que toda lágrima será enxugada."
+level = "beginner"
+passages = ["PSA.13.1-2", "ISA.53.3-5", "REV.21.4"]
+body = """
+"Se Deus é bom, por que há tanto sofrimento?" Quase todo mundo pergunta isso, cristãos e céticos. Muitas vezes não é um argumento de debate, mas um grito no corredor de um hospital ou ao lado de um túmulo.
+
+Este curso leva a pergunta a sério. Em cinco lições você vai ver que a Bíblia não esconde a dor, de onde ela diz que vem o mal, como Deus entrou no nosso sofrimento em Jesus, como Ele tira o bem do que foi planejado para o mal, e a esperança de que o sofrimento um dia vai acabar.
+
+Ele não vai lhe dar uma fórmula arrumada que faça a dor desaparecer. Vai lhe mostrar um Deus que não está longe dela.
+
+Cada lição leva de dez a quinze minutos. Leia os textos, faça a lição e responda a algumas perguntas. Entre com a sua conta do Open Word Bible para guardar o seu progresso e receber um certificado ao terminar.
+
+Se você está sofrendo agora, vá com calma. Você pode fazer estas lições devagar, e pode levar a Deus cada uma das suas perguntas.
+"""
+
+[[lessons]]
+slug = "how-long"
+title = "“Até quando, Senhor?”"
+summary = "A Bíblia dá palavras à nossa dor e nos deixa levá-la a Deus."
+minutes = 10
+passages = ["PSA.13.1-2", "JOB.1.21", "PSA.34.18"]
+body = """
+## A Bíblia é sincera sobre a dor
+
+Algumas pessoas imaginam que ter fé é fingir que está tudo bem. A Bíblia não faz isso. Um terço dos Salmos são lamentos: orações de pessoas que sofrem e dizem a Deus exatamente o que sentem.
+
+"Até quando, SENHOR? Tu vais me esquecer de uma vez por todas? Até quando Tu vais desviar de mim o Teu rosto?" ([Salmo 13:1](owb:PSA.13.1-2)). É uma oração que Deus escolheu guardar no Seu livro.
+
+Jó perdeu os filhos, os bens e a saúde. Discutiu com Deus por capítulos. E no fim Deus disse que Jó tinha falado corretamente sobre Ele, mais do que os amigos que lhe davam explicações arrumadas.
+
+## O lamento é fé, não o contrário
+
+Lamentar é levar a sua dor a Deus em vez de afastá-la Dele. Supõe que Deus está ali, que Ele se importa e que pode agir. É por isso que a maioria dos lamentos termina em confiança, mesmo quando nada mudou ainda.
+
+Você não precisa escolher entre sinceridade e fé. "O SENHOR fica perto dos que têm o coração partido e salva os que têm o espírito esmagado" ([Salmo 34:18](owb:PSA.34.18)).
+
+## Dois tipos de pergunta
+
+Ajuda perceber que a pergunta do sofrimento tem duas formas. Uma é intelectual: *como um Deus bom pode permitir o mal?* A outra é pessoal: *onde está Deus na minha dor?* As próximas lições falam das duas, mas elas se encontram no mesmo lugar: a cruz de Jesus.
+
+**Nesta semana:** leia o Salmo 13 em voz alta como a sua própria oração, acrescentando as suas palavras onde couber.
+
+Leia também: [Onde está Deus quando estou sofrendo?](/questions/where-is-god-in-suffering/)
+"""
+
+[[lessons.questions]]
+prompt = "Como a Bíblia trata o sofrimento?"
+choices = ["Finge que o sofrimento não existe", "Dá palavras sinceras à dor, incluindo orações de lamento", "Diz que os cristãos nunca sofrem"]
+answer = 1
+explanation = "Muitos salmos são lamentos, e livros como Jó lutam abertamente com a dor."
+
+[[lessons.questions]]
+prompt = "O que é o lamento?"
+choices = ["Reclamar de Deus para outras pessoas", "Levar a sua dor a Deus com sinceridade, confiando que Ele ouve", "Desistir da fé"]
+answer = 1
+explanation = "O lamento leva a dor a Deus em vez de afastá-la Dele, e isso já é um ato de fé."
+
+[[lessons.questions]]
+prompt = "Segundo o Salmo 34:18, de quem o Senhor fica perto?"
+choices = ["Dos que têm o coração partido", "Só dos que nunca duvidam", "Só dos fortes"]
+answer = 0
+explanation = "Deus fica perto dos de coração partido e salva os de espírito esmagado."
+
+[[lessons]]
+slug = "where-evil-comes-from"
+title = "De onde vem o mal"
+summary = "Um mundo bom, uma escolha real e uma criação que geme."
+minutes = 12
+passages = ["GEN.1.31", "GEN.3.17-19", "ROM.8.20-22"]
+body = """
+## Um mundo bom
+
+A história da Bíblia começa com um mundo que Deus chama de "realmente muito bom" ([Gênesis 1:31](owb:GEN.1.31)). O sofrimento e a morte não faziam parte do projeto original. São intrusos.
+
+## Uma escolha real
+
+Deus fez as pessoas capazes de amar, e o amor precisa ser livre. Um mundo onde só pudéssemos fazer o bem seria um mundo de marionetes, não de pessoas. Os primeiros seres humanos usaram essa liberdade para se afastar de Deus, e o estrago se espalhou: para a relação deles com Deus, uns com os outros e com o próprio mundo. Deus disse a Adão: "o solo está amaldiçoado por tua causa. Com trabalho penoso tirarás dele o teu alimento todos os dias da tua vida" ([Gênesis 3:17](owb:GEN.3.17)).
+
+Boa parte do sofrimento do mundo vem diretamente de escolhas humanas: guerra, crueldade, abuso, ganância, abandono. Deus leva a culpa por muito do que as pessoas fazem.
+
+## Uma criação que geme
+
+Nem todo sofrimento é culpa de alguém. Terremotos, câncer e acidentes não são escolhidos. A Bíblia diz que a criação inteira foi apanhada pela queda: "A criação foi submetida à inutilidade" e "toda a criação, até hoje, geme em uníssono e sofre junta as dores de parto" ([Romanos 8:20-22](owb:ROM.8.20-22)).
+
+Repare na imagem. As dores de parto doem, mas levam a uma vida nova. O mundo está quebrado, mas não sem esperança.
+
+## Não é um castigo para cada pessoa
+
+Quando uma torre caiu e matou dezoito pessoas, Jesus perguntou: "Vocês acham que eles eram mais culpados do que todos os outros moradores de Jerusalém? Não, eu lhes digo" ([Lucas 13:4-5](owb:LUK.13.4-5)). O sofrimento não é sinal de que quem sofre é pior que os outros. Vivemos juntos num mundo quebrado, e todos precisamos que Deus nos resgate.
+
+**Nesta semana:** pense num tipo de sofrimento que você já viu. Foi causado por uma escolha humana, por um mundo quebrado, ou pelos dois?
+
+Leia também: [Se Deus é bom, por que existem o mal e o sofrimento?](/questions/problem-of-evil/) e [O meu sofrimento é um castigo de Deus?](/questions/is-suffering-punishment/)
+"""
+
+[[lessons.questions]]
+prompt = "Como Deus descreveu o mundo que fez?"
+choices = ["Muito bom", "Já quebrado", "Sem sentido"]
+answer = 0
+explanation = "Gênesis diz que Deus olhou para tudo o que tinha feito e era muito bom. O sofrimento é um intruso."
+
+[[lessons.questions]]
+prompt = "Por que Deus faria as pessoas livres para escolher o mal?"
+choices = ["Ele não se importava com o que acontecesse", "O amor verdadeiro precisa ser dado livremente", "Foi sem querer"]
+answer = 1
+explanation = "Amor forçado não é amor. A liberdade tornou possíveis tanto o amor quanto o mal."
+
+[[lessons.questions]]
+prompt = "O que Jesus disse sobre as pessoas mortas quando a torre caiu?"
+choices = ["Que eram piores pecadores que os outros", "Que não eram mais culpadas que os outros", "Que Deus estava castigando as famílias delas"]
+answer = 1
+explanation = "Jesus negou que as tragédias mostrem que as vítimas eram piores que os outros (Lucas 13:4-5)."
+
+[[lessons]]
+slug = "the-god-who-suffers"
+title = "O Deus que sofre conosco"
+summary = "Em Jesus, Deus não ficou longe da nossa dor."
+minutes = 12
+passages = ["JHN.11.32-36", "ISA.53.3-5", "HEB.4.15"]
+body = """
+## Jesus chorou
+
+Quando Jesus chegou ao túmulo do Seu amigo Lázaro, sabia que ia ressuscitá-lo. Mesmo assim, ao ver Maria e os outros chorando, ficou profundamente comovido. "Jesus chorou" ([João 11:35](owb:JHN.11.35)). É um dos versículos mais curtos da Bíblia, e um dos mais importantes. Deus não é frio diante da nossa dor.
+
+## Um homem cheio de dores
+
+Sete séculos antes de Jesus, Isaías descreveu um servo de Deus que sofreria: "Ele era desprezado e evitado por todos, um homem cheio de dores, que conhecia bem a doença" ([Isaías 53:3](owb:ISA.53.3-5)). Jesus nasceu na pobreza, foi refugiado, não foi entendido pela família, foi traído por um amigo, torturado e executado.
+
+Nenhuma outra fé diz que o próprio Deus sofreu assim. O cristianismo não explica o sofrimento de longe. Diz que Deus chegou perto o bastante para ser ferido por ele.
+
+## Ele entende
+
+"Pois o sumo sacerdote que temos não é alguém que não possa sentir conosco as nossas fraquezas; Ele foi provado em tudo, como nós" ([Hebreus 4:15](owb:HEB.4.15)). Seja o que for que você esteja passando, você não está orando a alguém que não sabe como é.
+
+## Sofrendo por nós
+
+Isaías vai além. O sofrimento do servo não foi só *conosco*, mas *por* nós: "Mas foi pelas nossas rebeldias que ele foi perfurado, foi pela nossa culpa que ele foi triturado" ([Isaías 53:5](owb:ISA.53.3-5)). Na cruz, Deus enfrentou a raiz de todo mal, o pecado humano, carregando Ele mesmo o seu custo.
+
+Talvez não saibamos por que Deus permite uma tristeza em particular. Mas, olhando para a cruz, sabemos que não é porque Ele não nos ama.
+
+**Nesta semana:** leia devagar Isaías 53:3-5 e agradeça a Jesus por algo que Ele passou por você.
+
+Leia também: [Por que Jesus teve de morrer?](/questions/why-did-jesus-die/)
+"""
+
+[[lessons.questions]]
+prompt = "O que Jesus fez diante do túmulo de Lázaro?"
+choices = ["Ficou calmo e distante", "Chorou", "Repreendeu quem chorava"]
+answer = 1
+explanation = "João 11:35 diz simplesmente: “Jesus chorou”."
+
+[[lessons.questions]]
+prompt = "O que torna única a resposta cristã ao sofrimento?"
+choices = ["Diz que o sofrimento é uma ilusão", "Diz que o próprio Deus entrou no sofrimento em Jesus", "Diz que Deus não é poderoso o bastante para impedi-lo"]
+answer = 1
+explanation = "Em Jesus, Deus chegou perto o bastante para sofrer conosco e por nós."
+
+[[lessons.questions]]
+prompt = "Segundo Hebreus 4:15, por que Jesus pode nos entender?"
+choices = ["Ele foi provado em tudo, como nós", "Ele nunca passou por dificuldades", "Ele só olhava do céu"]
+answer = 0
+explanation = "Jesus compartilhou as nossas fraquezas e foi provado em tudo, mas sem pecar."
+
+[[lessons]]
+slug = "good-from-harm"
+title = "O bem a partir do que foi planejado para o mal"
+summary = "Como Deus age por meio do sofrimento sem chamar o mal de bem."
+minutes = 12
+passages = ["GEN.50.15-21", "ROM.8.28", "2CO.4.16-18"]
+body = """
+## A história de José
+
+Os irmãos de José o venderam como escravo. Ele foi acusado injustamente e passou anos na prisão. Mas Deus o levantou para governar no Egito, onde salvou muitas vidas da fome, inclusive as dos irmãos. Quando finalmente ficaram diante dele, José disse: "O que vocês tinham em mente contra mim era o mal; o que Deus tinha em mente com isso era o bem, para realizar o que vocês estão vendo hoje: a vida de muita gente salva" ([Gênesis 50:20](owb:GEN.50.20)).
+
+Repare no que José *não* diz. Ele não chama o mal de bem. Era mal. Mas Deus estava agindo nele, tecendo-o num propósito maior do que alguém podia ver naquele momento.
+
+## A cruz de novo
+
+O maior exemplo é a morte de Jesus: o pior crime da história, e o meio do nosso resgate. Se Deus pôde tirar disso a salvação do mundo, não há escuridão em que Ele não possa agir.
+
+## O que Deus faz com a nossa dor
+
+Paulo, que sofreu açoites, naufrágios e prisão, escreveu que, para as pessoas que amam a Deus, todas as coisas trabalham juntas e levam ao bem ([Romanos 8:28](owb:ROM.8.28)). Muitas vezes esse bem está em nós: o sofrimento pode aprofundar a confiança, nos tornar mais compassivos e afrouxar o nosso apego ao que não pode durar.
+
+"As nossas tribulações são leves e duram só um momento, e estão produzindo para nós uma glória eterna, de um peso que ultrapassa toda medida" ([2 Coríntios 4:17](owb:2CO.4.17)). As tribulações de Paulo não eram leves em si mesmas. Eram leves só em comparação com o que estava por vir.
+
+## Palavras com cuidado
+
+Esta verdade é para se apoiar, não para atirar em quem está sofrendo. Quando um amigo está de luto, primeiro fique com ele. José só disse essas palavras anos depois.
+
+**Nesta semana:** pense numa fase difícil da sua vida. Você consegue ver algo que Deus fez em você por meio dela?
+
+Leia também: [Deus pode tirar o bem do sofrimento?](/questions/good-from-suffering/) e [Romanos 8:28 explicado](/articles/romans-8-28-explained/)
+"""
+
+[[lessons.questions]]
+prompt = "O que José disse aos irmãos?"
+choices = ["O que vocês fizeram na verdade foi bom", "Vocês planejaram o mal, mas Deus planejou o bem com isso", "Deus não teve nada a ver com isso"]
+answer = 1
+explanation = "José chamou o mal de mal e viu Deus agindo por meio dele para salvar muitas vidas (Gênesis 50:20)."
+
+[[lessons.questions]]
+prompt = "Qual é o maior exemplo de Deus tirando o bem do mal?"
+choices = ["A morte e a ressurreição de Jesus", "A construção do templo", "O dilúvio"]
+answer = 0
+explanation = "A cruz foi a maior injustiça da história e o meio da nossa salvação."
+
+[[lessons.questions]]
+prompt = "Como devemos usar esta verdade com um amigo que sofre?"
+choices = ["Citá-la logo para ele parar de ficar triste", "Ficar com ele primeiro e compartilhá-la com cuidado no tempo certo", "Dizer que o sofrimento dele é bom"]
+answer = 1
+explanation = "É uma verdade para se apoiar, não uma resposta rápida para calar a dor."
+
+[[lessons]]
+slug = "every-tear"
+title = "Toda lágrima enxugada"
+summary = "A esperança cristã de que o sofrimento vai acabar."
+minutes = 10
+passages = ["ROM.8.18", "REV.21.1-5", "JHN.16.33"]
+body = """
+## Não é o fim da história
+
+Se esta vida fosse tudo, o sofrimento teria a última palavra para milhões de pessoas. A esperança cristã é que não terá.
+
+Jesus disse claramente aos Seus amigos: "No mundo vocês têm aflição. Mas tenham coragem: eu venci o mundo" ([João 16:33](owb:JHN.16.33)). A Sua ressurreição é a prova. A morte foi derrotada num homem, e essa vitória um dia vai alcançar todos os que pertencem a Ele.
+
+## A nova criação
+
+A Bíblia não termina com almas flutuando para longe de um mundo arruinado, mas com Deus renovando todas as coisas. "Toda lágrima dos olhos deles Ele enxugará. Não haverá mais morte, nem luto, nem choro, nem dor" ([Apocalipse 21:4](owb:REV.21.4)). Repare que é o próprio Deus quem enxuga as lágrimas. É pessoal.
+
+## Na balança
+
+Paulo tinha sofrido mais do que a maioria. Mesmo assim escreveu: "o que sofremos neste tempo presente nem chega perto de equilibrar a glória que vai ser revelada a nós" ([Romanos 8:18](owb:ROM.8.18)). Isso não é negar a dor. É a promessa de que a dor vai ser superada.
+
+## Vivendo agora
+
+Essa esperança não nos torna passivos. Como Deus vai enxugar toda lágrima, os cristãos sempre estiveram entre os primeiros a cuidar dos doentes, dos pobres e dos enlutados. Trabalhamos agora pelo que Deus vai completar depois.
+
+Então, onde está Deus no sofrimento? Ele está presente com os de coração partido, sofreu por nós na cruz, age até na nossa dor e está vindo para acabar com ela para sempre.
+
+**Nesta semana:** leia Apocalipse 21:1-5. Se você conhece alguém que está sofrendo, ore por essa pessoa pelo nome e procure um jeito de mostrar cuidado.
+
+Leia também: [Existe vida depois da morte?](/questions/life-after-death/) e [Versículos da Bíblia sobre esperança](/verses/hope/)
+"""
+
+[[lessons.questions]]
+prompt = "O que Jesus disse sobre a aflição no mundo?"
+choices = ["Os cristãos nunca terão aflição", "No mundo há aflição, mas Ele venceu o mundo", "A aflição não é real"]
+answer = 1
+explanation = "Jesus foi sincero sobre a aflição e apontou para a Sua vitória sobre o mundo (João 16:33)."
+
+[[lessons.questions]]
+prompt = "O que Apocalipse 21:4 promete?"
+choices = ["A dor será esquecida, mas continuará", "Deus enxugará toda lágrima, e não haverá mais morte nem dor", "Só parte do sofrimento vai acabar"]
+answer = 1
+explanation = "Na nova criação não há morte, nem luto, nem choro, nem dor."
+
+[[lessons.questions]]
+prompt = "Como a esperança da nova criação afeta o modo como os cristãos vivem hoje?"
+choices = ["Faz com que ignorem o sofrimento", "Leva-os a cuidar de quem sofre", "Significa que nada importa agora"]
+answer = 1
+explanation = "Como Deus vai acabar com o sofrimento, os cristãos trabalham para aliviá-lo agora."
