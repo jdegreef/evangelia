@@ -11,6 +11,16 @@ from django.utils import timezone
 
 BATCH = {
     "ReadingPlan": ["bible-in-a-year", "holy-week", "peace-for-anxious-hearts"],
+    "Course": [
+        "is-there-a-god",
+        "can-i-trust-the-bible",
+        "who-is-jesus",
+        "where-is-god-in-suffering",
+        "christianity-and-other-religions",
+        "following-jesus",
+        "how-to-read-the-bible",
+        "how-to-pray",
+    ],
 }
 
 

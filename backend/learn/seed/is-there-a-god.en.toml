@@ -1,0 +1,316 @@
+kind = "course"
+slug = "is-there-a-god"
+language = "en"
+title = "Is there a God?"
+summary = "Six lessons on the most important question there is: the beginning of the universe, its fine-tuning, morality, the \"God of the gaps\" objection, and what kind of God the evidence points to."
+level = "beginner"
+passages = ["ROM.1.20", "PSA.19.1", "ACT.17.24-28"]
+body = """
+"Is there a God?" is the most searched question about faith on the internet, and the most important one any of us can ask. If there is no God, we are on our own. If there is, everything else depends on knowing him.
+
+This course looks at the question honestly. In six lessons you will weigh the main reasons people give for believing in God: the beginning of the universe, its fine-tuning for life, the reality of right and wrong. You will meet the strongest objections, including the charge that God is just a "gap" in our knowledge. And you will ask what kind of God the evidence points to.
+
+Each lesson takes about ten to fifteen minutes. Read the passages, work through the lesson, then answer a few questions. Sign in with your Open Word Bible account to keep your progress and receive a certificate when you finish.
+
+You don't have to believe anything to start. You only need to be willing to follow the evidence where it leads.
+"""
+
+[[lessons]]
+slug = "why-ask"
+title = "Why the question matters"
+summary = "What hangs on whether God exists, and how we can think about it."
+minutes = 10
+passages = ["ACT.17.24-28", "JER.29.13"]
+body = """
+## The biggest question
+
+Some questions are interesting. This one changes everything. If there is a God who made us, then our lives have a purpose we didn't invent, right and wrong are real, and death may not be the end. If there is no God, then meaning, morality and hope are things we make up for ourselves.
+
+Most people sense that this matters, even if they rarely stop to think about it. Surveys show that "Is there a God?" is among the most searched questions about faith every year.
+
+## Can we know?
+
+We can't put God in a laboratory. But we reason about many things we can't test directly: history, other people's minds, the beginning of the universe. We look at the evidence, weigh explanations, and ask which one makes the best sense of everything we know.
+
+That is what this course will do. Christians don't believe in God *despite* the evidence but because of it, and because they believe God has made himself known.
+
+## God wants to be found
+
+When Paul spoke to the philosophers of Athens, he said God made people "so that they would seek God and perhaps grope their way toward him and find him. And yet he is not far away from any of us" ([Acts 17:27](owb:ACT.17.24-28)). In the Old Testament God promises, "You will seek me and you will find me, when you search for me with all your heart" ([Jeremiah 29:13](owb:JER.29.13)).
+
+So this is not a puzzle God has hidden from us. It is an invitation.
+
+**This week:** ask yourself honestly: if God exists, would I want to know him? What would change?
+
+See also: [Does God exist?](/questions/does-god-exist/)
+"""
+
+[[lessons.questions]]
+prompt = "Why does the question of God matter so much?"
+choices = ["It only matters to religious people", "Purpose, morality and hope all depend on the answer", "It cannot be thought about at all"]
+answer = 1
+explanation = "Whether God exists shapes whether our lives have a given purpose, whether right and wrong are real, and what happens after death."
+
+[[lessons.questions]]
+prompt = "How can we think about whether God exists?"
+choices = ["Only by a laboratory test", "By weighing the evidence and asking which explanation fits best", "We can't think about it at all"]
+answer = 1
+explanation = "Like history or cosmology, we weigh evidence and compare explanations."
+
+[[lessons.questions]]
+prompt = "According to Acts 17, why did God make people?"
+choices = ["So that they would seek him and find him", "So that he would never be found", "To keep them away from him"]
+answer = 0
+explanation = "Paul told the Athenians that God made people to seek him, and that he is not far from any of us."
+
+[[lessons]]
+slug = "a-beginning"
+title = "The universe had a beginning"
+summary = "Why the start of the universe points beyond it."
+minutes = 12
+passages = ["GEN.1.1", "PSA.19.1", "HEB.11.3"]
+body = """
+## In the beginning
+
+The Bible's first sentence is a claim about the universe: "In the beginning God created the heavens and the earth" ([Genesis 1:1](owb:GEN.1.1)). For much of history, many thinkers assumed the universe was eternal. Over the last century, science has given strong reasons to think it had a beginning.
+
+## What science found
+
+In the 1920s astronomers discovered that the galaxies are moving apart: the universe is expanding. Run the film backwards and everything converges on a beginning, about 13.8 billion years ago, which scientists call the Big Bang. Later evidence, such as the cosmic background radiation, confirmed it. Some scientists disliked the idea at first precisely because it sounded like creation.
+
+## The argument
+
+The reasoning is simple:
+
+1. Whatever begins to exist has a cause.
+2. The universe began to exist.
+3. So the universe has a cause.
+
+That cause must be outside space, time and matter, since it brought them into being. It must be enormously powerful. And since it chose to create, it looks more like a someone than a something. That is what people have always meant by God.
+
+## Objections
+
+"Then who made God?" The argument says that whatever *begins* has a cause. God, by definition, did not begin. See [If God made everything, who made God?](/questions/who-made-god/)
+
+"Maybe the universe came from a quantum vacuum." But a vacuum in physics is not nothing; it has energy and laws. The question just moves back a step: where did those come from? See [What caused the universe?](/questions/what-caused-the-universe/)
+
+**This week:** on a clear night, look up. Read Psalm 19:1-6 and ask where it all came from.
+"""
+
+[[lessons.questions]]
+prompt = "What did astronomers discover in the 1920s that pointed to a beginning?"
+choices = ["The universe is expanding", "The earth is flat", "Stars never change"]
+answer = 0
+explanation = "An expanding universe, traced backwards, points to a beginning."
+
+[[lessons.questions]]
+prompt = "Why doesn't \"Who made God?\" defeat the argument?"
+choices = ["Because God began very long ago", "Because the argument is about things that begin to exist, and God did not begin", "Because nothing needs a cause"]
+answer = 1
+explanation = "Only what begins to exist needs a cause; God is eternal."
+
+[[lessons.questions]]
+prompt = "What must the cause of the universe be like?"
+choices = ["Made of matter and inside time", "Beyond space, time and matter, and immensely powerful", "Smaller than an atom"]
+answer = 1
+explanation = "Whatever brought space, time and matter into being must be beyond them."
+
+[[lessons]]
+slug = "fine-tuning"
+title = "A universe fit for life"
+summary = "The finely balanced laws that make life possible."
+minutes = 12
+passages = ["ISA.40.26", "ISA.45.18"]
+body = """
+## A very narrow window
+
+Physicists have found that the basic numbers of our universe, such as the strength of gravity, the forces inside the atom and the rate of expansion after the Big Bang, fall within an extraordinarily narrow range. Change many of them slightly and there would be no stars, no chemistry, and no life of any kind.
+
+This is called fine-tuning, and it is accepted by scientists of all beliefs. The question is what explains it.
+
+## Three explanations
+
+**Necessity.** Perhaps the numbers had to be this way. But nothing in physics so far shows that they must; they seem free to have been different.
+
+**Chance.** Perhaps we were just lucky. But the odds are so small that this is like winning the lottery many times in a row. Some suggest there are countless other universes (a "multiverse"), so one was bound to be right. But there is no direct evidence for other universes, and a universe-making machine would itself need fine-tuning.
+
+**Design.** Perhaps the universe looks designed for life because it was. Isaiah says God "did not create it to be a barren waste but formed it for people to live on" ([Isaiah 45:18](owb:ISA.45.18)).
+
+## What it shows, and what it doesn't
+
+Fine-tuning doesn't prove the God of the Bible on its own. But it fits naturally with a mind behind the universe, and it fits poorly with the idea that everything is an accident. As the astronomer Fred Hoyle, no friend of religion, put it, it looks as if "a superintellect has monkeyed with physics."
+
+Read more: [Is the universe fine-tuned for life?](/questions/fine-tuning/)
+
+**This week:** read Isaiah 40:12-26. What does it say about the God who made the stars?
+"""
+
+[[lessons.questions]]
+prompt = "What is fine-tuning?"
+choices = ["Changing the laws of nature", "The basic numbers of physics falling within a narrow range that permits life", "A theory that life is impossible"]
+answer = 1
+explanation = "The constants of physics lie in a tiny life-permitting range."
+
+[[lessons.questions]]
+prompt = "What is a weakness of the multiverse explanation?"
+choices = ["There is no direct evidence for other universes, and it would itself need fine-tuning", "It proves God exists", "It is the same as the Big Bang"]
+answer = 0
+explanation = "The multiverse is speculative and pushes the question back a step."
+
+[[lessons.questions]]
+prompt = "According to Isaiah 45:18, why did God form the earth?"
+choices = ["To be a barren waste", "For people to live on", "By accident"]
+answer = 1
+explanation = "God formed the earth for people to live on."
+
+[[lessons]]
+slug = "right-and-wrong"
+title = "Right and wrong"
+summary = "Why real morality points to a moral Lawgiver."
+minutes = 12
+passages = ["ROM.2.14-15", "MIC.6.8"]
+body = """
+## We all know some things are wrong
+
+Torturing a child for fun is wrong. Not just unpopular, not just against our culture's rules, but really wrong, everywhere and always. Almost everyone knows this, and we live as if it were true: we protest injustice, we demand fairness, and we feel guilt when we fail.
+
+## Where does it come from?
+
+If there is no God, it is hard to explain why anything is *really* right or wrong. Evolution might explain why we *feel* that some things are wrong, because those feelings helped our ancestors survive. But feeling something is wrong is different from it being wrong. On that view, morality is in the end a useful illusion.
+
+Yet very few people can live that way. When we say "the Holocaust was evil," we don't mean "I dislike it" or "it didn't help survival." We mean it was evil, whatever anyone thought.
+
+## The argument
+
+1. If there is no God, there are no objective moral truths.
+2. There are objective moral truths.
+3. So there is a God.
+
+A real moral law suggests a moral Lawgiver: a good God whose own character is the standard of good. Paul says that even people without the Bible show "that the work of the law is written in their hearts" ([Romans 2:15](owb:ROM.2.14-15)).
+
+## The other side
+
+"Can't atheists be good?" Of course, and many are kinder than many Christians. The question isn't whether people can *be* good without believing in God, but whether goodness is *real* without God. See [Can't I be good without God?](/questions/good-without-god/)
+
+The moral law also raises an uncomfortable question: if we all fall short of it, as we do, what do we do with our guilt? That leads us to Jesus.
+
+**This week:** notice the next time you think "that's not fair." What standard are you appealing to?
+"""
+
+[[lessons.questions]]
+prompt = "What does the moral argument claim?"
+choices = ["Atheists are always bad", "Objective moral truths point to a moral Lawgiver", "Morality is only a feeling"]
+answer = 1
+explanation = "If some things are really right or wrong, the best explanation is a good God."
+
+[[lessons.questions]]
+prompt = "What does Paul say in Romans 2:15 about people without the law?"
+choices = ["They have no sense of right and wrong", "The work of the law is written in their hearts", "They cannot be good"]
+answer = 1
+explanation = "Conscience shows that God's law is written on every heart."
+
+[[lessons.questions]]
+prompt = "Can atheists be good people?"
+choices = ["No, never", "Yes; the question is whether goodness is real without God", "Only if they go to church"]
+answer = 1
+explanation = "The argument is about the basis of morality, not about who behaves well."
+
+[[lessons]]
+slug = "god-of-the-gaps"
+title = "Isn't God just a gap in our knowledge?"
+summary = "Why belief in God isn't about what science hasn't explained yet."
+minutes = 11
+passages = ["PSA.104.24", "COL.1.16-17"]
+body = """
+## The objection
+
+In the past people explained lightning, illness and the seasons by appealing to gods. As science explained them, the gods retreated. Isn't God just a placeholder for what we don't know yet, a "God of the gaps" who will shrink as science grows?
+
+## Part of it is right
+
+Christians should not use God to plug holes in our knowledge. If our faith rests on "science can't explain this," it will be in trouble when science does. Many early scientists, like Kepler and Newton, studied nature *because* they believed it was the orderly work of a rational God. For them, science was thinking God's thoughts after him.
+
+## Why the arguments aren't gaps
+
+The arguments in this course are not about what we don't know, but about what we do know:
+
+- We know the universe had a beginning.
+- We know its laws are finely balanced for life.
+- We know that some things are really right and wrong.
+
+And some questions are not gaps that science will one day fill, because they are not scientific questions at all: Why is there something rather than nothing? Why does the universe follow mathematical laws? Why can our minds understand it?
+
+## God of the whole picture
+
+The Bible doesn't present God as one cause among others, hiding in the gaps. He is the reason there is anything at all. "in him everything in heaven and on earth was created... and all things are held together in him" ([Colossians 1:16-17](owb:COL.1.16-17)). Science describes how the world works; it can't tell us why there is a world.
+
+Read more: [Isn't God just a "God of the gaps"?](/questions/god-of-the-gaps/) and [Can science explain everything?](/questions/can-science-explain-everything/)
+
+**This week:** read Psalm 104. Notice how the psalmist sees God in the ordinary workings of nature, not only in the mysteries.
+"""
+
+[[lessons.questions]]
+prompt = "What is the \"God of the gaps\" objection?"
+choices = ["That God fills gaps in the Bible", "That belief in God only explains what science hasn't explained yet", "That there are gaps in the universe"]
+answer = 1
+explanation = "The objection says God is a placeholder for ignorance."
+
+[[lessons.questions]]
+prompt = "Why aren't the arguments in this course \"gap\" arguments?"
+choices = ["They rest on what we know, such as the beginning and fine-tuning of the universe", "They rest on what we don't know", "They avoid science"]
+answer = 0
+explanation = "They start from established facts, not from ignorance."
+
+[[lessons.questions]]
+prompt = "What did many early scientists believe?"
+choices = ["Science disproved God", "Nature was the orderly work of a rational God, worth studying", "Science was pointless"]
+answer = 1
+explanation = "Belief in a rational Creator encouraged the study of nature."
+
+[[lessons]]
+slug = "what-kind-of-god"
+title = "What kind of God?"
+summary = "From a Creator to the God who made himself known in Jesus."
+minutes = 12
+passages = ["JHN.1.1-18", "HEB.1.1-3"]
+body = """
+## Putting it together
+
+The beginning of the universe points to a cause beyond space and time, immensely powerful and personal. Fine-tuning points to an intelligent mind. The moral law points to a good Lawgiver. Together they describe something like the God of the Bible: eternal, powerful, wise and good.
+
+But arguments can only take us so far. They can point to a Creator; they can't tell us his name or whether he cares about us.
+
+## God has spoken
+
+Christians believe God has not left us to guess. "Long ago God spoke to the ancestors through the prophets, in many separate portions and by many different means. But at the end of these days he has spoken to us through the Son" ([Hebrews 1:1-2](owb:HEB.1.1-3)). John's Gospel puts it like this: "No one has ever seen God. The one and only Son, who is himself God and is close beside the Father, has made him known" ([John 1:18](owb:JHN.1.1-18)).
+
+If you want to know what God is like, look at Jesus: his compassion for the outcast, his anger at injustice, his authority over sickness and death, his love that went to the cross.
+
+## The decisive question
+
+So the question "Is there a God?" leads to another one: "Who is Jesus?" If he rose from the dead, as his followers claimed, then God has not only spoken but acted, and he can be known personally.
+
+That is where the next steps lie. Take the course [Who is Jesus?](/courses/who-is-jesus/) or [The resurrection of Jesus](/courses/the-resurrection/), or read [What is God like?](/questions/what-is-god-like/)
+
+## A prayer to begin
+
+If you are not sure God is there, you can still pray honestly: "God, if you are real, show me. I want to know the truth." God promises that those who seek him with all their heart will find him.
+"""
+
+[[lessons.questions]]
+prompt = "What can arguments for God show, and what can't they?"
+choices = ["They can show everything about God", "They can point to a Creator, but not tell us his name or whether he cares", "They show nothing"]
+answer = 1
+explanation = "Arguments point to a Creator; revelation shows us who he is."
+
+[[lessons.questions]]
+prompt = "According to Hebrews 1, how has God spoken in these last days?"
+choices = ["Through his Son", "Only through nature", "He has not spoken"]
+answer = 0
+explanation = "God has spoken to us through his Son, Jesus."
+
+[[lessons.questions]]
+prompt = "What question does \"Is there a God?\" lead to?"
+choices = ["Who is Jesus?", "How old is the earth?", "Which church is best?"]
+answer = 0
+explanation = "If God has made himself known in Jesus, the key question is who Jesus is."

@@ -19,7 +19,7 @@ No, and the Bible itself shows why. When the devil tempted Jesus in the wilderne
 Faithful believers in the Bible were imprisoned, shipwrecked, sick and killed. Notice that God's promise in verse 15 is "in their distress I will stand by them," not "they will never be in distress." Paul lists "trouble, or anguish, or persecution... hunger, or lack of clothing, or danger, or the sword," and then says that none of it "will be able to cut us off from God's love" (ROM.8.35-39). That is the deepest protection of Psalm 91: nothing can take us out of God's hands.
 
 ## How Psalm 91 points to Jesus
-Jesus trusted his Father completely, and yet he was not spared the cross. But God did rescue him, by raising him from the dead, and he was "lifted high" (PSA.91.14). Because of that, the final promise is sure for everyone who belongs to him: "I will free them and bring them honor... and show them my saving help" (PSA.91.15-16).
+Jesus trusted his Father completely, and yet he was not spared the cross. But God did rescue him, by raising him from the dead, and lifted him high (PSA.91.14). Because of that, the final promise is sure for everyone who belongs to him: "I will free them and bring them honor... and show them my saving help" (PSA.91.15-16).
 
 ## How to pray Psalm 91
 Read it slowly and make verse 2 your own words: "He is my shelter and my stronghold, my God, the one I rely on." Name what you are afraid of, and give it to God. Ask for protection, and trust him with the answer. If you are going through a hard time, the reading plans [Psalms for hard days](/plans/psalms-for-hard-days/) and [Peace for anxious hearts](/plans/peace-for-anxious-hearts/) may help.

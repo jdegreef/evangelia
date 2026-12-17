@@ -1,0 +1,322 @@
+kind = "course"
+slug = "following-jesus"
+language = "en"
+title = "Following Jesus: the basics"
+summary = "Six lessons for new Christians and anyone wanting to go deeper: assurance of salvation, prayer, reading the Bible, church, baptism, and telling others about Jesus."
+level = "beginner"
+passages = ["MAT.28.19-20", "ACT.2.42", "JHN.15.5"]
+body = """
+You have put your trust in Jesus, or you are thinking about it. What now?
+
+Following Jesus is not a single decision you make and then forget. It is a new life, lived day by day with him. The first Christians "gave themselves fully to the apostles' teaching and to the shared life, to the breaking of bread and to the prayers" ([Acts 2:42](owb:ACT.2.42)). Those same basics are still how believers grow today.
+
+In six lessons this course covers the foundations: how you can be sure you belong to God, how to pray, how to read the Bible, why church matters, what baptism means, and how to tell others about Jesus.
+
+It is good for a new Christian to take on their own, and even better to take with an older Christian friend. Each lesson takes about ten to fifteen minutes. Read the passages, work through the lesson, then answer a few questions. Sign in with your Open Word Bible account to keep your progress and receive a certificate when you finish.
+"""
+
+[[lessons]]
+slug = "assurance"
+title = "Sure of your salvation"
+summary = "How you can know you belong to God, on the good days and the bad."
+minutes = 12
+passages = ["1JN.5.11-13", "JHN.10.27-29", "ROM.8.1"]
+body = """
+## Can I really know?
+
+Many new Christians wonder: "Am I really saved? What if I don't feel any different?" Feelings come and go. God wants you to stand on something firmer.
+
+John wrote his first letter for exactly this reason: "I have written this to you who believe in the name of the Son of God, so that you may be sure you have eternal life" ([1 John 5:13](owb:1JN.5.11-13)). Not hope. Not guess. Be sure.
+
+## Resting on God's promise
+
+Your assurance rests on what God has done and promised, not on how well you are doing. "Anyone who has the Son has the life" ([1 John 5:12](owb:1JN.5.11-13)). If you have trusted Jesus, you have him, and you have life.
+
+Jesus said of his sheep: "I give them eternal life, and they will never perish. No one will snatch them out of my hand" ([John 10:28](owb:JHN.10.27-29)). You are held by him, not only holding on to him.
+
+## When you fail
+
+You will still sin. That does not cancel your salvation. "Those who are in Christ Jesus now face no sentence of condemnation" ([Romans 8:1](owb:ROM.8.1)). When you fail, confess it to God and receive his forgiveness: "If we confess our sins, he is faithful and righteous: he will forgive our sins" ([1 John 1:9](owb:1JN.1.9)).
+
+## Signs of new life
+
+The Bible also says real faith shows itself over time: a new love for God and for other people, a new hatred of sin, a desire to obey. These don't save you, but they are like the fruit on a tree that shows it is alive.
+
+**This week:** write out 1 John 5:11-13 and put it somewhere you will see it.
+
+See also: [How can I be sure God has accepted me?](/questions/assurance/)
+"""
+
+[[lessons.questions]]
+prompt = "Why did John write his first letter, according to 1 John 5:13?"
+choices = ["So believers may be sure they have eternal life", "So believers would always doubt", "To list rules for earning salvation"]
+answer = 0
+explanation = "John wanted believers to be sure, not just hopeful."
+
+[[lessons.questions]]
+prompt = "What does your assurance rest on?"
+choices = ["How you feel each day", "God's promise and what Jesus has done", "How few sins you commit"]
+answer = 1
+explanation = "Assurance rests on God's promise, not on changing feelings or performance."
+
+[[lessons.questions]]
+prompt = "What should you do when you sin as a Christian?"
+choices = ["Assume you are no longer saved", "Confess it to God and receive his forgiveness", "Hide it from God"]
+answer = 1
+explanation = "1 John 1:9 promises that God forgives those who confess."
+
+[[lessons]]
+slug = "prayer"
+title = "Talking with God"
+summary = "Prayer is simply talking with your Father."
+minutes = 10
+passages = ["MAT.6.6-13", "PHP.4.6-7", "MRK.1.35"]
+body = """
+## Your Father is listening
+
+Prayer is not a performance or a formula. It is talking with God, who has become your Father through Jesus. Jesus said, "when you pray, go into an inner room, shut the door, and pray to your Father who is there in secret" ([Matthew 6:6](owb:MAT.6.6)). God is not impressed by long or fancy words. "Your Father already knows what you need before you ask him" ([Matthew 6:8](owb:MAT.6.7-13)).
+
+## What to pray about
+
+Anything. "Do not worry about anything. Instead, in everything, bring your requests to God through prayer and petition, with thanksgiving" ([Philippians 4:6](owb:PHP.4.6-7)). Big things and small things. Thanks, confession, needs, other people.
+
+A simple pattern to start with:
+
+- **Thank** God for something specific.
+- **Say sorry** for what you have done wrong.
+- **Ask** for what you and others need.
+
+Jesus also gave his disciples a model prayer, the Lord's Prayer. Many Christians pray it every day.
+
+## Make a habit
+
+Even Jesus made time to pray: "Long before daylight, he got up and went out. He went off to a lonely place and spent time there in prayer" ([Mark 1:35](owb:MRK.1.35)). Find a time and place that works for you: when you wake, on your way to work, before you sleep. Start with five minutes.
+
+**This week:** pray for five minutes each day using thank, sorry, ask.
+
+See also: [If God knows everything, why pray?](/questions/why-pray/) and the course [How to pray](/courses/how-to-pray/)
+"""
+
+[[lessons.questions]]
+prompt = "What is prayer, at heart?"
+choices = ["A performance for other people", "Talking with God as your Father", "Saying the right words to get results"]
+answer = 1
+explanation = "Jesus taught his followers to pray to their Father in secret, simply and honestly."
+
+[[lessons.questions]]
+prompt = "What does Philippians 4:6 say we can pray about?"
+choices = ["Only big problems", "Everything", "Only spiritual matters"]
+answer = 1
+explanation = "In everything, bring your requests to God with thanksgiving."
+
+[[lessons.questions]]
+prompt = "What simple pattern does this lesson suggest?"
+choices = ["Thank, sorry, ask", "Ask, ask, ask", "Only thank"]
+answer = 0
+explanation = "Thanking, confessing and asking is a simple way to start."
+
+[[lessons]]
+slug = "the-bible"
+title = "Reading God's word"
+summary = "Why the Bible matters and how to start reading it."
+minutes = 12
+passages = ["2TI.3.16-17", "PSA.119.105", "JAS.1.22"]
+body = """
+## God speaks
+
+If prayer is how we talk to God, the Bible is how God talks to us. "All Scripture is breathed out by God and is useful for teaching, for rebuking, for correcting and for training in righteousness" ([2 Timothy 3:16](owb:2TI.3.16-17)). It is not just a book about God. It is his word.
+
+"Your word is a lamp to guide my feet and a light for the road I travel" ([Psalm 119:105](owb:PSA.119.105)). It shows us who God is, who we are, and how to live.
+
+## Where to start
+
+The Bible is a library of 66 books, and you don't have to start at page one. A good place to begin is one of the Gospels. Mark is short and fast. John was written "so that you may believe Jesus is the Christ, the Son of God" ([John 20:31](owb:JHN.20.31)).
+
+Read a short passage, maybe one chapter, each day.
+
+## How to read
+
+Ask three simple questions:
+
+1. **What does it say?** Read it slowly. Who, what, where?
+2. **What does it mean?** What does it show about God, Jesus, people?
+3. **What will I do?** "Be people who carry out the word, not just people who hear it" ([James 1:22](owb:JAS.1.22)).
+
+Then turn what you read into prayer.
+
+**This week:** start reading Mark's Gospel, one chapter a day, using the three questions.
+
+See also: [How should I read the Bible?](/questions/how-to-read-the-bible/) and the course [How to read the Bible](/courses/how-to-read-the-bible/)
+"""
+
+[[lessons.questions]]
+prompt = "According to 2 Timothy 3:16, where does Scripture come from?"
+choices = ["Human ideas only", "It is breathed out by God", "Ancient legends"]
+answer = 1
+explanation = "Scripture is God-breathed and useful for teaching and training."
+
+[[lessons.questions]]
+prompt = "Where is a good place for a new Christian to start reading?"
+choices = ["One of the Gospels, such as Mark or John", "Leviticus", "Only the last book"]
+answer = 0
+explanation = "The Gospels introduce you to Jesus directly."
+
+[[lessons.questions]]
+prompt = "What is the third question to ask when you read?"
+choices = ["How long is it?", "What will I do?", "Who translated it?"]
+answer = 1
+explanation = "James 1:22 calls us to carry out the word, not just hear it."
+
+[[lessons]]
+slug = "church"
+title = "You belong to a family"
+summary = "Why following Jesus is never a solo journey."
+minutes = 10
+passages = ["ACT.2.42-47", "HEB.10.24-25", "1CO.12.27"]
+body = """
+## Born into a family
+
+When you trust Jesus, God becomes your Father, which means other Christians become your brothers and sisters. The church is not a building or a club. It is God's family, and Christ's body: "You are Christ's body, and each of you individually is one of its parts" ([1 Corinthians 12:27](owb:1CO.12.27)).
+
+## Why gather?
+
+The first Christians "gave themselves fully to the apostles' teaching and to the shared life, to the breaking of bread and to the prayers" ([Acts 2:42](owb:ACT.2.42)). They learned together, ate together, prayed together and cared for each other.
+
+We need this too. "Let us not walk away from our own gatherings, as some have made it their practice, but keep urging one another on" ([Hebrews 10:25](owb:HEB.10.24-25)). A coal taken out of the fire soon goes cold.
+
+## Finding a church
+
+Look for a church where:
+
+- the Bible is taught faithfully and Jesus is at the centre,
+- the gospel of grace is clear,
+- people care for one another and for their neighbours.
+
+No church is perfect, because it is full of forgiven sinners. Go regularly, get to know people, and look for a small group where you can be known.
+
+**This week:** if you don't yet belong to a church, visit one. If you do, invite someone for coffee after the service.
+
+See also: [Why go to church?](/questions/why-church/)
+"""
+
+[[lessons.questions]]
+prompt = "What is the church, according to 1 Corinthians 12:27?"
+choices = ["A building", "Christ's body, with each believer as a part", "A club for good people"]
+answer = 1
+explanation = "Every believer is part of Christ's body."
+
+[[lessons.questions]]
+prompt = "What did the first Christians devote themselves to?"
+choices = ["Teaching, shared life, breaking bread and prayer", "Only Sunday services", "Avoiding each other"]
+answer = 0
+explanation = "Acts 2:42 lists these four marks of the early church."
+
+[[lessons.questions]]
+prompt = "What should you look for in a church?"
+choices = ["Perfect people", "Faithful Bible teaching, a clear gospel and real care", "The biggest building"]
+answer = 1
+explanation = "No church is perfect, but these marks matter most."
+
+[[lessons]]
+slug = "baptism"
+title = "Baptism"
+summary = "What baptism means and why Jesus commands it."
+minutes = 10
+passages = ["MAT.28.19-20", "ACT.2.38-41", "ROM.6.3-4"]
+body = """
+## Jesus commands it
+
+Before he returned to heaven, Jesus told his followers: "Go, then, and make disciples of all the nations: baptize them into the name of the Father and of the Son and of the Holy Spirit" ([Matthew 28:19](owb:MAT.28.19-20)). Baptism is one of the first steps of obedience for a new believer.
+
+On the day the church began, Peter told the crowd, "Repent, and every one of you be baptized in the name of Jesus Christ, so that your sins may be forgiven" ([Acts 2:38](owb:ACT.2.38)). About three thousand people were baptized that day.
+
+## What it means
+
+Baptism is a picture of what has happened to you in Christ. "Through baptism we were buried with him into death, in order that, as Christ was raised from the dead by the glory of the Father, we too might live a life that is new" ([Romans 6:4](owb:ROM.6.4)). Going under the water is like being buried with Jesus. Coming up is like rising to new life.
+
+It is also a public sign. You are saying to your church, your family and the world: I belong to Jesus now.
+
+## Does baptism save?
+
+Christians have different understandings of baptism, including whether to baptize infants. But the Bible is clear that we are saved by grace through faith in Jesus. Baptism is the sign Jesus gave of that new life, and he asks every follower to receive it.
+
+## Your next step
+
+If you have trusted Jesus and have not been baptized, talk with a pastor or leader at your church.
+
+**This week:** read Romans 6:1-11 and ask your church about baptism.
+
+See also: [What is baptism, and why does it matter?](/questions/baptism/)
+"""
+
+[[lessons.questions]]
+prompt = "Who commanded his followers to baptize?"
+choices = ["Jesus", "Moses", "The Roman emperor"]
+answer = 0
+explanation = "Jesus commanded baptism in Matthew 28:19."
+
+[[lessons.questions]]
+prompt = "What does baptism picture, according to Romans 6:4?"
+choices = ["Washing off dirt", "Being buried and raised with Christ to new life", "Joining a club"]
+answer = 1
+explanation = "Baptism pictures dying and rising with Jesus."
+
+[[lessons.questions]]
+prompt = "How are we saved?"
+choices = ["By grace through faith in Jesus", "By the water of baptism alone", "By going to church"]
+answer = 0
+explanation = "Salvation is God's gift received by faith. Baptism is the sign Jesus gave of it."
+
+[[lessons]]
+slug = "telling-others"
+title = "Telling others about Jesus"
+summary = "Sharing what Jesus has done for you, starting with the people you know."
+minutes = 12
+passages = ["MRK.5.18-20", "ACT.1.8", "1PE.3.15"]
+body = """
+## Go home and tell
+
+Jesus once set a man free from a terrible spiritual darkness. The man wanted to follow Jesus, but Jesus told him: "Go home to your own people, and let them know all that the Lord has done for you, and the mercy he has shown you" ([Mark 5:19](owb:MRK.5.19)).
+
+That is where telling others begins. You don't need a theology degree. You need to know what Jesus has done for you.
+
+## Not by your own strength
+
+Jesus promised: "when the Holy Spirit comes upon you, you will receive power, and you will bear witness to me" ([Acts 1:8](owb:ACT.1.8)). Sharing your faith is not something you do alone. God goes with you, and he is the one who changes hearts.
+
+## Ready to answer
+
+Peter wrote: "Be ready at all times to make your defense to anyone who asks you for the reason behind the hope you hold" ([1 Peter 3:15](owb:1PE.3.15)), and he added that we should answer "with gentleness and with reverence for God" ([1 Peter 3:16](owb:1PE.3.16)).
+
+Three simple steps:
+
+1. **Pray** for two or three friends by name.
+2. **Prepare** a short story of how you came to Jesus.
+3. **Look** for natural moments to share it, and to invite someone to read a Gospel or come to church with you.
+
+## You have only begun
+
+This is the last lesson of the course, but following Jesus is a lifelong journey. Keep praying, keep reading, keep meeting with your church family, and keep telling others.
+
+**This week:** write down the names of three people to pray for, and pray for them every day.
+
+See also: [Write your 3-minute story](/guides/write-your-3-minute-story/) and the course [Sharing your faith](/courses/sharing-your-faith/)
+"""
+
+[[lessons.questions]]
+prompt = "What did Jesus tell the man he had set free?"
+choices = ["Keep it secret", "Go home and tell your people what the Lord has done for you", "Go and study first"]
+answer = 1
+explanation = "Jesus sent him home to tell his own people (Mark 5:19)."
+
+[[lessons.questions]]
+prompt = "Where does the power to witness come from?"
+choices = ["Our own cleverness", "The Holy Spirit", "Memorizing arguments"]
+answer = 1
+explanation = "Jesus promised power from the Holy Spirit to be his witnesses (Acts 1:8)."
+
+[[lessons.questions]]
+prompt = "How should we answer people who ask about our hope?"
+choices = ["With anger", "With gentleness and reverence for God", "By avoiding the question"]
+answer = 1
+explanation = "1 Peter 3:15-16 calls us to be ready to answer, with gentleness and reverence."

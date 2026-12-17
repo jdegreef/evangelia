@@ -31,7 +31,7 @@ Paulo diz que a nossa verdadeira luta "não é contra carne e sangue", mas contr
 
 ## Jesus tem autoridade sobre eles
 
-Os Evangelhos mostram os espíritos malignos apavorados diante de Jesus. Ele não usava rituais nem amuletos; falava, e eles obedeciam. "Às ordens Dele, até os espíritos impuros obedecem" ([Marcos 1:27](owb:MRK.1.23-27)). Quando os seus seguidores voltaram admirados porque os demônios lhes obedeciam em nome dele, Jesus lhes disse que ficassem contentes, isso sim, porque os seus "nomes estão escritos no céu" ([Lucas 10:17-20](owb:LUK.10.17-20)).
+Os Evangelhos mostram os espíritos malignos apavorados diante de Jesus. Ele não usava rituais nem amuletos; falava, e eles obedeciam. "Às ordens Dele, até os espíritos impuros obedecem" ([Marcos 1:27](owb:MRK.1.23-27)). Quando os seus seguidores voltaram admirados porque os demônios lhes obedeciam em nome dele, Jesus lhes disse que ficassem contentes, isso sim, porque "os nomes de vocês estão escritos no céu" ([Lucas 10:17-20](owb:LUK.10.17-20)).
 
 Na cruz, o que parecia derrota foi vitória. Jesus tirou do acusador o seu caso contra nós ao pagar pelos nossos pecados, e "desarmou os governantes e as autoridades e os expôs à vergonha pública" ([Colossenses 2:15](owb:COL.2.15)).
 

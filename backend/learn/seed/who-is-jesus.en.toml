@@ -1,0 +1,305 @@
+kind = "course"
+slug = "who-is-jesus"
+language = "en"
+title = "Who is Jesus?"
+summary = "Six lessons on the most important person in history: whether he existed, what he claimed, how the Old Testament points to him, why he died, whether he rose, and what he asks of us."
+level = "beginner"
+passages = ["MRK.8.27-30", "JHN.20.30-31"]
+body = """
+Jesus once asked his friends, "Who do you say I am?" It is still the most important question anyone can answer. Was he a good teacher, a prophet, a legend, or God himself come among us?
+
+This course looks at the evidence. In six lessons you will see whether Jesus really existed, what he said about himself, how the Old Testament prepared for him, why he died, whether he rose, and what following him means.
+
+Each lesson takes about ten to fifteen minutes. Read the passages first if you can. Sign in with your Open Word Bible account to keep your progress and receive a certificate when you finish.
+
+This is a good course to take with a friend who is curious about Jesus. You can start it whether or not you believe.
+"""
+
+[[lessons]]
+slug = "did-he-exist"
+title = "Did Jesus really exist?"
+summary = "What historians of every belief agree on."
+minutes = 11
+passages = ["LUK.3.1-2", "LUK.1.1-4"]
+body = """
+## Not a serious doubt among historians
+
+Some people online claim Jesus never existed. Almost no historians who study the ancient world agree, whatever their own beliefs. The evidence that a Jewish teacher named Jesus lived in Galilee, gathered followers and was crucified under Pontius Pilate is as strong as for almost any figure of his time.
+
+## The evidence
+
+- **The New Testament.** Paul's letters were written within about twenty to thirty years of Jesus' death, and the Gospels within living memory. Paul even met Jesus' brother James and the apostle Peter.
+- **Outside sources.** The Roman historian Tacitus and the Jewish historian Josephus both mention Jesus, and Josephus names his brother James.
+- **The rise of the church.** A movement that spread across the empire within a few years, worshipping a crucified Jewish man, needs a real Jesus to explain it.
+
+Luke places the start of John the Baptist's ministry precisely: "It was the fifteenth year of the reign of Tiberius Caesar. Pontius Pilate was governor of Judea" ([Luke 3:1](owb:LUK.3.1)). Myths are not usually dated like that.
+
+## Wasn't he copied from pagan gods?
+
+The claim that Jesus was a copy of gods like Horus or Mithras doesn't stand up. The parallels are usually exaggerated or come from sources written after the Gospels. See [Wasn't Jesus copied from pagan myths?](/questions/copycat-myths/)
+
+The real question is not whether Jesus lived, but who he was.
+
+Read more: [Did Jesus really exist?](/questions/did-jesus-exist/) and [Ancient writers on Jesus](/evidence/historical-sources/)
+"""
+
+[[lessons.questions]]
+prompt = "What do almost all historians of the ancient world agree on?"
+choices = ["Jesus never existed", "Jesus lived and was crucified under Pontius Pilate", "Jesus lived in Rome"]
+answer = 1
+explanation = "That Jesus lived and was crucified is accepted by historians of every belief."
+
+[[lessons.questions]]
+prompt = "Which Jewish historian mentions Jesus and his brother James?"
+choices = ["Josephus", "Herodotus", "Plato"]
+answer = 0
+explanation = "Josephus mentions Jesus and his brother James."
+
+[[lessons.questions]]
+prompt = "How does Luke date the start of John the Baptist's ministry?"
+choices = ["Once upon a time", "In the fifteenth year of Tiberius Caesar, while Pilate governed Judea", "He gives no date"]
+answer = 1
+explanation = "Luke anchors his account in real history."
+
+[[lessons]]
+slug = "what-he-claimed"
+title = "What Jesus claimed"
+summary = "Forgiving sins, \"I am\", and the answer at his trial."
+minutes = 13
+passages = ["MRK.2.1-12", "JHN.8.56-59", "MRK.14.60-64"]
+body = """
+## More than a good teacher
+
+Many people respect Jesus as a wise moral teacher. But Jesus said and did things no mere teacher would.
+
+## He forgave sins
+
+When a paralysed man was lowered through a roof, Jesus said, "My child, your sins are forgiven." The religious teachers were shocked: "Why does this fellow talk this way? It is blasphemy! Who but God alone can forgive sins?" ([Mark 2:5-7](owb:MRK.2.1-12)). They understood exactly what he was claiming. Then Jesus healed the man to show "the Son of Man has the right on earth to forgive sins" ([Mark 2:10](owb:MRK.2.1-12)).
+
+## "Before Abraham was, I am"
+
+In an argument about Abraham, Jesus said, "Truly, truly, I tell you, before Abraham was, I am" ([John 8:58](owb:JHN.8.56-59)). "I am" was the name God gave himself at the burning bush. His hearers picked up stones to kill him for blasphemy.
+
+## At his trial
+
+When the high priest asked, "Are you Christ, the Son of the Blessed One?" Jesus said, "I am. And you will see the Son of Man seated at the right hand of the Power" ([Mark 14:62](owb:MRK.14.60-64)). That answer got him condemned to death.
+
+## Three options
+
+C. S. Lewis pointed out that a man who said these things would not be merely a great moral teacher. He would either be deluded, or lying, or he would be who he said he was. Jesus' wisdom, goodness and sanity make the first two hard to believe.
+
+Read more: [Did Jesus claim to be God?](/questions/did-jesus-claim-to-be-god/) and [Wasn't Jesus just a good moral teacher?](/questions/good-teacher/)
+"""
+
+[[lessons.questions]]
+prompt = "Why were the scribes shocked when Jesus forgave sins?"
+choices = ["Because only God can forgive sins", "Because he spoke too quietly", "Because the man was not sick"]
+answer = 0
+explanation = "They understood that Jesus was claiming God's own authority."
+
+[[lessons.questions]]
+prompt = "What did Jesus say about Abraham in John 8:58?"
+choices = ["Abraham was greater than him", "Before Abraham was, I am", "He had never heard of Abraham"]
+answer = 1
+explanation = "Jesus used the divine name \"I am\" of himself."
+
+[[lessons.questions]]
+prompt = "What are the three options C. S. Lewis described?"
+choices = ["Teacher, prophet or priest", "Deluded, lying, or who he said he was", "Jewish, Roman or Greek"]
+answer = 1
+explanation = "Jesus' claims leave no room for \"just a good teacher.\""
+
+[[lessons]]
+slug = "promised-long-before"
+title = "Promised long before"
+summary = "How the Old Testament points forward to Jesus."
+minutes = 12
+passages = ["LUK.24.25-27", "ISA.53.3-6", "MIC.5.2"]
+body = """
+## The whole story is about him
+
+After he rose, Jesus walked with two disciples to Emmaus. "Starting with Moses and going on through all the prophets, he explained to them what was written about himself in every part of the Scriptures" ([Luke 24:27](owb:LUK.24.25-27)). Jesus saw the whole Old Testament as pointing to him.
+
+## Some of the promises
+
+- **A king from David's line**, who would reign for ever (2 Samuel 7).
+- **Born in Bethlehem**: "from you one will come out for me to be ruler over Israel, one whose origins are from of old" ([Micah 5:2](owb:MIC.5.2)).
+- **A child who is God**: "He has been named Planner of Wonders, God the Mighty Warrior" ([Isaiah 9:6](owb:ISA.9.6)).
+- **A suffering servant**: written about seven hundred years earlier, Isaiah 53 describes someone rejected, pierced and crushed for the sins of others. "The LORD has made all our guilt fall on him" ([Isaiah 53:6](owb:ISA.53.3-6)).
+
+## Patterns as well as predictions
+
+The Old Testament also prepares for Jesus through patterns: the Passover lamb whose blood saved Israel, the sacrifices for sin, the temple where God lived among his people. When John the Baptist saw Jesus he said, "Look, there is the Lamb of God, who carries away the sin of the world!" ([John 1:29](owb:JHN.1.29)).
+
+## Why it matters
+
+Jesus didn't appear out of nowhere. He is the climax of a story God had been telling for centuries. That is part of the evidence that he is who he claimed to be.
+
+Read more: [Is Jesus in the Old Testament?](/questions/jesus-in-the-old-testament/) and [Prophecy](/evidence/prophecy/)
+"""
+
+[[lessons.questions]]
+prompt = "On the road to Emmaus, what did Jesus explain from the Scriptures?"
+choices = ["What was written about himself", "The history of Rome", "The laws of nature"]
+answer = 0
+explanation = "Jesus showed how the Scriptures point to him."
+
+[[lessons.questions]]
+prompt = "Which prophet named Bethlehem as the ruler's birthplace?"
+choices = ["Micah", "Jonah", "Amos"]
+answer = 0
+explanation = "Micah 5:2 names Bethlehem."
+
+[[lessons.questions]]
+prompt = "What does Isaiah 53 describe?"
+choices = ["A conquering general", "A servant who suffers for the sins of others", "The creation of the world"]
+answer = 1
+explanation = "Isaiah 53 describes the suffering servant, fulfilled in Jesus."
+
+[[lessons]]
+slug = "why-he-died"
+title = "Why he died"
+summary = "The cross: not a tragedy but a rescue."
+minutes = 13
+passages = ["MRK.10.45", "ROM.5.6-8", "1PE.3.18"]
+body = """
+## The centre of the story
+
+The Gospels spend far more time on Jesus' last week than on anything else. Christians have always seen his death as the heart of his mission, not an unfortunate end to it.
+
+## He came to die
+
+Jesus said, "The Son of Man himself came, not so that others would serve him, but to serve them and to give his life as the ransom price for many" ([Mark 10:45](owb:MRK.10.45)). A ransom is a price paid to set someone free.
+
+## Our problem
+
+The Bible says the deepest human problem is sin: we have turned away from God and gone our own way. That breaks our relationship with him and leaves us guilty before a holy God. We can't fix it by trying harder.
+
+## God's answer
+
+At the cross, Jesus took our place. "For Christ also suffered for sins once for all, the righteous one for the unrighteous, so that he might lead you to God" ([1 Peter 3:18](owb:1PE.3.18)). He bore the penalty we deserved so that we could be forgiven.
+
+And it was love that did it: "God proves how much he loves us: Christ died for us when we were still sinners" ([Romans 5:8](owb:ROM.5.6-8)). Not when we had cleaned ourselves up, but while we were still against him.
+
+## A gift to receive
+
+Because Jesus paid it all, forgiveness is a gift, not a wage. It is received by trusting him.
+
+Read more: [Why did Jesus have to die?](/questions/why-did-jesus-die/), [What is sin, and why does it matter?](/questions/what-is-sin/) and [Won't God accept me if I'm a good person?](/questions/good-enough/)
+"""
+
+[[lessons.questions]]
+prompt = "According to Mark 10:45, why did Jesus come?"
+choices = ["To be served", "To serve and give his life as a ransom", "To become a king in Rome"]
+answer = 1
+explanation = "Jesus came to give his life as a ransom for many."
+
+[[lessons.questions]]
+prompt = "What is the Bible's name for our deepest problem?"
+choices = ["Ignorance", "Sin", "Poverty"]
+answer = 1
+explanation = "Sin separates us from God."
+
+[[lessons.questions]]
+prompt = "According to Romans 5:8, when did Christ die for us?"
+choices = ["When we were still sinners", "After we became good", "Only for religious people"]
+answer = 0
+explanation = "God's love reached us while we were still sinners."
+
+[[lessons]]
+slug = "he-is-risen"
+title = "He is risen"
+summary = "Why the resurrection is the best explanation of the facts."
+minutes = 12
+passages = ["1CO.15.3-8", "LUK.24.1-12"]
+body = """
+## Everything depends on it
+
+"If Christ has not been raised, then what we proclaim is empty, and your faith is empty too" ([1 Corinthians 15:14](owb:1CO.15.14)). Paul staked the whole faith on one event.
+
+## The facts
+
+Most historians who study the period, including many who are not Christians, accept these facts:
+
+1. Jesus died by crucifixion.
+2. His tomb was found empty by a group of women.
+3. His followers sincerely believed they had seen him alive again, individually and in groups.
+4. Those followers were transformed from frightened people into bold witnesses willing to die.
+5. Sceptics like James, Jesus' brother, and Paul, a persecutor, became believers after experiences they said were meetings with the risen Jesus.
+
+## Explanations
+
+Was the body stolen? By whom, and why would the disciples then die for a lie? Did the women go to the wrong tomb? Then the authorities could simply have produced the body. Were the appearances hallucinations? Hallucinations don't happen to groups, and they don't empty tombs.
+
+The explanation the first Christians gave is that God raised Jesus from the dead. It fits all the facts. The main reason people reject it is a belief that miracles can't happen. But if God exists, he can raise the dead.
+
+This lesson is a short version of a whole course: [The resurrection of Jesus](/courses/the-resurrection/).
+
+Read more: [Did Jesus rise from the dead?](/questions/did-jesus-rise/) and [Could the disciples have hallucinated?](/questions/hallucinations/)
+"""
+
+[[lessons.questions]]
+prompt = "What did Paul say follows if Christ has not been raised?"
+choices = ["Our faith is empty", "Nothing changes", "We should follow his teaching anyway"]
+answer = 0
+explanation = "Paul staked everything on the resurrection."
+
+[[lessons.questions]]
+prompt = "Who were the first to find the tomb empty?"
+choices = ["A group of women", "Roman soldiers", "The high priest"]
+answer = 0
+explanation = "All four Gospels say women found the tomb empty."
+
+[[lessons.questions]]
+prompt = "Why is the hallucination theory weak?"
+choices = ["Groups don't share hallucinations, and hallucinations don't empty tombs", "Hallucinations are very common", "No one claimed to see Jesus"]
+answer = 0
+explanation = "It can't explain group appearances or the empty tomb."
+
+[[lessons]]
+slug = "what-he-asks"
+title = "What Jesus asks of you"
+summary = "Who do you say he is?"
+minutes = 11
+passages = ["MRK.8.27-38", "JHN.20.24-31"]
+body = """
+## His question to you
+
+At a turning point in his ministry, Jesus asked his disciples what people were saying about him. Then he made it personal: "And you, who do you say that I am?" ([Matthew 16:15](owb:MAT.16.15)).
+
+Everyone has to answer that question, one way or another.
+
+## Thomas's answer
+
+Thomas doubted the resurrection until he saw Jesus for himself. Then he said, "My Lord and my God!" ([John 20:28](owb:JHN.20.28)). That is the right response to the risen Jesus: not just admiration, but worship and trust.
+
+## What following looks like
+
+Jesus doesn't ask for a nod of agreement. "Anyone who wants to come after me must say no to themselves, pick up their cross every day, and keep following me" ([Luke 9:23](owb:LUK.9.23)). Following him means turning from our own way, trusting him for forgiveness, and living for him.
+
+It costs. But Jesus promises far more than he asks: forgiveness, a new life, his presence every day, and life that death cannot end.
+
+## Your next step
+
+If you are ready to trust Jesus, you can tell him so now in your own words. See [How do I become a Christian?](/questions/become-a-christian/), and then [Next steps for new believers](/next-steps/).
+
+If you are not ready, keep looking. Read a Gospel; the 21-day plan [The Gospel of John](/plans/gospel-of-john/) is a good place to start. Bring your questions honestly; Jesus welcomed people who asked hard questions.
+"""
+
+[[lessons.questions]]
+prompt = "What question did Jesus ask his disciples?"
+choices = ["Who do you say that I am?", "How old are you?", "Where do you live?"]
+answer = 0
+explanation = "It is the question everyone has to answer."
+
+[[lessons.questions]]
+prompt = "What did Thomas say when he saw the risen Jesus?"
+choices = ["My Lord and my God!", "I still don't believe", "You are a good teacher"]
+answer = 0
+explanation = "Thomas worshipped Jesus as Lord and God."
+
+[[lessons.questions]]
+prompt = "According to Luke 9:23, what does following Jesus involve?"
+choices = ["Saying no to ourselves and following him every day", "Only going to church at Christmas", "Agreeing that he existed"]
+answer = 0
+explanation = "Following Jesus means daily trust and obedience."
