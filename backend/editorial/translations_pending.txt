@@ -241,8 +241,6 @@ tl learn/seed/where-is-god-in-suffering.tl.toml
 ko learn/seed/where-is-god-in-suffering.ko.toml
 ru learn/seed/where-is-god-in-suffering.ru.toml
 ja learn/seed/where-is-god-in-suffering.ja.toml
-es learn/seed/christianity-and-other-religions.es.toml
-pt learn/seed/christianity-and-other-religions.pt.toml
 fr learn/seed/christianity-and-other-religions.fr.toml
 id learn/seed/christianity-and-other-religions.id.toml
 sw learn/seed/christianity-and-other-religions.sw.toml
