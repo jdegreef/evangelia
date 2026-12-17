@@ -21,7 +21,7 @@ Utilisez [Pourquoi je crois](/fr/why-i-believe/) et [les preuves](/fr/evidence/)
 Utilisez [Le christianisme et les autres croyances](/fr/compare/) et les guides de conversation de la rubrique [Partager](/fr/share/). Ils décrivent les autres croyances avec justesse et expliquent en quoi la foi chrétienne diffère. Lisez-les d’abord pour mieux comprendre votre ami.
 
 ## Quand un ami traverse une épreuve
-Utilisez [Des psaumes pour les jours difficiles](/fr/plans/psalms-for-hard-days/) et des questions comme [Où est Dieu quand je souffre ?](/fr/questions/where-is-god-in-suffering/) Envoyez un psaume avec « Je pense à toi aujourd’hui. » Ne débattez pas ; soyez présent. Vous pouvez aussi déposer son besoin sur le [mur de prière](/fr/prayer-wall/), sans nom ni détail privé.
+Utilisez [Des psaumes pour les jours difficiles](/fr/plans/psalms-for-hard-days/) et des questions comme [Où est Dieu quand je souffre ?](/fr/questions/where-is-god-in-suffering/) Envoyez un psaume avec « Je pense à toi aujourd’hui. » Ne débattez pas ; soyez présent.
 
 ## Quand un ami vient à la foi
 Utilisez [Premiers pas pour les nouveaux croyants](/fr/next-steps/) et [Premiers pas : 10 jours pour les nouveaux croyants](/fr/plans/first-steps/), et lisez [Accompagner un nouveau croyant : les 30 premiers jours](/fr/guides/first-30-days/).

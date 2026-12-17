@@ -35,7 +35,6 @@ export const SECTIONS: Section[] = [
 	{ href: '/library/', key: 'library', icon: 'library', group: 'learn', primary: true },
 	{ href: '/share/', key: 'share', icon: 'share', group: 'share', primary: true },
 	{ href: '/testimonies/', key: 'testimonies', icon: 'testimonies', group: 'share', content: 'testimonies', primary: true },
-	{ href: '/prayer-wall/', key: 'wall', icon: 'prayer', group: 'share' },
 	{ href: '/prayer/', key: 'prayer', icon: 'friends', group: 'share' },
 	{ href: '/saved/', key: 'saved', icon: 'saved', group: 'yours' },
 	{ href: '/newsletter/', key: 'newsletter', icon: 'mail', group: 'yours' },

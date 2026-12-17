@@ -8,7 +8,7 @@
 	import { getLocale, localizeHref } from '$lib/paraglide/runtime';
 	import { whatsappUrl } from '$lib/share';
 	import { localIso } from '$lib/together';
-	import { formatDate } from '$lib/wall';
+	import { formatDate } from '$lib/dates';
 
 	let { data } = $props();
 	let today = $state('');

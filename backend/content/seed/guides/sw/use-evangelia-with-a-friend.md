@@ -21,7 +21,7 @@ Tumia [Kwa nini ninaamini](/sw/why-i-believe/) na [ushahidi](/sw/evidence/): hat
 Tumia [Ukristo na imani nyingine](/sw/compare/) na miongozo ya mazungumzo katika [Shiriki](/sw/share/). Inaeleza imani nyingine kwa haki na kuonyesha jinsi imani ya Kikristo inavyotofautiana. Isome kwanza ili umwelewe rafiki yako vizuri zaidi.
 
 ## Rafiki anapopitia jambo gumu
-Tumia [Zaburi kwa siku ngumu](/sw/plans/psalms-for-hard-days/) na maswali kama [Mungu yuko wapi ninapoteseka?](/sw/questions/where-is-god-in-suffering/) Mtumie zaburi moja pamoja na "Nakukumbuka leo." Usibishane; kuwa pamoja naye. Unaweza pia kuweka hitaji lake kwenye [ukuta wa maombi](/sw/prayer-wall/), bila majina wala mambo ya faragha.
+Tumia [Zaburi kwa siku ngumu](/sw/plans/psalms-for-hard-days/) na maswali kama [Mungu yuko wapi ninapoteseka?](/sw/questions/where-is-god-in-suffering/) Mtumie zaburi moja pamoja na "Nakukumbuka leo." Usibishane; kuwa pamoja naye.
 
 ## Rafiki anapomwamini Yesu
 Tumia [Hatua zinazofuata kwa waumini wapya](/sw/next-steps/) na [Hatua za kwanza](/sw/plans/first-steps/), na usome [Kutembea na muumini mpya: siku zako 30 za kwanza](/sw/guides/first-30-days/).

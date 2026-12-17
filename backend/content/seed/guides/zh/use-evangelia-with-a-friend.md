@@ -21,7 +21,7 @@ Evangelia 就是为分享而建的。你不必凡事都自己解释。朋友问�
 使用[基督教与其他信仰](/zh/compare/)以及[分享信仰](/zh/share/)里的对话指南。它们公正地介绍其他信仰，并解释基督信仰有什么不同。先自己读一读，好更了解你的朋友。
 
 ## 当朋友正经历艰难
-使用[艰难日子里的诗篇](/zh/plans/psalms-for-hard-days/)，以及像[我受苦的时候，神在哪里？](/zh/questions/where-is-god-in-suffering/)这样的问题。发一篇诗篇给对方，附上一句“今天想到你”。不要争辩，只要陪伴。你也可以把对方的需要放到[祷告墙](/zh/prayer-wall/)上，但不要写名字或私人细节。
+使用[艰难日子里的诗篇](/zh/plans/psalms-for-hard-days/)，以及像[我受苦的时候，神在哪里？](/zh/questions/where-is-god-in-suffering/)这样的问题。发一篇诗篇给对方，附上一句“今天想到你”。不要争辩，只要陪伴。
 
 ## 当朋友归信了
 使用[初信者的下一步](/zh/next-steps/)和[最初的脚步](/zh/plans/first-steps/)，并阅读[陪伴初信者：最初的 30 天](/zh/guides/first-30-days/)。

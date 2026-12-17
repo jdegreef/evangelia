@@ -1,11 +1,12 @@
 from django.core.cache import cache
-from django.test import TestCase
+from django.test import TestCase, override_settings
 from django.utils import timezone
 from rest_framework.test import APIClient
 
 from .models import PrayerRequest
 
 
+@override_settings(ROOT_URLCONF="prayer.wall_urls")
 class PrayerWallTests(TestCase):
     def setUp(self):
         cache.clear()

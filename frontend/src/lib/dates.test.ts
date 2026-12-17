@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import { formatDate } from "./wall";
+import { formatDate } from "./dates";
 
 describe("formatDate", () => {
   it("formats in the reader language without shifting the day", () => {

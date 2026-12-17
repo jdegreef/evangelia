@@ -21,7 +21,7 @@ Use [Why I believe](/why-i-believe/) and [the evidence](/evidence/): steps from 
 Use [Christianity and other beliefs](/compare/) and the conversation guides in [Share](/share/). They describe other beliefs fairly and explain how the Christian faith differs. Read them first so you understand your friend better.
 
 ## When a friend is going through something hard
-Use [Psalms for hard days](/plans/psalms-for-hard-days/) and questions like [Where is God when I am suffering?](/questions/where-is-god-in-suffering/) Send one psalm with "Thinking of you today." Don't argue; be present. You can also add their need to the [prayer wall](/prayer-wall/), without names or private details.
+Use [Psalms for hard days](/plans/psalms-for-hard-days/) and questions like [Where is God when I am suffering?](/questions/where-is-god-in-suffering/) Send one psalm with "Thinking of you today." Don't argue; be present.
 
 ## When a friend comes to faith
 Use [Next steps for new believers](/next-steps/) and [First steps](/plans/first-steps/), and read [Walking with a new believer: your first 30 days](/guides/first-30-days/).
