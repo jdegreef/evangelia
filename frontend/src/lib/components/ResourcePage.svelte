@@ -17,6 +17,9 @@
 
 	let friend = $state<ShowAFriend>();
 	const friendMode = $derived(resource.kind === 'presentation' && resource.sections.length > 1);
+	// A "Bible verses about…" page is a set of themes, not steps to walk through.
+	const verses = $derived(resource.kind === 'verses');
+	const stepped = $derived(!verses && resource.sections.length > 2);
 
 	// The step in view, marked in the step links.
 	let current = $state(1);
@@ -40,7 +43,9 @@
 
 <article class="resource mx-auto max-w-2xl">
 	<header class="page-head">
-		<p class="eyebrow no-print"><a href={localizeHref('/share/')}>{m.share_title()}</a></p>
+		<p class="eyebrow no-print">
+			{#if verses}<a href={localizeHref('/verses/')}>{m.verses_title()}</a>{:else}<a href={localizeHref('/share/')}>{m.share_title()}</a>{/if}
+		</p>
 		<h1>{resource.title}</h1>
 		{#if resource.summary}<p class="dek">{resource.summary}</p>{/if}
 		<ShareTools {resource} />
@@ -52,7 +57,7 @@
 	</header>
 	{#if friendMode}<ShowAFriend {resource} bind:this={friend} />{/if}
 
-	{#if resource.sections.length > 2}
+	{#if stepped}
 		<nav class="steps no-print" aria-label={m.steps_title()}>
 			<ol>
 				{#each resource.sections as section, i (i)}
@@ -75,8 +80,10 @@
 		{#each resource.sections as section, i (i)}
 			<li class="section" id="step-{i + 1}">
 				<h2>
-					<span class="num" aria-hidden="true">{i + 1}</span>
-					<span class="sr-only">{m.step_of({ n: i + 1, total: resource.sections.length })}:</span>
+					{#if !verses}
+						<span class="num" aria-hidden="true">{i + 1}</span>
+						<span class="sr-only">{m.step_of({ n: i + 1, total: resource.sections.length })}:</span>
+					{/if}
 					{section.heading}
 				</h2>
 				{#if hasDiagram(resource.slug)}
@@ -89,7 +96,7 @@
 					</blockquote>
 				{/each}
 				<div class="reading">{@html md(section.body)}</div>
-				{#if i + 1 < resource.sections.length && resource.sections.length > 2}
+				{#if stepped && i + 1 < resource.sections.length}
 					<a class="step-next no-print" href="#step-{i + 2}">
 						{m.step_next({ title: resource.sections[i + 1].heading })} ↓
 					</a>

@@ -31,6 +31,7 @@ describe('resourcePath', () => {
 	it('puts next steps at its own page', () => {
 		expect(resourcePath({ slug: 'next-steps', kind: 'next_steps' })).toBe('/next-steps/');
 		expect(resourcePath({ slug: 'romans-road', kind: 'presentation' })).toBe('/share/romans-road/');
+		expect(resourcePath({ slug: 'hope', kind: 'verses' })).toBe('/verses/hope/');
 	});
 });
 

@@ -66,6 +66,7 @@
 		questions: [m.nav_questions, m.menu_text_questions],
 		courses: [m.nav_courses, m.menu_text_courses],
 		plans: [m.nav_plans, m.menu_text_plans],
+		verses: [m.verses_title, m.menu_text_verses],
 		articles: [m.nav_articles, m.menu_text_articles],
 		guides: [m.nav_guides, m.menu_text_guides],
 		presentations: [m.nav_presentations, m.menu_text_presentations],

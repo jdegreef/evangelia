@@ -1,5 +1,7 @@
-"""Resources for sharing the faith: gospel presentations, conversation guides
-and the next steps for a new believer.
+"""Resources for sharing the faith: gospel presentations, conversation guides,
+the next steps for a new believer, and "Bible verses about…" pages (verses for
+a need such as anxiety or grief, grouped under short headings, served at
+/verses/<slug>/).
 
 Each resource is a run of short sections, every one tied to the Scripture it
 rests on, so that the same row can be read on the site, printed as a folded
@@ -46,6 +48,7 @@ class Resource(models.Model):
         PRESENTATION = "presentation", "Gospel presentation"
         CONVERSATION = "conversation", "Conversation guide"
         NEXT_STEPS = "next_steps", "Next steps for new believers"
+        VERSES = "verses", "Bible verses about a need"
 
     class Status(models.TextChoices):
         DRAFT = "draft"
