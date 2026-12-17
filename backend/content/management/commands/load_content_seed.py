@@ -17,6 +17,7 @@ never touched, so edits in the admin survive every deploy.
     uv run python manage.py load_content_seed
 """
 
+import json
 from pathlib import Path
 
 from django.conf import settings
@@ -30,6 +31,19 @@ KINDS = {"articles": Article, "guides": Guide}
 SOURCE_LANGUAGE = "en"
 
 
+def unquote(value: str) -> str:
+    """A value written wholly in double quotes, YAML style ("Why…: \\"a\\""),
+    without its quotes. Anything else is kept as written."""
+    if len(value) >= 2 and value[0] == value[-1] == '"':
+        try:
+            found = json.loads(value)
+        except ValueError:
+            return value
+        if isinstance(found, str):
+            return found
+    return value
+
+
 def parse(text: str, name: str) -> dict:
     if not text.startswith("---\n"):
         raise CommandError(f"{name}: no front matter")
@@ -39,7 +53,7 @@ def parse(text: str, name: str) -> dict:
     meta = {}
     for line in head.splitlines():
         key, _, value = line.partition(":")
-        meta[key.strip()] = value.strip()
+        meta[key.strip()] = unquote(value.strip())
     if not meta.get("title") or not body.strip():
         raise CommandError(f"{name}: needs a title and a body")
     unknown = set(meta) - {"title", "summary", "passages"}

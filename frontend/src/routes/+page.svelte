@@ -12,7 +12,7 @@
 	import { m } from '$lib/paraglide/messages';
 	import { getLocale, localizeHref } from '$lib/paraglide/runtime';
 	import { SITE_URL } from '$lib/config';
-	import { websiteLd } from '$lib/seo';
+	import { graphLd, organizationLd, websiteLd } from '$lib/seo';
 	import { passageText, resourcePath, whatsappUrl } from '$lib/share';
 	import { getPassages } from '$lib/api';
 	import { verseFor } from '$lib/dailyVerse';
@@ -82,7 +82,7 @@
 	const lastSaved = $derived(saved.items[0]);
 </script>
 
-<Seo description={m.site_tagline()} jsonLd={websiteLd(SITE_URL, getLocale())} />
+<Seo description={m.site_tagline()} jsonLd={graphLd(websiteLd(SITE_URL, getLocale()), organizationLd(SITE_URL))} />
 
 <section class="hero-full" class:has-photo={PHOTOS.hero}>
 	{#if PHOTOS.hero}

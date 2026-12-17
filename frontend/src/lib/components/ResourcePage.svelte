@@ -10,7 +10,9 @@
 	import { SITE_URL } from '$lib/config';
 	import { m } from '$lib/paraglide/messages';
 	import { getLocale, localizeHref } from '$lib/paraglide/runtime';
-	import { formatRef } from '$lib/scripture';
+	import { formatRef, owbUrl } from '$lib/scripture';
+	import { articleLd, breadcrumbLd, graphLd } from '$lib/seo';
+	import { resourcePath } from '$lib/share';
 	import type { Resource } from '$lib/share';
 
 	let { resource }: { resource: Resource } = $props();
@@ -39,7 +41,29 @@
 	const md = (text: string) => marked.parse(text, { async: false }) as string;
 </script>
 
-<Seo title={resource.title} description={resource.summary} />
+<Seo
+	title={resource.title}
+	description={resource.summary}
+	type="article"
+	jsonLd={graphLd(
+		articleLd({
+			url: SITE_URL + page.url.pathname,
+			siteUrl: SITE_URL,
+			title: resource.title,
+			summary: resource.summary,
+			language: resource.language,
+			published: null,
+			updated: resource.updated_at,
+			citation: [
+				...new Set(resource.sections.flatMap((s) => s.passages.map((p) => owbUrl(p.ref, resource.language))))
+			]
+		}),
+		breadcrumbLd(SITE_URL, getLocale(), m.nav_home(), [
+			verses ? { name: m.verses_title(), path: '/verses/' } : { name: m.share_title(), path: '/share/' },
+			{ name: resource.title, path: resourcePath(resource) }
+		])
+	)}
+/>
 
 <article class="resource mx-auto max-w-2xl">
 	<header class="page-head">

@@ -69,6 +69,8 @@ export function articleLd(opts: {
 	language: string;
 	published: string | null;
 	updated: string | null;
+	/** Pages it quotes or rests on, such as the Open Word Bible passages. */
+	citation?: string[];
 }) {
 	return {
 		'@context': 'https://schema.org',
@@ -80,7 +82,9 @@ export function articleLd(opts: {
 		dateModified: opts.updated ?? opts.published ?? undefined,
 		mainEntityOfPage: opts.url,
 		image: `${opts.siteUrl}/og.png`,
-		publisher: { '@type': 'Organization', name: 'Evangelia', url: opts.siteUrl, logo: `${opts.siteUrl}/favicon.svg` }
+		author: organizationLd(opts.siteUrl),
+		publisher: organizationLd(opts.siteUrl),
+		citation: opts.citation?.length ? opts.citation : undefined
 	};
 }
 
@@ -121,3 +125,106 @@ export const plainText = (markdown: string) =>
 		.replace(/^\s*[-\d.]+\s+/gm, '')
 		.replace(/\s+/g, ' ')
 		.trim();
+
+/** Evangelia as a schema.org Organization: the publisher of every page. */
+export const organizationLd = (siteUrl: string) => ({
+	'@type': 'Organization',
+	'@id': `${siteUrl}/#organization`,
+	name: 'Evangelia',
+	url: siteUrl,
+	logo: `${siteUrl}/icon-512.png`
+});
+
+/** Several JSON-LD objects as one @graph, for a page that says more than one thing. */
+export const graphLd = (...items: unknown[]) => ({
+	'@context': 'https://schema.org',
+	'@graph': items.filter(Boolean).map((item) => {
+		const { '@context': _, ...rest } = item as Record<string, unknown>;
+		return rest;
+	})
+});
+
+/** A crumb: its name and its de-localized path ("/questions/"). */
+export type Crumb = { name: string; path: string };
+
+/**
+ * schema.org BreadcrumbList: Home, then each crumb, in the page's language.
+ * Search engines show it in place of the bare URL.
+ */
+export const breadcrumbLd = (siteUrl: string, locale: string, home: string, crumbs: Crumb[]) => ({
+	'@context': 'https://schema.org',
+	'@type': 'BreadcrumbList',
+	itemListElement: [{ name: home, path: '/' }, ...crumbs].map((crumb, i) => ({
+		'@type': 'ListItem',
+		position: i + 1,
+		name: crumb.name,
+		item: siteUrl + localePath(crumb.path, locale)
+	}))
+});
+
+/** schema.org ItemList for a section page: its pieces in order, by URL. */
+export const itemListLd = (siteUrl: string, locale: string, name: string, items: Crumb[]) => ({
+	'@context': 'https://schema.org',
+	'@type': 'ItemList',
+	name,
+	numberOfItems: items.length,
+	itemListElement: items.map((item, i) => ({
+		'@type': 'ListItem',
+		position: i + 1,
+		name: item.name,
+		url: siteUrl + localePath(item.path, locale)
+	}))
+});
+
+/**
+ * schema.org Course for a course page: free, online, at the reader's own pace,
+ * with its lessons as syllabus sections. Google shows courses as their own
+ * rich result.
+ */
+export function courseLd(opts: {
+	siteUrl: string;
+	url: string;
+	title: string;
+	summary: string;
+	language: string;
+	minutes: number;
+	lessons: { title: string; summary: string }[];
+}) {
+	return {
+		'@context': 'https://schema.org',
+		'@type': 'Course',
+		name: opts.title,
+		description: opts.summary || opts.title,
+		url: opts.url,
+		inLanguage: opts.language,
+		isAccessibleForFree: true,
+		provider: organizationLd(opts.siteUrl),
+		offers: { '@type': 'Offer', category: 'Free', price: 0, priceCurrency: 'USD' },
+		hasCourseInstance: {
+			'@type': 'CourseInstance',
+			courseMode: 'Online',
+			courseWorkload: `PT${Math.max(1, Math.round(opts.minutes))}M`,
+			courseSchedule: { '@type': 'Schedule', repeatFrequency: 'P1D', repeatCount: opts.lessons.length || 1 }
+		},
+		syllabusSections: opts.lessons.map((lesson) => ({
+			'@type': 'Syllabus',
+			name: lesson.title,
+			description: lesson.summary || undefined
+		}))
+	};
+}
+
+/** schema.org DefinedTermSet for the glossary: each term with its anchor on the page. */
+export const definedTermSetLd = (url: string, name: string, terms: { term: string; definition: string; id: string }[]) => ({
+	'@context': 'https://schema.org',
+	'@type': 'DefinedTermSet',
+	'@id': url,
+	name,
+	hasDefinedTerm: terms.map((t) => ({
+		'@type': 'DefinedTerm',
+		name: t.term,
+		description: t.definition,
+		url: `${url}#${t.id}`,
+		inDefinedTermSet: url
+	}))
+});

@@ -16,6 +16,9 @@ export interface Entry extends EntrySummary {
   ochorus_links: string[];
   topics: string[];
   languages: string[];
+  /** Further reading on the same topics (articles and guides only). */
+  related_articles?: EntrySummary[];
+  related_guides?: EntrySummary[];
 }
 
 export type Category =

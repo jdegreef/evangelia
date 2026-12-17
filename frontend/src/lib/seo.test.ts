@@ -1,5 +1,18 @@
 import { describe, expect, it } from 'vitest';
-import { alternates, faqLd, jsonLdTag, localePath, plainText, sitemapXml } from './seo';
+import {
+	alternates,
+	breadcrumbLd,
+	courseLd,
+	definedTermSetLd,
+	faqLd,
+	graphLd,
+	itemListLd,
+	jsonLdTag,
+	localePath,
+	organizationLd,
+	plainText,
+	sitemapXml
+} from './seo';
 
 const SITE = 'https://evangelia.life';
 
@@ -51,5 +64,43 @@ describe('faqLd', () => {
 	it('describes a question and its answer as plain text', () => {
 		const ld = faqLd('Did Jesus rise?', plainText('**Yes.** See [Acts 2:32](owb:ACT.2.32).'), 'en');
 		expect(ld.mainEntity[0].acceptedAnswer.text).toBe('Yes. See Acts 2:32.');
+	});
+});
+
+describe('structured data', () => {
+	it('builds breadcrumbs from Home in the page language', () => {
+		const ld = breadcrumbLd('https://x.org', 'es', 'Inicio', [{ name: 'Preguntas', path: '/questions/' }]);
+		expect(ld.itemListElement.map((i) => [i.position, i.name, i.item])).toEqual([
+			[1, 'Inicio', 'https://x.org/es/'],
+			[2, 'Preguntas', 'https://x.org/es/questions/']
+		]);
+	});
+
+	it('describes a course as free and online, with its lessons', () => {
+		const ld = courseLd({
+			siteUrl: 'https://x.org',
+			url: 'https://x.org/courses/a/',
+			title: 'A',
+			summary: '',
+			language: 'en',
+			minutes: 42.4,
+			lessons: [{ title: 'One', summary: 'First' }]
+		});
+		expect(ld.isAccessibleForFree).toBe(true);
+		expect(ld.description).toBe('A');
+		expect(ld.hasCourseInstance.courseWorkload).toBe('PT42M');
+		expect(ld.syllabusSections).toEqual([{ '@type': 'Syllabus', name: 'One', description: 'First' }]);
+	});
+
+	it('anchors glossary terms on the page', () => {
+		const ld = definedTermSetLd('https://x.org/glossary/', 'Glossary', [{ term: 'Grace', definition: 'Gift', id: 'grace' }]);
+		expect(ld.hasDefinedTerm[0].url).toBe('https://x.org/glossary/#grace');
+	});
+
+	it('merges several objects into one graph without their contexts', () => {
+		const ld = graphLd(itemListLd('https://x.org', 'en', 'Q', [{ name: 'a', path: '/a/' }]), organizationLd('https://x.org'));
+		expect(ld['@context']).toBe('https://schema.org');
+		expect(ld['@graph'].map((g) => (g as { '@type': string })['@type'])).toEqual(['ItemList', 'Organization']);
+		expect(ld['@graph'][0]).not.toHaveProperty('@context');
 	});
 });

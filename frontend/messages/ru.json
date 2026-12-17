@@ -297,6 +297,7 @@
 	"daily_verse_send": "Отправить другу",
 	"footer_verse_heading": "Зачем мы здесь",
 	"reading_time": "{minutes} мин чтения",
+	"updated_on": "Обновлено {date}",
 	"kind_lessons": "Урок",
 	"search_close": "Закрыть поиск",
 	"search_count": "Результатов: {count}",

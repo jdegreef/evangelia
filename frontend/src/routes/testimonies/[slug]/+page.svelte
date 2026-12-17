@@ -1,6 +1,6 @@
 <script lang="ts">
 	import Seo from '$lib/components/Seo.svelte';
-	import { articleLd } from '$lib/seo';
+	import { articleLd, breadcrumbLd, graphLd } from '$lib/seo';
 	import { marked } from 'marked';
 	import EntryList from '$lib/components/EntryList.svelte';
 	import ShareBar from '$lib/components/ShareBar.svelte';
@@ -37,15 +37,21 @@
 	description={t.summary}
 	type="article"
 	{image}
-	jsonLd={articleLd({
-		url,
-		siteUrl: SITE_URL,
-		title: t.title,
-		summary: t.summary,
-		language: t.language,
-		published: t.published_at,
-		updated: t.updated_at
-	})}
+	jsonLd={graphLd(
+		articleLd({
+			url,
+			siteUrl: SITE_URL,
+			title: t.title,
+			summary: t.summary,
+			language: t.language,
+			published: t.published_at,
+			updated: t.updated_at
+		}),
+		breadcrumbLd(SITE_URL, getLocale(), m.nav_home(), [
+			{ name: m.testimonies_title(), path: '/testimonies/' },
+			{ name: t.title, path: `/testimonies/${t.slug}/` }
+		])
+	)}
 />
 
 <article class="mx-auto max-w-2xl">

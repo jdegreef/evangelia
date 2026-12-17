@@ -297,6 +297,7 @@
 	"daily_verse_send": "友だちに送る",
 	"footer_verse_heading": "私たちがここにいる理由",
 	"reading_time": "{minutes}分で読めます",
+	"updated_on": "{date} 更新",
 	"kind_lessons": "レッスン",
 	"search_close": "検索を閉じる",
 	"search_count": "{count}件の結果",

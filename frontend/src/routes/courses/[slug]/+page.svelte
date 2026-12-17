@@ -11,7 +11,9 @@
 	import { courseProgress, type CourseProgress } from '$lib/learn';
 	import { onMount } from 'svelte';
 	import { m } from '$lib/paraglide/messages';
-	import { localizeHref } from '$lib/paraglide/runtime';
+	import { getLocale, localizeHref } from '$lib/paraglide/runtime';
+	import { SITE_URL } from '$lib/config';
+	import { breadcrumbLd, courseLd, graphLd } from '$lib/seo';
 
 	let { data } = $props();
 	const course = $derived(data.course);
@@ -34,7 +36,26 @@
 	const nextLesson = $derived(course.lessons.find((l) => !done(l.slug)) ?? course.lessons[0]);
 </script>
 
-<Seo title={course.title} description={course.summary} type="article" />
+<Seo
+	title={course.title}
+	description={course.summary}
+	type="article"
+	jsonLd={graphLd(
+		courseLd({
+			siteUrl: SITE_URL,
+			url: SITE_URL + page.url.pathname,
+			title: course.title,
+			summary: course.summary,
+			language: getLocale(),
+			minutes,
+			lessons: course.lessons
+		}),
+		breadcrumbLd(SITE_URL, getLocale(), m.nav_home(), [
+			{ name: m.courses_title(), path: '/courses/' },
+			{ name: course.title, path: `/courses/${course.slug}/` }
+		])
+	)}
+/>
 
 <article class="mx-auto max-w-2xl">
 	<div class="course-head">

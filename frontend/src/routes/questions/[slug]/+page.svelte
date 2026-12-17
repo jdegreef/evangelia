@@ -13,7 +13,7 @@
 	import { SITE_URL } from '$lib/config';
 	import { m } from '$lib/paraglide/messages';
 	import { getLocale, localizeHref } from '$lib/paraglide/runtime';
-	import { faqLd, plainText } from '$lib/seo';
+	import { breadcrumbLd, faqLd, graphLd, plainText } from '$lib/seo';
 	import { videoEmbedUrl } from '$lib/learnHelpers';
 	import { markQuestionRead } from '$lib/readQuestions';
 
@@ -33,7 +33,13 @@
 	title={q.title}
 	description={q.summary}
 	type="article"
-	jsonLd={faqLd(q.title, plainText(q.short_answer), getLocale())}
+	jsonLd={graphLd(
+		faqLd(q.title, plainText(q.short_answer), getLocale()),
+		breadcrumbLd(SITE_URL, getLocale(), m.nav_home(), [
+			{ name: m.questions_title(), path: '/questions/' },
+			{ name: q.title, path: `/questions/${q.slug}/` }
+		])
+	)}
 />
 
 <ReadingProgress {minutes} />

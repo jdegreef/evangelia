@@ -6,10 +6,14 @@ import { sitemapXml } from '$lib/seo';
 // Written once at build time, like every public page.
 export const prerender = true;
 
-// Section pages exist in every language; pieces only in the languages they
-// are written in (the API lists those).
+// Section pages are listed in each language that has something written in it
+// (an empty section is noindex, see Empty.svelte); pieces only in the
+// languages they are written in (the API lists those).
 const SECTIONS = [
 	'/',
+	'/courses/',
+	'/plans/',
+	'/presentations/',
 	'/questions/',
 	'/questions/ask/',
 	'/why-i-believe/',
@@ -40,8 +44,13 @@ const SECTIONS = [
 ];
 
 export const GET = async ({ fetch }) => {
-	const everywhere = Object.fromEntries(locales.map((locale) => [locale, null]));
-	const pages = [...SECTIONS.map((path) => ({ path, languages: everywhere })), ...(await listSitemapPages(fetch))];
+	const pieces = await listSitemapPages(fetch);
+	// English when the API could not say (the build then still writes a sitemap).
+	const written = new Set(pieces.length ? pieces.flatMap((p) => Object.keys(p.languages)) : ['en']);
+	const withContent = Object.fromEntries(
+		locales.filter((locale) => written.has(locale)).map((locale) => [locale, null])
+	);
+	const pages = [...SECTIONS.map((path) => ({ path, languages: withContent })), ...pieces];
 	return new Response(sitemapXml(SITE_URL, pages), {
 		headers: { 'Content-Type': 'application/xml; charset=utf-8' }
 	});

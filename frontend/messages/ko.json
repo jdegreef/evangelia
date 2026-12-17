@@ -297,6 +297,7 @@
 	"daily_verse_send": "친구에게 보내기",
 	"footer_verse_heading": "우리가 여기 있는 이유",
 	"reading_time": "{minutes}분 분량",
+	"updated_on": "{date} 업데이트",
 	"kind_lessons": "과",
 	"search_close": "검색 닫기",
 	"search_count": "결과 {count}개",
