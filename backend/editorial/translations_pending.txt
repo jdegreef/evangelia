@@ -263,8 +263,6 @@ tl learn/seed/following-jesus.tl.toml
 ko learn/seed/following-jesus.ko.toml
 ru learn/seed/following-jesus.ru.toml
 ja learn/seed/following-jesus.ja.toml
-es learn/seed/how-to-read-the-bible.es.toml
-pt learn/seed/how-to-read-the-bible.pt.toml
 fr learn/seed/how-to-read-the-bible.fr.toml
 id learn/seed/how-to-read-the-bible.id.toml
 sw learn/seed/how-to-read-the-bible.sw.toml

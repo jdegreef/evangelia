@@ -1,0 +1,269 @@
+kind = "course"
+slug = "how-to-read-the-bible"
+language = "pt"
+title = "Como ler a Bíblia"
+summary = "Cinco lições para ler a Bíblia com confiança: o que ela é, a sua grande história, ler no contexto, o que fazer com passagens difíceis e ler para conhecer a Deus e obedecer a Ele."
+level = "beginner"
+passages = ["2TI.3.14-17", "LUK.24.27", "PSA.119.105"]
+body = """
+A Bíblia é o livro mais vendido da história, mas muita gente que tem uma acha difícil lê-la. Por onde começo? Por que algumas partes são tão estranhas? Como sei o que ela significa para mim?
+
+Este curso vai ajudar. Em cinco lições você vai aprender que tipo de livro a Bíblia é, como as suas muitas partes contam uma única grande história sobre Jesus, como ler uma passagem no seu contexto, o que fazer com passagens difíceis de entender e como ler de um jeito que transforma a vida.
+
+Quando um oficial estava lendo Isaías no livro de Atos, Filipe perguntou se ele entendia. Ele respondeu que não conseguiria entender "se ninguém me orientar" ([Atos 8:31](owb:ACT.8.31)). Pense neste curso como um guia sentado ao seu lado.
+
+Cada lição leva de dez a quinze minutos. Leia os textos, faça a lição e responda a algumas perguntas. Entre com a sua conta do Open Word Bible para guardar o seu progresso e receber um certificado ao terminar.
+"""
+
+[[lessons]]
+slug = "what-the-bible-is"
+title = "Que tipo de livro é a Bíblia?"
+summary = "Uma biblioteca de 66 livros, escrita ao longo de séculos, com um único autor divino."
+minutes = 10
+passages = ["2TI.3.14-17", "HEB.1.1-2", "PSA.19.7"]
+body = """
+## Uma biblioteca
+
+A Bíblia não é um livro só, mas uma biblioteca: 66 livros escritos por cerca de 40 autores ao longo de mais de mil anos, em hebraico, aramaico e grego. Ela contém história, lei, poesia, cânticos, sabedoria, profecia, biografias de Jesus e cartas.
+
+Está dividida em duas partes. O Antigo Testamento (39 livros) conta como Deus lidou com Israel antes de Jesus. O Novo Testamento (27 livros) fala de Jesus e dos Seus primeiros seguidores.
+
+## Um único autor por trás de todos
+
+Mesmo assim, os cristãos creem que a Bíblia tem um único autor final. "Toda a Escritura procede do sopro de Deus e é útil para ensinar, para repreender, para corrigir e para treinar na justiça" ([2 Timóteo 3:16](owb:2TI.3.16)). Deus falou por meio de pessoas reais, com os seus próprios estilos e contextos, de modo que o que escreveram é a Sua palavra.
+
+"Há muito tempo, Deus falou aos antepassados por meio dos profetas, em muitas etapas distintas e por meios variados. Mas, no fim destes dias, Ele nos falou por meio do Filho" ([Hebreus 1:1-2](owb:HEB.1.1-2)).
+
+## Por que isso importa
+
+Como é a palavra de Deus, a Bíblia é confiável. "O que o SENHOR declarou merece confiança; torna sábios os ingênuos" ([Salmo 19:7](owb:PSA.19.7)). E, como foi escrita por pessoas em épocas e lugares reais, nós a lemos com cuidado, como leríamos qualquer outro texto, prestando atenção à linguagem, ao contexto e ao tipo de escrita.
+
+**Nesta semana:** abra o índice de uma Bíblia e repare nos diferentes tipos de livros: história, poesia, profetas, Evangelhos, cartas.
+
+Leia também: [O que significa dizer que a Bíblia é inspirada?](/questions/inspiration/) e o curso [Posso confiar na Bíblia?](/courses/can-i-trust-the-bible/)
+"""
+
+[[lessons.questions]]
+prompt = "Quantos livros há na Bíblia?"
+choices = ["12", "66", "100"]
+answer = 1
+explanation = "A Bíblia é uma biblioteca de 66 livros: 39 no Antigo Testamento e 27 no Novo."
+
+[[lessons.questions]]
+prompt = "O que 2 Timóteo 3:16 diz sobre a Escritura?"
+choices = ["Que procede do sopro de Deus", "Que é só opinião humana", "Que só algumas partes são úteis"]
+answer = 0
+explanation = "Toda a Escritura procede do sopro de Deus e é útil."
+
+[[lessons.questions]]
+prompt = "Por que lemos a Bíblia com cuidado, prestando atenção ao contexto?"
+choices = ["Porque Deus não teve nada a ver com ela", "Porque Deus falou por meio de pessoas reais em épocas e lugares reais", "Porque ela não tem sentido"]
+answer = 1
+explanation = "A palavra de Deus veio por meio de autores humanos, então a linguagem e o contexto importam."
+
+[[lessons]]
+slug = "the-big-story"
+title = "Uma grande história"
+summary = "Criação, queda, resgate e nova criação, com Jesus no centro."
+minutes = 12
+passages = ["LUK.24.25-27", "LUK.24.44", "JHN.5.39"]
+body = """
+## O caminho de Emaús
+
+Depois da Sua ressurreição, Jesus caminhou com dois discípulos desanimados. "Então, começando por Moisés e passando por todos os profetas, Ele lhes explicou o que estava escrito a respeito de Si mesmo em todas as Escrituras" ([Lucas 24:27](owb:LUK.24.27)). Mais tarde disse a todos os discípulos: "tudo o que está escrito a Meu respeito na Lei de Moisés, nos Profetas e nos Salmos tem de se cumprir" ([Lucas 24:44](owb:LUK.24.44)).
+
+Jesus disse que a Bíblia inteira, no fundo, fala Dele. "São elas que testemunham a Meu respeito" ([João 5:39](owb:JHN.5.39)).
+
+## Quatro capítulos
+
+Um jeito simples de ver a grande história:
+
+1. **Criação.** "No princípio de tudo, Deus criou os céus e a terra" ([Gênesis 1:1](owb:GEN.1.1)). Deus fez um mundo bom e fez as pessoas para conhecê-Lo.
+2. **Queda.** As pessoas se afastaram de Deus, e o pecado e a morte entraram no mundo.
+3. **Resgate.** Deus prometeu um resgatador, escolheu Israel e, no tempo certo, enviou o Seu Filho, Jesus, para morrer e ressuscitar por nós.
+4. **Nova criação.** Jesus vai voltar e fazer novas todas as coisas.
+
+## Por que isso ajuda
+
+Quando você ler qualquer parte da Bíblia, pergunte onde ela se encaixa nessa história. A lei, os reis, os profetas e os salmos preparam o caminho para Jesus. Os Evangelhos O mostram. As cartas explicam o que Ele fez e como viver em resposta. Apocalipse mostra para onde tudo vai.
+
+Lida assim, a Bíblia deixa de parecer uma coleção de peças soltas e se torna uma única história com um único herói.
+
+**Nesta semana:** leia Lucas 24:13-35 e repare em como Jesus explica as Escrituras.
+
+Leia também: [Jesus está no Antigo Testamento?](/questions/jesus-in-the-old-testament/) e [A grande história em quatro capítulos](/share/the-big-story/)
+"""
+
+[[lessons.questions]]
+prompt = "O que Jesus explicou aos discípulos no caminho de Emaús?"
+choices = ["O que estava escrito a respeito Dele nas Escrituras", "A história de Roma", "Que o Antigo Testamento não era mais necessário"]
+answer = 0
+explanation = "Começando por Moisés e todos os profetas, Jesus explicou o que estava escrito a respeito Dele."
+
+[[lessons.questions]]
+prompt = "Quais são os quatro capítulos da grande história da Bíblia?"
+choices = ["Criação, queda, resgate, nova criação", "Lei, reis, profetas, cartas", "Nascimento, vida, morte, nada"]
+answer = 0
+explanation = "A Bíblia inteira se encaixa nessa história de criação, queda, resgate e nova criação."
+
+[[lessons.questions]]
+prompt = "Quem está no centro de toda a Bíblia?"
+choices = ["Moisés", "Jesus", "Davi"]
+answer = 1
+explanation = "Jesus disse que as Escrituras testemunham a respeito Dele."
+
+[[lessons]]
+slug = "reading-in-context"
+title = "Lendo no contexto"
+summary = "O que o texto significava na época, para ver o que significa hoje."
+minutes = 12
+passages = ["NEH.8.8", "2TI.2.15", "LUK.10.25-37"]
+body = """
+## Explicando o sentido
+
+Quando os ajudantes de Esdras leram a lei de Deus para o povo em Jerusalém, "Eles liam o livro, a Lei de Deus, com clareza e explicavam o sentido, de modo que todos entendessem o que era lido" ([Neemias 8:8](owb:NEH.8.8)). Uma boa leitura da Bíblia busca o sentido: o que o autor quis dizer.
+
+Paulo disse a Timóteo que fosse "um trabalhador que não tem nada de que se envergonhar e que transmite com exatidão a mensagem da verdade" ([2 Timóteo 2:15](owb:2TI.2.15)).
+
+## Três círculos de contexto
+
+1. **A passagem.** Leia os versículos antes e depois. Um versículo tirado do seu lugar pode ser usado para dizer quase qualquer coisa. "Tudo posso" significa algo diferente quando você lê do que Paulo estava falando.
+2. **O livro.** Que tipo de texto é? A poesia usa imagens, a história conta o que aconteceu, os provérbios dão sabedoria geral em vez de promessas, e as cartas respondem a situações reais.
+3. **A Bíblia inteira.** A Escritura explica a Escritura. As passagens claras ajudam com as que não são.
+
+## Um exemplo
+
+Na história do bom samaritano, um especialista na Lei pergunta a Jesus: "E quem é que conta como o meu próximo?" ([Lucas 10:29](owb:LUK.10.29)). Jesus responde com uma história em que um samaritano desprezado é quem mostra misericórdia. No contexto, a ideia não é só "seja gentil". É que o seu próximo é qualquer pessoa necessitada, até alguém de um grupo que você despreza, e que você deve fazer o mesmo: "Então vá você e faça o mesmo" ([Lucas 10:37](owb:LUK.10.37)).
+
+## Antes e agora
+
+Primeiro pergunte: "O que isto significava para os primeiros leitores?" Depois: "O que significa para mim?" A aplicação de hoje deve nascer do sentido daquela época.
+
+**Nesta semana:** escolha um versículo favorito e leia o capítulo inteiro em volta dele. Ele significa o que você pensava?
+
+Leia também: [A Bíblia não está aberta a qualquer interpretação?](/questions/interpretation/), [Filipenses 4:13 no contexto](/articles/philippians-4-13-in-context/) e [Jeremias 29:11 no contexto](/articles/jeremiah-29-11-in-context/)
+"""
+
+[[lessons.questions]]
+prompt = "O que os ajudantes de Esdras fizeram ao ler a lei?"
+choices = ["Leram rápido e foram embora", "Explicaram o sentido para que todos entendessem", "Mudaram as palavras"]
+answer = 1
+explanation = "Neemias 8:8 diz que leram com clareza e explicaram o sentido."
+
+[[lessons.questions]]
+prompt = "Quais são os três círculos de contexto?"
+choices = ["A passagem, o livro, a Bíblia inteira", "Manhã, tarde, noite", "Os seus sentimentos, os seus amigos, a sua igreja"]
+answer = 0
+explanation = "Leia um versículo na sua passagem, no seu livro e na Bíblia inteira."
+
+[[lessons.questions]]
+prompt = "O que você deve perguntar primeiro ao ler uma passagem?"
+choices = ["O que eu quero que signifique", "O que significava para os primeiros leitores", "Quão curta ela é"]
+answer = 1
+explanation = "O sentido de antes vem antes da aplicação de agora."
+
+[[lessons]]
+slug = "hard-passages"
+title = "Quando a Bíblia é difícil"
+summary = "O que fazer com passagens que confundem ou incomodam você."
+minutes = 12
+passages = ["2PE.3.15-16", "PSA.119.18", "ACT.17.11"]
+body = """
+## Você não está sozinho
+
+Até o apóstolo Pedro achava difíceis alguns escritos de Paulo: "Há nelas algumas coisas difíceis de entender, e pessoas sem instrução e sem firmeza as distorcem" ([2 Pedro 3:16](owb:2PE.3.16)). Se Pedro achava algumas partes difíceis, você não precisa ter vergonha.
+
+## Tipos de dificuldade
+
+- **Difícil de entender:** costumes estranhos, nomes desconhecidos, profecia simbólica.
+- **Difícil de aceitar:** passagens sobre o juízo, a violência no Antigo Testamento, mandamentos exigentes.
+- **Contradições aparentes:** dois relatos que contam o mesmo acontecimento de modo diferente.
+
+## O que fazer
+
+1. **Ore.** "Tira o véu dos meus olhos, para que eu veja as maravilhas que há no Teu ensino" ([Salmo 119:18](owb:PSA.119.18)).
+2. **Leia o contexto.** Muitos enigmas desaparecem quando você lê o capítulo inteiro.
+3. **Comece pelo que é claro.** Deixe o que é evidente guiar como você lê o que não é.
+4. **Peça ajuda.** Uma Bíblia de estudo, um bom comentário, um pastor ou um amigo maduro podem ajudar.
+5. **Tenha paciência.** Algumas perguntas levam anos. Você pode confiar em Deus no que entende enquanto continua perguntando sobre o que não entende.
+
+## Como os bereanos
+
+O povo de Bereia "Receberam a mensagem com grande interesse e examinavam as Escrituras todos os dias, para conferir se o que Paulo dizia era verdade" ([Atos 17:11](owb:ACT.17.11)). Com interesse e com cuidado: essa é a atitude certa diante das passagens difíceis.
+
+**Nesta semana:** anote uma passagem que você acha difícil e uma pergunta sobre ela. Pergunte a alguém, ou procure na nossa biblioteca de perguntas.
+
+Leia também: [A Bíblia não se contradiz?](/questions/bible-contradictions/) e [E a violência no Antigo Testamento?](/questions/old-testament-violence/)
+"""
+
+[[lessons.questions]]
+prompt = "O que Pedro disse sobre algumas cartas de Paulo?"
+choices = ["Que eram fáceis de entender", "Que há nelas algumas coisas difíceis de entender", "Que não deviam ser lidas"]
+answer = 1
+explanation = "Até Pedro admitiu que algumas coisas nas cartas de Paulo são difíceis (2 Pedro 3:16)."
+
+[[lessons.questions]]
+prompt = "Qual é uma boa regra quando uma passagem não está clara?"
+choices = ["Ignorá-la para sempre", "Deixar que as passagens claras guiem como você lê as que não são", "Escolher o sentido de que você mais gosta"]
+answer = 1
+explanation = "A Escritura explica a Escritura: comece pelo que é claro."
+
+[[lessons.questions]]
+prompt = "O que os bereanos faziam?"
+choices = ["Rejeitaram Paulo sem ouvir", "Receberam a mensagem com interesse e examinavam as Escrituras todos os dias", "Acreditavam em tudo sem conferir"]
+answer = 1
+explanation = "Eles tinham interesse e cuidado ao mesmo tempo (Atos 17:11)."
+
+[[lessons]]
+slug = "reading-to-obey"
+title = "Lendo para conhecer a Deus"
+summary = "Da informação à transformação: meditar, orar e obedecer."
+minutes = 10
+passages = ["PSA.1.1-3", "JAS.1.22-25", "MAT.7.24-27"]
+body = """
+## Mais que informação
+
+Dá para ler muito a Bíblia e mudar muito pouco. O objetivo não é só saber mais fatos, mas conhecer a Deus e ficar mais parecido com Jesus.
+
+## Alegrar-se e meditar
+
+O Salmo 1 descreve uma pessoa cuja alegria está no ensino de Deus: "dia e noite o repete em voz baixa. Essa pessoa é como uma árvore posta junto a canais de água, que dá o seu fruto quando chega a estação" ([Salmo 1:2-3](owb:PSA.1.2-3)). Meditar é mastigar uma passagem devagar: ler de novo, decorar um versículo, pensar nele ao longo do dia.
+
+## Ore
+
+Transforme em oração o que você lê. Se uma passagem mostra a bondade de Deus, agradeça. Se mostra um pecado, confesse. Se traz uma promessa, peça a Ele que a cumpra na sua vida.
+
+## Pratique
+
+"Sejam pessoas que põem a palavra em prática, e não só pessoas que a ouvem. Do contrário, vocês estarão enganando a si mesmos" ([Tiago 1:22](owb:JAS.1.22)). Jesus disse: "quem ouve o que eu disse aqui e o põe em prática será como uma pessoa sensata que construiu a casa sobre rocha firme" ([Mateus 7:24](owb:MAT.7.24)).
+
+## Um hábito diário simples
+
+- **Leia** uma passagem curta.
+- **Reflita:** O que isto me mostra sobre Deus? E sobre mim?
+- **Responda:** ore, e escolha uma coisa para fazer.
+
+Continue. Um pouco por dia, ao longo dos anos, molda uma vida.
+
+**Nesta semana:** escolha a cada dia um versículo da sua leitura e leve-o com você, no papel ou no celular.
+
+Leia também: [A Bíblia em um ano](/plans/bible-in-a-year/) e [Conheça Jesus: 7 dias em João](/plans/meet-jesus/)
+"""
+
+[[lessons.questions]]
+prompt = "Qual é o objetivo de ler a Bíblia?"
+choices = ["Acumular fatos", "Conhecer a Deus e ficar mais parecido com Jesus", "Terminar rápido"]
+answer = 1
+explanation = "A informação importa, mas o objetivo é a transformação."
+
+[[lessons.questions]]
+prompt = "Que imagem o Salmo 1 usa para quem se alegra na palavra de Deus?"
+choices = ["Uma árvore junto a canais de água", "Uma casa de areia", "Um barco na tempestade"]
+answer = 0
+explanation = "Como uma árvore bem regada, ela dá fruto na estação certa."
+
+[[lessons.questions]]
+prompt = "Segundo Jesus, quem é como uma pessoa que construiu sobre a rocha?"
+choices = ["Quem ouve as Suas palavras e as põe em prática", "Quem tem uma Bíblia", "Quem lê rápido"]
+answer = 0
+explanation = "Ouvir e fazer andam juntos (Mateus 7:24)."
