@@ -1,0 +1,59 @@
+kind = "plan"
+slug = "holy-week"
+language = "pt"
+title = "Semana Santa: 8 dias do Domingo de Ramos à Páscoa"
+summary = "Caminhe com Jesus pela última semana antes da cruz, um dia de cada vez, da entrada em Jerusalém ao túmulo vazio."
+audience = "everyone"
+body = """
+Os Evangelhos desaceleram quando chegam à última semana da vida de Jesus. Cerca de um terço das suas páginas cobre esses oito dias, porque tudo leva até aqui: a cruz e a ressurreição.
+
+Comece no Domingo de Ramos e leia um texto por dia, para chegar ao túmulo vazio na manhã de Páscoa. Cada nota conta o que aconteceu naquele dia e faz uma pergunta. É um bom plano para ler com um amigo que tem curiosidade sobre a Páscoa; veja [Convidando amigos na Páscoa](/pt/guides/easter-invitation/).
+"""
+
+[[days]]
+day = 1
+title = "Domingo de Ramos: o Rei chega"
+passages = ["LUK.19.28-44"]
+note = "Jesus entra em Jerusalém montado num jumentinho, como o profeta Zacarias disse que o rei viria, e a multidão grita louvores. Depois ele chora pela cidade. Que tipo de rei é Jesus, e que tipo de rei a multidão esperava?"
+
+[[days]]
+day = 2
+title = "Segunda-feira: o templo purificado"
+passages = ["MRK.11.12-19"]
+note = "Jesus expulsa os comerciantes dos pátios do templo, o único lugar onde os não judeus podiam orar. \"Minha casa será conhecida como casa de oração para todas as nações.\" O que Jesus gostaria de tirar da sua vida para abrir espaço para Deus?"
+
+[[days]]
+day = 3
+title = "Terça-feira: o maior mandamento"
+passages = ["MRK.12.28-37"]
+note = "Jesus passa o dia ensinando e respondendo perguntas difíceis. Perguntado qual é o maior mandamento, ele responde: ame a Deus com tudo o que você é, e ame o seu próximo como a si mesmo. Depois ele faz a sua própria pergunta sobre quem é o Messias. Como você responderia?"
+
+[[days]]
+day = 4
+title = "Quarta-feira: perfume e traição"
+passages = ["MRK.14.1-11"]
+note = "Duas respostas a Jesus, lado a lado: uma mulher derrama sobre ele um perfume caríssimo, e Judas vai vendê-lo. Jesus diz que ela preparou o corpo dele para o sepultamento. Como seria não reter nada diante de Jesus?"
+
+[[days]]
+day = 5
+title = "Quinta-feira: a Última Ceia e o jardim"
+passages = ["LUK.22.14-23", "LUK.22.39-46"]
+note = "Na ceia da Páscoa, Jesus dá um novo sentido ao pão e ao vinho: o seu corpo entregue, o seu sangue derramado por nós. Depois, no jardim, ele ora: \"Que seja feita a Tua vontade, e não a Minha.\" Ele foi para a cruz sabendo exatamente quanto isso custaria."
+
+[[days]]
+day = 6
+title = "Sexta-feira Santa: a cruz"
+passages = ["LUK.23.26-49"]
+note = "Jesus é crucificado entre dois criminosos. Ele ora por quem o mata, e promete a um dos criminosos: \"Hoje mesmo você estará Comigo no paraíso.\" Por que os cristãos chamam esta sexta-feira de santa? Veja [Por que Jesus teve de morrer?](/pt/questions/why-did-jesus-die/)"
+
+[[days]]
+day = 7
+title = "Sábado: o silêncio do túmulo"
+passages = ["LUK.23.50-56", "ISA.53"]
+note = "O corpo de Jesus é colocado num túmulo emprestado, e os seus amigos descansam no sábado, de luto. Séculos antes, Isaías escreveu sobre um servo que \"foi perfurado\" pelas nossas rebeldias. Leia devagar: quem ele descreve?"
+
+[[days]]
+day = 8
+title = "Domingo de Páscoa: ele ressuscitou"
+passages = ["LUK.24.1-35"]
+note = "O túmulo está vazio. Dois discípulos a caminho de Emaús encontram Jesus ressuscitado sem reconhecê-lo, até que ele parte o pão com eles. Se Jesus ressuscitou de verdade, tudo muda. Veja [Jesus ressuscitou dos mortos?](/pt/questions/did-jesus-rise/) e o curso [A ressurreição de Jesus](/pt/courses/the-resurrection/)."

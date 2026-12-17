@@ -10,7 +10,7 @@ from django.db import migrations
 from django.utils import timezone
 
 BATCH = {
-    "ReadingPlan": ["bible-in-a-year"],
+    "ReadingPlan": ["bible-in-a-year", "holy-week", "peace-for-anxious-hearts"],
 }
 
 
