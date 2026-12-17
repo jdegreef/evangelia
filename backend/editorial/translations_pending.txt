@@ -274,8 +274,6 @@ tl learn/seed/how-to-read-the-bible.tl.toml
 ko learn/seed/how-to-read-the-bible.ko.toml
 ru learn/seed/how-to-read-the-bible.ru.toml
 ja learn/seed/how-to-read-the-bible.ja.toml
-es learn/seed/how-to-pray.es.toml
-pt learn/seed/how-to-pray.pt.toml
 fr learn/seed/how-to-pray.fr.toml
 id learn/seed/how-to-pray.id.toml
 sw learn/seed/how-to-pray.sw.toml

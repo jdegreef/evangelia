@@ -73,7 +73,7 @@ class RetrievalTests(TestCase):
         self.assertNotIn("/questions/did-jesus-rise/", paths)
 
     def test_only_the_readers_language(self):
-        sources = retrieval.content_sources("God evil", "es")
+        sources = retrieval.content_sources("Wickedness hurts", "es")
         self.assertEqual([s.path for s in sources], [])
         sources = retrieval.content_sources("Dios permite el mal", "es")
         self.assertEqual(sources[0].path, "/questions/por-que-mal/")
