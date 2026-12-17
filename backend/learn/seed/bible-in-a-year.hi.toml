@@ -1,0 +1,1836 @@
+kind = "plan"
+slug = "bible-in-a-year"
+language = "hi"
+title = "एक साल में पूरी बाइबल"
+summary = "365 दिनों में पूरी बाइबल पढ़ें: पुराने नियम से हर दिन लगभग तीन अध्याय, साथ में नया नियम और भजन संहिता।"
+audience = "everyone"
+body = """
+हर दिन दो पाठ हैं: पुराने नियम के कुछ अध्याय, उत्पत्ति से मलाकी तक क्रम से, और नए नियम या भजन संहिता का एक अध्याय। एक साल में आप बाइबल का हर अध्याय एक बार पढ़ लेंगे। ज़्यादातर दिनों में 15 से 20 मिनट लगते हैं।
+
+अगर कोई दिन छूट जाए, तो सब कुछ एक साथ पूरा करने की कोशिश न करें। जहाँ हैं वहीं से आगे बढ़ें, या सीधे आज के पाठ पर जाएँ। लक्ष्य कोई सूची पूरी करना नहीं, बल्कि परमेश्वर को जानना है, जो अपने वचन में बोलता है। पढ़ने से पहले उससे समझने में मदद माँगें; बाद में, जो पढ़ा उसके बारे में उससे बात करें।
+"""
+
+[[days]]
+day = 1
+title = "उत्पत्ति 1–2 · मत्ती 1"
+passages = ["GEN.1", "GEN.2", "MAT.1"]
+
+[[days]]
+day = 2
+title = "उत्पत्ति 3–4 · भजन 1"
+passages = ["GEN.3", "GEN.4", "PSA.1"]
+
+[[days]]
+day = 3
+title = "उत्पत्ति 5–6 · मत्ती 2"
+passages = ["GEN.5", "GEN.6", "MAT.2"]
+
+[[days]]
+day = 4
+title = "उत्पत्ति 7–8 · मत्ती 3"
+passages = ["GEN.7", "GEN.8", "MAT.3"]
+
+[[days]]
+day = 5
+title = "उत्पत्ति 9–10 · भजन 2"
+passages = ["GEN.9", "GEN.10", "PSA.2"]
+
+[[days]]
+day = 6
+title = "उत्पत्ति 11–12 · मत्ती 4"
+passages = ["GEN.11", "GEN.12", "MAT.4"]
+
+[[days]]
+day = 7
+title = "उत्पत्ति 13–14 · भजन 3"
+passages = ["GEN.13", "GEN.14", "PSA.3"]
+
+[[days]]
+day = 8
+title = "उत्पत्ति 15–17 · मत्ती 5"
+passages = ["GEN.15", "GEN.16", "GEN.17", "MAT.5"]
+
+[[days]]
+day = 9
+title = "उत्पत्ति 18–19 · मत्ती 6 · भजन 4"
+passages = ["GEN.18", "GEN.19", "MAT.6", "PSA.4"]
+
+[[days]]
+day = 10
+title = "उत्पत्ति 20–21 · मत्ती 7"
+passages = ["GEN.20", "GEN.21", "MAT.7"]
+
+[[days]]
+day = 11
+title = "उत्पत्ति 22–23 · मत्ती 8"
+passages = ["GEN.22", "GEN.23", "MAT.8"]
+
+[[days]]
+day = 12
+title = "उत्पत्ति 24–25 · भजन 5"
+passages = ["GEN.24", "GEN.25", "PSA.5"]
+
+[[days]]
+day = 13
+title = "उत्पत्ति 26–27 · मत्ती 9"
+passages = ["GEN.26", "GEN.27", "MAT.9"]
+
+[[days]]
+day = 14
+title = "उत्पत्ति 28–29 · मत्ती 10"
+passages = ["GEN.28", "GEN.29", "MAT.10"]
+
+[[days]]
+day = 15
+title = "उत्पत्ति 30–32 · भजन 6"
+passages = ["GEN.30", "GEN.31", "GEN.32", "PSA.6"]
+
+[[days]]
+day = 16
+title = "उत्पत्ति 33–34 · मत्ती 11"
+passages = ["GEN.33", "GEN.34", "MAT.11"]
+
+[[days]]
+day = 17
+title = "उत्पत्ति 35–36 · भजन 7 · मत्ती 12"
+passages = ["GEN.35", "GEN.36", "PSA.7", "MAT.12"]
+
+[[days]]
+day = 18
+title = "उत्पत्ति 37–38 · मत्ती 13"
+passages = ["GEN.37", "GEN.38", "MAT.13"]
+
+[[days]]
+day = 19
+title = "उत्पत्ति 39–40 · भजन 8"
+passages = ["GEN.39", "GEN.40", "PSA.8"]
+
+[[days]]
+day = 20
+title = "उत्पत्ति 41–42 · मत्ती 14"
+passages = ["GEN.41", "GEN.42", "MAT.14"]
+
+[[days]]
+day = 21
+title = "उत्पत्ति 43–44 · मत्ती 15"
+passages = ["GEN.43", "GEN.44", "MAT.15"]
+
+[[days]]
+day = 22
+title = "उत्पत्ति 45–46 · भजन 9"
+passages = ["GEN.45", "GEN.46", "PSA.9"]
+
+[[days]]
+day = 23
+title = "उत्पत्ति 47–49 · मत्ती 16"
+passages = ["GEN.47", "GEN.48", "GEN.49", "MAT.16"]
+
+[[days]]
+day = 24
+title = "उत्पत्ति 50 · निर्गमन 1 · भजन 10"
+passages = ["GEN.50", "EXO.1", "PSA.10"]
+
+[[days]]
+day = 25
+title = "निर्गमन 2–3 · मत्ती 17–18"
+passages = ["EXO.2", "EXO.3", "MAT.17", "MAT.18"]
+
+[[days]]
+day = 26
+title = "निर्गमन 4–5 · भजन 11"
+passages = ["EXO.4", "EXO.5", "PSA.11"]
+
+[[days]]
+day = 27
+title = "निर्गमन 6–7 · मत्ती 19"
+passages = ["EXO.6", "EXO.7", "MAT.19"]
+
+[[days]]
+day = 28
+title = "निर्गमन 8–9 · मत्ती 20"
+passages = ["EXO.8", "EXO.9", "MAT.20"]
+
+[[days]]
+day = 29
+title = "निर्गमन 10–11 · भजन 12"
+passages = ["EXO.10", "EXO.11", "PSA.12"]
+
+[[days]]
+day = 30
+title = "निर्गमन 12–14 · मत्ती 21"
+passages = ["EXO.12", "EXO.13", "EXO.14", "MAT.21"]
+
+[[days]]
+day = 31
+title = "निर्गमन 15–16 · मत्ती 22"
+passages = ["EXO.15", "EXO.16", "MAT.22"]
+
+[[days]]
+day = 32
+title = "निर्गमन 17–18 · भजन 13"
+passages = ["EXO.17", "EXO.18", "PSA.13"]
+
+[[days]]
+day = 33
+title = "निर्गमन 19–20 · मत्ती 23 · भजन 14"
+passages = ["EXO.19", "EXO.20", "MAT.23", "PSA.14"]
+
+[[days]]
+day = 34
+title = "निर्गमन 21–22 · मत्ती 24"
+passages = ["EXO.21", "EXO.22", "MAT.24"]
+
+[[days]]
+day = 35
+title = "निर्गमन 23–24 · मत्ती 25"
+passages = ["EXO.23", "EXO.24", "MAT.25"]
+
+[[days]]
+day = 36
+title = "निर्गमन 25–26 · भजन 15"
+passages = ["EXO.25", "EXO.26", "PSA.15"]
+
+[[days]]
+day = 37
+title = "निर्गमन 27–28 · मत्ती 26"
+passages = ["EXO.27", "EXO.28", "MAT.26"]
+
+[[days]]
+day = 38
+title = "निर्गमन 29–31 · मत्ती 27"
+passages = ["EXO.29", "EXO.30", "EXO.31", "MAT.27"]
+
+[[days]]
+day = 39
+title = "निर्गमन 32–33 · भजन 16"
+passages = ["EXO.32", "EXO.33", "PSA.16"]
+
+[[days]]
+day = 40
+title = "निर्गमन 34–35 · मत्ती 28"
+passages = ["EXO.34", "EXO.35", "MAT.28"]
+
+[[days]]
+day = 41
+title = "निर्गमन 36–37 · मरकुस 1 · भजन 17"
+passages = ["EXO.36", "EXO.37", "MRK.1", "PSA.17"]
+
+[[days]]
+day = 42
+title = "निर्गमन 38–39 · मरकुस 2"
+passages = ["EXO.38", "EXO.39", "MRK.2"]
+
+[[days]]
+day = 43
+title = "निर्गमन 40 · लैव्यव्यवस्था 1 · भजन 18"
+passages = ["EXO.40", "LEV.1", "PSA.18"]
+
+[[days]]
+day = 44
+title = "लैव्यव्यवस्था 2–3 · मरकुस 3"
+passages = ["LEV.2", "LEV.3", "MRK.3"]
+
+[[days]]
+day = 45
+title = "लैव्यव्यवस्था 4–6 · मरकुस 4"
+passages = ["LEV.4", "LEV.5", "LEV.6", "MRK.4"]
+
+[[days]]
+day = 46
+title = "लैव्यव्यवस्था 7–8 · भजन 19"
+passages = ["LEV.7", "LEV.8", "PSA.19"]
+
+[[days]]
+day = 47
+title = "लैव्यव्यवस्था 9–10 · मरकुस 5"
+passages = ["LEV.9", "LEV.10", "MRK.5"]
+
+[[days]]
+day = 48
+title = "लैव्यव्यवस्था 11–12 · मरकुस 6"
+passages = ["LEV.11", "LEV.12", "MRK.6"]
+
+[[days]]
+day = 49
+title = "लैव्यव्यवस्था 13–14 · भजन 20 · मरकुस 7"
+passages = ["LEV.13", "LEV.14", "PSA.20", "MRK.7"]
+
+[[days]]
+day = 50
+title = "लैव्यव्यवस्था 15–16 · मरकुस 8"
+passages = ["LEV.15", "LEV.16", "MRK.8"]
+
+[[days]]
+day = 51
+title = "लैव्यव्यवस्था 17–18 · भजन 21"
+passages = ["LEV.17", "LEV.18", "PSA.21"]
+
+[[days]]
+day = 52
+title = "लैव्यव्यवस्था 19–20 · मरकुस 9"
+passages = ["LEV.19", "LEV.20", "MRK.9"]
+
+[[days]]
+day = 53
+title = "लैव्यव्यवस्था 21–23 · भजन 22"
+passages = ["LEV.21", "LEV.22", "LEV.23", "PSA.22"]
+
+[[days]]
+day = 54
+title = "लैव्यव्यवस्था 24–25 · मरकुस 10"
+passages = ["LEV.24", "LEV.25", "MRK.10"]
+
+[[days]]
+day = 55
+title = "लैव्यव्यवस्था 26–27 · मरकुस 11"
+passages = ["LEV.26", "LEV.27", "MRK.11"]
+
+[[days]]
+day = 56
+title = "गिनती 1–2 · भजन 23"
+passages = ["NUM.1", "NUM.2", "PSA.23"]
+
+[[days]]
+day = 57
+title = "गिनती 3–4 · मरकुस 12–13"
+passages = ["NUM.3", "NUM.4", "MRK.12", "MRK.13"]
+
+[[days]]
+day = 58
+title = "गिनती 5–6 · भजन 24"
+passages = ["NUM.5", "NUM.6", "PSA.24"]
+
+[[days]]
+day = 59
+title = "गिनती 7–8 · मरकुस 14"
+passages = ["NUM.7", "NUM.8", "MRK.14"]
+
+[[days]]
+day = 60
+title = "गिनती 9–11 · भजन 25"
+passages = ["NUM.9", "NUM.10", "NUM.11", "PSA.25"]
+
+[[days]]
+day = 61
+title = "गिनती 12–13 · मरकुस 15"
+passages = ["NUM.12", "NUM.13", "MRK.15"]
+
+[[days]]
+day = 62
+title = "गिनती 14–15 · मरकुस 16"
+passages = ["NUM.14", "NUM.15", "MRK.16"]
+
+[[days]]
+day = 63
+title = "गिनती 16–17 · भजन 26"
+passages = ["NUM.16", "NUM.17", "PSA.26"]
+
+[[days]]
+day = 64
+title = "गिनती 18–19 · लूका 1"
+passages = ["NUM.18", "NUM.19", "LUK.1"]
+
+[[days]]
+day = 65
+title = "गिनती 20–21 · लूका 2 · भजन 27"
+passages = ["NUM.20", "NUM.21", "LUK.2", "PSA.27"]
+
+[[days]]
+day = 66
+title = "गिनती 22–23 · लूका 3"
+passages = ["NUM.22", "NUM.23", "LUK.3"]
+
+[[days]]
+day = 67
+title = "गिनती 24–25 · लूका 4"
+passages = ["NUM.24", "NUM.25", "LUK.4"]
+
+[[days]]
+day = 68
+title = "गिनती 26–28 · भजन 28"
+passages = ["NUM.26", "NUM.27", "NUM.28", "PSA.28"]
+
+[[days]]
+day = 69
+title = "गिनती 29–30 · लूका 5"
+passages = ["NUM.29", "NUM.30", "LUK.5"]
+
+[[days]]
+day = 70
+title = "गिनती 31–32 · भजन 29"
+passages = ["NUM.31", "NUM.32", "PSA.29"]
+
+[[days]]
+day = 71
+title = "गिनती 33–34 · लूका 6"
+passages = ["NUM.33", "NUM.34", "LUK.6"]
+
+[[days]]
+day = 72
+title = "गिनती 35–36 · लूका 7"
+passages = ["NUM.35", "NUM.36", "LUK.7"]
+
+[[days]]
+day = 73
+title = "व्यवस्थाविवरण 1–2 · भजन 30 · लूका 8"
+passages = ["DEU.1", "DEU.2", "PSA.30", "LUK.8"]
+
+[[days]]
+day = 74
+title = "व्यवस्थाविवरण 3–4 · लूका 9"
+passages = ["DEU.3", "DEU.4", "LUK.9"]
+
+[[days]]
+day = 75
+title = "व्यवस्थाविवरण 5–7 · भजन 31"
+passages = ["DEU.5", "DEU.6", "DEU.7", "PSA.31"]
+
+[[days]]
+day = 76
+title = "व्यवस्थाविवरण 8–9 · लूका 10"
+passages = ["DEU.8", "DEU.9", "LUK.10"]
+
+[[days]]
+day = 77
+title = "व्यवस्थाविवरण 10–11 · लूका 11"
+passages = ["DEU.10", "DEU.11", "LUK.11"]
+
+[[days]]
+day = 78
+title = "व्यवस्थाविवरण 12–13 · भजन 32"
+passages = ["DEU.12", "DEU.13", "PSA.32"]
+
+[[days]]
+day = 79
+title = "व्यवस्थाविवरण 14–15 · लूका 12"
+passages = ["DEU.14", "DEU.15", "LUK.12"]
+
+[[days]]
+day = 80
+title = "व्यवस्थाविवरण 16–17 · भजन 33"
+passages = ["DEU.16", "DEU.17", "PSA.33"]
+
+[[days]]
+day = 81
+title = "व्यवस्थाविवरण 18–19 · लूका 13"
+passages = ["DEU.18", "DEU.19", "LUK.13"]
+
+[[days]]
+day = 82
+title = "व्यवस्थाविवरण 20–22 · लूका 14 · भजन 34"
+passages = ["DEU.20", "DEU.21", "DEU.22", "LUK.14", "PSA.34"]
+
+[[days]]
+day = 83
+title = "व्यवस्थाविवरण 23–24 · लूका 15"
+passages = ["DEU.23", "DEU.24", "LUK.15"]
+
+[[days]]
+day = 84
+title = "व्यवस्थाविवरण 25–26 · लूका 16"
+passages = ["DEU.25", "DEU.26", "LUK.16"]
+
+[[days]]
+day = 85
+title = "व्यवस्थाविवरण 27–28 · भजन 35"
+passages = ["DEU.27", "DEU.28", "PSA.35"]
+
+[[days]]
+day = 86
+title = "व्यवस्थाविवरण 29–30 · लूका 17"
+passages = ["DEU.29", "DEU.30", "LUK.17"]
+
+[[days]]
+day = 87
+title = "व्यवस्थाविवरण 31–32 · लूका 18"
+passages = ["DEU.31", "DEU.32", "LUK.18"]
+
+[[days]]
+day = 88
+title = "व्यवस्थाविवरण 33–34 · भजन 36"
+passages = ["DEU.33", "DEU.34", "PSA.36"]
+
+[[days]]
+day = 89
+title = "यहोशू 1–2 · लूका 19"
+passages = ["JOS.1", "JOS.2", "LUK.19"]
+
+[[days]]
+day = 90
+title = "यहोशू 3–5 · भजन 37 · लूका 20"
+passages = ["JOS.3", "JOS.4", "JOS.5", "PSA.37", "LUK.20"]
+
+[[days]]
+day = 91
+title = "यहोशू 6–7 · लूका 21"
+passages = ["JOS.6", "JOS.7", "LUK.21"]
+
+[[days]]
+day = 92
+title = "यहोशू 8–9 · भजन 38"
+passages = ["JOS.8", "JOS.9", "PSA.38"]
+
+[[days]]
+day = 93
+title = "यहोशू 10–11 · लूका 22"
+passages = ["JOS.10", "JOS.11", "LUK.22"]
+
+[[days]]
+day = 94
+title = "यहोशू 12–13 · लूका 23"
+passages = ["JOS.12", "JOS.13", "LUK.23"]
+
+[[days]]
+day = 95
+title = "यहोशू 14–15 · भजन 39"
+passages = ["JOS.14", "JOS.15", "PSA.39"]
+
+[[days]]
+day = 96
+title = "यहोशू 16–17 · लूका 24"
+passages = ["JOS.16", "JOS.17", "LUK.24"]
+
+[[days]]
+day = 97
+title = "यहोशू 18–20 · भजन 40"
+passages = ["JOS.18", "JOS.19", "JOS.20", "PSA.40"]
+
+[[days]]
+day = 98
+title = "यहोशू 21–22 · यूहन्ना 1–2"
+passages = ["JOS.21", "JOS.22", "JHN.1", "JHN.2"]
+
+[[days]]
+day = 99
+title = "यहोशू 23–24 · भजन 41"
+passages = ["JOS.23", "JOS.24", "PSA.41"]
+
+[[days]]
+day = 100
+title = "न्यायियों 1–2 · यूहन्ना 3"
+passages = ["JDG.1", "JDG.2", "JHN.3"]
+
+[[days]]
+day = 101
+title = "न्यायियों 3–4 · यूहन्ना 4"
+passages = ["JDG.3", "JDG.4", "JHN.4"]
+
+[[days]]
+day = 102
+title = "न्यायियों 5–6 · भजन 42"
+passages = ["JDG.5", "JDG.6", "PSA.42"]
+
+[[days]]
+day = 103
+title = "न्यायियों 7–8 · यूहन्ना 5"
+passages = ["JDG.7", "JDG.8", "JHN.5"]
+
+[[days]]
+day = 104
+title = "न्यायियों 9–10 · यूहन्ना 6"
+passages = ["JDG.9", "JDG.10", "JHN.6"]
+
+[[days]]
+day = 105
+title = "न्यायियों 11–13 · भजन 43"
+passages = ["JDG.11", "JDG.12", "JDG.13", "PSA.43"]
+
+[[days]]
+day = 106
+title = "न्यायियों 14–15 · यूहन्ना 7 · भजन 44"
+passages = ["JDG.14", "JDG.15", "JHN.7", "PSA.44"]
+
+[[days]]
+day = 107
+title = "न्यायियों 16–17 · यूहन्ना 8"
+passages = ["JDG.16", "JDG.17", "JHN.8"]
+
+[[days]]
+day = 108
+title = "न्यायियों 18–19 · यूहन्ना 9"
+passages = ["JDG.18", "JDG.19", "JHN.9"]
+
+[[days]]
+day = 109
+title = "न्यायियों 20–21 · भजन 45"
+passages = ["JDG.20", "JDG.21", "PSA.45"]
+
+[[days]]
+day = 110
+title = "रूत 1–2 · यूहन्ना 10"
+passages = ["RUT.1", "RUT.2", "JHN.10"]
+
+[[days]]
+day = 111
+title = "रूत 3–4 · यूहन्ना 11"
+passages = ["RUT.3", "RUT.4", "JHN.11"]
+
+[[days]]
+day = 112
+title = "1 शमूएल 1–3 · भजन 46"
+passages = ["1SA.1", "1SA.2", "1SA.3", "PSA.46"]
+
+[[days]]
+day = 113
+title = "1 शमूएल 4–5 · यूहन्ना 12"
+passages = ["1SA.4", "1SA.5", "JHN.12"]
+
+[[days]]
+day = 114
+title = "1 शमूएल 6–7 · यूहन्ना 13 · भजन 47"
+passages = ["1SA.6", "1SA.7", "JHN.13", "PSA.47"]
+
+[[days]]
+day = 115
+title = "1 शमूएल 8–9 · यूहन्ना 14"
+passages = ["1SA.8", "1SA.9", "JHN.14"]
+
+[[days]]
+day = 116
+title = "1 शमूएल 10–11 · भजन 48"
+passages = ["1SA.10", "1SA.11", "PSA.48"]
+
+[[days]]
+day = 117
+title = "1 शमूएल 12–13 · यूहन्ना 15"
+passages = ["1SA.12", "1SA.13", "JHN.15"]
+
+[[days]]
+day = 118
+title = "1 शमूएल 14–15 · यूहन्ना 16"
+passages = ["1SA.14", "1SA.15", "JHN.16"]
+
+[[days]]
+day = 119
+title = "1 शमूएल 16–17 · भजन 49"
+passages = ["1SA.16", "1SA.17", "PSA.49"]
+
+[[days]]
+day = 120
+title = "1 शमूएल 18–20 · यूहन्ना 17"
+passages = ["1SA.18", "1SA.19", "1SA.20", "JHN.17"]
+
+[[days]]
+day = 121
+title = "1 शमूएल 21–22 · यूहन्ना 18"
+passages = ["1SA.21", "1SA.22", "JHN.18"]
+
+[[days]]
+day = 122
+title = "1 शमूएल 23–24 · भजन 50 · यूहन्ना 19"
+passages = ["1SA.23", "1SA.24", "PSA.50", "JHN.19"]
+
+[[days]]
+day = 123
+title = "1 शमूएल 25–26 · यूहन्ना 20"
+passages = ["1SA.25", "1SA.26", "JHN.20"]
+
+[[days]]
+day = 124
+title = "1 शमूएल 27–28 · भजन 51"
+passages = ["1SA.27", "1SA.28", "PSA.51"]
+
+[[days]]
+day = 125
+title = "1 शमूएल 29–30 · यूहन्ना 21"
+passages = ["1SA.29", "1SA.30", "JHN.21"]
+
+[[days]]
+day = 126
+title = "1 शमूएल 31 · 2 शमूएल 1 · भजन 52"
+passages = ["1SA.31", "2SA.1", "PSA.52"]
+
+[[days]]
+day = 127
+title = "2 शमूएल 2–4 · प्रेरितों के काम 1"
+passages = ["2SA.2", "2SA.3", "2SA.4", "ACT.1"]
+
+[[days]]
+day = 128
+title = "2 शमूएल 5–6 · प्रेरितों के काम 2"
+passages = ["2SA.5", "2SA.6", "ACT.2"]
+
+[[days]]
+day = 129
+title = "2 शमूएल 7–8 · भजन 53"
+passages = ["2SA.7", "2SA.8", "PSA.53"]
+
+[[days]]
+day = 130
+title = "2 शमूएल 9–10 · प्रेरितों के काम 3–4"
+passages = ["2SA.9", "2SA.10", "ACT.3", "ACT.4"]
+
+[[days]]
+day = 131
+title = "2 शमूएल 11–12 · भजन 54"
+passages = ["2SA.11", "2SA.12", "PSA.54"]
+
+[[days]]
+day = 132
+title = "2 शमूएल 13–14 · प्रेरितों के काम 5"
+passages = ["2SA.13", "2SA.14", "ACT.5"]
+
+[[days]]
+day = 133
+title = "2 शमूएल 15–16 · भजन 55"
+passages = ["2SA.15", "2SA.16", "PSA.55"]
+
+[[days]]
+day = 134
+title = "2 शमूएल 17–18 · प्रेरितों के काम 6"
+passages = ["2SA.17", "2SA.18", "ACT.6"]
+
+[[days]]
+day = 135
+title = "2 शमूएल 19–21 · प्रेरितों के काम 7"
+passages = ["2SA.19", "2SA.20", "2SA.21", "ACT.7"]
+
+[[days]]
+day = 136
+title = "2 शमूएल 22–23 · भजन 56"
+passages = ["2SA.22", "2SA.23", "PSA.56"]
+
+[[days]]
+day = 137
+title = "2 शमूएल 24 · 1 राजा 1 · प्रेरितों के काम 8"
+passages = ["2SA.24", "1KI.1", "ACT.8"]
+
+[[days]]
+day = 138
+title = "1 राजा 2–3 · प्रेरितों के काम 9 · भजन 57"
+passages = ["1KI.2", "1KI.3", "ACT.9", "PSA.57"]
+
+[[days]]
+day = 139
+title = "1 राजा 4–5 · प्रेरितों के काम 10"
+passages = ["1KI.4", "1KI.5", "ACT.10"]
+
+[[days]]
+day = 140
+title = "1 राजा 6–7 · प्रेरितों के काम 11"
+passages = ["1KI.6", "1KI.7", "ACT.11"]
+
+[[days]]
+day = 141
+title = "1 राजा 8–9 · भजन 58"
+passages = ["1KI.8", "1KI.9", "PSA.58"]
+
+[[days]]
+day = 142
+title = "1 राजा 10–12 · प्रेरितों के काम 12"
+passages = ["1KI.10", "1KI.11", "1KI.12", "ACT.12"]
+
+[[days]]
+day = 143
+title = "1 राजा 13–14 · भजन 59"
+passages = ["1KI.13", "1KI.14", "PSA.59"]
+
+[[days]]
+day = 144
+title = "1 राजा 15–16 · प्रेरितों के काम 13"
+passages = ["1KI.15", "1KI.16", "ACT.13"]
+
+[[days]]
+day = 145
+title = "1 राजा 17–18 · प्रेरितों के काम 14"
+passages = ["1KI.17", "1KI.18", "ACT.14"]
+
+[[days]]
+day = 146
+title = "1 राजा 19–20 · भजन 60 · प्रेरितों के काम 15"
+passages = ["1KI.19", "1KI.20", "PSA.60", "ACT.15"]
+
+[[days]]
+day = 147
+title = "1 राजा 21–22 · प्रेरितों के काम 16"
+passages = ["1KI.21", "1KI.22", "ACT.16"]
+
+[[days]]
+day = 148
+title = "2 राजा 1–2 · भजन 61"
+passages = ["2KI.1", "2KI.2", "PSA.61"]
+
+[[days]]
+day = 149
+title = "2 राजा 3–5 · प्रेरितों के काम 17"
+passages = ["2KI.3", "2KI.4", "2KI.5", "ACT.17"]
+
+[[days]]
+day = 150
+title = "2 राजा 6–7 · प्रेरितों के काम 18"
+passages = ["2KI.6", "2KI.7", "ACT.18"]
+
+[[days]]
+day = 151
+title = "2 राजा 8–9 · भजन 62"
+passages = ["2KI.8", "2KI.9", "PSA.62"]
+
+[[days]]
+day = 152
+title = "2 राजा 10–11 · प्रेरितों के काम 19"
+passages = ["2KI.10", "2KI.11", "ACT.19"]
+
+[[days]]
+day = 153
+title = "2 राजा 12–13 · भजन 63"
+passages = ["2KI.12", "2KI.13", "PSA.63"]
+
+[[days]]
+day = 154
+title = "2 राजा 14–15 · प्रेरितों के काम 20"
+passages = ["2KI.14", "2KI.15", "ACT.20"]
+
+[[days]]
+day = 155
+title = "2 राजा 16–17 · प्रेरितों के काम 21 · भजन 64"
+passages = ["2KI.16", "2KI.17", "ACT.21", "PSA.64"]
+
+[[days]]
+day = 156
+title = "2 राजा 18–19 · प्रेरितों के काम 22"
+passages = ["2KI.18", "2KI.19", "ACT.22"]
+
+[[days]]
+day = 157
+title = "2 राजा 20–22 · प्रेरितों के काम 23"
+passages = ["2KI.20", "2KI.21", "2KI.22", "ACT.23"]
+
+[[days]]
+day = 158
+title = "2 राजा 23–24 · भजन 65"
+passages = ["2KI.23", "2KI.24", "PSA.65"]
+
+[[days]]
+day = 159
+title = "2 राजा 25 · 1 इतिहास 1 · प्रेरितों के काम 24"
+passages = ["2KI.25", "1CH.1", "ACT.24"]
+
+[[days]]
+day = 160
+title = "1 इतिहास 2–3 · प्रेरितों के काम 25"
+passages = ["1CH.2", "1CH.3", "ACT.25"]
+
+[[days]]
+day = 161
+title = "1 इतिहास 4–5 · भजन 66"
+passages = ["1CH.4", "1CH.5", "PSA.66"]
+
+[[days]]
+day = 162
+title = "1 इतिहास 6–7 · प्रेरितों के काम 26"
+passages = ["1CH.6", "1CH.7", "ACT.26"]
+
+[[days]]
+day = 163
+title = "1 इतिहास 8–9 · भजन 67 · प्रेरितों के काम 27"
+passages = ["1CH.8", "1CH.9", "PSA.67", "ACT.27"]
+
+[[days]]
+day = 164
+title = "1 इतिहास 10–12 · प्रेरितों के काम 28"
+passages = ["1CH.10", "1CH.11", "1CH.12", "ACT.28"]
+
+[[days]]
+day = 165
+title = "1 इतिहास 13–14 · भजन 68"
+passages = ["1CH.13", "1CH.14", "PSA.68"]
+
+[[days]]
+day = 166
+title = "1 इतिहास 15–16 · रोमियों 1"
+passages = ["1CH.15", "1CH.16", "ROM.1"]
+
+[[days]]
+day = 167
+title = "1 इतिहास 17–18 · रोमियों 2"
+passages = ["1CH.17", "1CH.18", "ROM.2"]
+
+[[days]]
+day = 168
+title = "1 इतिहास 19–20 · भजन 69"
+passages = ["1CH.19", "1CH.20", "PSA.69"]
+
+[[days]]
+day = 169
+title = "1 इतिहास 21–22 · रोमियों 3"
+passages = ["1CH.21", "1CH.22", "ROM.3"]
+
+[[days]]
+day = 170
+title = "1 इतिहास 23–24 · भजन 70"
+passages = ["1CH.23", "1CH.24", "PSA.70"]
+
+[[days]]
+day = 171
+title = "1 इतिहास 25–26 · रोमियों 4–5"
+passages = ["1CH.25", "1CH.26", "ROM.4", "ROM.5"]
+
+[[days]]
+day = 172
+title = "1 इतिहास 27–29 · भजन 71"
+passages = ["1CH.27", "1CH.28", "1CH.29", "PSA.71"]
+
+[[days]]
+day = 173
+title = "2 इतिहास 1–2 · रोमियों 6"
+passages = ["2CH.1", "2CH.2", "ROM.6"]
+
+[[days]]
+day = 174
+title = "2 इतिहास 3–4 · रोमियों 7"
+passages = ["2CH.3", "2CH.4", "ROM.7"]
+
+[[days]]
+day = 175
+title = "2 इतिहास 5–6 · भजन 72"
+passages = ["2CH.5", "2CH.6", "PSA.72"]
+
+[[days]]
+day = 176
+title = "2 इतिहास 7–8 · रोमियों 8"
+passages = ["2CH.7", "2CH.8", "ROM.8"]
+
+[[days]]
+day = 177
+title = "2 इतिहास 9–10 · रोमियों 9"
+passages = ["2CH.9", "2CH.10", "ROM.9"]
+
+[[days]]
+day = 178
+title = "2 इतिहास 11–12 · भजन 73"
+passages = ["2CH.11", "2CH.12", "PSA.73"]
+
+[[days]]
+day = 179
+title = "2 इतिहास 13–15 · रोमियों 10 · भजन 74"
+passages = ["2CH.13", "2CH.14", "2CH.15", "ROM.10", "PSA.74"]
+
+[[days]]
+day = 180
+title = "2 इतिहास 16–17 · रोमियों 11"
+passages = ["2CH.16", "2CH.17", "ROM.11"]
+
+[[days]]
+day = 181
+title = "2 इतिहास 18–19 · रोमियों 12"
+passages = ["2CH.18", "2CH.19", "ROM.12"]
+
+[[days]]
+day = 182
+title = "2 इतिहास 20–21 · भजन 75"
+passages = ["2CH.20", "2CH.21", "PSA.75"]
+
+[[days]]
+day = 183
+title = "2 इतिहास 22–23 · रोमियों 13"
+passages = ["2CH.22", "2CH.23", "ROM.13"]
+
+[[days]]
+day = 184
+title = "2 इतिहास 24–25 · रोमियों 14"
+passages = ["2CH.24", "2CH.25", "ROM.14"]
+
+[[days]]
+day = 185
+title = "2 इतिहास 26–27 · भजन 76"
+passages = ["2CH.26", "2CH.27", "PSA.76"]
+
+[[days]]
+day = 186
+title = "2 इतिहास 28–29 · रोमियों 15"
+passages = ["2CH.28", "2CH.29", "ROM.15"]
+
+[[days]]
+day = 187
+title = "2 इतिहास 30–32 · रोमियों 16 · भजन 77"
+passages = ["2CH.30", "2CH.31", "2CH.32", "ROM.16", "PSA.77"]
+
+[[days]]
+day = 188
+title = "2 इतिहास 33–34 · 1 कुरिन्थियों 1"
+passages = ["2CH.33", "2CH.34", "1CO.1"]
+
+[[days]]
+day = 189
+title = "2 इतिहास 35–36 · भजन 78"
+passages = ["2CH.35", "2CH.36", "PSA.78"]
+
+[[days]]
+day = 190
+title = "एज्रा 1–2 · 1 कुरिन्थियों 2"
+passages = ["EZR.1", "EZR.2", "1CO.2"]
+
+[[days]]
+day = 191
+title = "एज्रा 3–4 · 1 कुरिन्थियों 3"
+passages = ["EZR.3", "EZR.4", "1CO.3"]
+
+[[days]]
+day = 192
+title = "एज्रा 5–6 · भजन 79"
+passages = ["EZR.5", "EZR.6", "PSA.79"]
+
+[[days]]
+day = 193
+title = "एज्रा 7–8 · 1 कुरिन्थियों 4"
+passages = ["EZR.7", "EZR.8", "1CO.4"]
+
+[[days]]
+day = 194
+title = "एज्रा 9–10 · नहेम्याह 1 · 1 कुरिन्थियों 5"
+passages = ["EZR.9", "EZR.10", "NEH.1", "1CO.5"]
+
+[[days]]
+day = 195
+title = "नहेम्याह 2–3 · भजन 80 · 1 कुरिन्थियों 6"
+passages = ["NEH.2", "NEH.3", "PSA.80", "1CO.6"]
+
+[[days]]
+day = 196
+title = "नहेम्याह 4–5 · 1 कुरिन्थियों 7"
+passages = ["NEH.4", "NEH.5", "1CO.7"]
+
+[[days]]
+day = 197
+title = "नहेम्याह 6–7 · भजन 81"
+passages = ["NEH.6", "NEH.7", "PSA.81"]
+
+[[days]]
+day = 198
+title = "नहेम्याह 8–9 · 1 कुरिन्थियों 8"
+passages = ["NEH.8", "NEH.9", "1CO.8"]
+
+[[days]]
+day = 199
+title = "नहेम्याह 10–11 · भजन 82"
+passages = ["NEH.10", "NEH.11", "PSA.82"]
+
+[[days]]
+day = 200
+title = "नहेम्याह 12–13 · 1 कुरिन्थियों 9"
+passages = ["NEH.12", "NEH.13", "1CO.9"]
+
+[[days]]
+day = 201
+title = "एस्तेर 1–2 · 1 कुरिन्थियों 10"
+passages = ["EST.1", "EST.2", "1CO.10"]
+
+[[days]]
+day = 202
+title = "एस्तेर 3–5 · भजन 83"
+passages = ["EST.3", "EST.4", "EST.5", "PSA.83"]
+
+[[days]]
+day = 203
+title = "एस्तेर 6–7 · 1 कुरिन्थियों 11–12"
+passages = ["EST.6", "EST.7", "1CO.11", "1CO.12"]
+
+[[days]]
+day = 204
+title = "एस्तेर 8–9 · भजन 84"
+passages = ["EST.8", "EST.9", "PSA.84"]
+
+[[days]]
+day = 205
+title = "एस्तेर 10 · अय्यूब 1 · 1 कुरिन्थियों 13"
+passages = ["EST.10", "JOB.1", "1CO.13"]
+
+[[days]]
+day = 206
+title = "अय्यूब 2–3 · भजन 85"
+passages = ["JOB.2", "JOB.3", "PSA.85"]
+
+[[days]]
+day = 207
+title = "अय्यूब 4–5 · 1 कुरिन्थियों 14"
+passages = ["JOB.4", "JOB.5", "1CO.14"]
+
+[[days]]
+day = 208
+title = "अय्यूब 6–7 · 1 कुरिन्थियों 15"
+passages = ["JOB.6", "JOB.7", "1CO.15"]
+
+[[days]]
+day = 209
+title = "अय्यूब 8–10 · भजन 86"
+passages = ["JOB.8", "JOB.9", "JOB.10", "PSA.86"]
+
+[[days]]
+day = 210
+title = "अय्यूब 11–12 · 1 कुरिन्थियों 16"
+passages = ["JOB.11", "JOB.12", "1CO.16"]
+
+[[days]]
+day = 211
+title = "अय्यूब 13–14 · 2 कुरिन्थियों 1 · भजन 87"
+passages = ["JOB.13", "JOB.14", "2CO.1", "PSA.87"]
+
+[[days]]
+day = 212
+title = "अय्यूब 15–16 · 2 कुरिन्थियों 2"
+passages = ["JOB.15", "JOB.16", "2CO.2"]
+
+[[days]]
+day = 213
+title = "अय्यूब 17–18 · 2 कुरिन्थियों 3"
+passages = ["JOB.17", "JOB.18", "2CO.3"]
+
+[[days]]
+day = 214
+title = "अय्यूब 19–20 · भजन 88"
+passages = ["JOB.19", "JOB.20", "PSA.88"]
+
+[[days]]
+day = 215
+title = "अय्यूब 21–22 · 2 कुरिन्थियों 4"
+passages = ["JOB.21", "JOB.22", "2CO.4"]
+
+[[days]]
+day = 216
+title = "अय्यूब 23–24 · भजन 89"
+passages = ["JOB.23", "JOB.24", "PSA.89"]
+
+[[days]]
+day = 217
+title = "अय्यूब 25–27 · 2 कुरिन्थियों 5"
+passages = ["JOB.25", "JOB.26", "JOB.27", "2CO.5"]
+
+[[days]]
+day = 218
+title = "अय्यूब 28–29 · 2 कुरिन्थियों 6"
+passages = ["JOB.28", "JOB.29", "2CO.6"]
+
+[[days]]
+day = 219
+title = "अय्यूब 30–31 · भजन 90 · 2 कुरिन्थियों 7"
+passages = ["JOB.30", "JOB.31", "PSA.90", "2CO.7"]
+
+[[days]]
+day = 220
+title = "अय्यूब 32–33 · 2 कुरिन्थियों 8"
+passages = ["JOB.32", "JOB.33", "2CO.8"]
+
+[[days]]
+day = 221
+title = "अय्यूब 34–35 · भजन 91"
+passages = ["JOB.34", "JOB.35", "PSA.91"]
+
+[[days]]
+day = 222
+title = "अय्यूब 36–37 · 2 कुरिन्थियों 9"
+passages = ["JOB.36", "JOB.37", "2CO.9"]
+
+[[days]]
+day = 223
+title = "अय्यूब 38–39 · 2 कुरिन्थियों 10"
+passages = ["JOB.38", "JOB.39", "2CO.10"]
+
+[[days]]
+day = 224
+title = "अय्यूब 40–42 · भजन 92"
+passages = ["JOB.40", "JOB.41", "JOB.42", "PSA.92"]
+
+[[days]]
+day = 225
+title = "नीतिवचन 1–2 · 2 कुरिन्थियों 11"
+passages = ["PRO.1", "PRO.2", "2CO.11"]
+
+[[days]]
+day = 226
+title = "नीतिवचन 3–4 · भजन 93"
+passages = ["PRO.3", "PRO.4", "PSA.93"]
+
+[[days]]
+day = 227
+title = "नीतिवचन 5–6 · 2 कुरिन्थियों 12"
+passages = ["PRO.5", "PRO.6", "2CO.12"]
+
+[[days]]
+day = 228
+title = "नीतिवचन 7–8 · 2 कुरिन्थियों 13 · भजन 94"
+passages = ["PRO.7", "PRO.8", "2CO.13", "PSA.94"]
+
+[[days]]
+day = 229
+title = "नीतिवचन 9–10 · गलातियों 1"
+passages = ["PRO.9", "PRO.10", "GAL.1"]
+
+[[days]]
+day = 230
+title = "नीतिवचन 11–12 · गलातियों 2"
+passages = ["PRO.11", "PRO.12", "GAL.2"]
+
+[[days]]
+day = 231
+title = "नीतिवचन 13–15 · भजन 95"
+passages = ["PRO.13", "PRO.14", "PRO.15", "PSA.95"]
+
+[[days]]
+day = 232
+title = "नीतिवचन 16–17 · गलातियों 3"
+passages = ["PRO.16", "PRO.17", "GAL.3"]
+
+[[days]]
+day = 233
+title = "नीतिवचन 18–19 · गलातियों 4"
+passages = ["PRO.18", "PRO.19", "GAL.4"]
+
+[[days]]
+day = 234
+title = "नीतिवचन 20–21 · भजन 96"
+passages = ["PRO.20", "PRO.21", "PSA.96"]
+
+[[days]]
+day = 235
+title = "नीतिवचन 22–23 · गलातियों 5"
+passages = ["PRO.22", "PRO.23", "GAL.5"]
+
+[[days]]
+day = 236
+title = "नीतिवचन 24–25 · भजन 97 · गलातियों 6"
+passages = ["PRO.24", "PRO.25", "PSA.97", "GAL.6"]
+
+[[days]]
+day = 237
+title = "नीतिवचन 26–27 · इफिसियों 1"
+passages = ["PRO.26", "PRO.27", "EPH.1"]
+
+[[days]]
+day = 238
+title = "नीतिवचन 28–29 · भजन 98"
+passages = ["PRO.28", "PRO.29", "PSA.98"]
+
+[[days]]
+day = 239
+title = "नीतिवचन 30–31 · सभोपदेशक 1 · इफिसियों 2"
+passages = ["PRO.30", "PRO.31", "ECC.1", "EPH.2"]
+
+[[days]]
+day = 240
+title = "सभोपदेशक 2–3 · इफिसियों 3"
+passages = ["ECC.2", "ECC.3", "EPH.3"]
+
+[[days]]
+day = 241
+title = "सभोपदेशक 4–5 · भजन 99"
+passages = ["ECC.4", "ECC.5", "PSA.99"]
+
+[[days]]
+day = 242
+title = "सभोपदेशक 6–7 · इफिसियों 4"
+passages = ["ECC.6", "ECC.7", "EPH.4"]
+
+[[days]]
+day = 243
+title = "सभोपदेशक 8–9 · भजन 100"
+passages = ["ECC.8", "ECC.9", "PSA.100"]
+
+[[days]]
+day = 244
+title = "सभोपदेशक 10–11 · इफिसियों 5–6"
+passages = ["ECC.10", "ECC.11", "EPH.5", "EPH.6"]
+
+[[days]]
+day = 245
+title = "सभोपदेशक 12 · श्रेष्ठगीत 1 · भजन 101"
+passages = ["ECC.12", "SNG.1", "PSA.101"]
+
+[[days]]
+day = 246
+title = "श्रेष्ठगीत 2–4 · फिलिप्पियों 1"
+passages = ["SNG.2", "SNG.3", "SNG.4", "PHP.1"]
+
+[[days]]
+day = 247
+title = "श्रेष्ठगीत 5–6 · फिलिप्पियों 2"
+passages = ["SNG.5", "SNG.6", "PHP.2"]
+
+[[days]]
+day = 248
+title = "श्रेष्ठगीत 7–8 · भजन 102"
+passages = ["SNG.7", "SNG.8", "PSA.102"]
+
+[[days]]
+day = 249
+title = "यशायाह 1–2 · फिलिप्पियों 3"
+passages = ["ISA.1", "ISA.2", "PHP.3"]
+
+[[days]]
+day = 250
+title = "यशायाह 3–4 · फिलिप्पियों 4"
+passages = ["ISA.3", "ISA.4", "PHP.4"]
+
+[[days]]
+day = 251
+title = "यशायाह 5–6 · भजन 103"
+passages = ["ISA.5", "ISA.6", "PSA.103"]
+
+[[days]]
+day = 252
+title = "यशायाह 7–8 · कुलुस्सियों 1 · भजन 104"
+passages = ["ISA.7", "ISA.8", "COL.1", "PSA.104"]
+
+[[days]]
+day = 253
+title = "यशायाह 9–10 · कुलुस्सियों 2"
+passages = ["ISA.9", "ISA.10", "COL.2"]
+
+[[days]]
+day = 254
+title = "यशायाह 11–13 · कुलुस्सियों 3"
+passages = ["ISA.11", "ISA.12", "ISA.13", "COL.3"]
+
+[[days]]
+day = 255
+title = "यशायाह 14–15 · भजन 105"
+passages = ["ISA.14", "ISA.15", "PSA.105"]
+
+[[days]]
+day = 256
+title = "यशायाह 16–17 · कुलुस्सियों 4"
+passages = ["ISA.16", "ISA.17", "COL.4"]
+
+[[days]]
+day = 257
+title = "यशायाह 18–19 · 1 थिस्सलुनीकियों 1"
+passages = ["ISA.18", "ISA.19", "1TH.1"]
+
+[[days]]
+day = 258
+title = "यशायाह 20–21 · भजन 106"
+passages = ["ISA.20", "ISA.21", "PSA.106"]
+
+[[days]]
+day = 259
+title = "यशायाह 22–23 · 1 थिस्सलुनीकियों 2"
+passages = ["ISA.22", "ISA.23", "1TH.2"]
+
+[[days]]
+day = 260
+title = "यशायाह 24–25 · 1 थिस्सलुनीकियों 3 · भजन 107"
+passages = ["ISA.24", "ISA.25", "1TH.3", "PSA.107"]
+
+[[days]]
+day = 261
+title = "यशायाह 26–28 · 1 थिस्सलुनीकियों 4"
+passages = ["ISA.26", "ISA.27", "ISA.28", "1TH.4"]
+
+[[days]]
+day = 262
+title = "यशायाह 29–30 · भजन 108"
+passages = ["ISA.29", "ISA.30", "PSA.108"]
+
+[[days]]
+day = 263
+title = "यशायाह 31–32 · 1 थिस्सलुनीकियों 5"
+passages = ["ISA.31", "ISA.32", "1TH.5"]
+
+[[days]]
+day = 264
+title = "यशायाह 33–34 · 2 थिस्सलुनीकियों 1"
+passages = ["ISA.33", "ISA.34", "2TH.1"]
+
+[[days]]
+day = 265
+title = "यशायाह 35–36 · भजन 109"
+passages = ["ISA.35", "ISA.36", "PSA.109"]
+
+[[days]]
+day = 266
+title = "यशायाह 37–38 · 2 थिस्सलुनीकियों 2"
+passages = ["ISA.37", "ISA.38", "2TH.2"]
+
+[[days]]
+day = 267
+title = "यशायाह 39–40 · 2 थिस्सलुनीकियों 3"
+passages = ["ISA.39", "ISA.40", "2TH.3"]
+
+[[days]]
+day = 268
+title = "यशायाह 41–42 · भजन 110 · 1 तीमुथियुस 1"
+passages = ["ISA.41", "ISA.42", "PSA.110", "1TI.1"]
+
+[[days]]
+day = 269
+title = "यशायाह 43–45 · 1 तीमुथियुस 2"
+passages = ["ISA.43", "ISA.44", "ISA.45", "1TI.2"]
+
+[[days]]
+day = 270
+title = "यशायाह 46–47 · भजन 111"
+passages = ["ISA.46", "ISA.47", "PSA.111"]
+
+[[days]]
+day = 271
+title = "यशायाह 48–49 · 1 तीमुथियुस 3"
+passages = ["ISA.48", "ISA.49", "1TI.3"]
+
+[[days]]
+day = 272
+title = "यशायाह 50–51 · भजन 112"
+passages = ["ISA.50", "ISA.51", "PSA.112"]
+
+[[days]]
+day = 273
+title = "यशायाह 52–53 · 1 तीमुथियुस 4"
+passages = ["ISA.52", "ISA.53", "1TI.4"]
+
+[[days]]
+day = 274
+title = "यशायाह 54–55 · 1 तीमुथियुस 5"
+passages = ["ISA.54", "ISA.55", "1TI.5"]
+
+[[days]]
+day = 275
+title = "यशायाह 56–57 · भजन 113"
+passages = ["ISA.56", "ISA.57", "PSA.113"]
+
+[[days]]
+day = 276
+title = "यशायाह 58–60 · 1 तीमुथियुस 6 · 2 तीमुथियुस 1"
+passages = ["ISA.58", "ISA.59", "ISA.60", "1TI.6", "2TI.1"]
+
+[[days]]
+day = 277
+title = "यशायाह 61–62 · भजन 114"
+passages = ["ISA.61", "ISA.62", "PSA.114"]
+
+[[days]]
+day = 278
+title = "यशायाह 63–64 · 2 तीमुथियुस 2"
+passages = ["ISA.63", "ISA.64", "2TI.2"]
+
+[[days]]
+day = 279
+title = "यशायाह 65–66 · भजन 115"
+passages = ["ISA.65", "ISA.66", "PSA.115"]
+
+[[days]]
+day = 280
+title = "यिर्मयाह 1–2 · 2 तीमुथियुस 3"
+passages = ["JER.1", "JER.2", "2TI.3"]
+
+[[days]]
+day = 281
+title = "यिर्मयाह 3–4 · 2 तीमुथियुस 4"
+passages = ["JER.3", "JER.4", "2TI.4"]
+
+[[days]]
+day = 282
+title = "यिर्मयाह 5–6 · भजन 116"
+passages = ["JER.5", "JER.6", "PSA.116"]
+
+[[days]]
+day = 283
+title = "यिर्मयाह 7–8 · तीतुस 1"
+passages = ["JER.7", "JER.8", "TIT.1"]
+
+[[days]]
+day = 284
+title = "यिर्मयाह 9–11 · तीतुस 2 · भजन 117"
+passages = ["JER.9", "JER.10", "JER.11", "TIT.2", "PSA.117"]
+
+[[days]]
+day = 285
+title = "यिर्मयाह 12–13 · तीतुस 3"
+passages = ["JER.12", "JER.13", "TIT.3"]
+
+[[days]]
+day = 286
+title = "यिर्मयाह 14–15 · फिलेमोन 1"
+passages = ["JER.14", "JER.15", "PHM.1"]
+
+[[days]]
+day = 287
+title = "यिर्मयाह 16–17 · भजन 118"
+passages = ["JER.16", "JER.17", "PSA.118"]
+
+[[days]]
+day = 288
+title = "यिर्मयाह 18–19 · इब्रानियों 1"
+passages = ["JER.18", "JER.19", "HEB.1"]
+
+[[days]]
+day = 289
+title = "यिर्मयाह 20–21 · भजन 119"
+passages = ["JER.20", "JER.21", "PSA.119"]
+
+[[days]]
+day = 290
+title = "यिर्मयाह 22–23 · इब्रानियों 2"
+passages = ["JER.22", "JER.23", "HEB.2"]
+
+[[days]]
+day = 291
+title = "यिर्मयाह 24–26 · इब्रानियों 3"
+passages = ["JER.24", "JER.25", "JER.26", "HEB.3"]
+
+[[days]]
+day = 292
+title = "यिर्मयाह 27–28 · भजन 120 · इब्रानियों 4"
+passages = ["JER.27", "JER.28", "PSA.120", "HEB.4"]
+
+[[days]]
+day = 293
+title = "यिर्मयाह 29–30 · इब्रानियों 5"
+passages = ["JER.29", "JER.30", "HEB.5"]
+
+[[days]]
+day = 294
+title = "यिर्मयाह 31–32 · भजन 121"
+passages = ["JER.31", "JER.32", "PSA.121"]
+
+[[days]]
+day = 295
+title = "यिर्मयाह 33–34 · इब्रानियों 6"
+passages = ["JER.33", "JER.34", "HEB.6"]
+
+[[days]]
+day = 296
+title = "यिर्मयाह 35–36 · इब्रानियों 7"
+passages = ["JER.35", "JER.36", "HEB.7"]
+
+[[days]]
+day = 297
+title = "यिर्मयाह 37–38 · भजन 122"
+passages = ["JER.37", "JER.38", "PSA.122"]
+
+[[days]]
+day = 298
+title = "यिर्मयाह 39–41 · इब्रानियों 8"
+passages = ["JER.39", "JER.40", "JER.41", "HEB.8"]
+
+[[days]]
+day = 299
+title = "यिर्मयाह 42–43 · भजन 123"
+passages = ["JER.42", "JER.43", "PSA.123"]
+
+[[days]]
+day = 300
+title = "यिर्मयाह 44–45 · इब्रानियों 9"
+passages = ["JER.44", "JER.45", "HEB.9"]
+
+[[days]]
+day = 301
+title = "यिर्मयाह 46–47 · इब्रानियों 10 · भजन 124"
+passages = ["JER.46", "JER.47", "HEB.10", "PSA.124"]
+
+[[days]]
+day = 302
+title = "यिर्मयाह 48–49 · इब्रानियों 11"
+passages = ["JER.48", "JER.49", "HEB.11"]
+
+[[days]]
+day = 303
+title = "यिर्मयाह 50–51 · इब्रानियों 12"
+passages = ["JER.50", "JER.51", "HEB.12"]
+
+[[days]]
+day = 304
+title = "यिर्मयाह 52 · विलापगीत 1 · भजन 125"
+passages = ["JER.52", "LAM.1", "PSA.125"]
+
+[[days]]
+day = 305
+title = "विलापगीत 2–3 · इब्रानियों 13"
+passages = ["LAM.2", "LAM.3", "HEB.13"]
+
+[[days]]
+day = 306
+title = "विलापगीत 4–5 · यहेजकेल 1 · याकूब 1"
+passages = ["LAM.4", "LAM.5", "EZK.1", "JAS.1"]
+
+[[days]]
+day = 307
+title = "यहेजकेल 2–3 · भजन 126"
+passages = ["EZK.2", "EZK.3", "PSA.126"]
+
+[[days]]
+day = 308
+title = "यहेजकेल 4–5 · याकूब 2"
+passages = ["EZK.4", "EZK.5", "JAS.2"]
+
+[[days]]
+day = 309
+title = "यहेजकेल 6–7 · भजन 127 · याकूब 3"
+passages = ["EZK.6", "EZK.7", "PSA.127", "JAS.3"]
+
+[[days]]
+day = 310
+title = "यहेजकेल 8–9 · याकूब 4"
+passages = ["EZK.8", "EZK.9", "JAS.4"]
+
+[[days]]
+day = 311
+title = "यहेजकेल 10–11 · भजन 128"
+passages = ["EZK.10", "EZK.11", "PSA.128"]
+
+[[days]]
+day = 312
+title = "यहेजकेल 12–13 · याकूब 5"
+passages = ["EZK.12", "EZK.13", "JAS.5"]
+
+[[days]]
+day = 313
+title = "यहेजकेल 14–16 · 1 पतरस 1"
+passages = ["EZK.14", "EZK.15", "EZK.16", "1PE.1"]
+
+[[days]]
+day = 314
+title = "यहेजकेल 17–18 · भजन 129"
+passages = ["EZK.17", "EZK.18", "PSA.129"]
+
+[[days]]
+day = 315
+title = "यहेजकेल 19–20 · 1 पतरस 2"
+passages = ["EZK.19", "EZK.20", "1PE.2"]
+
+[[days]]
+day = 316
+title = "यहेजकेल 21–22 · भजन 130"
+passages = ["EZK.21", "EZK.22", "PSA.130"]
+
+[[days]]
+day = 317
+title = "यहेजकेल 23–24 · 1 पतरस 3–4"
+passages = ["EZK.23", "EZK.24", "1PE.3", "1PE.4"]
+
+[[days]]
+day = 318
+title = "यहेजकेल 25–26 · भजन 131"
+passages = ["EZK.25", "EZK.26", "PSA.131"]
+
+[[days]]
+day = 319
+title = "यहेजकेल 27–28 · 1 पतरस 5"
+passages = ["EZK.27", "EZK.28", "1PE.5"]
+
+[[days]]
+day = 320
+title = "यहेजकेल 29–30 · 2 पतरस 1"
+passages = ["EZK.29", "EZK.30", "2PE.1"]
+
+[[days]]
+day = 321
+title = "यहेजकेल 31–33 · भजन 132"
+passages = ["EZK.31", "EZK.32", "EZK.33", "PSA.132"]
+
+[[days]]
+day = 322
+title = "यहेजकेल 34–35 · 2 पतरस 2"
+passages = ["EZK.34", "EZK.35", "2PE.2"]
+
+[[days]]
+day = 323
+title = "यहेजकेल 36–37 · 2 पतरस 3"
+passages = ["EZK.36", "EZK.37", "2PE.3"]
+
+[[days]]
+day = 324
+title = "यहेजकेल 38–39 · भजन 133"
+passages = ["EZK.38", "EZK.39", "PSA.133"]
+
+[[days]]
+day = 325
+title = "यहेजकेल 40–41 · 1 यूहन्ना 1 · भजन 134"
+passages = ["EZK.40", "EZK.41", "1JN.1", "PSA.134"]
+
+[[days]]
+day = 326
+title = "यहेजकेल 42–43 · 1 यूहन्ना 2"
+passages = ["EZK.42", "EZK.43", "1JN.2"]
+
+[[days]]
+day = 327
+title = "यहेजकेल 44–45 · 1 यूहन्ना 3"
+passages = ["EZK.44", "EZK.45", "1JN.3"]
+
+[[days]]
+day = 328
+title = "यहेजकेल 46–48 · भजन 135"
+passages = ["EZK.46", "EZK.47", "EZK.48", "PSA.135"]
+
+[[days]]
+day = 329
+title = "दानिय्येल 1–2 · 1 यूहन्ना 4"
+passages = ["DAN.1", "DAN.2", "1JN.4"]
+
+[[days]]
+day = 330
+title = "दानिय्येल 3–4 · 1 यूहन्ना 5"
+passages = ["DAN.3", "DAN.4", "1JN.5"]
+
+[[days]]
+day = 331
+title = "दानिय्येल 5–6 · भजन 136"
+passages = ["DAN.5", "DAN.6", "PSA.136"]
+
+[[days]]
+day = 332
+title = "दानिय्येल 7–8 · 2 यूहन्ना 1"
+passages = ["DAN.7", "DAN.8", "2JN.1"]
+
+[[days]]
+day = 333
+title = "दानिय्येल 9–10 · 3 यूहन्ना 1 · भजन 137"
+passages = ["DAN.9", "DAN.10", "3JN.1", "PSA.137"]
+
+[[days]]
+day = 334
+title = "दानिय्येल 11–12 · यहूदा 1"
+passages = ["DAN.11", "DAN.12", "JUD.1"]
+
+[[days]]
+day = 335
+title = "होशे 1–2 · भजन 138"
+passages = ["HOS.1", "HOS.2", "PSA.138"]
+
+[[days]]
+day = 336
+title = "होशे 3–5 · प्रकाशितवाक्य 1"
+passages = ["HOS.3", "HOS.4", "HOS.5", "REV.1"]
+
+[[days]]
+day = 337
+title = "होशे 6–7 · प्रकाशितवाक्य 2"
+passages = ["HOS.6", "HOS.7", "REV.2"]
+
+[[days]]
+day = 338
+title = "होशे 8–9 · भजन 139"
+passages = ["HOS.8", "HOS.9", "PSA.139"]
+
+[[days]]
+day = 339
+title = "होशे 10–11 · प्रकाशितवाक्य 3"
+passages = ["HOS.10", "HOS.11", "REV.3"]
+
+[[days]]
+day = 340
+title = "होशे 12–13 · प्रकाशितवाक्य 4"
+passages = ["HOS.12", "HOS.13", "REV.4"]
+
+[[days]]
+day = 341
+title = "होशे 14 · योएल 1 · भजन 140 · प्रकाशितवाक्य 5"
+passages = ["HOS.14", "JOL.1", "PSA.140", "REV.5"]
+
+[[days]]
+day = 342
+title = "योएल 2–3 · प्रकाशितवाक्य 6"
+passages = ["JOL.2", "JOL.3", "REV.6"]
+
+[[days]]
+day = 343
+title = "आमोस 1–3 · भजन 141"
+passages = ["AMO.1", "AMO.2", "AMO.3", "PSA.141"]
+
+[[days]]
+day = 344
+title = "आमोस 4–5 · प्रकाशितवाक्य 7"
+passages = ["AMO.4", "AMO.5", "REV.7"]
+
+[[days]]
+day = 345
+title = "आमोस 6–7 · भजन 142"
+passages = ["AMO.6", "AMO.7", "PSA.142"]
+
+[[days]]
+day = 346
+title = "आमोस 8–9 · प्रकाशितवाक्य 8"
+passages = ["AMO.8", "AMO.9", "REV.8"]
+
+[[days]]
+day = 347
+title = "ओबद्याह 1 · योना 1 · प्रकाशितवाक्य 9"
+passages = ["OBA.1", "JON.1", "REV.9"]
+
+[[days]]
+day = 348
+title = "योना 2–3 · भजन 143"
+passages = ["JON.2", "JON.3", "PSA.143"]
+
+[[days]]
+day = 349
+title = "योना 4 · मीका 1 · प्रकाशितवाक्य 10–11"
+passages = ["JON.4", "MIC.1", "REV.10", "REV.11"]
+
+[[days]]
+day = 350
+title = "मीका 2–3 · भजन 144"
+passages = ["MIC.2", "MIC.3", "PSA.144"]
+
+[[days]]
+day = 351
+title = "मीका 4–6 · प्रकाशितवाक्य 12"
+passages = ["MIC.4", "MIC.5", "MIC.6", "REV.12"]
+
+[[days]]
+day = 352
+title = "मीका 7 · नहूम 1 · भजन 145"
+passages = ["MIC.7", "NAM.1", "PSA.145"]
+
+[[days]]
+day = 353
+title = "नहूम 2–3 · प्रकाशितवाक्य 13"
+passages = ["NAM.2", "NAM.3", "REV.13"]
+
+[[days]]
+day = 354
+title = "हबक्कूक 1–2 · प्रकाशितवाक्य 14"
+passages = ["HAB.1", "HAB.2", "REV.14"]
+
+[[days]]
+day = 355
+title = "हबक्कूक 3 · सपन्याह 1 · भजन 146"
+passages = ["HAB.3", "ZEP.1", "PSA.146"]
+
+[[days]]
+day = 356
+title = "सपन्याह 2–3 · प्रकाशितवाक्य 15"
+passages = ["ZEP.2", "ZEP.3", "REV.15"]
+
+[[days]]
+day = 357
+title = "हाग्गै 1–2 · प्रकाशितवाक्य 16 · भजन 147"
+passages = ["HAG.1", "HAG.2", "REV.16", "PSA.147"]
+
+[[days]]
+day = 358
+title = "जकर्याह 1–3 · प्रकाशितवाक्य 17"
+passages = ["ZEC.1", "ZEC.2", "ZEC.3", "REV.17"]
+
+[[days]]
+day = 359
+title = "जकर्याह 4–5 · प्रकाशितवाक्य 18"
+passages = ["ZEC.4", "ZEC.5", "REV.18"]
+
+[[days]]
+day = 360
+title = "जकर्याह 6–7 · भजन 148"
+passages = ["ZEC.6", "ZEC.7", "PSA.148"]
+
+[[days]]
+day = 361
+title = "जकर्याह 8–9 · प्रकाशितवाक्य 19"
+passages = ["ZEC.8", "ZEC.9", "REV.19"]
+
+[[days]]
+day = 362
+title = "जकर्याह 10–11 · भजन 149"
+passages = ["ZEC.10", "ZEC.11", "PSA.149"]
+
+[[days]]
+day = 363
+title = "जकर्याह 12–13 · प्रकाशितवाक्य 20"
+passages = ["ZEC.12", "ZEC.13", "REV.20"]
+
+[[days]]
+day = 364
+title = "जकर्याह 14 · मलाकी 1 · प्रकाशितवाक्य 21"
+passages = ["ZEC.14", "MAL.1", "REV.21"]
+
+[[days]]
+day = 365
+title = "मलाकी 2–4 · भजन 150 · प्रकाशितवाक्य 22"
+passages = ["MAL.2", "MAL.3", "MAL.4", "PSA.150", "REV.22"]

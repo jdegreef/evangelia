@@ -1,1 +1,12 @@
 # Translations still to write. See editorial/translations.py.
+fr content/seed/articles/fr/why-was-jesus-born.md
+id content/seed/articles/id/why-was-jesus-born.md
+sw content/seed/articles/sw/why-was-jesus-born.md
+hi content/seed/articles/hi/why-was-jesus-born.md
+zh content/seed/articles/zh/why-was-jesus-born.md
+ar content/seed/articles/ar/why-was-jesus-born.md
+fa content/seed/articles/fa/why-was-jesus-born.md
+tl content/seed/articles/tl/why-was-jesus-born.md
+ko content/seed/articles/ko/why-was-jesus-born.md
+ru content/seed/articles/ru/why-was-jesus-born.md
+ja content/seed/articles/ja/why-was-jesus-born.md
