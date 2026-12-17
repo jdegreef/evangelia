@@ -6,7 +6,9 @@
 	import Empty from '$lib/components/Empty.svelte';
 	import { myLearning } from '$lib/learn';
 	import { m } from '$lib/paraglide/messages';
-	import { localizeHref } from '$lib/paraglide/runtime';
+	import { getLocale, localizeHref } from '$lib/paraglide/runtime';
+	import { SITE_URL } from '$lib/config';
+	import { itemListLd } from '$lib/seo';
 
 	let { data } = $props();
 
@@ -38,7 +40,13 @@
 	});
 </script>
 
-<Seo title={m.courses_title()} description={m.courses_intro()} />
+<Seo
+	title={m.courses_title()}
+	description={m.courses_intro()}
+	jsonLd={data.courses.length
+		? itemListLd(SITE_URL, getLocale(), m.courses_title(), data.courses.map((c) => ({ name: c.title, path: `/courses/${c.slug}/` })))
+		: undefined}
+/>
 
 <PageHead title={m.courses_title()} dek={m.courses_intro()} />
 

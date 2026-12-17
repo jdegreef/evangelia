@@ -87,6 +87,26 @@ def _related_testimonies(story: Story, language: str):
     return found
 
 
+def _further_reading(kind: str, row: Entry, language: str) -> dict:
+    """Articles and guides to read next: those on the same topics, then, so
+    every piece links on to others (for readers and search engines alike),
+    the newest of its own kind."""
+    topics = list(row.topics.all())
+    data = {}
+    for other in ("articles", "guides"):
+        other_model, other_list, _ = KINDS[other]
+        rows = _published(other_model, language)
+        if other == kind:
+            rows = rows.exclude(pk=row.pk)
+        found = (
+            list(rows.filter(topics__in=topics).distinct()[:RELATED]) if topics else []
+        )
+        if other == kind and len(found) < RELATED:
+            found += rows.exclude(pk__in=[f.pk for f in found])[: RELATED - len(found)]
+        data[f"related_{other}"] = other_list(found, many=True).data
+    return data
+
+
 @api_view(["GET"])
 def entry_detail(request, kind, slug):
     language = _language(request)
@@ -104,6 +124,8 @@ def entry_detail(request, kind, slug):
             "language", flat=True
         )
     )
+    if kind in ("articles", "guides"):
+        data.update(_further_reading(kind, row, language))
     if kind == "testimonies":
         data["related"] = list_serializer(
             _related_testimonies(row, language), many=True

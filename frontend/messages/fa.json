@@ -297,6 +297,7 @@
 	"daily_verse_send": "برای دوستی بفرستید",
 	"footer_verse_heading": "چرا اینجا هستیم",
 	"reading_time": "{minutes} دقیقه مطالعه",
+	"updated_on": "به‌روزشده در {date}",
 	"kind_lessons": "درس",
 	"search_close": "بستن جست‌وجو",
 	"search_count": "{count} نتیجه",

@@ -6,7 +6,9 @@
 	import { askEnabled } from '$lib/ask';
 	import { CATEGORIES, SECTIONS } from '$lib/components/apologetics/sections';
 	import { m } from '$lib/paraglide/messages';
-	import { localizeHref } from '$lib/paraglide/runtime';
+	import { getLocale, localizeHref } from '$lib/paraglide/runtime';
+	import { SITE_URL } from '$lib/config';
+	import { itemListLd } from '$lib/seo';
 	import type { StudySection } from '$lib/types';
 	import { matchesAll, openSearch } from '$lib/searchUi.svelte';
 	import Icon, { type IconName } from '$lib/components/Icon.svelte';
@@ -56,7 +58,18 @@
 	);
 </script>
 
-<Seo title={m.questions_title()} description={m.questions_intro()} />
+<Seo
+	title={m.questions_title()}
+	description={m.questions_intro()}
+	jsonLd={data.questions.length
+		? itemListLd(
+				SITE_URL,
+				getLocale(),
+				m.questions_title(),
+				[...data.questions].sort((a, b) => a.order - b.order).map((q) => ({ name: q.title, path: `/questions/${q.slug}/` }))
+			)
+		: undefined}
+/>
 <PageHead title={m.questions_title()} dek={m.questions_intro()} />
 
 {#if data.questions.length === 0}

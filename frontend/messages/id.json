@@ -297,6 +297,7 @@
 	"daily_verse_send": "Kirim ke teman",
 	"footer_verse_heading": "Mengapa kami ada di sini",
 	"reading_time": "{minutes} menit baca",
+	"updated_on": "Diperbarui {date}",
 	"kind_lessons": "Pelajaran",
 	"search_close": "Tutup pencarian",
 	"search_count": "{count} hasil",

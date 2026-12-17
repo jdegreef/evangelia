@@ -297,6 +297,7 @@
 	"daily_verse_send": "Ipadala sa isang kaibigan",
 	"footer_verse_heading": "Kung bakit kami narito",
 	"reading_time": "{minutes} min na pagbasa",
+	"updated_on": "Na-update noong {date}",
 	"kind_lessons": "Aralin",
 	"search_close": "Isara ang paghahanap",
 	"search_count": "{count} resulta",

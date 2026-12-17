@@ -3,6 +3,9 @@
 	import PageHead from '$lib/components/PageHead.svelte';
 	import Seo from '$lib/components/Seo.svelte';
 	import Prose from '$lib/components/apologetics/Prose.svelte';
+	import { page } from '$app/state';
+	import { SITE_URL } from '$lib/config';
+	import { definedTermSetLd, plainText } from '$lib/seo';
 	import { m } from '$lib/paraglide/messages';
 	import { getLocale, localizeHref } from '$lib/paraglide/runtime';
 
@@ -11,7 +14,17 @@
 	const terms = $derived([...data.terms].sort((a, b) => a.title.localeCompare(b.title, getLocale())));
 </script>
 
-<Seo title={m.glossary_title()} description={m.glossary_intro()} />
+<Seo
+	title={m.glossary_title()}
+	description={m.glossary_intro()}
+	jsonLd={terms.length
+		? definedTermSetLd(
+				SITE_URL + page.url.pathname,
+				m.glossary_title(),
+				terms.map((t) => ({ term: t.title, definition: plainText(t.body), id: t.slug }))
+			)
+		: undefined}
+/>
 <PageHead eyebrow={m.questions_title()} title={m.glossary_title()} dek={m.glossary_intro()} />
 
 {#if terms.length === 0}

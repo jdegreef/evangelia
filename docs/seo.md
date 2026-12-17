@@ -38,9 +38,27 @@ engines points there): it opens the pop-up with the query.
 - App and home-screen icons (`static/icon-*.png`, `apple-touch-icon.png`,
   `manifest.webmanifest`) are drawn from `static/favicon.svg` by
   `node frontend/scripts/app-icons.mjs`; run it after changing the mark.
-- Articles, guides and testimonies carry schema.org `Article` JSON-LD; the home
-  page carries `WebSite` with a search box. Page titles and descriptions come
-  from `$lib/components/Seo.svelte`.
+- Structured data (schema.org JSON-LD, helpers in `$lib/seo.ts`): articles,
+  guides, testimonies and Share and verse pages carry `Article` (with their
+  Open Word Bible passages as `citation`) and a `BreadcrumbList`; questions
+  carry `FAQPage`; courses carry `Course` (free, online, lessons as
+  syllabus); the glossary is a `DefinedTermSet` with one anchor per term; the
+  Questions, Courses and Verses pages carry an `ItemList`; the home page
+  carries `WebSite` with a search box and the `Organization`. A page with more
+  than one says them together with `graphLd`. Page titles and descriptions
+  come from `$lib/components/Seo.svelte`.
+- Every language in `project.inlang/settings.json` is prerendered
+  (`svelte.config.js` reads it), so no page in the sitemap is drawn only in
+  the browser.
+- Unknown addresses get the fallback page with status 200 (render.yaml), so
+  the not-found page says `noindex`, as does any page showing an empty list
+  (`Empty.svelte`): a section with nothing yet in a language stays out of
+  search results, and the sitemap lists section pages only in languages with
+  something written in them.
+- The two faces every page opens with (Fraunces and Hanken Grotesk, Latin)
+  are preloaded (`hooks.server.ts`).
+- Articles and guides show when they were last updated and end with further
+  reading on the same topics.
 - New pages: use `<Seo title=… description=… />` instead of `<svelte:head><title>`.
 
 ## llms.txt

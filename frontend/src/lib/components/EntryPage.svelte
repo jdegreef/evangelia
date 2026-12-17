@@ -4,10 +4,12 @@
 	import { marked } from 'marked';
 	import { page } from '$app/state';
 	import { OCHORUS_URL, SITE_URL } from '$lib/config';
-	import { articleLd } from '$lib/seo';
+	import { articleLd, breadcrumbLd, graphLd } from '$lib/seo';
+	import { formatFullDate } from '$lib/dates';
+	import EntryList from './EntryList.svelte';
 	import { m } from '$lib/paraglide/messages';
 	import { getLocale, localizeHref } from '$lib/paraglide/runtime';
-	import { formatRef } from '$lib/scripture';
+	import { formatRef, owbUrl } from '$lib/scripture';
 	import { readingMinutes } from '$lib/reading';
 	import ReadingProgress from './ReadingProgress.svelte';
 	import type { Entry, Kind, Passage } from '$lib/types';
@@ -23,21 +25,31 @@
 	const html = $derived(marked.parse(entry.body, { async: false }) as string);
 	const section = { articles: m.articles_title, guides: m.guides_title };
 	const minutes = $derived(readingMinutes(entry.body));
+	// When it was last looked over, as search engines read it in dateModified.
+	const updated = $derived(entry.updated_at ? formatFullDate(entry.updated_at.slice(0, 10), getLocale()) : '');
+	const related = $derived({ articles: entry.related_articles ?? [], guides: entry.related_guides ?? [] });
 </script>
 
 <Seo
 	title={entry.title}
 	description={entry.summary}
 	type="article"
-	jsonLd={articleLd({
-		url: SITE_URL + page.url.pathname,
-		siteUrl: SITE_URL,
-		title: entry.title,
-		summary: entry.summary,
-		language: entry.language,
-		published: entry.published_at,
-		updated: entry.updated_at
-	})}
+	jsonLd={graphLd(
+		articleLd({
+			url: SITE_URL + page.url.pathname,
+			siteUrl: SITE_URL,
+			title: entry.title,
+			summary: entry.summary,
+			language: entry.language,
+			published: entry.published_at,
+			updated: entry.updated_at,
+			citation: entry.passages.map((ref) => owbUrl(ref, entry.language))
+		}),
+		breadcrumbLd(SITE_URL, getLocale(), m.nav_home(), [
+			{ name: section[kind](), path: `/${kind}/` },
+			{ name: entry.title, path: `/${kind}/${entry.slug}/` }
+		])
+	)}
 />
 
 <ReadingProgress />
@@ -47,7 +59,9 @@
 		<p class="eyebrow"><a href={localizeHref(`/${kind}/`)}>{section[kind]()}</a></p>
 		<h1>{entry.title}</h1>
 		{#if entry.summary}<p class="dek">{entry.summary}</p>{/if}
-		<p class="reading-meta">{m.reading_time({ minutes })}</p>
+		<p class="reading-meta">
+			{m.reading_time({ minutes })}{#if updated}&ensp;·&ensp;<time datetime={entry.updated_at}>{m.updated_on({ date: updated })}</time>{/if}
+		</p>
 		{#if printable}
 			<button class="button ghost no-print mt-6" onclick={() => window.print()}>{m.print()}</button>
 		{/if}
@@ -89,3 +103,11 @@
 
 	<ShareBar url={SITE_URL + page.url.pathname} title={entry.title} heading={m.share_page_heading()} message={m.share_page_message()} />
 </article>
+
+{#if related.articles.length || related.guides.length}
+	<section class="block no-print">
+		<div class="block-head"><h2>{m.testimony_go_deeper()}</h2></div>
+		{#if related.articles.length}<EntryList kind="articles" entries={related.articles} />{/if}
+		{#if related.guides.length}<div class="mt-4"><EntryList kind="guides" entries={related.guides} /></div>{/if}
+	</section>
+{/if}

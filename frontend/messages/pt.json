@@ -297,6 +297,7 @@
 	"daily_verse_send": "Envie para um amigo",
 	"footer_verse_heading": "Por que estamos aqui",
 	"reading_time": "{minutes} min de leitura",
+	"updated_on": "Atualizado em {date}",
 	"kind_lessons": "Lição",
 	"search_close": "Fechar a busca",
 	"search_count": "{count} resultados",

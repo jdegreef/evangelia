@@ -140,6 +140,17 @@ class TestimonyApiTests(TestCase):
             [r["slug"] for r in data["related_articles"]], ["is-jesus-god"]
         )
 
+    def test_article_brings_further_reading(self):
+        other = publish(Article, slug="trinity", language="en", title="The Trinity")
+        other.topics.add(self.topic)
+        publish(Article, slug="unrelated", language="en", title="Unrelated")
+        data = self.client.get("/api/content/articles/is-jesus-god/?language=en").json()
+        # Same topic first, then the newest of its kind, never itself.
+        self.assertEqual(
+            [r["slug"] for r in data["related_articles"]], ["trinity", "unrelated"]
+        )
+        self.assertEqual(data["related_guides"], [])
+
     def test_featured_is_newest_feature_date_not_in_the_future(self):
         today = timezone.localdate()
         Story.objects.filter(pk=self.b.pk).update(featured_from=today - timedelta(7))
@@ -261,6 +272,26 @@ class TestimonyDraftTests(TestCase):
 
 
 class ContentSeedTests(TestCase):
+    def test_reads_quoted_front_matter_without_its_quotes(self):
+        from content.management.commands.load_content_seed import parse
+
+        fields = parse(
+            '---\ntitle: "John 14:6 explained: \\"I am the way\\""\n'
+            'summary: "I\'m scared": answered\n---\nBody\n',
+            "x.md",
+        )
+        self.assertEqual(fields["title"], 'John 14:6 explained: "I am the way"')
+        self.assertEqual(fields["summary"], '"I\'m scared": answered')
+
+    def test_no_seed_title_keeps_its_quotes(self):
+        from content.management.commands.load_content_seed import read
+
+        for _, slug, language, fields in read():
+            self.assertFalse(
+                fields["title"].startswith('"') and fields["title"].endswith('"'),
+                f"{language}/{slug}",
+            )
+
     def test_loads_bundled_articles_and_guides_published_once(self):
         from io import StringIO
 

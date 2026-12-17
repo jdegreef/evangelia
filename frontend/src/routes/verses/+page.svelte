@@ -3,13 +3,21 @@
 	import PageHead from '$lib/components/PageHead.svelte';
 	import Empty from '$lib/components/Empty.svelte';
 	import { m } from '$lib/paraglide/messages';
-	import { localizeHref } from '$lib/paraglide/runtime';
+	import { getLocale, localizeHref } from '$lib/paraglide/runtime';
 	import { resourcePath } from '$lib/share';
+	import { SITE_URL } from '$lib/config';
+	import { itemListLd } from '$lib/seo';
 
 	let { data } = $props();
 </script>
 
-<Seo title={m.verses_title()} description={m.verses_intro()} />
+<Seo
+	title={m.verses_title()}
+	description={m.verses_intro()}
+	jsonLd={data.pages.length
+		? itemListLd(SITE_URL, getLocale(), m.verses_title(), data.pages.map((p) => ({ name: p.title, path: resourcePath(p) })))
+		: undefined}
+/>
 
 <PageHead title={m.verses_title()} dek={m.verses_intro()} />
 

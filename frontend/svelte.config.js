@@ -1,4 +1,10 @@
 import adapter from '@sveltejs/adapter-static';
+import { readFileSync } from 'node:fs';
+
+// Every language the site speaks (project.inlang/settings.json), so each one's
+// pages are prerendered for search engines rather than drawn in the browser.
+const { baseLocale, locales } = JSON.parse(readFileSync(new URL('./project.inlang/settings.json', import.meta.url), 'utf8'));
+const others = locales.filter((locale) => locale !== baseLocale);
 
 /** @type {import('@sveltejs/kit').Config} */
 const config = {
@@ -11,7 +17,7 @@ const config = {
 		paths: { relative: false },
 		prerender: {
 			// Each language's home page, from which the crawl finds the rest.
-			entries: ['*', '/es/', '/pt/', '/gift/', '/es/gift/', '/pt/gift/'],
+			entries: ['*', '/gift/', ...others.flatMap((locale) => [`/${locale}/`, `/${locale}/gift/`])],
 			handleMissingId: 'warn',
 			// A broken link in an editor's Markdown (a page not written yet, or
 			// one from a section still to ship) warns rather than failing the
