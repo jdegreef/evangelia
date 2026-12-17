@@ -34,6 +34,14 @@ SCRIPTURE_CREDIT = {
     "sw": "Maandiko: Open Word Bible (mali ya umma), openwordbible.org",
     "id": "Kitab Suci: Open Word Bible (domain publik), openwordbible.org",
     "fr": "Écritures : la Open Word Bible (domaine public), openwordbible.org",
+    "hi": "पवित्रशास्त्र: ओपन वर्ड बाइबल (सार्वजनिक डोमेन), openwordbible.org",
+    "zh": "经文：开放圣经（Open Word Bible，公有领域），openwordbible.org",
+    "ar": "الكتاب المقدس: الكتاب المقدس المفتوح (Open Word Bible، ملكية عامة)، openwordbible.org",
+    "fa": "کتاب‌مقدس: کتاب‌مقدس آزاد (Open Word Bible، مالکیت عمومی)، openwordbible.org",
+    "tl": "Bibliya: Open Word Bible (pampublikong pag-aari), openwordbible.org",
+    "ko": "성경: 오픈 워드 바이블(Open Word Bible, 퍼블릭 도메인), openwordbible.org",
+    "ru": "Библия: Open Word Bible (общественное достояние), openwordbible.org",
+    "ja": "聖書：オープン・ワード・バイブル（Open Word Bible、パブリックドメイン）、openwordbible.org",
 }
 
 

@@ -101,7 +101,7 @@
 				</p>
 				{#if !auth.token}
 					<p class="mt-2 text-small text-muted">{m.lesson_kept_on_device()}</p>
-					<a class="mt-2 inline-block font-semibold" href={signInUrl(page.url.pathname)}>{m.nav_sign_in()} →</a>
+					<a class="mt-2 inline-block font-semibold" href={signInUrl(page.url.pathname)}>{m.nav_sign_in()} <span class="flip">→</span></a>
 				{/if}
 			{:else}
 				<p class="font-semibold text-red-800">{m.lesson_failed({ score: result.score ?? 0, mark: result.pass_mark })}</p>

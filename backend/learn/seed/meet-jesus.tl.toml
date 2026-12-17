@@ -1,0 +1,53 @@
+kind = "plan"
+slug = "meet-jesus"
+language = "tl"
+title = "Kilalanin si Jesus: 7 araw sa Juan"
+summary = "Isang linggo ng maiikling babasahin mula sa Ebanghelyo ni Juan para sa sinumang gustong makilala kung sino si Jesus."
+audience = "seekers"
+body = """
+Isinulat ni Juan ang kaniyang Ebanghelyo "upang sumampalataya kayo na si Jesus ang Cristo, ang Anak ng Diyos, at sa pagsampalataya ay magkaroon kayo ng buhay sa Kaniyang pangalan" (Juan 20:31). Dadalhin ka ng planong ito sa pito sa mahahalagang tagpo nito sa loob ng isang linggo. Bawat araw, basahin ang talata, pagkatapos ay ang maikling paliwanag, at tanungin ang iyong sarili ng isang tanong: *sino si Jesus ayon sa sinasabi Niya?*
+
+Hindi mo kailangang maniwala sa anuman para magsimula. Basahin lang nang tapat, at hilingin sa Diyos, kung Siya ay totoo, na ipakita Niya ito sa iyo.
+"""
+
+[[days]]
+day = 1
+title = "Ang Salita ay naging tao"
+passages = ["JHN.1.1-18"]
+note = "Nagsisimula si Juan bago pa ang pasimula. Ang Salita na kasama ng Diyos, at Siyang Diyos, ay naging tao at nanirahan sa gitna natin. Pansinin kung ano ang sinasabi ni Juan na maaari nating tanggapin sa pamamagitan Niya."
+
+[[days]]
+day = 2
+title = "Ipanganak na muli"
+passages = ["JHN.3.1-21"]
+note = "Si Nicodemo ay isang iginagalang na guro ng relihiyon, at sinabi sa kaniya ni Jesus na kailangan niya ng isang ganap na bagong simula. Ayon sa bahaging ito, bakit isinugo ng Diyos ang Kaniyang Anak?"
+
+[[days]]
+day = 3
+title = "Tubig na buháy"
+passages = ["JHN.4.1-30"]
+note = "Kinausap ni Jesus ang isang babaeng iniiwasan ng iba, at kilala Niya nang lubusan ang buhay nito. Gayunman, hindi paghatol ang iniaalok Niya sa kaniya, kundi tubig na buháy. Ano ang iyong inuuhaw?"
+
+[[days]]
+day = 4
+title = "Ang lalaking ipinanganak na bulag"
+passages = ["JHN.9.1-41"]
+note = "Pinagaling ni Jesus ang isang lalaking hindi pa kailanman nakakita, at ayaw itong paniwalaan ng mga pinuno ng relihiyon. Payak ang sagot ng lalaki: dati akong bulag, at ngayon ay nakakikita na ako. Sino sa kuwentong ito ang tunay na bulag?"
+
+[[days]]
+day = 5
+title = "Ang muling pagkabuhay at ang buhay"
+passages = ["JHN.11.1-44"]
+note = "Umiyak si Jesus sa libingan ng Kaniyang kaibigan, at pagkatapos ay tinawag Niya ito palabas. Tinanong Niya si Marta ng tanong na itinatanong Niya sa bawat mambabasa: sinasampalatayanan mo ba ito?"
+
+[[days]]
+day = 6
+title = "Natapos na"
+passages = ["JHN.19.16-42"]
+note = "Ipinako sa krus si Jesus. Naroon si Juan, at sinasabi niya sa atin na totoo ang kaniyang patotoo upang tayo ay sumampalataya. Ano ang ibig sabihin ni Jesus nang sabihin Niyang natapos na ang Kaniyang gawain?"
+
+[[days]]
+day = 7
+title = "Nabuhay na muli"
+passages = ["JHN.20.1-31"]
+note = "Walang laman ang libingan. Nakatagpo ni Maria, ng mga alagad at sa wakas ng nag-aalinlangang si Tomas ang muling nabuhay na si Jesus. Sumagot si Tomas, \"Panginoon ko at Diyos ko!\" Ano ang kahulugan para sa iyo kung sasabihin mo rin ito?"

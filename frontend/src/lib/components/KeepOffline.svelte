@@ -38,7 +38,7 @@
 
 <style>
 	.link-btn {
-		margin-left: 0.5rem;
+		margin-inline-start: 0.5rem;
 		color: var(--accent);
 		text-decoration: underline;
 		background: none;

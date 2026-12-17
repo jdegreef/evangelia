@@ -82,7 +82,7 @@
 	}
 	.numbered {
 		margin: 0.5rem 0 0;
-		padding-left: 1.25rem;
+		padding-inline-start: 1.25rem;
 		list-style: decimal;
 		display: grid;
 		gap: 0.5rem;
@@ -100,12 +100,12 @@
 	}
 	.boxes li {
 		position: relative;
-		padding-left: 2rem;
+		padding-inline-start: 2rem;
 	}
 	.boxes li::before {
 		content: '';
 		position: absolute;
-		left: 0;
+		inset-inline-start: 0;
 		top: 0.15rem;
 		width: 1.1rem;
 		height: 1.1rem;

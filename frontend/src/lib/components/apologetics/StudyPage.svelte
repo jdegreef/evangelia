@@ -51,11 +51,11 @@
 		<nav class="mt-10 flex flex-wrap justify-between gap-4 border-t border-line pt-6" aria-label={info.title()}>
 			{#if study.previous}
 				<a class="button ghost" href={localizeHref(`${info.path}${study.previous.slug}/`)}
-					>← {m.previous()}: {study.previous.title}</a
+					><span class="flip">←</span> {m.previous()}: {study.previous.title}</a
 				>
 			{:else}<span></span>{/if}
 			{#if study.next}
-				<a class="button" href={localizeHref(`${info.path}${study.next.slug}/`)}>{m.next()}: {study.next.title} →</a>
+				<a class="button" href={localizeHref(`${info.path}${study.next.slug}/`)}>{m.next()}: {study.next.title} <span class="flip">→</span></a>
 			{/if}
 		</nav>
 	{/if}

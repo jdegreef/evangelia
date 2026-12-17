@@ -30,8 +30,10 @@
 		['share', m.home_guides, '/share/', data.resources.map((r) => ({ ...r, href: resourcePath(r) }))]
 	]);
 
-	// The hero's line in two beats; the second set in italic oxblood.
-	const [lead, ...rest] = $derived(m.home_hero_title().split(/(?<=\.)\s+/));
+	// The hero's line in two beats; the second set in italic oxblood. A beat
+	// ends at a full stop: ". " in most scripts, 。 in Chinese and Japanese
+	// (no space after it), । in Hindi.
+	const [lead, ...rest] = $derived(m.home_hero_title().split(/(?<=\.)\s+|(?<=[。।])\s*(?=\S)/));
 
 	// Sections with nothing in this language yet are left out ($lib/menu).
 	const storiesOn = $derived(!(data.empty ?? []).includes('testimonies'));
@@ -122,7 +124,7 @@
 						<span class="path-title">{title()}</span>
 						<span class="path-line">{text()}</span>
 					</span>
-					<span class="path-go" aria-hidden="true">→</span>
+					<span class="path-go" aria-hidden="true"><span class="flip">→</span></span>
 				</a>
 			</li>
 		{/each}
@@ -133,7 +135,7 @@
 	<section class="continue" aria-labelledby="home-continue">
 		<h2 id="home-continue">{m.home_continue_title()}</h2>
 		<a class="continue-item" href={lastSaved.path}>{lastSaved.title}</a>
-		{#if saved.items.length > 1}<a class="more" href={localizeHref('/saved/')}>{m.home_continue_all()} ({saved.items.length}) →</a>{/if}
+		{#if saved.items.length > 1}<a class="more" href={localizeHref('/saved/')}>{m.home_continue_all()} ({saved.items.length}) <span class="flip">→</span></a>{/if}
 	</section>
 {/if}
 
@@ -143,7 +145,7 @@
 	<section class="block" aria-labelledby="home-shelf">
 		<div class="block-head">
 			<h2 id="home-shelf">{m.home_shelf_title()}</h2>
-			<a class="more" href={localizeHref('/courses/')}>{m.see_all()} →</a>
+			<a class="more" href={localizeHref('/courses/')}>{m.see_all()} <span class="flip">→</span></a>
 		</div>
 		<ul class="home-shelf swipe-row">
 			{#each shelf as item, i (item.href)}
@@ -168,7 +170,7 @@
 					<span class="icon-badge"><Icon name={icon} /></span>
 					<span class="tile-title">{title()}</span>
 					<span class="tile-text">{text()}</span>
-					<span class="tile-go" aria-hidden="true">→</span>
+					<span class="tile-go" aria-hidden="true"><span class="flip">→</span></span>
 				</a>
 			</li>
 		{/each}
@@ -186,7 +188,7 @@
 	<section class="block" aria-labelledby="home-testimonies">
 		<div class="block-head">
 			<h2 id="home-testimonies">{m.home_latest_testimonies()}</h2>
-			<a class="more" href={localizeHref('/testimonies/')}>{m.see_all()} →</a>
+			<a class="more" href={localizeHref('/testimonies/')}>{m.see_all()} <span class="flip">→</span></a>
 		</div>
 		<TestimonyGrid testimonies={data.testimonies} />
 	</section>
@@ -200,7 +202,7 @@
 	<section class="block" aria-labelledby="home-{kind}">
 		<div class="block-head">
 			<h2 id="home-{kind}">{title()}</h2>
-			<a class="more" href={localizeHref(more)}>{m.see_all()} →</a>
+			<a class="more" href={localizeHref(more)}>{m.see_all()} <span class="flip">→</span></a>
 		</div>
 		<ul class="cards cards-tight">
 				{#each items as item (item.slug)}

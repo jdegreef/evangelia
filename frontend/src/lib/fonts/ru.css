@@ -1,0 +1,6 @@
+/* Cyrillic, which Hanken Grotesk lacks (it has only the extended block):
+   Noto Sans beside it for the interface. Headings and reading text fall to
+   Gentium Book Plus, which has Cyrillic. Linked only on Russian pages
+   ($lib/fontSheets.ts); the Cyrillic subset files alone. */
+@import '@fontsource/noto-sans/cyrillic-400.css';
+@import '@fontsource/noto-sans/cyrillic-700.css';

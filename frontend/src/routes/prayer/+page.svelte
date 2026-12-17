@@ -145,7 +145,7 @@
 			<a class="button mt-3" href={localizeHref('/testimonies/share/')}>{m.story_cta_button()}</a>
 		</section>
 	{/if}
-	<p class="mt-8"><a href={localizeHref('/prayer-wall/')}>{m.wall_title()} →</a> {m.wall_link_text()}</p>
+	<p class="mt-8"><a href={localizeHref('/prayer-wall/')}>{m.wall_title()} <span class="flip">→</span></a> {m.wall_link_text()}</p>
 </div>
 
 <style>
@@ -171,7 +171,7 @@
 		display: flex;
 		gap: 0.5rem;
 		align-items: center;
-		margin-left: auto;
+		margin-inline-start: auto;
 	}
 	.link-btn {
 		padding: 0;

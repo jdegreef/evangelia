@@ -83,6 +83,14 @@ LANGUAGE_NAMES = {
     "fr": "French",
     "id": "Indonesian",
     "sw": "Swahili",
+    "hi": "Hindi",
+    "zh": "Simplified Chinese",
+    "ar": "Arabic",
+    "fa": "Farsi",
+    "tl": "Tagalog",
+    "ko": "Korean",
+    "ru": "Russian",
+    "ja": "Japanese",
 }
 
 

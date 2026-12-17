@@ -81,7 +81,7 @@
 
 <style>
 	.how {
-		padding-left: 1.25rem;
+		padding-inline-start: 1.25rem;
 		list-style: decimal;
 	}
 	.how li + li {
@@ -108,11 +108,11 @@
 		color: var(--accent);
 	}
 	.session ul {
-		padding-left: 1.25rem;
+		padding-inline-start: 1.25rem;
 		list-style: disc;
 	}
 	.session ol {
-		padding-left: 1.25rem;
+		padding-inline-start: 1.25rem;
 		list-style: decimal;
 	}
 	.session li + li {
