@@ -293,6 +293,8 @@
 	"home_tile_courses": "一歩ずつ信仰が育つ、短い無料コースと聖書通読プラン。",
 	"home_tile_share": "良い知らせを伝え、友人とイエスについて話すためのシンプルな方法。",
 	"home_verse_heading": "心に留めるみことば",
+	"daily_verse_label": "今日のみことば",
+	"daily_verse_send": "友だちに送る",
 	"footer_verse_heading": "私たちがここにいる理由",
 	"reading_time": "{minutes}分で読めます",
 	"kind_lessons": "レッスン",

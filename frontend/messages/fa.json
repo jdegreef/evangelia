@@ -293,6 +293,8 @@
 	"home_tile_courses": "دوره‌های کوتاه رایگان و برنامه‌های مطالعه برای رشد در ایمان، گام به گام.",
 	"home_tile_share": "راه‌های ساده برای توضیح خبر خوش و گفت‌وگو دربارهٔ عیسی با دوستان.",
 	"home_verse_heading": "آیه‌ای برای همراه داشتن",
+	"daily_verse_label": "آیهٔ امروز",
+	"daily_verse_send": "برای دوستی بفرستید",
 	"footer_verse_heading": "چرا اینجا هستیم",
 	"reading_time": "{minutes} دقیقه مطالعه",
 	"kind_lessons": "درس",

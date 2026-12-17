@@ -293,6 +293,8 @@
 	"home_tile_courses": "De courts cours gratuits et des plans de lecture pour grandir dans la foi pas à pas.",
 	"home_tile_share": "Des façons simples d’expliquer la bonne nouvelle et de parler de Jésus avec vos amis.",
 	"home_verse_heading": "Un verset à emporter",
+	"daily_verse_label": "Le verset du jour",
+	"daily_verse_send": "L'envoyer à un ami",
 	"footer_verse_heading": "Pourquoi nous sommes là",
 	"reading_time": "{minutes} min de lecture",
 	"kind_lessons": "Leçon",

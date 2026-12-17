@@ -13,11 +13,27 @@
 	import { getLocale, localizeHref } from '$lib/paraglide/runtime';
 	import { SITE_URL } from '$lib/config';
 	import { websiteLd } from '$lib/seo';
-	import { resourcePath } from '$lib/share';
+	import { passageText, resourcePath, whatsappUrl } from '$lib/share';
+	import { getPassages } from '$lib/api';
+	import { verseFor } from '$lib/dailyVerse';
+	import { formatRef } from '$lib/scripture';
+	import { localIso } from '$lib/together';
+	import type { Passage } from '$lib/types';
 	import { onMount } from 'svelte';
 	import { loadSaved, saved } from '$lib/saved.svelte';
 
 	let { data } = $props();
+
+	// The verse for today, swapped in by the browser; the prerendered page
+	// (and a reader without JavaScript) keeps the site's own verse.
+	let today = $state<Passage | null>(null);
+	onMount(async () => {
+		const ref = verseFor(localIso(new Date()));
+		if (ref === data.verse?.ref) return;
+		const [found] = await getPassages(fetch, [ref]);
+		if (found) today = found;
+	});
+	const verse = $derived(today ?? data.verse);
 
 	type Item = { slug: string; title: string; summary?: string; href: string };
 	const blocks = $derived<[string, () => string, string, Item[]][]>([
@@ -194,8 +210,19 @@
 	</section>
 {/if}
 
-{#if data.verse}
-	<section aria-label={m.home_verse_heading()}><VerseArt passage={data.verse} /></section>
+{#if verse}
+	<section aria-label={today ? m.daily_verse_label() : m.home_verse_heading()}>
+		<VerseArt passage={verse} label={today ? m.daily_verse_label() : ''}>
+			{#if today}
+				<span class="no-print">
+					<a
+						href={whatsappUrl(`${passageText(today)} (${formatRef(today.ref, getLocale())})`, SITE_URL + localizeHref('/'))}
+						rel="noopener">{m.daily_verse_send()}</a
+					>
+				</span>
+			{/if}
+		</VerseArt>
+	</section>
 {/if}
 
 {#each blocks.filter(([, , , items]) => items.length > 0) as [kind, title, more, items] (kind)}

@@ -293,6 +293,8 @@
 	"home_tile_courses": "Cursos breves y gratuitos, y planes de lectura para crecer en la fe paso a paso.",
 	"home_tile_share": "Maneras sencillas de explicar las buenas noticias y hablar de Jesús con tus amigos.",
 	"home_verse_heading": "Un versículo para llevar contigo",
+	"daily_verse_label": "El versículo de hoy",
+	"daily_verse_send": "Envíaselo a un amigo",
 	"footer_verse_heading": "Por qué estamos aquí",
 	"reading_time": "{minutes} min de lectura",
 	"kind_lessons": "Lección",

@@ -3372,3 +3372,17 @@ main > .block ~ .block {
 	display: inline-block;
 	transform: scaleX(-1);
 }
+
+/* The home page's verse for the day: its label sits inside the rules. */
+.verse-art .verse-label {
+	display: block;
+	margin: 0 0 6px;
+}
+.verse-art .verse-after {
+	display: block;
+	margin-top: 12px;
+	font-weight: 400;
+	text-transform: none;
+	letter-spacing: normal;
+	font-size: 14px;
+}
