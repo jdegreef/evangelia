@@ -1,0 +1,53 @@
+kind = "plan"
+slug = "peace-for-anxious-hearts"
+language = "es"
+title = "Paz para corazones ansiosos: 7 días"
+summary = "Siete lecturas breves para quien carga con preocupación o ansiedad: lo que Jesús dice sobre ello y cómo llevarlo a Dios."
+audience = "everyone"
+body = """
+La preocupación es una de las cosas que más a menudo llevamos a la Biblia, y la Biblia habla de ella con frecuencia. Nunca dice que las personas ansiosas tengan una fe débil. Nos muestra a un Padre que sabe lo que necesitamos, a un Salvador que estuvo en la tormenta con sus amigos y una paz «que está por encima de todo entendimiento» que Dios da a quienes le llevan sus preocupaciones.
+
+Cada día, lee el pasaje con calma, luego la nota, y después cuéntale a Dios con sinceridad lo que tienes en la mente. Si la ansiedad es constante o te desborda, por favor habla también con un médico o un consejero; buscar ayuda no es falta de fe. Ver [¿Cómo puedo confiar en Dios cuando tengo ansiedad?](/es/questions/anxiety/) y [¿Significa la depresión que mi fe es débil?](/es/questions/depression/)
+"""
+
+[[days]]
+day = 1
+title = "Llévaselo a Dios"
+passages = ["PHP.4.4-9"]
+note = "Pablo escribió esto desde la cárcel. No dice «deja de sentir ansiedad»; dice qué hacer con ella: convertir cada preocupación en una petición, con gratitud. Entonces la paz de Dios monta guardia sobre tu corazón. ¿Qué quieres llevarle hoy?"
+
+[[days]]
+day = 2
+title = "Tu Padre lo sabe"
+passages = ["MAT.6.25-34"]
+note = "Jesús señala las aves y las flores silvestres. Dios cuida de ellas, y tú vales mucho más. Fíjate en la última frase: el mañana se encargará de sus propias preocupaciones. ¿Qué preocupación sobre el mañana puedes dejarle hoy?"
+
+[[days]]
+day = 3
+title = "No temas, yo estoy contigo"
+passages = ["ISA.43.1-7"]
+note = "Dios no promete a su pueblo que no habrá aguas profundas ni fuego. Promete estar con ellos en medio de todo. Además los llama por su nombre y dice: «Tú eres mío». Vuelve a leer el versículo 1 con tu propio nombre."
+
+[[days]]
+day = 4
+title = "Echa sobre Él tus preocupaciones"
+passages = ["1PE.5.6-11"]
+note = "Pedro escribió a cristianos que sufrían por su fe. Su consejo es sencillo: echa toda preocupación sobre Dios, porque le importas. Imagina que le entregas cada preocupación, una por una."
+
+[[days]]
+day = 5
+title = "La paz les dejo"
+passages = ["JHN.14.1-27"]
+note = "Jesús dijo esto la noche antes de morir, a unos amigos que estaban a punto de tener mucho miedo. Su paz no es la ausencia de problemas, sino su propia presencia y su promesa. ¿Dónde necesitas más su paz hoy?"
+
+[[days]]
+day = 6
+title = "Jesús en la tormenta"
+passages = ["MRK.4.35-41"]
+note = "Los discípulos estaban en peligro real, y Jesús estaba en la barca con ellos. Gritaron: «¿No te importa?». Sí le importaba, y calmó la tormenta con una palabra. Está bien que tú también clames a Él."
+
+[[days]]
+day = 7
+title = "Nada nos puede separar"
+passages = ["ROM.8.28-39"]
+note = "Pablo enumera todo lo que podría asustarnos, desde los problemas y el peligro hasta la muerte misma, y dice que nada de eso puede separarnos del amor de Dios en Cristo. Lee en voz alta los versículos 38 y 39, despacio, como una oración."

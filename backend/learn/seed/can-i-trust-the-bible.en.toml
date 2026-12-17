@@ -1,0 +1,307 @@
+kind = "course"
+slug = "can-i-trust-the-bible"
+language = "en"
+title = "Can I trust the Bible?"
+summary = "Six lessons on whether the Bible is reliable: how it was copied, who wrote the Gospels, eyewitnesses and outside sources, apparent contradictions, which books belong, and what archaeology shows."
+level = "beginner"
+passages = ["LUK.1.1-4", "2PE.1.16", "2TI.3.16"]
+body = """
+"Is the Bible reliable?" is one of the questions people search most about Christianity. It matters, because nearly everything we know about Jesus comes from it. If the Bible can't be trusted, neither can the Christian message.
+
+This course looks at the evidence. In six lessons you will see how the Bible was copied and why we can be confident we have what was written; who wrote the Gospels and how close they were to the events; what non-Christian sources and archaeology say; how to think about apparent contradictions; and how the books of the Bible were recognised.
+
+Each lesson takes about ten to fifteen minutes. Sign in with your Open Word Bible account to keep your progress and receive a certificate when you finish.
+
+You don't need to assume the Bible is true to begin. Treat it like any ancient document, and see what you find.
+"""
+
+[[lessons]]
+slug = "has-it-changed"
+title = "Has the Bible changed over time?"
+summary = "Manuscripts, copying, and why we can know what was written."
+minutes = 13
+passages = ["ISA.40.8"]
+body = """
+## The telephone game?
+
+People sometimes say the Bible is like the telephone game: copied and translated so many times that the original message is lost. It's a fair question. But the evidence tells a very different story.
+
+## A mountain of manuscripts
+
+We don't have the original pages of any ancient book. Historians judge how well a text has survived by how many early copies we have, and how close they are to the original.
+
+For most classical works the numbers are small. We have a few dozen copies of Tacitus or Julius Caesar, often from many centuries after they wrote. For the New Testament we have over 5,000 Greek manuscripts, plus thousands of early translations and quotations by early Christian writers. Some fragments date to within a century or so of the originals.
+
+## Comparing the copies
+
+Because there are so many copies, from different places and times, scholars can compare them and see where they differ. Most differences are tiny: spelling, word order, a missing word. Very few affect the meaning, and none changes a core Christian belief. Modern Bibles note the places where manuscripts differ, so nothing is hidden.
+
+The Old Testament story is similar. When the Dead Sea Scrolls were found in 1947, they included a copy of Isaiah about a thousand years older than the oldest one known before. The text was almost identical.
+
+## Translations
+
+A translation is not a copy of a copy of a copy. Good translations, including the Open Word Bible used on this site, go back to the Hebrew and Greek texts. See [Why are there so many Bible translations?](/questions/bible-translations/)
+
+"Grass dries out and flowers droop, but the word of our God holds firm for all time" ([Isaiah 40:8](owb:ISA.40.8)).
+
+Read more: [Hasn't the Bible been changed over the centuries?](/questions/has-the-bible-changed/) and [The manuscripts](/evidence/manuscripts/)
+"""
+
+[[lessons.questions]]
+prompt = "About how many Greek manuscripts of the New Testament survive?"
+choices = ["About 10", "About 500", "Over 5,000"]
+answer = 2
+explanation = "The New Testament is the best-attested book of the ancient world."
+
+[[lessons.questions]]
+prompt = "What do most differences between manuscripts involve?"
+choices = ["Core beliefs", "Small things like spelling and word order", "Whole missing books"]
+answer = 1
+explanation = "Most variants are minor, and none changes a core Christian belief."
+
+[[lessons.questions]]
+prompt = "What did the Dead Sea Scrolls show about the book of Isaiah?"
+choices = ["It had changed completely", "A copy a thousand years older was almost identical", "Isaiah was written later"]
+answer = 1
+explanation = "The Isaiah scroll showed the text had been copied with great care."
+
+[[lessons]]
+slug = "who-wrote-the-gospels"
+title = "Who wrote the Gospels?"
+summary = "Matthew, Mark, Luke and John, and how close they were to Jesus."
+minutes = 13
+passages = ["LUK.1.1-4", "JHN.21.24"]
+body = """
+## Four accounts
+
+The four Gospels are our main sources for the life of Jesus. They were written in the first century, within living memory of the events: most scholars date Mark to around AD 60-70, Matthew and Luke a little later, and John towards the end of the century. That is very close by the standards of ancient biography. The earliest biographies of Alexander the Great were written centuries after he died.
+
+## The authors
+
+From very early on, the church named the authors as Matthew, a tax collector who followed Jesus; Mark, a companion of Peter; Luke, a doctor who travelled with Paul; and John, one of the Twelve. These are not names anyone would invent to make the books impressive: Mark and Luke were not apostles, and Matthew had been a despised tax collector.
+
+## Investigation, not legend
+
+Luke tells us how he worked. Many had already written accounts "as they were passed on to us by those who saw them from the beginning," and Luke had "followed the whole course of things closely" so that his reader could know the truth ([Luke 1:1-4](owb:LUK.1.1-4)). That is the language of a historian.
+
+John's Gospel ends with a similar claim: "This is the disciple who is testifying about these things and who has written them" ([John 21:24](owb:JHN.21.24)).
+
+## Why four?
+
+Four accounts that agree on the main story but differ in details are what we would expect from independent witnesses. If they matched word for word, we would suspect collusion.
+
+Read more: [Who wrote the Gospels?](/questions/who-wrote-the-gospels/) and [Why are there four Gospels that tell the story differently?](/questions/four-gospels/)
+"""
+
+[[lessons.questions]]
+prompt = "When were the Gospels written?"
+choices = ["Within living memory of Jesus, in the first century", "Five hundred years later", "In the Middle Ages"]
+answer = 0
+explanation = "All four were written in the first century."
+
+[[lessons.questions]]
+prompt = "How does Luke describe his method?"
+choices = ["He made up stories", "He followed everything closely from eyewitness accounts", "He copied a novel"]
+answer = 1
+explanation = "Luke investigated accounts passed on by eyewitnesses."
+
+[[lessons.questions]]
+prompt = "Why do small differences between the Gospels count in their favour?"
+choices = ["They show the Gospels are fiction", "They are what we expect from independent witnesses", "They don't matter at all"]
+answer = 1
+explanation = "Independent witnesses agree on the substance but differ in detail."
+
+[[lessons]]
+slug = "eyewitnesses-and-outsiders"
+title = "Eyewitnesses and outside sources"
+summary = "What the apostles claimed, and what non-Christian writers confirm."
+minutes = 12
+passages = ["2PE.1.16", "1JN.1.1-3", "1CO.15.6"]
+body = """
+## "We saw it"
+
+The New Testament writers insist they are reporting what they saw. Peter writes, "we were not passing on clever stories that people had made up. We had seen his greatness with our own eyes" ([2 Peter 1:16](owb:2PE.1.16)). John speaks of "what we have seen with our own eyes, what we looked at closely and touched with our hands" ([1 John 1:1](owb:1JN.1.1-3)).
+
+Paul, writing about twenty years after the crucifixion, says the risen Jesus appeared to more than 500 people at once, "Most of them are alive to this day" ([1 Corinthians 15:6](owb:1CO.15.6)): in other words, go and ask them.
+
+## Outside the Bible
+
+Non-Christian writers of the first and second centuries also mention Jesus:
+
+- **Tacitus**, a Roman historian, writes that "Christus" was executed under Pontius Pilate during the reign of Tiberius.
+- **Josephus**, a Jewish historian, mentions Jesus and his brother James.
+- **Pliny the Younger**, a Roman governor, describes Christians singing hymns "to Christ as to a god."
+
+These writers were not friendly to Christianity, yet they confirm the basic outline: Jesus lived, was executed under Pilate, and was soon worshipped by his followers.
+
+## Willing to die
+
+Many of the apostles suffered and died for what they said they had seen. People may die for a lie they believe is true, but not for something they know they invented.
+
+Read more: [Did Jesus really exist?](/questions/did-jesus-exist/), [Ancient writers on Jesus](/evidence/historical-sources/) and [Would the apostles die for a lie?](/questions/apostles-martyrs/)
+"""
+
+[[lessons.questions]]
+prompt = "What did Paul say about the 500 who saw the risen Jesus?"
+choices = ["They had all died", "Most of them were still alive", "No one knew who they were"]
+answer = 1
+explanation = "Paul invited his readers to check with living witnesses."
+
+[[lessons.questions]]
+prompt = "Which Roman historian mentions Christ's execution under Pontius Pilate?"
+choices = ["Tacitus", "Homer", "Plato"]
+answer = 0
+explanation = "Tacitus mentions Christus being executed under Pilate."
+
+[[lessons.questions]]
+prompt = "Why does the apostles' willingness to suffer matter?"
+choices = ["People don't die for something they know they made up", "It proves everything in the Bible", "It doesn't matter"]
+answer = 0
+explanation = "Their suffering shows they sincerely believed what they reported seeing."
+
+[[lessons]]
+slug = "contradictions"
+title = "What about contradictions?"
+summary = "How to think about passages that seem to disagree."
+minutes = 12
+passages = ["MRK.16.1-8", "MAT.28.1-8"]
+body = """
+## A common objection
+
+"The Bible is full of contradictions" is often said, less often shown. When people do give examples, they usually fall into a few kinds, and most have good explanations.
+
+## Different details, same event
+
+Mark says women went to the tomb; John mentions only Mary Magdalene. That is not a contradiction: John focuses on one of the group. Ancient writers, like modern journalists, chose which details to include. Compare Mark 16:1-8 with Matthew 28:1-8: different emphases, the same core facts.
+
+## Paraphrase and summary
+
+The Gospels often report the gist of what Jesus said rather than an exact transcript, especially since he usually spoke Aramaic and they wrote in Greek. That is normal practice for ancient historians.
+
+## Numbers and copying
+
+A few numbers in the Old Testament differ between parallel books. Some of these are likely copying errors in manuscripts, which careful scholars can often spot. Christians believe the Bible as first given was true, and that God has preserved it so that its message is clear.
+
+## Real tensions
+
+Some passages are hard and need careful study. That is true of any ancient text. Many of the "contradictions" listed online were discussed by Christians centuries ago, and good commentaries explain them. A hard question is a reason to dig deeper, not to give up.
+
+## Ask it fairly
+
+Treat the Bible as you would any other source: assume the authors were competent and look for a reasonable explanation before concluding that they contradicted themselves within a few pages.
+
+Read more: [Doesn't the Bible contradict itself?](/questions/bible-contradictions/) and [Isn't the Bible just open to interpretation?](/questions/interpretation/)
+"""
+
+[[lessons.questions]]
+prompt = "Why might one Gospel mention one woman at the tomb and another mention several?"
+choices = ["One is lying", "Writers chose which details to focus on", "The event never happened"]
+answer = 1
+explanation = "Focusing on one person in a group is not a contradiction."
+
+[[lessons.questions]]
+prompt = "How did ancient historians usually report speeches?"
+choices = ["Always word for word", "Often giving the gist in their own words", "They never reported speeches"]
+answer = 1
+explanation = "Reporting the substance of what was said was normal practice."
+
+[[lessons.questions]]
+prompt = "What is the fair way to approach an apparent contradiction?"
+choices = ["Assume the writer was confused", "Look for a reasonable explanation, as with any source", "Ignore it"]
+answer = 1
+explanation = "Read charitably and carefully, as with any ancient text."
+
+[[lessons]]
+slug = "which-books"
+title = "Who chose the books?"
+summary = "How the Old and New Testaments were recognised."
+minutes = 12
+passages = ["2TI.3.16", "2PE.3.15-16"]
+body = """
+## Not a council's invention
+
+A popular idea is that a church council, or the emperor Constantine, picked the books of the Bible centuries later and suppressed the rest. That is not what happened.
+
+## The Old Testament
+
+The Hebrew Scriptures were already recognised by the Jewish people before Jesus. Jesus quoted them as the word of God and spoke of "the Law and the Prophets." Christians received the same books.
+
+## The New Testament
+
+From very early, Christians read the Gospels and the letters of the apostles alongside the Old Testament. Peter already counts Paul's letters with "the other Scriptures" ([2 Peter 3:16](owb:2PE.3.15-16)). By the second century the four Gospels and most of Paul's letters were widely accepted.
+
+The church used simple tests: Was the book connected to an apostle or eyewitness? Did it agree with the faith handed down? Was it read and trusted by churches everywhere? Later councils recognised what churches already used; they didn't create the list.
+
+## What about other gospels?
+
+Books like the Gospel of Thomas or the Gospel of Judas were written later, mostly in the second century or after, by groups with very different ideas. They were not suppressed so much as never accepted, because they lacked the early, apostolic roots of the four Gospels.
+
+Read more: [Who decided which books are in the Bible?](/questions/who-chose-the-books/), [What about the "lost gospels"?](/questions/lost-gospels/) and [Why do Catholic and Protestant Bibles differ?](/questions/apocrypha/)
+"""
+
+[[lessons.questions]]
+prompt = "Did a council invent the list of New Testament books?"
+choices = ["Yes, centuries later", "No, councils recognised books already widely used", "The emperor wrote them"]
+answer = 1
+explanation = "Churches used these books from early on; councils confirmed it."
+
+[[lessons.questions]]
+prompt = "Which was one test for a New Testament book?"
+choices = ["A connection to an apostle or eyewitness", "Its length", "Whether it was popular with the emperor"]
+answer = 0
+explanation = "Apostolic origin was a key test."
+
+[[lessons.questions]]
+prompt = "Why weren't books like the Gospel of Thomas accepted?"
+choices = ["They were written later and lacked apostolic roots", "They were too short", "No one had heard of them"]
+answer = 0
+explanation = "They came later, from groups outside the apostolic teaching."
+
+[[lessons]]
+slug = "archaeology-and-trust"
+title = "Archaeology, and trusting the Bible"
+summary = "What the ground has shown, and why it matters for faith."
+minutes = 12
+passages = ["2TI.3.14-17", "JHN.20.30-31"]
+body = """
+## Digging up the past
+
+Archaeology can't prove that God spoke, but it can test whether the Bible's writers knew the world they described. Again and again, they did.
+
+- **Pontius Pilate**'s name was found on an inscription at Caesarea in 1961.
+- **The pool of Bethesda**, with its five porches described in John 5, was excavated in Jerusalem.
+- **Caiaphas**, the high priest at Jesus' trial, was named on a burial box found in 1990.
+- **King David**'s dynasty is mentioned on the Tel Dan inscription, from the ninth century BC.
+
+Luke in particular gets dozens of small details right: titles of officials, place names and local customs that a later writer could easily have got wrong.
+
+## From evidence to trust
+
+Evidence matters, but the Bible was not written just to pass a history test. John says, "These, though, are written down so that you may believe Jesus is the Christ, the Son of God, and by believing have life in his name" ([John 20:31](owb:JHN.20.30-31)).
+
+Christians trust the Bible ultimately because Jesus did. He treated the Scriptures as God's word, and promised his apostles the Spirit to guide them into the truth. If Jesus rose from the dead, his view of Scripture is worth taking seriously. Paul says, "All Scripture is breathed out by God and is useful for teaching, for rebuking, for correcting and for training in righteousness" ([2 Timothy 3:16](owb:2TI.3.14-17)).
+
+## Read it for yourself
+
+The best way to judge the Bible is to read it. Start with a Gospel. Try [Meet Jesus: 7 days in John](/plans/meet-jesus/), and take the course [How to read the Bible](/courses/how-to-read-the-bible/).
+
+Read more: [Archaeology](/evidence/archaeology/) and [What does it mean that the Bible is inspired?](/questions/inspiration/)
+"""
+
+[[lessons.questions]]
+prompt = "What was found at Caesarea in 1961?"
+choices = ["An inscription naming Pontius Pilate", "The Ark of the Covenant", "Jesus' tomb"]
+answer = 0
+explanation = "The Pilate Stone confirms the governor named in the Gospels."
+
+[[lessons.questions]]
+prompt = "According to John 20:31, why was his Gospel written?"
+choices = ["To entertain", "So that readers may believe and have life", "To record Roman history"]
+answer = 1
+explanation = "John wrote so that people would believe in Jesus and have life."
+
+[[lessons.questions]]
+prompt = "Why do Christians ultimately trust the Bible?"
+choices = ["Because Jesus treated Scripture as God's word", "Because it is old", "Because it is long"]
+answer = 0
+explanation = "Trust in the Bible rests on trust in Jesus, who trusted it."

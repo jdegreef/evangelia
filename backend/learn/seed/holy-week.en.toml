@@ -1,0 +1,59 @@
+kind = "plan"
+slug = "holy-week"
+language = "en"
+title = "Holy Week: 8 days from Palm Sunday to Easter"
+summary = "Walk with Jesus through the last week before the cross, one day at a time, from his entry into Jerusalem to the empty tomb."
+audience = "everyone"
+body = """
+The Gospels slow down when they reach the last week of Jesus' life. About a third of their pages cover these eight days, because everything leads here: the cross and the resurrection.
+
+Start on Palm Sunday and read one passage each day, so that you reach the empty tomb on Easter morning. Each note says what happened that day and asks one question. It is a good plan to read with a friend who is curious about Easter; see [Inviting friends at Easter](/guides/easter-invitation/).
+"""
+
+[[days]]
+day = 1
+title = "Palm Sunday: the King arrives"
+passages = ["LUK.19.28-44"]
+note = "Jesus rides into Jerusalem on a young donkey, as the prophet Zechariah said the king would, and the crowds shout praise. Then he weeps over the city. What kind of king is Jesus, and what kind did the crowd expect?"
+
+[[days]]
+day = 2
+title = "Monday: the temple cleared"
+passages = ["MRK.11.12-19"]
+note = "Jesus drives the traders out of the temple courts, the only place where non-Jewish people could pray. \"My house will be known as a house of prayer for all the nations.\" What might Jesus want to clear out of your life to make room for God?"
+
+[[days]]
+day = 3
+title = "Tuesday: the greatest command"
+passages = ["MRK.12.28-37"]
+note = "Jesus spends the day teaching and answering hard questions. Asked which command is greatest, he answers: love God with everything, and love your neighbor as yourself. Then he asks his own question about who the Messiah is. How would you answer it?"
+
+[[days]]
+day = 4
+title = "Wednesday: perfume and betrayal"
+passages = ["MRK.14.1-11"]
+note = "Two responses to Jesus side by side: a woman pours out costly perfume on him, and Judas goes to sell him. Jesus says she has prepared his body for burial. What does it look like to hold nothing back from Jesus?"
+
+[[days]]
+day = 5
+title = "Thursday: the Last Supper and the garden"
+passages = ["LUK.22.14-23", "LUK.22.39-46"]
+note = "At the Passover meal Jesus gives bread and wine new meaning: his body given, his blood poured out for us. Then in the garden he prays, \"Let your will be done, not mine.\" He went to the cross knowing exactly what it would cost."
+
+[[days]]
+day = 6
+title = "Good Friday: the cross"
+passages = ["LUK.23.26-49"]
+note = "Jesus is crucified between two criminals. He prays for those who kill him, and promises one of the criminals, \"This very day you will be with me in paradise.\" Why do Christians call this Friday good? See [Why did Jesus have to die?](/questions/why-did-jesus-die/)"
+
+[[days]]
+day = 7
+title = "Saturday: the silence of the tomb"
+passages = ["LUK.23.50-56", "ISA.53"]
+note = "Jesus' body is laid in a borrowed tomb, and his friends rest on the Sabbath in grief. Isaiah wrote centuries earlier of a servant who would be \"pierced through\" for our rebellions. Read it slowly; who does it describe?"
+
+[[days]]
+day = 8
+title = "Easter Sunday: he is risen"
+passages = ["LUK.24.1-35"]
+note = "The tomb is empty. Two disciples walking to Emmaus meet the risen Jesus without recognising him, until he breaks bread with them. If Jesus really rose, everything changes. See [Did Jesus rise from the dead?](/questions/did-jesus-rise/) and the course [The resurrection of Jesus](/courses/the-resurrection/)."

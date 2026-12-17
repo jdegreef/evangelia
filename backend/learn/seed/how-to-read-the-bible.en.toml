@@ -1,0 +1,269 @@
+kind = "course"
+slug = "how-to-read-the-bible"
+language = "en"
+title = "How to read the Bible"
+summary = "Five lessons to help you read the Bible with confidence: what it is, its one big story, reading in context, handling hard passages, and reading to know God and obey him."
+level = "beginner"
+passages = ["2TI.3.14-17", "LUK.24.27", "PSA.119.105"]
+body = """
+The Bible is the best-selling book in history, yet many people who own one find it hard to read. Where do I start? Why are some parts so strange? How do I know what it means for me?
+
+This course will help. In five lessons you will learn what kind of book the Bible is, how its many parts tell one big story about Jesus, how to read a passage in its context, what to do with passages that are hard to understand, and how to read in a way that changes your life.
+
+When an official in Acts was reading Isaiah, Philip asked if he understood it. "How could I," he said, "if no one guides me?" ([Acts 8:31](owb:ACT.8.30-31)). Think of this course as a guide sitting beside you.
+
+Each lesson takes about ten to fifteen minutes. Read the passages, work through the lesson, then answer a few questions. Sign in with your Open Word Bible account to keep your progress and receive a certificate when you finish.
+"""
+
+[[lessons]]
+slug = "what-the-bible-is"
+title = "What kind of book is the Bible?"
+summary = "A library of 66 books, written over centuries, with one divine author."
+minutes = 10
+passages = ["2TI.3.14-17", "HEB.1.1-2", "PSA.19.7"]
+body = """
+## A library
+
+The Bible is not one book but a library: 66 books written by around 40 authors over more than a thousand years, in Hebrew, Aramaic and Greek. It contains history, law, poetry, songs, wisdom, prophecy, biographies of Jesus and letters.
+
+It is divided into two parts. The Old Testament (39 books) tells of God's dealings with Israel before Jesus. The New Testament (27 books) tells of Jesus and his first followers.
+
+## One author behind them all
+
+Yet Christians believe the Bible has one ultimate author. "All Scripture is breathed out by God and is useful for teaching, for rebuking, for correcting and for training in righteousness" ([2 Timothy 3:16](owb:2TI.3.16-17)). God spoke through real people, with their own styles and settings, so that what they wrote is his word.
+
+"Long ago God spoke to the ancestors through the prophets, in many separate portions and by many different means. But at the end of these days he has spoken to us through the Son" ([Hebrews 1:1-2](owb:HEB.1.1-2)).
+
+## Why it matters
+
+Because it is God's word, the Bible can be trusted. "What the LORD has declared can be trusted; it makes the naive wise" ([Psalm 19:7](owb:PSA.19.7)). And because it was written by people in real times and places, we read it carefully, as we would any other writing, paying attention to its language, its setting and its kind of writing.
+
+**This week:** open the contents page of a Bible and notice the different kinds of books: history, poetry, prophets, Gospels, letters.
+
+See also: [What does it mean that the Bible is inspired?](/questions/inspiration/) and the course [Can I trust the Bible?](/courses/can-i-trust-the-bible/)
+"""
+
+[[lessons.questions]]
+prompt = "How many books are in the Bible?"
+choices = ["12", "66", "100"]
+answer = 1
+explanation = "The Bible is a library of 66 books: 39 in the Old Testament and 27 in the New."
+
+[[lessons.questions]]
+prompt = "What does 2 Timothy 3:16 say about Scripture?"
+choices = ["It is breathed out by God", "It is just human opinion", "Only parts of it are useful"]
+answer = 0
+explanation = "All Scripture is God-breathed and useful."
+
+[[lessons.questions]]
+prompt = "Why do we read the Bible carefully, paying attention to its setting?"
+choices = ["Because God had no part in it", "Because God spoke through real people in real times and places", "Because it has no meaning"]
+answer = 1
+explanation = "God's word came through human authors, so their language and setting matter."
+
+[[lessons]]
+slug = "the-big-story"
+title = "One big story"
+summary = "Creation, fall, rescue and new creation, with Jesus at the centre."
+minutes = 12
+passages = ["LUK.24.25-27", "LUK.24.44", "JHN.5.39"]
+body = """
+## The road to Emmaus
+
+After his resurrection, Jesus walked with two discouraged disciples. "Then, starting with Moses and going on through all the prophets, he explained to them what was written about himself in every part of the Scriptures" ([Luke 24:27](owb:LUK.24.27)). Later he told all the disciples: "whatever the Law of Moses, the Prophets and the Psalms have written about me must be fulfilled" ([Luke 24:44](owb:LUK.24.44)).
+
+Jesus said the whole Bible is, in the end, about him. "They are the ones that testify about me" ([John 5:39](owb:JHN.5.39)).
+
+## Four chapters
+
+One simple way to see the big story:
+
+1. **Creation.** "In the beginning God created the heavens and the earth" ([Genesis 1:1](owb:GEN.1.1)). God made a good world and made people to know him.
+2. **Fall.** People turned from God, and sin and death came into the world.
+3. **Rescue.** God promised a rescuer, chose Israel, and in the fullness of time sent his Son, Jesus, to die and rise for us.
+4. **New creation.** Jesus will return and make all things new.
+
+## Why this helps
+
+When you read any part of the Bible, ask where it fits in this story. The law, the kings, the prophets and the psalms all prepare the way for Jesus. The Gospels show him. The letters explain what he has done and how to live in response. Revelation shows where it is all going.
+
+Read this way, the Bible stops feeling like a collection of random pieces and becomes one story with one hero.
+
+**This week:** read Luke 24:13-35 and notice how Jesus explains the Scriptures.
+
+See also: [Is Jesus in the Old Testament?](/questions/jesus-in-the-old-testament/) and [The big story in four chapters](/share/the-big-story/)
+"""
+
+[[lessons.questions]]
+prompt = "What did Jesus explain to the disciples on the road to Emmaus?"
+choices = ["What the Scriptures said about himself", "The history of Rome", "That the Old Testament was no longer needed"]
+answer = 0
+explanation = "Starting with Moses and all the prophets, Jesus explained what was written about himself."
+
+[[lessons.questions]]
+prompt = "What are the four chapters of the Bible's big story?"
+choices = ["Creation, fall, rescue, new creation", "Law, kings, prophets, letters", "Birth, life, death, nothing"]
+answer = 0
+explanation = "The whole Bible fits this story of creation, fall, rescue and new creation."
+
+[[lessons.questions]]
+prompt = "Who is at the centre of the whole Bible?"
+choices = ["Moses", "Jesus", "David"]
+answer = 1
+explanation = "Jesus said the Scriptures testify about him."
+
+[[lessons]]
+slug = "reading-in-context"
+title = "Reading in context"
+summary = "What the text meant then, so you can see what it means now."
+minutes = 12
+passages = ["NEH.8.8", "2TI.2.15", "LUK.10.25-37"]
+body = """
+## Giving the sense
+
+When Ezra's helpers read God's law to the people in Jerusalem, "They read from the book, from the law of God, clearly, and they gave the sense, so that the people understood what was read" ([Nehemiah 8:8](owb:NEH.8.8)). Good Bible reading aims at the sense: what the writer meant.
+
+Paul told Timothy to be "a worker with nothing to be ashamed of, who handles the message of truth correctly" ([2 Timothy 2:15](owb:2TI.2.15)).
+
+## Three circles of context
+
+1. **The passage.** Read the verses before and after. A single verse lifted out can be made to say almost anything. "I can do all things" means something different once you read what Paul was talking about.
+2. **The book.** What kind of writing is it? Poetry uses images, history tells what happened, proverbs give general wisdom rather than promises, letters answer real situations.
+3. **The whole Bible.** Scripture explains Scripture. Clear passages help with unclear ones.
+
+## An example
+
+In the story of the Good Samaritan, a lawyer asks Jesus, "And who counts as my neighbor?" ([Luke 10:29](owb:LUK.10.29)). Jesus answers with a story in which a despised Samaritan is the one who shows mercy. In context, the point is not just "be nice." It is that your neighbour is anyone in need, even someone from a group you look down on, and that you must "go, then, and do the same."
+
+## Then and now
+
+First ask, "What did this mean to the first readers?" Then ask, "What does it mean for me?" The application today should grow out of the meaning then.
+
+**This week:** choose a favourite verse and read the whole chapter around it. Does it mean what you thought?
+
+See also: [Isn't the Bible just open to interpretation?](/questions/interpretation/), [Philippians 4:13 in context](/articles/philippians-4-13-in-context/) and [Jeremiah 29:11 in context](/articles/jeremiah-29-11-in-context/)
+"""
+
+[[lessons.questions]]
+prompt = "What did Ezra's helpers do when they read the law?"
+choices = ["Read it quickly and left", "Gave the sense so the people understood", "Changed the words"]
+answer = 1
+explanation = "Nehemiah 8:8 says they read clearly and gave the sense."
+
+[[lessons.questions]]
+prompt = "What are the three circles of context?"
+choices = ["The passage, the book, the whole Bible", "Morning, noon, night", "Your feelings, your friends, your church"]
+answer = 0
+explanation = "Read a verse in its passage, its book and the whole Bible."
+
+[[lessons.questions]]
+prompt = "What should you ask first when reading a passage?"
+choices = ["What I want it to mean", "What it meant to the first readers", "How short it is"]
+answer = 1
+explanation = "Meaning then comes before application now."
+
+[[lessons]]
+slug = "hard-passages"
+title = "When the Bible is hard"
+summary = "What to do with passages that confuse or trouble you."
+minutes = 12
+passages = ["2PE.3.15-16", "PSA.119.18", "ACT.17.11"]
+body = """
+## You are not alone
+
+Even the apostle Peter found some of Paul's writing difficult: "Some things in them are hard to grasp, and people who are untaught and unsteady bend them out of shape" ([2 Peter 3:16](owb:2PE.3.16)). If Peter found parts hard, you don't need to feel embarrassed.
+
+## Kinds of difficulty
+
+- **Hard to understand:** strange customs, unfamiliar names, symbolic prophecy.
+- **Hard to accept:** passages about judgement, violence in the Old Testament, demanding commands.
+- **Seeming contradictions:** two accounts that tell the same event differently.
+
+## What to do
+
+1. **Pray.** "Take the veil from my eyes, so that I may see the wonders in your instruction" ([Psalm 119:18](owb:PSA.119.18)).
+2. **Read the context.** Many puzzles disappear when you read the whole chapter.
+3. **Start with the clear.** Let what is plain guide how you read what is unclear.
+4. **Ask for help.** A study Bible, a trusted commentary, a pastor or a mature friend can help.
+5. **Be patient.** Some questions take years. You can trust God on what you do understand while you keep asking about what you don't.
+
+## Be like the Bereans
+
+The people of Berea "took in the message with real eagerness and went through the Scriptures day after day to check whether what Paul said was true" ([Acts 17:11](owb:ACT.17.11)). Eager and careful: that is the right attitude to hard passages.
+
+**This week:** write down one passage you find hard and one question you have about it. Ask someone about it, or look it up in our questions library.
+
+See also: [Doesn't the Bible contradict itself?](/questions/bible-contradictions/) and [What about the violence in the Old Testament?](/questions/old-testament-violence/)
+"""
+
+[[lessons.questions]]
+prompt = "What did Peter say about some of Paul's letters?"
+choices = ["They were easy to grasp", "Some things in them are hard to grasp", "They should not be read"]
+answer = 1
+explanation = "Even Peter admitted some things in Paul's letters are hard to understand (2 Peter 3:16)."
+
+[[lessons.questions]]
+prompt = "What is a good rule when a passage is unclear?"
+choices = ["Ignore it forever", "Let the clear passages guide how you read the unclear", "Pick the meaning you like best"]
+answer = 1
+explanation = "Scripture explains Scripture: start with what is clear."
+
+[[lessons.questions]]
+prompt = "What did the Bereans do?"
+choices = ["Rejected Paul without listening", "Received the message eagerly and checked the Scriptures daily", "Believed everything without checking"]
+answer = 1
+explanation = "They were both eager and careful (Acts 17:11)."
+
+[[lessons]]
+slug = "reading-to-obey"
+title = "Reading to know God"
+summary = "From information to transformation: meditating, praying and obeying."
+minutes = 10
+passages = ["PSA.1.1-3", "JAS.1.22-25", "MAT.7.24-27"]
+body = """
+## More than information
+
+It is possible to read the Bible a lot and change very little. The goal is not just to know more facts, but to know God and become more like Jesus.
+
+## Delight and meditate
+
+Psalm 1 describes a person whose delight is in God's instruction: "they recite it quietly to themselves day and night. That person is like a tree set out beside channels of water, which bears its fruit when its season comes" ([Psalm 1:2-3](owb:PSA.1.2-3)). To meditate is to chew slowly on a passage: read it again, memorize a verse, think about it through the day.
+
+## Pray it
+
+Turn what you read into prayer. If a passage shows you God's kindness, thank him. If it shows you a sin, confess it. If it gives a promise, ask him to keep it in your life.
+
+## Do it
+
+"Be people who carry out the word, not just people who hear it. Otherwise you are fooling yourselves" ([James 1:22](owb:JAS.1.22)). Jesus said, "anyone who listens to what I have said here and acts on it will be like a sensible person who built a house on solid rock" ([Matthew 7:24](owb:MAT.7.24)).
+
+## A simple daily habit
+
+- **Read** a short passage.
+- **Reflect:** What does it show me about God? About myself?
+- **Respond:** pray, and choose one thing to do.
+
+Keep going. A little each day, over years, shapes a life.
+
+**This week:** pick one verse from your reading each day and carry it with you, on paper or on your phone.
+
+See also: [The Bible in a year](/plans/bible-in-a-year/) and [Meet Jesus: 7 days in John](/plans/meet-jesus/)
+"""
+
+[[lessons.questions]]
+prompt = "What is the goal of reading the Bible?"
+choices = ["To collect facts", "To know God and become more like Jesus", "To finish quickly"]
+answer = 1
+explanation = "Information matters, but transformation is the aim."
+
+[[lessons.questions]]
+prompt = "What picture does Psalm 1 use for someone who delights in God's word?"
+choices = ["A tree beside channels of water", "A house of sand", "A ship in a storm"]
+answer = 0
+explanation = "Like a well-watered tree, they bear fruit in season."
+
+[[lessons.questions]]
+prompt = "According to Jesus, who is like a person who built on rock?"
+choices = ["Anyone who hears his words and acts on them", "Anyone who owns a Bible", "Anyone who reads quickly"]
+answer = 0
+explanation = "Hearing and doing go together (Matthew 7:24)."

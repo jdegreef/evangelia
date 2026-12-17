@@ -1,0 +1,1836 @@
+kind = "plan"
+slug = "bible-in-a-year"
+language = "fa"
+title = "کتاب‌مقدس در یک سال"
+summary = "کل کتاب‌مقدس را در ۳۶۵ روز بخوانید: هر روز حدود سه باب از عهد عتیق، همراه با عهد جدید و مزامیر."
+audience = "everyone"
+body = """
+هر روز دو بخش برای خواندن دارد: چند باب از عهد عتیق، به ترتیب از پیدایش تا ملاکی، و یک باب از عهد جدید یا مزامیر. در یک سال، هر باب کتاب‌مقدس را یک بار خوانده‌اید. بیشتر روزها ۱۵ تا ۲۰ دقیقه وقت می‌گیرد.
+
+اگر روزی را از دست دادید، سعی نکنید همه را یک‌جا جبران کنید. از همان جایی که هستید ادامه دهید، یا مستقیم به خواندن امروز بروید. هدف تمام کردن یک فهرست نیست، بلکه شناختن خداست که در کلامش سخن می‌گوید. پیش از خواندن، از او بخواهید به شما کمک کند تا بفهمید؛ و بعد، دربارهٔ آنچه خواندید با او صحبت کنید.
+"""
+
+[[days]]
+day = 1
+title = "پیدایش 1–2 · متی 1"
+passages = ["GEN.1", "GEN.2", "MAT.1"]
+
+[[days]]
+day = 2
+title = "پیدایش 3–4 · مزمور 1"
+passages = ["GEN.3", "GEN.4", "PSA.1"]
+
+[[days]]
+day = 3
+title = "پیدایش 5–6 · متی 2"
+passages = ["GEN.5", "GEN.6", "MAT.2"]
+
+[[days]]
+day = 4
+title = "پیدایش 7–8 · متی 3"
+passages = ["GEN.7", "GEN.8", "MAT.3"]
+
+[[days]]
+day = 5
+title = "پیدایش 9–10 · مزمور 2"
+passages = ["GEN.9", "GEN.10", "PSA.2"]
+
+[[days]]
+day = 6
+title = "پیدایش 11–12 · متی 4"
+passages = ["GEN.11", "GEN.12", "MAT.4"]
+
+[[days]]
+day = 7
+title = "پیدایش 13–14 · مزمور 3"
+passages = ["GEN.13", "GEN.14", "PSA.3"]
+
+[[days]]
+day = 8
+title = "پیدایش 15–17 · متی 5"
+passages = ["GEN.15", "GEN.16", "GEN.17", "MAT.5"]
+
+[[days]]
+day = 9
+title = "پیدایش 18–19 · متی 6 · مزمور 4"
+passages = ["GEN.18", "GEN.19", "MAT.6", "PSA.4"]
+
+[[days]]
+day = 10
+title = "پیدایش 20–21 · متی 7"
+passages = ["GEN.20", "GEN.21", "MAT.7"]
+
+[[days]]
+day = 11
+title = "پیدایش 22–23 · متی 8"
+passages = ["GEN.22", "GEN.23", "MAT.8"]
+
+[[days]]
+day = 12
+title = "پیدایش 24–25 · مزمور 5"
+passages = ["GEN.24", "GEN.25", "PSA.5"]
+
+[[days]]
+day = 13
+title = "پیدایش 26–27 · متی 9"
+passages = ["GEN.26", "GEN.27", "MAT.9"]
+
+[[days]]
+day = 14
+title = "پیدایش 28–29 · متی 10"
+passages = ["GEN.28", "GEN.29", "MAT.10"]
+
+[[days]]
+day = 15
+title = "پیدایش 30–32 · مزمور 6"
+passages = ["GEN.30", "GEN.31", "GEN.32", "PSA.6"]
+
+[[days]]
+day = 16
+title = "پیدایش 33–34 · متی 11"
+passages = ["GEN.33", "GEN.34", "MAT.11"]
+
+[[days]]
+day = 17
+title = "پیدایش 35–36 · مزمور 7 · متی 12"
+passages = ["GEN.35", "GEN.36", "PSA.7", "MAT.12"]
+
+[[days]]
+day = 18
+title = "پیدایش 37–38 · متی 13"
+passages = ["GEN.37", "GEN.38", "MAT.13"]
+
+[[days]]
+day = 19
+title = "پیدایش 39–40 · مزمور 8"
+passages = ["GEN.39", "GEN.40", "PSA.8"]
+
+[[days]]
+day = 20
+title = "پیدایش 41–42 · متی 14"
+passages = ["GEN.41", "GEN.42", "MAT.14"]
+
+[[days]]
+day = 21
+title = "پیدایش 43–44 · متی 15"
+passages = ["GEN.43", "GEN.44", "MAT.15"]
+
+[[days]]
+day = 22
+title = "پیدایش 45–46 · مزمور 9"
+passages = ["GEN.45", "GEN.46", "PSA.9"]
+
+[[days]]
+day = 23
+title = "پیدایش 47–49 · متی 16"
+passages = ["GEN.47", "GEN.48", "GEN.49", "MAT.16"]
+
+[[days]]
+day = 24
+title = "پیدایش 50 · خروج 1 · مزمور 10"
+passages = ["GEN.50", "EXO.1", "PSA.10"]
+
+[[days]]
+day = 25
+title = "خروج 2–3 · متی 17–18"
+passages = ["EXO.2", "EXO.3", "MAT.17", "MAT.18"]
+
+[[days]]
+day = 26
+title = "خروج 4–5 · مزمور 11"
+passages = ["EXO.4", "EXO.5", "PSA.11"]
+
+[[days]]
+day = 27
+title = "خروج 6–7 · متی 19"
+passages = ["EXO.6", "EXO.7", "MAT.19"]
+
+[[days]]
+day = 28
+title = "خروج 8–9 · متی 20"
+passages = ["EXO.8", "EXO.9", "MAT.20"]
+
+[[days]]
+day = 29
+title = "خروج 10–11 · مزمور 12"
+passages = ["EXO.10", "EXO.11", "PSA.12"]
+
+[[days]]
+day = 30
+title = "خروج 12–14 · متی 21"
+passages = ["EXO.12", "EXO.13", "EXO.14", "MAT.21"]
+
+[[days]]
+day = 31
+title = "خروج 15–16 · متی 22"
+passages = ["EXO.15", "EXO.16", "MAT.22"]
+
+[[days]]
+day = 32
+title = "خروج 17–18 · مزمور 13"
+passages = ["EXO.17", "EXO.18", "PSA.13"]
+
+[[days]]
+day = 33
+title = "خروج 19–20 · متی 23 · مزمور 14"
+passages = ["EXO.19", "EXO.20", "MAT.23", "PSA.14"]
+
+[[days]]
+day = 34
+title = "خروج 21–22 · متی 24"
+passages = ["EXO.21", "EXO.22", "MAT.24"]
+
+[[days]]
+day = 35
+title = "خروج 23–24 · متی 25"
+passages = ["EXO.23", "EXO.24", "MAT.25"]
+
+[[days]]
+day = 36
+title = "خروج 25–26 · مزمور 15"
+passages = ["EXO.25", "EXO.26", "PSA.15"]
+
+[[days]]
+day = 37
+title = "خروج 27–28 · متی 26"
+passages = ["EXO.27", "EXO.28", "MAT.26"]
+
+[[days]]
+day = 38
+title = "خروج 29–31 · متی 27"
+passages = ["EXO.29", "EXO.30", "EXO.31", "MAT.27"]
+
+[[days]]
+day = 39
+title = "خروج 32–33 · مزمور 16"
+passages = ["EXO.32", "EXO.33", "PSA.16"]
+
+[[days]]
+day = 40
+title = "خروج 34–35 · متی 28"
+passages = ["EXO.34", "EXO.35", "MAT.28"]
+
+[[days]]
+day = 41
+title = "خروج 36–37 · مرقس 1 · مزمور 17"
+passages = ["EXO.36", "EXO.37", "MRK.1", "PSA.17"]
+
+[[days]]
+day = 42
+title = "خروج 38–39 · مرقس 2"
+passages = ["EXO.38", "EXO.39", "MRK.2"]
+
+[[days]]
+day = 43
+title = "خروج 40 · لاویان 1 · مزمور 18"
+passages = ["EXO.40", "LEV.1", "PSA.18"]
+
+[[days]]
+day = 44
+title = "لاویان 2–3 · مرقس 3"
+passages = ["LEV.2", "LEV.3", "MRK.3"]
+
+[[days]]
+day = 45
+title = "لاویان 4–6 · مرقس 4"
+passages = ["LEV.4", "LEV.5", "LEV.6", "MRK.4"]
+
+[[days]]
+day = 46
+title = "لاویان 7–8 · مزمور 19"
+passages = ["LEV.7", "LEV.8", "PSA.19"]
+
+[[days]]
+day = 47
+title = "لاویان 9–10 · مرقس 5"
+passages = ["LEV.9", "LEV.10", "MRK.5"]
+
+[[days]]
+day = 48
+title = "لاویان 11–12 · مرقس 6"
+passages = ["LEV.11", "LEV.12", "MRK.6"]
+
+[[days]]
+day = 49
+title = "لاویان 13–14 · مزمور 20 · مرقس 7"
+passages = ["LEV.13", "LEV.14", "PSA.20", "MRK.7"]
+
+[[days]]
+day = 50
+title = "لاویان 15–16 · مرقس 8"
+passages = ["LEV.15", "LEV.16", "MRK.8"]
+
+[[days]]
+day = 51
+title = "لاویان 17–18 · مزمور 21"
+passages = ["LEV.17", "LEV.18", "PSA.21"]
+
+[[days]]
+day = 52
+title = "لاویان 19–20 · مرقس 9"
+passages = ["LEV.19", "LEV.20", "MRK.9"]
+
+[[days]]
+day = 53
+title = "لاویان 21–23 · مزمور 22"
+passages = ["LEV.21", "LEV.22", "LEV.23", "PSA.22"]
+
+[[days]]
+day = 54
+title = "لاویان 24–25 · مرقس 10"
+passages = ["LEV.24", "LEV.25", "MRK.10"]
+
+[[days]]
+day = 55
+title = "لاویان 26–27 · مرقس 11"
+passages = ["LEV.26", "LEV.27", "MRK.11"]
+
+[[days]]
+day = 56
+title = "اعداد 1–2 · مزمور 23"
+passages = ["NUM.1", "NUM.2", "PSA.23"]
+
+[[days]]
+day = 57
+title = "اعداد 3–4 · مرقس 12–13"
+passages = ["NUM.3", "NUM.4", "MRK.12", "MRK.13"]
+
+[[days]]
+day = 58
+title = "اعداد 5–6 · مزمور 24"
+passages = ["NUM.5", "NUM.6", "PSA.24"]
+
+[[days]]
+day = 59
+title = "اعداد 7–8 · مرقس 14"
+passages = ["NUM.7", "NUM.8", "MRK.14"]
+
+[[days]]
+day = 60
+title = "اعداد 9–11 · مزمور 25"
+passages = ["NUM.9", "NUM.10", "NUM.11", "PSA.25"]
+
+[[days]]
+day = 61
+title = "اعداد 12–13 · مرقس 15"
+passages = ["NUM.12", "NUM.13", "MRK.15"]
+
+[[days]]
+day = 62
+title = "اعداد 14–15 · مرقس 16"
+passages = ["NUM.14", "NUM.15", "MRK.16"]
+
+[[days]]
+day = 63
+title = "اعداد 16–17 · مزمور 26"
+passages = ["NUM.16", "NUM.17", "PSA.26"]
+
+[[days]]
+day = 64
+title = "اعداد 18–19 · لوقا 1"
+passages = ["NUM.18", "NUM.19", "LUK.1"]
+
+[[days]]
+day = 65
+title = "اعداد 20–21 · لوقا 2 · مزمور 27"
+passages = ["NUM.20", "NUM.21", "LUK.2", "PSA.27"]
+
+[[days]]
+day = 66
+title = "اعداد 22–23 · لوقا 3"
+passages = ["NUM.22", "NUM.23", "LUK.3"]
+
+[[days]]
+day = 67
+title = "اعداد 24–25 · لوقا 4"
+passages = ["NUM.24", "NUM.25", "LUK.4"]
+
+[[days]]
+day = 68
+title = "اعداد 26–28 · مزمور 28"
+passages = ["NUM.26", "NUM.27", "NUM.28", "PSA.28"]
+
+[[days]]
+day = 69
+title = "اعداد 29–30 · لوقا 5"
+passages = ["NUM.29", "NUM.30", "LUK.5"]
+
+[[days]]
+day = 70
+title = "اعداد 31–32 · مزمور 29"
+passages = ["NUM.31", "NUM.32", "PSA.29"]
+
+[[days]]
+day = 71
+title = "اعداد 33–34 · لوقا 6"
+passages = ["NUM.33", "NUM.34", "LUK.6"]
+
+[[days]]
+day = 72
+title = "اعداد 35–36 · لوقا 7"
+passages = ["NUM.35", "NUM.36", "LUK.7"]
+
+[[days]]
+day = 73
+title = "تثنیه 1–2 · مزمور 30 · لوقا 8"
+passages = ["DEU.1", "DEU.2", "PSA.30", "LUK.8"]
+
+[[days]]
+day = 74
+title = "تثنیه 3–4 · لوقا 9"
+passages = ["DEU.3", "DEU.4", "LUK.9"]
+
+[[days]]
+day = 75
+title = "تثنیه 5–7 · مزمور 31"
+passages = ["DEU.5", "DEU.6", "DEU.7", "PSA.31"]
+
+[[days]]
+day = 76
+title = "تثنیه 8–9 · لوقا 10"
+passages = ["DEU.8", "DEU.9", "LUK.10"]
+
+[[days]]
+day = 77
+title = "تثنیه 10–11 · لوقا 11"
+passages = ["DEU.10", "DEU.11", "LUK.11"]
+
+[[days]]
+day = 78
+title = "تثنیه 12–13 · مزمور 32"
+passages = ["DEU.12", "DEU.13", "PSA.32"]
+
+[[days]]
+day = 79
+title = "تثنیه 14–15 · لوقا 12"
+passages = ["DEU.14", "DEU.15", "LUK.12"]
+
+[[days]]
+day = 80
+title = "تثنیه 16–17 · مزمور 33"
+passages = ["DEU.16", "DEU.17", "PSA.33"]
+
+[[days]]
+day = 81
+title = "تثنیه 18–19 · لوقا 13"
+passages = ["DEU.18", "DEU.19", "LUK.13"]
+
+[[days]]
+day = 82
+title = "تثنیه 20–22 · لوقا 14 · مزمور 34"
+passages = ["DEU.20", "DEU.21", "DEU.22", "LUK.14", "PSA.34"]
+
+[[days]]
+day = 83
+title = "تثنیه 23–24 · لوقا 15"
+passages = ["DEU.23", "DEU.24", "LUK.15"]
+
+[[days]]
+day = 84
+title = "تثنیه 25–26 · لوقا 16"
+passages = ["DEU.25", "DEU.26", "LUK.16"]
+
+[[days]]
+day = 85
+title = "تثنیه 27–28 · مزمور 35"
+passages = ["DEU.27", "DEU.28", "PSA.35"]
+
+[[days]]
+day = 86
+title = "تثنیه 29–30 · لوقا 17"
+passages = ["DEU.29", "DEU.30", "LUK.17"]
+
+[[days]]
+day = 87
+title = "تثنیه 31–32 · لوقا 18"
+passages = ["DEU.31", "DEU.32", "LUK.18"]
+
+[[days]]
+day = 88
+title = "تثنیه 33–34 · مزمور 36"
+passages = ["DEU.33", "DEU.34", "PSA.36"]
+
+[[days]]
+day = 89
+title = "یوشع 1–2 · لوقا 19"
+passages = ["JOS.1", "JOS.2", "LUK.19"]
+
+[[days]]
+day = 90
+title = "یوشع 3–5 · مزمور 37 · لوقا 20"
+passages = ["JOS.3", "JOS.4", "JOS.5", "PSA.37", "LUK.20"]
+
+[[days]]
+day = 91
+title = "یوشع 6–7 · لوقا 21"
+passages = ["JOS.6", "JOS.7", "LUK.21"]
+
+[[days]]
+day = 92
+title = "یوشع 8–9 · مزمور 38"
+passages = ["JOS.8", "JOS.9", "PSA.38"]
+
+[[days]]
+day = 93
+title = "یوشع 10–11 · لوقا 22"
+passages = ["JOS.10", "JOS.11", "LUK.22"]
+
+[[days]]
+day = 94
+title = "یوشع 12–13 · لوقا 23"
+passages = ["JOS.12", "JOS.13", "LUK.23"]
+
+[[days]]
+day = 95
+title = "یوشع 14–15 · مزمور 39"
+passages = ["JOS.14", "JOS.15", "PSA.39"]
+
+[[days]]
+day = 96
+title = "یوشع 16–17 · لوقا 24"
+passages = ["JOS.16", "JOS.17", "LUK.24"]
+
+[[days]]
+day = 97
+title = "یوشع 18–20 · مزمور 40"
+passages = ["JOS.18", "JOS.19", "JOS.20", "PSA.40"]
+
+[[days]]
+day = 98
+title = "یوشع 21–22 · یوحنا 1–2"
+passages = ["JOS.21", "JOS.22", "JHN.1", "JHN.2"]
+
+[[days]]
+day = 99
+title = "یوشع 23–24 · مزمور 41"
+passages = ["JOS.23", "JOS.24", "PSA.41"]
+
+[[days]]
+day = 100
+title = "داوران 1–2 · یوحنا 3"
+passages = ["JDG.1", "JDG.2", "JHN.3"]
+
+[[days]]
+day = 101
+title = "داوران 3–4 · یوحنا 4"
+passages = ["JDG.3", "JDG.4", "JHN.4"]
+
+[[days]]
+day = 102
+title = "داوران 5–6 · مزمور 42"
+passages = ["JDG.5", "JDG.6", "PSA.42"]
+
+[[days]]
+day = 103
+title = "داوران 7–8 · یوحنا 5"
+passages = ["JDG.7", "JDG.8", "JHN.5"]
+
+[[days]]
+day = 104
+title = "داوران 9–10 · یوحنا 6"
+passages = ["JDG.9", "JDG.10", "JHN.6"]
+
+[[days]]
+day = 105
+title = "داوران 11–13 · مزمور 43"
+passages = ["JDG.11", "JDG.12", "JDG.13", "PSA.43"]
+
+[[days]]
+day = 106
+title = "داوران 14–15 · یوحنا 7 · مزمور 44"
+passages = ["JDG.14", "JDG.15", "JHN.7", "PSA.44"]
+
+[[days]]
+day = 107
+title = "داوران 16–17 · یوحنا 8"
+passages = ["JDG.16", "JDG.17", "JHN.8"]
+
+[[days]]
+day = 108
+title = "داوران 18–19 · یوحنا 9"
+passages = ["JDG.18", "JDG.19", "JHN.9"]
+
+[[days]]
+day = 109
+title = "داوران 20–21 · مزمور 45"
+passages = ["JDG.20", "JDG.21", "PSA.45"]
+
+[[days]]
+day = 110
+title = "روت 1–2 · یوحنا 10"
+passages = ["RUT.1", "RUT.2", "JHN.10"]
+
+[[days]]
+day = 111
+title = "روت 3–4 · یوحنا 11"
+passages = ["RUT.3", "RUT.4", "JHN.11"]
+
+[[days]]
+day = 112
+title = "اول سموئیل 1–3 · مزمور 46"
+passages = ["1SA.1", "1SA.2", "1SA.3", "PSA.46"]
+
+[[days]]
+day = 113
+title = "اول سموئیل 4–5 · یوحنا 12"
+passages = ["1SA.4", "1SA.5", "JHN.12"]
+
+[[days]]
+day = 114
+title = "اول سموئیل 6–7 · یوحنا 13 · مزمور 47"
+passages = ["1SA.6", "1SA.7", "JHN.13", "PSA.47"]
+
+[[days]]
+day = 115
+title = "اول سموئیل 8–9 · یوحنا 14"
+passages = ["1SA.8", "1SA.9", "JHN.14"]
+
+[[days]]
+day = 116
+title = "اول سموئیل 10–11 · مزمور 48"
+passages = ["1SA.10", "1SA.11", "PSA.48"]
+
+[[days]]
+day = 117
+title = "اول سموئیل 12–13 · یوحنا 15"
+passages = ["1SA.12", "1SA.13", "JHN.15"]
+
+[[days]]
+day = 118
+title = "اول سموئیل 14–15 · یوحنا 16"
+passages = ["1SA.14", "1SA.15", "JHN.16"]
+
+[[days]]
+day = 119
+title = "اول سموئیل 16–17 · مزمور 49"
+passages = ["1SA.16", "1SA.17", "PSA.49"]
+
+[[days]]
+day = 120
+title = "اول سموئیل 18–20 · یوحنا 17"
+passages = ["1SA.18", "1SA.19", "1SA.20", "JHN.17"]
+
+[[days]]
+day = 121
+title = "اول سموئیل 21–22 · یوحنا 18"
+passages = ["1SA.21", "1SA.22", "JHN.18"]
+
+[[days]]
+day = 122
+title = "اول سموئیل 23–24 · مزمور 50 · یوحنا 19"
+passages = ["1SA.23", "1SA.24", "PSA.50", "JHN.19"]
+
+[[days]]
+day = 123
+title = "اول سموئیل 25–26 · یوحنا 20"
+passages = ["1SA.25", "1SA.26", "JHN.20"]
+
+[[days]]
+day = 124
+title = "اول سموئیل 27–28 · مزمور 51"
+passages = ["1SA.27", "1SA.28", "PSA.51"]
+
+[[days]]
+day = 125
+title = "اول سموئیل 29–30 · یوحنا 21"
+passages = ["1SA.29", "1SA.30", "JHN.21"]
+
+[[days]]
+day = 126
+title = "اول سموئیل 31 · دوم سموئیل 1 · مزمور 52"
+passages = ["1SA.31", "2SA.1", "PSA.52"]
+
+[[days]]
+day = 127
+title = "دوم سموئیل 2–4 · اعمال رسولان 1"
+passages = ["2SA.2", "2SA.3", "2SA.4", "ACT.1"]
+
+[[days]]
+day = 128
+title = "دوم سموئیل 5–6 · اعمال رسولان 2"
+passages = ["2SA.5", "2SA.6", "ACT.2"]
+
+[[days]]
+day = 129
+title = "دوم سموئیل 7–8 · مزمور 53"
+passages = ["2SA.7", "2SA.8", "PSA.53"]
+
+[[days]]
+day = 130
+title = "دوم سموئیل 9–10 · اعمال رسولان 3–4"
+passages = ["2SA.9", "2SA.10", "ACT.3", "ACT.4"]
+
+[[days]]
+day = 131
+title = "دوم سموئیل 11–12 · مزمور 54"
+passages = ["2SA.11", "2SA.12", "PSA.54"]
+
+[[days]]
+day = 132
+title = "دوم سموئیل 13–14 · اعمال رسولان 5"
+passages = ["2SA.13", "2SA.14", "ACT.5"]
+
+[[days]]
+day = 133
+title = "دوم سموئیل 15–16 · مزمور 55"
+passages = ["2SA.15", "2SA.16", "PSA.55"]
+
+[[days]]
+day = 134
+title = "دوم سموئیل 17–18 · اعمال رسولان 6"
+passages = ["2SA.17", "2SA.18", "ACT.6"]
+
+[[days]]
+day = 135
+title = "دوم سموئیل 19–21 · اعمال رسولان 7"
+passages = ["2SA.19", "2SA.20", "2SA.21", "ACT.7"]
+
+[[days]]
+day = 136
+title = "دوم سموئیل 22–23 · مزمور 56"
+passages = ["2SA.22", "2SA.23", "PSA.56"]
+
+[[days]]
+day = 137
+title = "دوم سموئیل 24 · اول پادشاهان 1 · اعمال رسولان 8"
+passages = ["2SA.24", "1KI.1", "ACT.8"]
+
+[[days]]
+day = 138
+title = "اول پادشاهان 2–3 · اعمال رسولان 9 · مزمور 57"
+passages = ["1KI.2", "1KI.3", "ACT.9", "PSA.57"]
+
+[[days]]
+day = 139
+title = "اول پادشاهان 4–5 · اعمال رسولان 10"
+passages = ["1KI.4", "1KI.5", "ACT.10"]
+
+[[days]]
+day = 140
+title = "اول پادشاهان 6–7 · اعمال رسولان 11"
+passages = ["1KI.6", "1KI.7", "ACT.11"]
+
+[[days]]
+day = 141
+title = "اول پادشاهان 8–9 · مزمور 58"
+passages = ["1KI.8", "1KI.9", "PSA.58"]
+
+[[days]]
+day = 142
+title = "اول پادشاهان 10–12 · اعمال رسولان 12"
+passages = ["1KI.10", "1KI.11", "1KI.12", "ACT.12"]
+
+[[days]]
+day = 143
+title = "اول پادشاهان 13–14 · مزمور 59"
+passages = ["1KI.13", "1KI.14", "PSA.59"]
+
+[[days]]
+day = 144
+title = "اول پادشاهان 15–16 · اعمال رسولان 13"
+passages = ["1KI.15", "1KI.16", "ACT.13"]
+
+[[days]]
+day = 145
+title = "اول پادشاهان 17–18 · اعمال رسولان 14"
+passages = ["1KI.17", "1KI.18", "ACT.14"]
+
+[[days]]
+day = 146
+title = "اول پادشاهان 19–20 · مزمور 60 · اعمال رسولان 15"
+passages = ["1KI.19", "1KI.20", "PSA.60", "ACT.15"]
+
+[[days]]
+day = 147
+title = "اول پادشاهان 21–22 · اعمال رسولان 16"
+passages = ["1KI.21", "1KI.22", "ACT.16"]
+
+[[days]]
+day = 148
+title = "دوم پادشاهان 1–2 · مزمور 61"
+passages = ["2KI.1", "2KI.2", "PSA.61"]
+
+[[days]]
+day = 149
+title = "دوم پادشاهان 3–5 · اعمال رسولان 17"
+passages = ["2KI.3", "2KI.4", "2KI.5", "ACT.17"]
+
+[[days]]
+day = 150
+title = "دوم پادشاهان 6–7 · اعمال رسولان 18"
+passages = ["2KI.6", "2KI.7", "ACT.18"]
+
+[[days]]
+day = 151
+title = "دوم پادشاهان 8–9 · مزمور 62"
+passages = ["2KI.8", "2KI.9", "PSA.62"]
+
+[[days]]
+day = 152
+title = "دوم پادشاهان 10–11 · اعمال رسولان 19"
+passages = ["2KI.10", "2KI.11", "ACT.19"]
+
+[[days]]
+day = 153
+title = "دوم پادشاهان 12–13 · مزمور 63"
+passages = ["2KI.12", "2KI.13", "PSA.63"]
+
+[[days]]
+day = 154
+title = "دوم پادشاهان 14–15 · اعمال رسولان 20"
+passages = ["2KI.14", "2KI.15", "ACT.20"]
+
+[[days]]
+day = 155
+title = "دوم پادشاهان 16–17 · اعمال رسولان 21 · مزمور 64"
+passages = ["2KI.16", "2KI.17", "ACT.21", "PSA.64"]
+
+[[days]]
+day = 156
+title = "دوم پادشاهان 18–19 · اعمال رسولان 22"
+passages = ["2KI.18", "2KI.19", "ACT.22"]
+
+[[days]]
+day = 157
+title = "دوم پادشاهان 20–22 · اعمال رسولان 23"
+passages = ["2KI.20", "2KI.21", "2KI.22", "ACT.23"]
+
+[[days]]
+day = 158
+title = "دوم پادشاهان 23–24 · مزمور 65"
+passages = ["2KI.23", "2KI.24", "PSA.65"]
+
+[[days]]
+day = 159
+title = "دوم پادشاهان 25 · اول تواریخ 1 · اعمال رسولان 24"
+passages = ["2KI.25", "1CH.1", "ACT.24"]
+
+[[days]]
+day = 160
+title = "اول تواریخ 2–3 · اعمال رسولان 25"
+passages = ["1CH.2", "1CH.3", "ACT.25"]
+
+[[days]]
+day = 161
+title = "اول تواریخ 4–5 · مزمور 66"
+passages = ["1CH.4", "1CH.5", "PSA.66"]
+
+[[days]]
+day = 162
+title = "اول تواریخ 6–7 · اعمال رسولان 26"
+passages = ["1CH.6", "1CH.7", "ACT.26"]
+
+[[days]]
+day = 163
+title = "اول تواریخ 8–9 · مزمور 67 · اعمال رسولان 27"
+passages = ["1CH.8", "1CH.9", "PSA.67", "ACT.27"]
+
+[[days]]
+day = 164
+title = "اول تواریخ 10–12 · اعمال رسولان 28"
+passages = ["1CH.10", "1CH.11", "1CH.12", "ACT.28"]
+
+[[days]]
+day = 165
+title = "اول تواریخ 13–14 · مزمور 68"
+passages = ["1CH.13", "1CH.14", "PSA.68"]
+
+[[days]]
+day = 166
+title = "اول تواریخ 15–16 · رومیان 1"
+passages = ["1CH.15", "1CH.16", "ROM.1"]
+
+[[days]]
+day = 167
+title = "اول تواریخ 17–18 · رومیان 2"
+passages = ["1CH.17", "1CH.18", "ROM.2"]
+
+[[days]]
+day = 168
+title = "اول تواریخ 19–20 · مزمور 69"
+passages = ["1CH.19", "1CH.20", "PSA.69"]
+
+[[days]]
+day = 169
+title = "اول تواریخ 21–22 · رومیان 3"
+passages = ["1CH.21", "1CH.22", "ROM.3"]
+
+[[days]]
+day = 170
+title = "اول تواریخ 23–24 · مزمور 70"
+passages = ["1CH.23", "1CH.24", "PSA.70"]
+
+[[days]]
+day = 171
+title = "اول تواریخ 25–26 · رومیان 4–5"
+passages = ["1CH.25", "1CH.26", "ROM.4", "ROM.5"]
+
+[[days]]
+day = 172
+title = "اول تواریخ 27–29 · مزمور 71"
+passages = ["1CH.27", "1CH.28", "1CH.29", "PSA.71"]
+
+[[days]]
+day = 173
+title = "دوم تواریخ 1–2 · رومیان 6"
+passages = ["2CH.1", "2CH.2", "ROM.6"]
+
+[[days]]
+day = 174
+title = "دوم تواریخ 3–4 · رومیان 7"
+passages = ["2CH.3", "2CH.4", "ROM.7"]
+
+[[days]]
+day = 175
+title = "دوم تواریخ 5–6 · مزمور 72"
+passages = ["2CH.5", "2CH.6", "PSA.72"]
+
+[[days]]
+day = 176
+title = "دوم تواریخ 7–8 · رومیان 8"
+passages = ["2CH.7", "2CH.8", "ROM.8"]
+
+[[days]]
+day = 177
+title = "دوم تواریخ 9–10 · رومیان 9"
+passages = ["2CH.9", "2CH.10", "ROM.9"]
+
+[[days]]
+day = 178
+title = "دوم تواریخ 11–12 · مزمور 73"
+passages = ["2CH.11", "2CH.12", "PSA.73"]
+
+[[days]]
+day = 179
+title = "دوم تواریخ 13–15 · رومیان 10 · مزمور 74"
+passages = ["2CH.13", "2CH.14", "2CH.15", "ROM.10", "PSA.74"]
+
+[[days]]
+day = 180
+title = "دوم تواریخ 16–17 · رومیان 11"
+passages = ["2CH.16", "2CH.17", "ROM.11"]
+
+[[days]]
+day = 181
+title = "دوم تواریخ 18–19 · رومیان 12"
+passages = ["2CH.18", "2CH.19", "ROM.12"]
+
+[[days]]
+day = 182
+title = "دوم تواریخ 20–21 · مزمور 75"
+passages = ["2CH.20", "2CH.21", "PSA.75"]
+
+[[days]]
+day = 183
+title = "دوم تواریخ 22–23 · رومیان 13"
+passages = ["2CH.22", "2CH.23", "ROM.13"]
+
+[[days]]
+day = 184
+title = "دوم تواریخ 24–25 · رومیان 14"
+passages = ["2CH.24", "2CH.25", "ROM.14"]
+
+[[days]]
+day = 185
+title = "دوم تواریخ 26–27 · مزمور 76"
+passages = ["2CH.26", "2CH.27", "PSA.76"]
+
+[[days]]
+day = 186
+title = "دوم تواریخ 28–29 · رومیان 15"
+passages = ["2CH.28", "2CH.29", "ROM.15"]
+
+[[days]]
+day = 187
+title = "دوم تواریخ 30–32 · رومیان 16 · مزمور 77"
+passages = ["2CH.30", "2CH.31", "2CH.32", "ROM.16", "PSA.77"]
+
+[[days]]
+day = 188
+title = "دوم تواریخ 33–34 · اول قرنتیان 1"
+passages = ["2CH.33", "2CH.34", "1CO.1"]
+
+[[days]]
+day = 189
+title = "دوم تواریخ 35–36 · مزمور 78"
+passages = ["2CH.35", "2CH.36", "PSA.78"]
+
+[[days]]
+day = 190
+title = "عزرا 1–2 · اول قرنتیان 2"
+passages = ["EZR.1", "EZR.2", "1CO.2"]
+
+[[days]]
+day = 191
+title = "عزرا 3–4 · اول قرنتیان 3"
+passages = ["EZR.3", "EZR.4", "1CO.3"]
+
+[[days]]
+day = 192
+title = "عزرا 5–6 · مزمور 79"
+passages = ["EZR.5", "EZR.6", "PSA.79"]
+
+[[days]]
+day = 193
+title = "عزرا 7–8 · اول قرنتیان 4"
+passages = ["EZR.7", "EZR.8", "1CO.4"]
+
+[[days]]
+day = 194
+title = "عزرا 9–10 · نحمیا 1 · اول قرنتیان 5"
+passages = ["EZR.9", "EZR.10", "NEH.1", "1CO.5"]
+
+[[days]]
+day = 195
+title = "نحمیا 2–3 · مزمور 80 · اول قرنتیان 6"
+passages = ["NEH.2", "NEH.3", "PSA.80", "1CO.6"]
+
+[[days]]
+day = 196
+title = "نحمیا 4–5 · اول قرنتیان 7"
+passages = ["NEH.4", "NEH.5", "1CO.7"]
+
+[[days]]
+day = 197
+title = "نحمیا 6–7 · مزمور 81"
+passages = ["NEH.6", "NEH.7", "PSA.81"]
+
+[[days]]
+day = 198
+title = "نحمیا 8–9 · اول قرنتیان 8"
+passages = ["NEH.8", "NEH.9", "1CO.8"]
+
+[[days]]
+day = 199
+title = "نحمیا 10–11 · مزمور 82"
+passages = ["NEH.10", "NEH.11", "PSA.82"]
+
+[[days]]
+day = 200
+title = "نحمیا 12–13 · اول قرنتیان 9"
+passages = ["NEH.12", "NEH.13", "1CO.9"]
+
+[[days]]
+day = 201
+title = "استر 1–2 · اول قرنتیان 10"
+passages = ["EST.1", "EST.2", "1CO.10"]
+
+[[days]]
+day = 202
+title = "استر 3–5 · مزمور 83"
+passages = ["EST.3", "EST.4", "EST.5", "PSA.83"]
+
+[[days]]
+day = 203
+title = "استر 6–7 · اول قرنتیان 11–12"
+passages = ["EST.6", "EST.7", "1CO.11", "1CO.12"]
+
+[[days]]
+day = 204
+title = "استر 8–9 · مزمور 84"
+passages = ["EST.8", "EST.9", "PSA.84"]
+
+[[days]]
+day = 205
+title = "استر 10 · ایوب 1 · اول قرنتیان 13"
+passages = ["EST.10", "JOB.1", "1CO.13"]
+
+[[days]]
+day = 206
+title = "ایوب 2–3 · مزمور 85"
+passages = ["JOB.2", "JOB.3", "PSA.85"]
+
+[[days]]
+day = 207
+title = "ایوب 4–5 · اول قرنتیان 14"
+passages = ["JOB.4", "JOB.5", "1CO.14"]
+
+[[days]]
+day = 208
+title = "ایوب 6–7 · اول قرنتیان 15"
+passages = ["JOB.6", "JOB.7", "1CO.15"]
+
+[[days]]
+day = 209
+title = "ایوب 8–10 · مزمور 86"
+passages = ["JOB.8", "JOB.9", "JOB.10", "PSA.86"]
+
+[[days]]
+day = 210
+title = "ایوب 11–12 · اول قرنتیان 16"
+passages = ["JOB.11", "JOB.12", "1CO.16"]
+
+[[days]]
+day = 211
+title = "ایوب 13–14 · دوم قرنتیان 1 · مزمور 87"
+passages = ["JOB.13", "JOB.14", "2CO.1", "PSA.87"]
+
+[[days]]
+day = 212
+title = "ایوب 15–16 · دوم قرنتیان 2"
+passages = ["JOB.15", "JOB.16", "2CO.2"]
+
+[[days]]
+day = 213
+title = "ایوب 17–18 · دوم قرنتیان 3"
+passages = ["JOB.17", "JOB.18", "2CO.3"]
+
+[[days]]
+day = 214
+title = "ایوب 19–20 · مزمور 88"
+passages = ["JOB.19", "JOB.20", "PSA.88"]
+
+[[days]]
+day = 215
+title = "ایوب 21–22 · دوم قرنتیان 4"
+passages = ["JOB.21", "JOB.22", "2CO.4"]
+
+[[days]]
+day = 216
+title = "ایوب 23–24 · مزمور 89"
+passages = ["JOB.23", "JOB.24", "PSA.89"]
+
+[[days]]
+day = 217
+title = "ایوب 25–27 · دوم قرنتیان 5"
+passages = ["JOB.25", "JOB.26", "JOB.27", "2CO.5"]
+
+[[days]]
+day = 218
+title = "ایوب 28–29 · دوم قرنتیان 6"
+passages = ["JOB.28", "JOB.29", "2CO.6"]
+
+[[days]]
+day = 219
+title = "ایوب 30–31 · مزمور 90 · دوم قرنتیان 7"
+passages = ["JOB.30", "JOB.31", "PSA.90", "2CO.7"]
+
+[[days]]
+day = 220
+title = "ایوب 32–33 · دوم قرنتیان 8"
+passages = ["JOB.32", "JOB.33", "2CO.8"]
+
+[[days]]
+day = 221
+title = "ایوب 34–35 · مزمور 91"
+passages = ["JOB.34", "JOB.35", "PSA.91"]
+
+[[days]]
+day = 222
+title = "ایوب 36–37 · دوم قرنتیان 9"
+passages = ["JOB.36", "JOB.37", "2CO.9"]
+
+[[days]]
+day = 223
+title = "ایوب 38–39 · دوم قرنتیان 10"
+passages = ["JOB.38", "JOB.39", "2CO.10"]
+
+[[days]]
+day = 224
+title = "ایوب 40–42 · مزمور 92"
+passages = ["JOB.40", "JOB.41", "JOB.42", "PSA.92"]
+
+[[days]]
+day = 225
+title = "امثال 1–2 · دوم قرنتیان 11"
+passages = ["PRO.1", "PRO.2", "2CO.11"]
+
+[[days]]
+day = 226
+title = "امثال 3–4 · مزمور 93"
+passages = ["PRO.3", "PRO.4", "PSA.93"]
+
+[[days]]
+day = 227
+title = "امثال 5–6 · دوم قرنتیان 12"
+passages = ["PRO.5", "PRO.6", "2CO.12"]
+
+[[days]]
+day = 228
+title = "امثال 7–8 · دوم قرنتیان 13 · مزمور 94"
+passages = ["PRO.7", "PRO.8", "2CO.13", "PSA.94"]
+
+[[days]]
+day = 229
+title = "امثال 9–10 · غلاطیان 1"
+passages = ["PRO.9", "PRO.10", "GAL.1"]
+
+[[days]]
+day = 230
+title = "امثال 11–12 · غلاطیان 2"
+passages = ["PRO.11", "PRO.12", "GAL.2"]
+
+[[days]]
+day = 231
+title = "امثال 13–15 · مزمور 95"
+passages = ["PRO.13", "PRO.14", "PRO.15", "PSA.95"]
+
+[[days]]
+day = 232
+title = "امثال 16–17 · غلاطیان 3"
+passages = ["PRO.16", "PRO.17", "GAL.3"]
+
+[[days]]
+day = 233
+title = "امثال 18–19 · غلاطیان 4"
+passages = ["PRO.18", "PRO.19", "GAL.4"]
+
+[[days]]
+day = 234
+title = "امثال 20–21 · مزمور 96"
+passages = ["PRO.20", "PRO.21", "PSA.96"]
+
+[[days]]
+day = 235
+title = "امثال 22–23 · غلاطیان 5"
+passages = ["PRO.22", "PRO.23", "GAL.5"]
+
+[[days]]
+day = 236
+title = "امثال 24–25 · مزمور 97 · غلاطیان 6"
+passages = ["PRO.24", "PRO.25", "PSA.97", "GAL.6"]
+
+[[days]]
+day = 237
+title = "امثال 26–27 · افسسیان 1"
+passages = ["PRO.26", "PRO.27", "EPH.1"]
+
+[[days]]
+day = 238
+title = "امثال 28–29 · مزمور 98"
+passages = ["PRO.28", "PRO.29", "PSA.98"]
+
+[[days]]
+day = 239
+title = "امثال 30–31 · جامعه 1 · افسسیان 2"
+passages = ["PRO.30", "PRO.31", "ECC.1", "EPH.2"]
+
+[[days]]
+day = 240
+title = "جامعه 2–3 · افسسیان 3"
+passages = ["ECC.2", "ECC.3", "EPH.3"]
+
+[[days]]
+day = 241
+title = "جامعه 4–5 · مزمور 99"
+passages = ["ECC.4", "ECC.5", "PSA.99"]
+
+[[days]]
+day = 242
+title = "جامعه 6–7 · افسسیان 4"
+passages = ["ECC.6", "ECC.7", "EPH.4"]
+
+[[days]]
+day = 243
+title = "جامعه 8–9 · مزمور 100"
+passages = ["ECC.8", "ECC.9", "PSA.100"]
+
+[[days]]
+day = 244
+title = "جامعه 10–11 · افسسیان 5–6"
+passages = ["ECC.10", "ECC.11", "EPH.5", "EPH.6"]
+
+[[days]]
+day = 245
+title = "جامعه 12 · غزل غزل‌ها 1 · مزمور 101"
+passages = ["ECC.12", "SNG.1", "PSA.101"]
+
+[[days]]
+day = 246
+title = "غزل غزل‌ها 2–4 · فیلیپیان 1"
+passages = ["SNG.2", "SNG.3", "SNG.4", "PHP.1"]
+
+[[days]]
+day = 247
+title = "غزل غزل‌ها 5–6 · فیلیپیان 2"
+passages = ["SNG.5", "SNG.6", "PHP.2"]
+
+[[days]]
+day = 248
+title = "غزل غزل‌ها 7–8 · مزمور 102"
+passages = ["SNG.7", "SNG.8", "PSA.102"]
+
+[[days]]
+day = 249
+title = "اشعیا 1–2 · فیلیپیان 3"
+passages = ["ISA.1", "ISA.2", "PHP.3"]
+
+[[days]]
+day = 250
+title = "اشعیا 3–4 · فیلیپیان 4"
+passages = ["ISA.3", "ISA.4", "PHP.4"]
+
+[[days]]
+day = 251
+title = "اشعیا 5–6 · مزمور 103"
+passages = ["ISA.5", "ISA.6", "PSA.103"]
+
+[[days]]
+day = 252
+title = "اشعیا 7–8 · کولسیان 1 · مزمور 104"
+passages = ["ISA.7", "ISA.8", "COL.1", "PSA.104"]
+
+[[days]]
+day = 253
+title = "اشعیا 9–10 · کولسیان 2"
+passages = ["ISA.9", "ISA.10", "COL.2"]
+
+[[days]]
+day = 254
+title = "اشعیا 11–13 · کولسیان 3"
+passages = ["ISA.11", "ISA.12", "ISA.13", "COL.3"]
+
+[[days]]
+day = 255
+title = "اشعیا 14–15 · مزمور 105"
+passages = ["ISA.14", "ISA.15", "PSA.105"]
+
+[[days]]
+day = 256
+title = "اشعیا 16–17 · کولسیان 4"
+passages = ["ISA.16", "ISA.17", "COL.4"]
+
+[[days]]
+day = 257
+title = "اشعیا 18–19 · اول تسالونیکیان 1"
+passages = ["ISA.18", "ISA.19", "1TH.1"]
+
+[[days]]
+day = 258
+title = "اشعیا 20–21 · مزمور 106"
+passages = ["ISA.20", "ISA.21", "PSA.106"]
+
+[[days]]
+day = 259
+title = "اشعیا 22–23 · اول تسالونیکیان 2"
+passages = ["ISA.22", "ISA.23", "1TH.2"]
+
+[[days]]
+day = 260
+title = "اشعیا 24–25 · اول تسالونیکیان 3 · مزمور 107"
+passages = ["ISA.24", "ISA.25", "1TH.3", "PSA.107"]
+
+[[days]]
+day = 261
+title = "اشعیا 26–28 · اول تسالونیکیان 4"
+passages = ["ISA.26", "ISA.27", "ISA.28", "1TH.4"]
+
+[[days]]
+day = 262
+title = "اشعیا 29–30 · مزمور 108"
+passages = ["ISA.29", "ISA.30", "PSA.108"]
+
+[[days]]
+day = 263
+title = "اشعیا 31–32 · اول تسالونیکیان 5"
+passages = ["ISA.31", "ISA.32", "1TH.5"]
+
+[[days]]
+day = 264
+title = "اشعیا 33–34 · دوم تسالونیکیان 1"
+passages = ["ISA.33", "ISA.34", "2TH.1"]
+
+[[days]]
+day = 265
+title = "اشعیا 35–36 · مزمور 109"
+passages = ["ISA.35", "ISA.36", "PSA.109"]
+
+[[days]]
+day = 266
+title = "اشعیا 37–38 · دوم تسالونیکیان 2"
+passages = ["ISA.37", "ISA.38", "2TH.2"]
+
+[[days]]
+day = 267
+title = "اشعیا 39–40 · دوم تسالونیکیان 3"
+passages = ["ISA.39", "ISA.40", "2TH.3"]
+
+[[days]]
+day = 268
+title = "اشعیا 41–42 · مزمور 110 · اول تیموتائوس 1"
+passages = ["ISA.41", "ISA.42", "PSA.110", "1TI.1"]
+
+[[days]]
+day = 269
+title = "اشعیا 43–45 · اول تیموتائوس 2"
+passages = ["ISA.43", "ISA.44", "ISA.45", "1TI.2"]
+
+[[days]]
+day = 270
+title = "اشعیا 46–47 · مزمور 111"
+passages = ["ISA.46", "ISA.47", "PSA.111"]
+
+[[days]]
+day = 271
+title = "اشعیا 48–49 · اول تیموتائوس 3"
+passages = ["ISA.48", "ISA.49", "1TI.3"]
+
+[[days]]
+day = 272
+title = "اشعیا 50–51 · مزمور 112"
+passages = ["ISA.50", "ISA.51", "PSA.112"]
+
+[[days]]
+day = 273
+title = "اشعیا 52–53 · اول تیموتائوس 4"
+passages = ["ISA.52", "ISA.53", "1TI.4"]
+
+[[days]]
+day = 274
+title = "اشعیا 54–55 · اول تیموتائوس 5"
+passages = ["ISA.54", "ISA.55", "1TI.5"]
+
+[[days]]
+day = 275
+title = "اشعیا 56–57 · مزمور 113"
+passages = ["ISA.56", "ISA.57", "PSA.113"]
+
+[[days]]
+day = 276
+title = "اشعیا 58–60 · اول تیموتائوس 6 · دوم تیموتائوس 1"
+passages = ["ISA.58", "ISA.59", "ISA.60", "1TI.6", "2TI.1"]
+
+[[days]]
+day = 277
+title = "اشعیا 61–62 · مزمور 114"
+passages = ["ISA.61", "ISA.62", "PSA.114"]
+
+[[days]]
+day = 278
+title = "اشعیا 63–64 · دوم تیموتائوس 2"
+passages = ["ISA.63", "ISA.64", "2TI.2"]
+
+[[days]]
+day = 279
+title = "اشعیا 65–66 · مزمور 115"
+passages = ["ISA.65", "ISA.66", "PSA.115"]
+
+[[days]]
+day = 280
+title = "ارمیا 1–2 · دوم تیموتائوس 3"
+passages = ["JER.1", "JER.2", "2TI.3"]
+
+[[days]]
+day = 281
+title = "ارمیا 3–4 · دوم تیموتائوس 4"
+passages = ["JER.3", "JER.4", "2TI.4"]
+
+[[days]]
+day = 282
+title = "ارمیا 5–6 · مزمور 116"
+passages = ["JER.5", "JER.6", "PSA.116"]
+
+[[days]]
+day = 283
+title = "ارمیا 7–8 · تیتوس 1"
+passages = ["JER.7", "JER.8", "TIT.1"]
+
+[[days]]
+day = 284
+title = "ارمیا 9–11 · تیتوس 2 · مزمور 117"
+passages = ["JER.9", "JER.10", "JER.11", "TIT.2", "PSA.117"]
+
+[[days]]
+day = 285
+title = "ارمیا 12–13 · تیتوس 3"
+passages = ["JER.12", "JER.13", "TIT.3"]
+
+[[days]]
+day = 286
+title = "ارمیا 14–15 · فلیمون 1"
+passages = ["JER.14", "JER.15", "PHM.1"]
+
+[[days]]
+day = 287
+title = "ارمیا 16–17 · مزمور 118"
+passages = ["JER.16", "JER.17", "PSA.118"]
+
+[[days]]
+day = 288
+title = "ارمیا 18–19 · عبرانیان 1"
+passages = ["JER.18", "JER.19", "HEB.1"]
+
+[[days]]
+day = 289
+title = "ارمیا 20–21 · مزمور 119"
+passages = ["JER.20", "JER.21", "PSA.119"]
+
+[[days]]
+day = 290
+title = "ارمیا 22–23 · عبرانیان 2"
+passages = ["JER.22", "JER.23", "HEB.2"]
+
+[[days]]
+day = 291
+title = "ارمیا 24–26 · عبرانیان 3"
+passages = ["JER.24", "JER.25", "JER.26", "HEB.3"]
+
+[[days]]
+day = 292
+title = "ارمیا 27–28 · مزمور 120 · عبرانیان 4"
+passages = ["JER.27", "JER.28", "PSA.120", "HEB.4"]
+
+[[days]]
+day = 293
+title = "ارمیا 29–30 · عبرانیان 5"
+passages = ["JER.29", "JER.30", "HEB.5"]
+
+[[days]]
+day = 294
+title = "ارمیا 31–32 · مزمور 121"
+passages = ["JER.31", "JER.32", "PSA.121"]
+
+[[days]]
+day = 295
+title = "ارمیا 33–34 · عبرانیان 6"
+passages = ["JER.33", "JER.34", "HEB.6"]
+
+[[days]]
+day = 296
+title = "ارمیا 35–36 · عبرانیان 7"
+passages = ["JER.35", "JER.36", "HEB.7"]
+
+[[days]]
+day = 297
+title = "ارمیا 37–38 · مزمور 122"
+passages = ["JER.37", "JER.38", "PSA.122"]
+
+[[days]]
+day = 298
+title = "ارمیا 39–41 · عبرانیان 8"
+passages = ["JER.39", "JER.40", "JER.41", "HEB.8"]
+
+[[days]]
+day = 299
+title = "ارمیا 42–43 · مزمور 123"
+passages = ["JER.42", "JER.43", "PSA.123"]
+
+[[days]]
+day = 300
+title = "ارمیا 44–45 · عبرانیان 9"
+passages = ["JER.44", "JER.45", "HEB.9"]
+
+[[days]]
+day = 301
+title = "ارمیا 46–47 · عبرانیان 10 · مزمور 124"
+passages = ["JER.46", "JER.47", "HEB.10", "PSA.124"]
+
+[[days]]
+day = 302
+title = "ارمیا 48–49 · عبرانیان 11"
+passages = ["JER.48", "JER.49", "HEB.11"]
+
+[[days]]
+day = 303
+title = "ارمیا 50–51 · عبرانیان 12"
+passages = ["JER.50", "JER.51", "HEB.12"]
+
+[[days]]
+day = 304
+title = "ارمیا 52 · مراثی 1 · مزمور 125"
+passages = ["JER.52", "LAM.1", "PSA.125"]
+
+[[days]]
+day = 305
+title = "مراثی 2–3 · عبرانیان 13"
+passages = ["LAM.2", "LAM.3", "HEB.13"]
+
+[[days]]
+day = 306
+title = "مراثی 4–5 · حزقیال 1 · یعقوب 1"
+passages = ["LAM.4", "LAM.5", "EZK.1", "JAS.1"]
+
+[[days]]
+day = 307
+title = "حزقیال 2–3 · مزمور 126"
+passages = ["EZK.2", "EZK.3", "PSA.126"]
+
+[[days]]
+day = 308
+title = "حزقیال 4–5 · یعقوب 2"
+passages = ["EZK.4", "EZK.5", "JAS.2"]
+
+[[days]]
+day = 309
+title = "حزقیال 6–7 · مزمور 127 · یعقوب 3"
+passages = ["EZK.6", "EZK.7", "PSA.127", "JAS.3"]
+
+[[days]]
+day = 310
+title = "حزقیال 8–9 · یعقوب 4"
+passages = ["EZK.8", "EZK.9", "JAS.4"]
+
+[[days]]
+day = 311
+title = "حزقیال 10–11 · مزمور 128"
+passages = ["EZK.10", "EZK.11", "PSA.128"]
+
+[[days]]
+day = 312
+title = "حزقیال 12–13 · یعقوب 5"
+passages = ["EZK.12", "EZK.13", "JAS.5"]
+
+[[days]]
+day = 313
+title = "حزقیال 14–16 · اول پطرس 1"
+passages = ["EZK.14", "EZK.15", "EZK.16", "1PE.1"]
+
+[[days]]
+day = 314
+title = "حزقیال 17–18 · مزمور 129"
+passages = ["EZK.17", "EZK.18", "PSA.129"]
+
+[[days]]
+day = 315
+title = "حزقیال 19–20 · اول پطرس 2"
+passages = ["EZK.19", "EZK.20", "1PE.2"]
+
+[[days]]
+day = 316
+title = "حزقیال 21–22 · مزمور 130"
+passages = ["EZK.21", "EZK.22", "PSA.130"]
+
+[[days]]
+day = 317
+title = "حزقیال 23–24 · اول پطرس 3–4"
+passages = ["EZK.23", "EZK.24", "1PE.3", "1PE.4"]
+
+[[days]]
+day = 318
+title = "حزقیال 25–26 · مزمور 131"
+passages = ["EZK.25", "EZK.26", "PSA.131"]
+
+[[days]]
+day = 319
+title = "حزقیال 27–28 · اول پطرس 5"
+passages = ["EZK.27", "EZK.28", "1PE.5"]
+
+[[days]]
+day = 320
+title = "حزقیال 29–30 · دوم پطرس 1"
+passages = ["EZK.29", "EZK.30", "2PE.1"]
+
+[[days]]
+day = 321
+title = "حزقیال 31–33 · مزمور 132"
+passages = ["EZK.31", "EZK.32", "EZK.33", "PSA.132"]
+
+[[days]]
+day = 322
+title = "حزقیال 34–35 · دوم پطرس 2"
+passages = ["EZK.34", "EZK.35", "2PE.2"]
+
+[[days]]
+day = 323
+title = "حزقیال 36–37 · دوم پطرس 3"
+passages = ["EZK.36", "EZK.37", "2PE.3"]
+
+[[days]]
+day = 324
+title = "حزقیال 38–39 · مزمور 133"
+passages = ["EZK.38", "EZK.39", "PSA.133"]
+
+[[days]]
+day = 325
+title = "حزقیال 40–41 · اول یوحنا 1 · مزمور 134"
+passages = ["EZK.40", "EZK.41", "1JN.1", "PSA.134"]
+
+[[days]]
+day = 326
+title = "حزقیال 42–43 · اول یوحنا 2"
+passages = ["EZK.42", "EZK.43", "1JN.2"]
+
+[[days]]
+day = 327
+title = "حزقیال 44–45 · اول یوحنا 3"
+passages = ["EZK.44", "EZK.45", "1JN.3"]
+
+[[days]]
+day = 328
+title = "حزقیال 46–48 · مزمور 135"
+passages = ["EZK.46", "EZK.47", "EZK.48", "PSA.135"]
+
+[[days]]
+day = 329
+title = "دانیال 1–2 · اول یوحنا 4"
+passages = ["DAN.1", "DAN.2", "1JN.4"]
+
+[[days]]
+day = 330
+title = "دانیال 3–4 · اول یوحنا 5"
+passages = ["DAN.3", "DAN.4", "1JN.5"]
+
+[[days]]
+day = 331
+title = "دانیال 5–6 · مزمور 136"
+passages = ["DAN.5", "DAN.6", "PSA.136"]
+
+[[days]]
+day = 332
+title = "دانیال 7–8 · دوم یوحنا 1"
+passages = ["DAN.7", "DAN.8", "2JN.1"]
+
+[[days]]
+day = 333
+title = "دانیال 9–10 · سوم یوحنا 1 · مزمور 137"
+passages = ["DAN.9", "DAN.10", "3JN.1", "PSA.137"]
+
+[[days]]
+day = 334
+title = "دانیال 11–12 · یهودا 1"
+passages = ["DAN.11", "DAN.12", "JUD.1"]
+
+[[days]]
+day = 335
+title = "هوشع 1–2 · مزمور 138"
+passages = ["HOS.1", "HOS.2", "PSA.138"]
+
+[[days]]
+day = 336
+title = "هوشع 3–5 · مکاشفه 1"
+passages = ["HOS.3", "HOS.4", "HOS.5", "REV.1"]
+
+[[days]]
+day = 337
+title = "هوشع 6–7 · مکاشفه 2"
+passages = ["HOS.6", "HOS.7", "REV.2"]
+
+[[days]]
+day = 338
+title = "هوشع 8–9 · مزمور 139"
+passages = ["HOS.8", "HOS.9", "PSA.139"]
+
+[[days]]
+day = 339
+title = "هوشع 10–11 · مکاشفه 3"
+passages = ["HOS.10", "HOS.11", "REV.3"]
+
+[[days]]
+day = 340
+title = "هوشع 12–13 · مکاشفه 4"
+passages = ["HOS.12", "HOS.13", "REV.4"]
+
+[[days]]
+day = 341
+title = "هوشع 14 · یوئیل 1 · مزمور 140 · مکاشفه 5"
+passages = ["HOS.14", "JOL.1", "PSA.140", "REV.5"]
+
+[[days]]
+day = 342
+title = "یوئیل 2–3 · مکاشفه 6"
+passages = ["JOL.2", "JOL.3", "REV.6"]
+
+[[days]]
+day = 343
+title = "عاموس 1–3 · مزمور 141"
+passages = ["AMO.1", "AMO.2", "AMO.3", "PSA.141"]
+
+[[days]]
+day = 344
+title = "عاموس 4–5 · مکاشفه 7"
+passages = ["AMO.4", "AMO.5", "REV.7"]
+
+[[days]]
+day = 345
+title = "عاموس 6–7 · مزمور 142"
+passages = ["AMO.6", "AMO.7", "PSA.142"]
+
+[[days]]
+day = 346
+title = "عاموس 8–9 · مکاشفه 8"
+passages = ["AMO.8", "AMO.9", "REV.8"]
+
+[[days]]
+day = 347
+title = "عوبدیا 1 · یونس 1 · مکاشفه 9"
+passages = ["OBA.1", "JON.1", "REV.9"]
+
+[[days]]
+day = 348
+title = "یونس 2–3 · مزمور 143"
+passages = ["JON.2", "JON.3", "PSA.143"]
+
+[[days]]
+day = 349
+title = "یونس 4 · میکا 1 · مکاشفه 10–11"
+passages = ["JON.4", "MIC.1", "REV.10", "REV.11"]
+
+[[days]]
+day = 350
+title = "میکا 2–3 · مزمور 144"
+passages = ["MIC.2", "MIC.3", "PSA.144"]
+
+[[days]]
+day = 351
+title = "میکا 4–6 · مکاشفه 12"
+passages = ["MIC.4", "MIC.5", "MIC.6", "REV.12"]
+
+[[days]]
+day = 352
+title = "میکا 7 · ناحوم 1 · مزمور 145"
+passages = ["MIC.7", "NAM.1", "PSA.145"]
+
+[[days]]
+day = 353
+title = "ناحوم 2–3 · مکاشفه 13"
+passages = ["NAM.2", "NAM.3", "REV.13"]
+
+[[days]]
+day = 354
+title = "حبقوق 1–2 · مکاشفه 14"
+passages = ["HAB.1", "HAB.2", "REV.14"]
+
+[[days]]
+day = 355
+title = "حبقوق 3 · صفنیا 1 · مزمور 146"
+passages = ["HAB.3", "ZEP.1", "PSA.146"]
+
+[[days]]
+day = 356
+title = "صفنیا 2–3 · مکاشفه 15"
+passages = ["ZEP.2", "ZEP.3", "REV.15"]
+
+[[days]]
+day = 357
+title = "حجی 1–2 · مکاشفه 16 · مزمور 147"
+passages = ["HAG.1", "HAG.2", "REV.16", "PSA.147"]
+
+[[days]]
+day = 358
+title = "زکریا 1–3 · مکاشفه 17"
+passages = ["ZEC.1", "ZEC.2", "ZEC.3", "REV.17"]
+
+[[days]]
+day = 359
+title = "زکریا 4–5 · مکاشفه 18"
+passages = ["ZEC.4", "ZEC.5", "REV.18"]
+
+[[days]]
+day = 360
+title = "زکریا 6–7 · مزمور 148"
+passages = ["ZEC.6", "ZEC.7", "PSA.148"]
+
+[[days]]
+day = 361
+title = "زکریا 8–9 · مکاشفه 19"
+passages = ["ZEC.8", "ZEC.9", "REV.19"]
+
+[[days]]
+day = 362
+title = "زکریا 10–11 · مزمور 149"
+passages = ["ZEC.10", "ZEC.11", "PSA.149"]
+
+[[days]]
+day = 363
+title = "زکریا 12–13 · مکاشفه 20"
+passages = ["ZEC.12", "ZEC.13", "REV.20"]
+
+[[days]]
+day = 364
+title = "زکریا 14 · ملاکی 1 · مکاشفه 21"
+passages = ["ZEC.14", "MAL.1", "REV.21"]
+
+[[days]]
+day = 365
+title = "ملاکی 2–4 · مزمور 150 · مکاشفه 22"
+passages = ["MAL.2", "MAL.3", "MAL.4", "PSA.150", "REV.22"]

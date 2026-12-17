@@ -1,0 +1,322 @@
+kind = "course"
+slug = "following-jesus"
+language = "es"
+title = "Seguir a Jesús: lo básico"
+summary = "Seis lecciones para nuevos cristianos y para quien quiera profundizar: la seguridad de la salvación, la oración, la lectura de la Biblia, la iglesia, el bautismo y hablar de Jesús a otros."
+level = "beginner"
+passages = ["MAT.28.19-20", "ACT.2.42", "JHN.15.5"]
+body = """
+Has puesto tu confianza en Jesús, o lo estás pensando. ¿Y ahora qué?
+
+Seguir a Jesús no es una sola decisión que tomas y luego olvidas. Es una vida nueva, vivida día a día con Él. Los primeros cristianos «se dedicaban por completo a la enseñanza de los apóstoles y a la vida en común, a partir el pan y a las oraciones» ([Hechos 2:42](owb:ACT.2.42)). Esas mismas bases siguen siendo hoy la manera en que crecen los creyentes.
+
+En seis lecciones, este curso cubre los fundamentos: cómo puedes estar seguro de que perteneces a Dios, cómo orar, cómo leer la Biblia, por qué importa la iglesia, qué significa el bautismo y cómo hablar de Jesús a otros.
+
+Sirve para que un nuevo cristiano lo haga solo, y mejor aún con un amigo cristiano con más experiencia. Cada lección dura entre diez y quince minutos. Lee los pasajes, trabaja la lección y responde unas preguntas. Inicia sesión con tu cuenta de Open Word Bible para guardar tu progreso y recibir un certificado al terminar.
+"""
+
+[[lessons]]
+slug = "assurance"
+title = "Seguro de tu salvación"
+summary = "Cómo puedes saber que perteneces a Dios, en los días buenos y en los malos."
+minutes = 12
+passages = ["1JN.5.11-13", "JHN.10.27-29", "ROM.8.1"]
+body = """
+## ¿De verdad puedo saberlo?
+
+Muchos nuevos cristianos se preguntan: «¿De verdad soy salvo? ¿Y si no me siento distinto?». Los sentimientos van y vienen. Dios quiere que te apoyes en algo más firme.
+
+Juan escribió su primera carta justo por esto: «Les he escrito estas cosas para que sepan que tienen vida eterna, ustedes que creen en el nombre del Hijo de Dios» ([1 Juan 5:13](owb:1JN.5.13)). No para que lo esperen. No para que lo adivinen. Para que lo sepan.
+
+## Apoyado en la promesa de Dios
+
+Tu seguridad descansa en lo que Dios ha hecho y prometido, no en lo bien que te va. «Todo el que tiene al Hijo tiene la vida» ([1 Juan 5:12](owb:1JN.5.12)). Si has confiado en Jesús, Le tienes a Él, y tienes vida.
+
+Jesús dijo de Sus ovejas: «Yo les doy vida eterna, y nunca perecerán. Nadie las arrebatará de Mi mano» ([Juan 10:28](owb:JHN.10.28)). Él te sostiene; no dependes solo de que tú te sostengas de Él.
+
+## Cuando fallas
+
+Vas a seguir pecando. Eso no anula tu salvación. «Así pues, los que están en Cristo Jesús ya no enfrentan ninguna sentencia de condenación» ([Romanos 8:1](owb:ROM.8.1)). Cuando falles, confiésalo a Dios y recibe Su perdón: «Si confesamos nuestros pecados, Él es fiel y justo: nos perdonará los pecados» ([1 Juan 1:9](owb:1JN.1.9)).
+
+## Señales de vida nueva
+
+La Biblia también dice que la fe verdadera se muestra con el tiempo: un amor nuevo por Dios y por los demás, un rechazo nuevo al pecado, un deseo de obedecer. Esas cosas no te salvan, pero son como el fruto de un árbol que muestra que está vivo.
+
+**Esta semana:** copia 1 Juan 5:11-13 y ponlo donde lo veas.
+
+Lee también: [¿Cómo puedo estar seguro de que Dios me ha aceptado?](/questions/assurance/)
+"""
+
+[[lessons.questions]]
+prompt = "Según 1 Juan 5:13, ¿por qué escribió Juan su primera carta?"
+choices = ["Para que los creyentes sepan que tienen vida eterna", "Para que los creyentes duden siempre", "Para dar reglas con las que ganarse la salvación"]
+answer = 0
+explanation = "Juan quería que los creyentes lo supieran con seguridad, no solo que lo esperaran."
+
+[[lessons.questions]]
+prompt = "¿En qué descansa tu seguridad?"
+choices = ["En cómo te sientes cada día", "En la promesa de Dios y en lo que Jesús ha hecho", "En lo pocos que sean tus pecados"]
+answer = 1
+explanation = "La seguridad descansa en la promesa de Dios, no en sentimientos cambiantes ni en tu rendimiento."
+
+[[lessons.questions]]
+prompt = "¿Qué debes hacer cuando pecas siendo cristiano?"
+choices = ["Suponer que ya no eres salvo", "Confesarlo a Dios y recibir Su perdón", "Ocultárselo a Dios"]
+answer = 1
+explanation = "1 Juan 1:9 promete que Dios perdona a quienes confiesan."
+
+[[lessons]]
+slug = "prayer"
+title = "Hablar con Dios"
+summary = "Orar es sencillamente hablar con tu Padre."
+minutes = 10
+passages = ["MAT.6.6-13", "PHP.4.6-7", "MRK.1.35"]
+body = """
+## Tu Padre te escucha
+
+La oración no es una actuación ni una fórmula. Es hablar con Dios, que por medio de Jesús se ha convertido en tu Padre. Jesús dijo: «cuando ores, entra en un cuarto interior, cierra la puerta y ora a tu Padre, que está allí en lo escondido» ([Mateo 6:6](owb:MAT.6.6)). A Dios no Le impresionan las palabras largas o elegantes. «Su Padre ya sabe lo que necesitan antes de que Le pidan nada» ([Mateo 6:8](owb:MAT.6.8)).
+
+## Sobre qué orar
+
+Sobre cualquier cosa. «No se angustien por nada. Al contrario, en todo, con oración y súplica y con acción de gracias, presenten sus peticiones a Dios» ([Filipenses 4:6](owb:PHP.4.6)). Cosas grandes y pequeñas. Gratitud, confesión, necesidades, otras personas.
+
+Un patrón sencillo para empezar:
+
+- **Gracias:** agradece a Dios algo concreto.
+- **Perdón:** pide perdón por lo que has hecho mal.
+- **Por favor:** pide lo que tú y otros necesitan.
+
+Jesús también dio a Sus discípulos una oración modelo, el Padrenuestro. Muchos cristianos la oran cada día.
+
+## Haz un hábito
+
+Hasta Jesús apartaba tiempo para orar: «Mucho antes del amanecer, se levantó y salió. Se fue a un lugar solitario y allí estuvo orando» ([Marcos 1:35](owb:MRK.1.35)). Busca un momento y un lugar que te funcionen: al despertar, de camino al trabajo, antes de dormir. Empieza con cinco minutos.
+
+**Esta semana:** ora cinco minutos cada día usando gracias, perdón, por favor.
+
+Lee también: [Si Dios lo sabe todo, ¿para qué orar?](/questions/why-pray/) y el curso [Cómo orar](/courses/how-to-pray/)
+"""
+
+[[lessons.questions]]
+prompt = "¿Qué es, en el fondo, la oración?"
+choices = ["Una actuación para otras personas", "Hablar con Dios como tu Padre", "Decir las palabras correctas para conseguir resultados"]
+answer = 1
+explanation = "Jesús enseñó a Sus seguidores a orar a su Padre en lo escondido, con sencillez y sinceridad."
+
+[[lessons.questions]]
+prompt = "¿Sobre qué dice Filipenses 4:6 que podemos orar?"
+choices = ["Solo sobre problemas grandes", "Sobre todo", "Solo sobre asuntos espirituales"]
+answer = 1
+explanation = "En todo, presenten sus peticiones a Dios con acción de gracias."
+
+[[lessons.questions]]
+prompt = "¿Qué patrón sencillo propone esta lección?"
+choices = ["Gracias, perdón, por favor", "Pedir, pedir, pedir", "Solo dar gracias"]
+answer = 0
+explanation = "Dar gracias, confesar y pedir es una manera sencilla de empezar."
+
+[[lessons]]
+slug = "the-bible"
+title = "Leer la palabra de Dios"
+summary = "Por qué importa la Biblia y cómo empezar a leerla."
+minutes = 12
+passages = ["2TI.3.16-17", "PSA.119.105", "JAS.1.22"]
+body = """
+## Dios habla
+
+Si la oración es cómo hablamos con Dios, la Biblia es cómo Dios nos habla a nosotros. «Toda la Escritura es soplada por Dios y es útil para enseñar, para reprender, para corregir y para educar en la justicia» ([2 Timoteo 3:16](owb:2TI.3.16)). No es solo un libro sobre Dios. Es Su palabra.
+
+«Tu palabra es una lámpara que guía mis pies y una luz para el camino que recorro» ([Salmo 119:105](owb:PSA.119.105)). Nos muestra quién es Dios, quiénes somos nosotros y cómo vivir.
+
+## Por dónde empezar
+
+La Biblia es una biblioteca de 66 libros, y no hace falta empezar por la primera página. Un buen lugar para empezar es uno de los Evangelios. Marcos es corto y ágil. Juan se escribió «para que ustedes crean que Jesús es el Cristo, el Hijo de Dios» ([Juan 20:31](owb:JHN.20.31)).
+
+Lee un pasaje corto, quizá un capítulo, cada día.
+
+## Cómo leer
+
+Hazte tres preguntas sencillas:
+
+1. **¿Qué dice?** Léelo despacio. ¿Quién, qué, dónde?
+2. **¿Qué significa?** ¿Qué muestra de Dios, de Jesús, de las personas?
+3. **¿Qué voy a hacer?** «Sean personas que ponen por obra la palabra, no solo que la oyen» ([Santiago 1:22](owb:JAS.1.22)).
+
+Luego convierte lo que leíste en oración.
+
+**Esta semana:** empieza a leer el Evangelio de Marcos, un capítulo al día, con las tres preguntas.
+
+Lee también: [¿Cómo debo leer la Biblia?](/questions/how-to-read-the-bible/) y el curso [Cómo leer la Biblia](/courses/how-to-read-the-bible/)
+"""
+
+[[lessons.questions]]
+prompt = "Según 2 Timoteo 3:16, ¿de dónde viene la Escritura?"
+choices = ["Solo de ideas humanas", "Es soplada por Dios", "De leyendas antiguas"]
+answer = 1
+explanation = "La Escritura es soplada por Dios y útil para enseñar y educar."
+
+[[lessons.questions]]
+prompt = "¿Por dónde es bueno que empiece a leer un nuevo cristiano?"
+choices = ["Por uno de los Evangelios, como Marcos o Juan", "Por Levítico", "Solo por el último libro"]
+answer = 0
+explanation = "Los Evangelios te presentan directamente a Jesús."
+
+[[lessons.questions]]
+prompt = "¿Cuál es la tercera pregunta al leer?"
+choices = ["¿Cuánto mide?", "¿Qué voy a hacer?", "¿Quién lo tradujo?"]
+answer = 1
+explanation = "Santiago 1:22 nos llama a poner por obra la palabra, no solo a oírla."
+
+[[lessons]]
+slug = "church"
+title = "Perteneces a una familia"
+summary = "Por qué seguir a Jesús nunca es un viaje en solitario."
+minutes = 10
+passages = ["ACT.2.42-47", "HEB.10.24-25", "1CO.12.27"]
+body = """
+## Nacido en una familia
+
+Cuando confías en Jesús, Dios se convierte en tu Padre, y eso significa que los demás cristianos se convierten en tus hermanos y hermanas. La iglesia no es un edificio ni un club. Es la familia de Dios y el cuerpo de Cristo: «Ustedes son el cuerpo de Cristo, y cada uno de ustedes es una de sus partes» ([1 Corintios 12:27](owb:1CO.12.27)).
+
+## ¿Por qué reunirse?
+
+Los primeros cristianos «se dedicaban por completo a la enseñanza de los apóstoles y a la vida en común, a partir el pan y a las oraciones» ([Hechos 2:42](owb:ACT.2.42)). Aprendían juntos, comían juntos, oraban juntos y se cuidaban unos a otros.
+
+Nosotros también lo necesitamos. «No nos apartemos de nuestras propias reuniones, como algunos se han acostumbrado a hacer; sigamos más bien dándonos ánimo» ([Hebreos 10:25](owb:HEB.10.25)). Un carbón sacado del fuego pronto se enfría.
+
+## Encontrar una iglesia
+
+Busca una iglesia donde:
+
+- se enseñe fielmente la Biblia y Jesús esté en el centro,
+- el evangelio de la gracia esté claro,
+- la gente se cuide entre sí y cuide de sus vecinos.
+
+Ninguna iglesia es perfecta, porque está llena de pecadores perdonados. Ve con regularidad, conoce a la gente y busca un grupo pequeño donde puedan conocerte.
+
+**Esta semana:** si todavía no perteneces a una iglesia, visita una. Si ya perteneces, invita a alguien a tomar un café después del culto.
+
+Lee también: [¿Por qué ir a la iglesia?](/questions/why-church/)
+"""
+
+[[lessons.questions]]
+prompt = "Según 1 Corintios 12:27, ¿qué es la iglesia?"
+choices = ["Un edificio", "El cuerpo de Cristo, y cada creyente es una de sus partes", "Un club para gente buena"]
+answer = 1
+explanation = "Cada creyente forma parte del cuerpo de Cristo."
+
+[[lessons.questions]]
+prompt = "¿A qué se dedicaban los primeros cristianos?"
+choices = ["A la enseñanza, la vida en común, partir el pan y la oración", "Solo a los cultos del domingo", "A evitarse unos a otros"]
+answer = 0
+explanation = "Hechos 2:42 enumera estas cuatro marcas de la iglesia primitiva."
+
+[[lessons.questions]]
+prompt = "¿Qué debes buscar en una iglesia?"
+choices = ["Gente perfecta", "Enseñanza fiel de la Biblia, un evangelio claro y cuidado real", "El edificio más grande"]
+answer = 1
+explanation = "Ninguna iglesia es perfecta, pero estas marcas son las que más importan."
+
+[[lessons]]
+slug = "baptism"
+title = "El bautismo"
+summary = "Qué significa el bautismo y por qué Jesús lo manda."
+minutes = 10
+passages = ["MAT.28.19-20", "ACT.2.38-41", "ROM.6.3-4"]
+body = """
+## Jesús lo manda
+
+Antes de volver al cielo, Jesús dijo a Sus seguidores: «Así que vayan y hagan discípulos de todas las naciones: bautícenlos en el nombre del Padre y del Hijo y del Espíritu Santo» ([Mateo 28:19](owb:MAT.28.19)). El bautismo es uno de los primeros pasos de obediencia de un nuevo creyente.
+
+El día en que nació la iglesia, Pedro dijo a la multitud: «Arrepiéntanse, y bautícese cada uno de ustedes en el nombre de Jesucristo para que sus pecados sean perdonados» ([Hechos 2:38](owb:ACT.2.38)). Ese día se bautizaron unas tres mil personas.
+
+## Lo que significa
+
+El bautismo es una imagen de lo que te ha pasado en Cristo. «Así que, por medio del bautismo, fuimos sepultados con Él en la muerte, a fin de que, como Cristo fue resucitado de entre los muertos por la gloria del Padre, también nosotros vivamos una vida nueva» ([Romanos 6:4](owb:ROM.6.4)). Entrar en el agua es como ser sepultado con Jesús. Salir es como resucitar a una vida nueva.
+
+También es una señal pública. Le dices a tu iglesia, a tu familia y al mundo: ahora pertenezco a Jesús.
+
+## ¿Salva el bautismo?
+
+Los cristianos entienden el bautismo de maneras distintas, incluido si se bautiza a los bebés. Pero la Biblia es clara en que somos salvados por gracia, por medio de la fe en Jesús. El bautismo es la señal que Jesús dio de esa vida nueva, y Él pide a cada seguidor que lo reciba.
+
+## Tu siguiente paso
+
+Si has confiado en Jesús y no te has bautizado, habla con un pastor o un líder de tu iglesia.
+
+**Esta semana:** lee Romanos 6:1-11 y pregunta en tu iglesia sobre el bautismo.
+
+Lee también: [¿Qué es el bautismo y por qué importa?](/questions/baptism/)
+"""
+
+[[lessons.questions]]
+prompt = "¿Quién mandó a Sus seguidores bautizar?"
+choices = ["Jesús", "Moisés", "El emperador romano"]
+answer = 0
+explanation = "Jesús mandó bautizar en Mateo 28:19."
+
+[[lessons.questions]]
+prompt = "Según Romanos 6:4, ¿qué representa el bautismo?"
+choices = ["Lavarse la suciedad", "Ser sepultado y resucitado con Cristo a una vida nueva", "Entrar en un club"]
+answer = 1
+explanation = "El bautismo representa morir y resucitar con Jesús."
+
+[[lessons.questions]]
+prompt = "¿Cómo somos salvados?"
+choices = ["Por gracia, por medio de la fe en Jesús", "Solo por el agua del bautismo", "Por ir a la iglesia"]
+answer = 0
+explanation = "La salvación es un regalo de Dios que se recibe por la fe. El bautismo es la señal que Jesús dio de ella."
+
+[[lessons]]
+slug = "telling-others"
+title = "Hablar de Jesús a otros"
+summary = "Contar lo que Jesús ha hecho por ti, empezando por la gente que conoces."
+minutes = 12
+passages = ["MRK.5.18-20", "ACT.1.8", "1PE.3.15"]
+body = """
+## Vete a casa y cuéntalo
+
+Una vez Jesús liberó a un hombre de una terrible oscuridad espiritual. El hombre quería seguir a Jesús, pero Jesús le dijo: «Vete a tu casa, con tu gente, y cuéntales todo lo que el Señor ha hecho por ti y la misericordia que ha tenido contigo» ([Marcos 5:19](owb:MRK.5.19)).
+
+Ahí empieza hablar de Jesús a otros. No necesitas un título en teología. Necesitas saber lo que Jesús ha hecho por ti.
+
+## No con tus propias fuerzas
+
+Jesús prometió: «cuando el Espíritu Santo venga sobre ustedes, recibirán poder, y darán testimonio de Mí» ([Hechos 1:8](owb:ACT.1.8)). Compartir tu fe no es algo que hagas solo. Dios va contigo, y es Él quien cambia los corazones.
+
+## Listo para responder
+
+Pedro escribió: «Estén siempre listos para defenderse ante cualquiera que les pregunte el motivo de la esperanza que tienen» ([1 Pedro 3:15](owb:1PE.3.15)), y añadió que debemos responder «con mansedumbre y con reverencia a Dios» ([1 Pedro 3:16](owb:1PE.3.16)).
+
+Tres pasos sencillos:
+
+1. **Ora** por dos o tres amigos por su nombre.
+2. **Prepara** una historia breve de cómo llegaste a Jesús.
+3. **Busca** momentos naturales para contarla, y para invitar a alguien a leer un Evangelio o a venir contigo a la iglesia.
+
+## Solo has empezado
+
+Esta es la última lección del curso, pero seguir a Jesús es un camino de toda la vida. Sigue orando, sigue leyendo, sigue reuniéndote con tu familia de la iglesia y sigue hablando de Él a otros.
+
+**Esta semana:** escribe los nombres de tres personas por las que orar, y ora por ellas cada día.
+
+Lee también: [Escribe tu historia de 3 minutos](/guides/write-your-3-minute-story/) y el curso [Comparte tu fe](/courses/sharing-your-faith/)
+"""
+
+[[lessons.questions]]
+prompt = "¿Qué le dijo Jesús al hombre que había liberado?"
+choices = ["Que lo guardara en secreto", "Que fuera a su casa y contara a su gente lo que el Señor había hecho por él", "Que primero fuera a estudiar"]
+answer = 1
+explanation = "Jesús le envió a casa a contárselo a su propia gente (Marcos 5:19)."
+
+[[lessons.questions]]
+prompt = "¿De dónde viene el poder para dar testimonio?"
+choices = ["De nuestra inteligencia", "Del Espíritu Santo", "De memorizar argumentos"]
+answer = 1
+explanation = "Jesús prometió poder del Espíritu Santo para ser Sus testigos (Hechos 1:8)."
+
+[[lessons.questions]]
+prompt = "¿Cómo debemos responder a quienes preguntan por nuestra esperanza?"
+choices = ["Con enojo", "Con mansedumbre y con reverencia a Dios", "Evitando la pregunta"]
+answer = 1
+explanation = "1 Pedro 3:15-16 nos llama a estar listos para responder, con mansedumbre y reverencia."

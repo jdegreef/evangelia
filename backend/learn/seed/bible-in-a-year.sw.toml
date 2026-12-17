@@ -1,0 +1,1836 @@
+kind = "plan"
+slug = "bible-in-a-year"
+language = "sw"
+title = "Biblia kwa mwaka mmoja"
+summary = "Soma Biblia yote kwa siku 365: karibu sura tatu kwa siku kutoka Agano la Kale, pamoja na Agano Jipya na Zaburi."
+audience = "everyone"
+body = """
+Kila siku ina masomo mawili: sura chache kutoka Agano la Kale, kwa mpangilio kuanzia Mwanzo hadi Malaki, na sura moja kutoka Agano Jipya au Zaburi. Kwa mwaka mmoja utakuwa umesoma kila sura ya Biblia mara moja. Siku nyingi huchukua dakika 15 hadi 20.
+
+Ukikosa siku moja, usijaribu kufidia yote kwa mara moja. Endelea ulipo, au ruka moja kwa moja hadi siku ya leo. Lengo si kumaliza orodha, bali kumjua Mungu, anayesema kupitia neno lake. Kabla ya kusoma, mwombe akusaidie kuelewa; baadaye, zungumza naye kuhusu ulichosoma.
+"""
+
+[[days]]
+day = 1
+title = "Mwanzo 1–2 · Mathayo 1"
+passages = ["GEN.1", "GEN.2", "MAT.1"]
+
+[[days]]
+day = 2
+title = "Mwanzo 3–4 · Zaburi 1"
+passages = ["GEN.3", "GEN.4", "PSA.1"]
+
+[[days]]
+day = 3
+title = "Mwanzo 5–6 · Mathayo 2"
+passages = ["GEN.5", "GEN.6", "MAT.2"]
+
+[[days]]
+day = 4
+title = "Mwanzo 7–8 · Mathayo 3"
+passages = ["GEN.7", "GEN.8", "MAT.3"]
+
+[[days]]
+day = 5
+title = "Mwanzo 9–10 · Zaburi 2"
+passages = ["GEN.9", "GEN.10", "PSA.2"]
+
+[[days]]
+day = 6
+title = "Mwanzo 11–12 · Mathayo 4"
+passages = ["GEN.11", "GEN.12", "MAT.4"]
+
+[[days]]
+day = 7
+title = "Mwanzo 13–14 · Zaburi 3"
+passages = ["GEN.13", "GEN.14", "PSA.3"]
+
+[[days]]
+day = 8
+title = "Mwanzo 15–17 · Mathayo 5"
+passages = ["GEN.15", "GEN.16", "GEN.17", "MAT.5"]
+
+[[days]]
+day = 9
+title = "Mwanzo 18–19 · Mathayo 6 · Zaburi 4"
+passages = ["GEN.18", "GEN.19", "MAT.6", "PSA.4"]
+
+[[days]]
+day = 10
+title = "Mwanzo 20–21 · Mathayo 7"
+passages = ["GEN.20", "GEN.21", "MAT.7"]
+
+[[days]]
+day = 11
+title = "Mwanzo 22–23 · Mathayo 8"
+passages = ["GEN.22", "GEN.23", "MAT.8"]
+
+[[days]]
+day = 12
+title = "Mwanzo 24–25 · Zaburi 5"
+passages = ["GEN.24", "GEN.25", "PSA.5"]
+
+[[days]]
+day = 13
+title = "Mwanzo 26–27 · Mathayo 9"
+passages = ["GEN.26", "GEN.27", "MAT.9"]
+
+[[days]]
+day = 14
+title = "Mwanzo 28–29 · Mathayo 10"
+passages = ["GEN.28", "GEN.29", "MAT.10"]
+
+[[days]]
+day = 15
+title = "Mwanzo 30–32 · Zaburi 6"
+passages = ["GEN.30", "GEN.31", "GEN.32", "PSA.6"]
+
+[[days]]
+day = 16
+title = "Mwanzo 33–34 · Mathayo 11"
+passages = ["GEN.33", "GEN.34", "MAT.11"]
+
+[[days]]
+day = 17
+title = "Mwanzo 35–36 · Zaburi 7 · Mathayo 12"
+passages = ["GEN.35", "GEN.36", "PSA.7", "MAT.12"]
+
+[[days]]
+day = 18
+title = "Mwanzo 37–38 · Mathayo 13"
+passages = ["GEN.37", "GEN.38", "MAT.13"]
+
+[[days]]
+day = 19
+title = "Mwanzo 39–40 · Zaburi 8"
+passages = ["GEN.39", "GEN.40", "PSA.8"]
+
+[[days]]
+day = 20
+title = "Mwanzo 41–42 · Mathayo 14"
+passages = ["GEN.41", "GEN.42", "MAT.14"]
+
+[[days]]
+day = 21
+title = "Mwanzo 43–44 · Mathayo 15"
+passages = ["GEN.43", "GEN.44", "MAT.15"]
+
+[[days]]
+day = 22
+title = "Mwanzo 45–46 · Zaburi 9"
+passages = ["GEN.45", "GEN.46", "PSA.9"]
+
+[[days]]
+day = 23
+title = "Mwanzo 47–49 · Mathayo 16"
+passages = ["GEN.47", "GEN.48", "GEN.49", "MAT.16"]
+
+[[days]]
+day = 24
+title = "Mwanzo 50 · Kutoka 1 · Zaburi 10"
+passages = ["GEN.50", "EXO.1", "PSA.10"]
+
+[[days]]
+day = 25
+title = "Kutoka 2–3 · Mathayo 17–18"
+passages = ["EXO.2", "EXO.3", "MAT.17", "MAT.18"]
+
+[[days]]
+day = 26
+title = "Kutoka 4–5 · Zaburi 11"
+passages = ["EXO.4", "EXO.5", "PSA.11"]
+
+[[days]]
+day = 27
+title = "Kutoka 6–7 · Mathayo 19"
+passages = ["EXO.6", "EXO.7", "MAT.19"]
+
+[[days]]
+day = 28
+title = "Kutoka 8–9 · Mathayo 20"
+passages = ["EXO.8", "EXO.9", "MAT.20"]
+
+[[days]]
+day = 29
+title = "Kutoka 10–11 · Zaburi 12"
+passages = ["EXO.10", "EXO.11", "PSA.12"]
+
+[[days]]
+day = 30
+title = "Kutoka 12–14 · Mathayo 21"
+passages = ["EXO.12", "EXO.13", "EXO.14", "MAT.21"]
+
+[[days]]
+day = 31
+title = "Kutoka 15–16 · Mathayo 22"
+passages = ["EXO.15", "EXO.16", "MAT.22"]
+
+[[days]]
+day = 32
+title = "Kutoka 17–18 · Zaburi 13"
+passages = ["EXO.17", "EXO.18", "PSA.13"]
+
+[[days]]
+day = 33
+title = "Kutoka 19–20 · Mathayo 23 · Zaburi 14"
+passages = ["EXO.19", "EXO.20", "MAT.23", "PSA.14"]
+
+[[days]]
+day = 34
+title = "Kutoka 21–22 · Mathayo 24"
+passages = ["EXO.21", "EXO.22", "MAT.24"]
+
+[[days]]
+day = 35
+title = "Kutoka 23–24 · Mathayo 25"
+passages = ["EXO.23", "EXO.24", "MAT.25"]
+
+[[days]]
+day = 36
+title = "Kutoka 25–26 · Zaburi 15"
+passages = ["EXO.25", "EXO.26", "PSA.15"]
+
+[[days]]
+day = 37
+title = "Kutoka 27–28 · Mathayo 26"
+passages = ["EXO.27", "EXO.28", "MAT.26"]
+
+[[days]]
+day = 38
+title = "Kutoka 29–31 · Mathayo 27"
+passages = ["EXO.29", "EXO.30", "EXO.31", "MAT.27"]
+
+[[days]]
+day = 39
+title = "Kutoka 32–33 · Zaburi 16"
+passages = ["EXO.32", "EXO.33", "PSA.16"]
+
+[[days]]
+day = 40
+title = "Kutoka 34–35 · Mathayo 28"
+passages = ["EXO.34", "EXO.35", "MAT.28"]
+
+[[days]]
+day = 41
+title = "Kutoka 36–37 · Marko 1 · Zaburi 17"
+passages = ["EXO.36", "EXO.37", "MRK.1", "PSA.17"]
+
+[[days]]
+day = 42
+title = "Kutoka 38–39 · Marko 2"
+passages = ["EXO.38", "EXO.39", "MRK.2"]
+
+[[days]]
+day = 43
+title = "Kutoka 40 · Mambo ya Walawi 1 · Zaburi 18"
+passages = ["EXO.40", "LEV.1", "PSA.18"]
+
+[[days]]
+day = 44
+title = "Mambo ya Walawi 2–3 · Marko 3"
+passages = ["LEV.2", "LEV.3", "MRK.3"]
+
+[[days]]
+day = 45
+title = "Mambo ya Walawi 4–6 · Marko 4"
+passages = ["LEV.4", "LEV.5", "LEV.6", "MRK.4"]
+
+[[days]]
+day = 46
+title = "Mambo ya Walawi 7–8 · Zaburi 19"
+passages = ["LEV.7", "LEV.8", "PSA.19"]
+
+[[days]]
+day = 47
+title = "Mambo ya Walawi 9–10 · Marko 5"
+passages = ["LEV.9", "LEV.10", "MRK.5"]
+
+[[days]]
+day = 48
+title = "Mambo ya Walawi 11–12 · Marko 6"
+passages = ["LEV.11", "LEV.12", "MRK.6"]
+
+[[days]]
+day = 49
+title = "Mambo ya Walawi 13–14 · Zaburi 20 · Marko 7"
+passages = ["LEV.13", "LEV.14", "PSA.20", "MRK.7"]
+
+[[days]]
+day = 50
+title = "Mambo ya Walawi 15–16 · Marko 8"
+passages = ["LEV.15", "LEV.16", "MRK.8"]
+
+[[days]]
+day = 51
+title = "Mambo ya Walawi 17–18 · Zaburi 21"
+passages = ["LEV.17", "LEV.18", "PSA.21"]
+
+[[days]]
+day = 52
+title = "Mambo ya Walawi 19–20 · Marko 9"
+passages = ["LEV.19", "LEV.20", "MRK.9"]
+
+[[days]]
+day = 53
+title = "Mambo ya Walawi 21–23 · Zaburi 22"
+passages = ["LEV.21", "LEV.22", "LEV.23", "PSA.22"]
+
+[[days]]
+day = 54
+title = "Mambo ya Walawi 24–25 · Marko 10"
+passages = ["LEV.24", "LEV.25", "MRK.10"]
+
+[[days]]
+day = 55
+title = "Mambo ya Walawi 26–27 · Marko 11"
+passages = ["LEV.26", "LEV.27", "MRK.11"]
+
+[[days]]
+day = 56
+title = "Hesabu 1–2 · Zaburi 23"
+passages = ["NUM.1", "NUM.2", "PSA.23"]
+
+[[days]]
+day = 57
+title = "Hesabu 3–4 · Marko 12–13"
+passages = ["NUM.3", "NUM.4", "MRK.12", "MRK.13"]
+
+[[days]]
+day = 58
+title = "Hesabu 5–6 · Zaburi 24"
+passages = ["NUM.5", "NUM.6", "PSA.24"]
+
+[[days]]
+day = 59
+title = "Hesabu 7–8 · Marko 14"
+passages = ["NUM.7", "NUM.8", "MRK.14"]
+
+[[days]]
+day = 60
+title = "Hesabu 9–11 · Zaburi 25"
+passages = ["NUM.9", "NUM.10", "NUM.11", "PSA.25"]
+
+[[days]]
+day = 61
+title = "Hesabu 12–13 · Marko 15"
+passages = ["NUM.12", "NUM.13", "MRK.15"]
+
+[[days]]
+day = 62
+title = "Hesabu 14–15 · Marko 16"
+passages = ["NUM.14", "NUM.15", "MRK.16"]
+
+[[days]]
+day = 63
+title = "Hesabu 16–17 · Zaburi 26"
+passages = ["NUM.16", "NUM.17", "PSA.26"]
+
+[[days]]
+day = 64
+title = "Hesabu 18–19 · Luka 1"
+passages = ["NUM.18", "NUM.19", "LUK.1"]
+
+[[days]]
+day = 65
+title = "Hesabu 20–21 · Luka 2 · Zaburi 27"
+passages = ["NUM.20", "NUM.21", "LUK.2", "PSA.27"]
+
+[[days]]
+day = 66
+title = "Hesabu 22–23 · Luka 3"
+passages = ["NUM.22", "NUM.23", "LUK.3"]
+
+[[days]]
+day = 67
+title = "Hesabu 24–25 · Luka 4"
+passages = ["NUM.24", "NUM.25", "LUK.4"]
+
+[[days]]
+day = 68
+title = "Hesabu 26–28 · Zaburi 28"
+passages = ["NUM.26", "NUM.27", "NUM.28", "PSA.28"]
+
+[[days]]
+day = 69
+title = "Hesabu 29–30 · Luka 5"
+passages = ["NUM.29", "NUM.30", "LUK.5"]
+
+[[days]]
+day = 70
+title = "Hesabu 31–32 · Zaburi 29"
+passages = ["NUM.31", "NUM.32", "PSA.29"]
+
+[[days]]
+day = 71
+title = "Hesabu 33–34 · Luka 6"
+passages = ["NUM.33", "NUM.34", "LUK.6"]
+
+[[days]]
+day = 72
+title = "Hesabu 35–36 · Luka 7"
+passages = ["NUM.35", "NUM.36", "LUK.7"]
+
+[[days]]
+day = 73
+title = "Kumbukumbu la Torati 1–2 · Zaburi 30 · Luka 8"
+passages = ["DEU.1", "DEU.2", "PSA.30", "LUK.8"]
+
+[[days]]
+day = 74
+title = "Kumbukumbu la Torati 3–4 · Luka 9"
+passages = ["DEU.3", "DEU.4", "LUK.9"]
+
+[[days]]
+day = 75
+title = "Kumbukumbu la Torati 5–7 · Zaburi 31"
+passages = ["DEU.5", "DEU.6", "DEU.7", "PSA.31"]
+
+[[days]]
+day = 76
+title = "Kumbukumbu la Torati 8–9 · Luka 10"
+passages = ["DEU.8", "DEU.9", "LUK.10"]
+
+[[days]]
+day = 77
+title = "Kumbukumbu la Torati 10–11 · Luka 11"
+passages = ["DEU.10", "DEU.11", "LUK.11"]
+
+[[days]]
+day = 78
+title = "Kumbukumbu la Torati 12–13 · Zaburi 32"
+passages = ["DEU.12", "DEU.13", "PSA.32"]
+
+[[days]]
+day = 79
+title = "Kumbukumbu la Torati 14–15 · Luka 12"
+passages = ["DEU.14", "DEU.15", "LUK.12"]
+
+[[days]]
+day = 80
+title = "Kumbukumbu la Torati 16–17 · Zaburi 33"
+passages = ["DEU.16", "DEU.17", "PSA.33"]
+
+[[days]]
+day = 81
+title = "Kumbukumbu la Torati 18–19 · Luka 13"
+passages = ["DEU.18", "DEU.19", "LUK.13"]
+
+[[days]]
+day = 82
+title = "Kumbukumbu la Torati 20–22 · Luka 14 · Zaburi 34"
+passages = ["DEU.20", "DEU.21", "DEU.22", "LUK.14", "PSA.34"]
+
+[[days]]
+day = 83
+title = "Kumbukumbu la Torati 23–24 · Luka 15"
+passages = ["DEU.23", "DEU.24", "LUK.15"]
+
+[[days]]
+day = 84
+title = "Kumbukumbu la Torati 25–26 · Luka 16"
+passages = ["DEU.25", "DEU.26", "LUK.16"]
+
+[[days]]
+day = 85
+title = "Kumbukumbu la Torati 27–28 · Zaburi 35"
+passages = ["DEU.27", "DEU.28", "PSA.35"]
+
+[[days]]
+day = 86
+title = "Kumbukumbu la Torati 29–30 · Luka 17"
+passages = ["DEU.29", "DEU.30", "LUK.17"]
+
+[[days]]
+day = 87
+title = "Kumbukumbu la Torati 31–32 · Luka 18"
+passages = ["DEU.31", "DEU.32", "LUK.18"]
+
+[[days]]
+day = 88
+title = "Kumbukumbu la Torati 33–34 · Zaburi 36"
+passages = ["DEU.33", "DEU.34", "PSA.36"]
+
+[[days]]
+day = 89
+title = "Yoshua 1–2 · Luka 19"
+passages = ["JOS.1", "JOS.2", "LUK.19"]
+
+[[days]]
+day = 90
+title = "Yoshua 3–5 · Zaburi 37 · Luka 20"
+passages = ["JOS.3", "JOS.4", "JOS.5", "PSA.37", "LUK.20"]
+
+[[days]]
+day = 91
+title = "Yoshua 6–7 · Luka 21"
+passages = ["JOS.6", "JOS.7", "LUK.21"]
+
+[[days]]
+day = 92
+title = "Yoshua 8–9 · Zaburi 38"
+passages = ["JOS.8", "JOS.9", "PSA.38"]
+
+[[days]]
+day = 93
+title = "Yoshua 10–11 · Luka 22"
+passages = ["JOS.10", "JOS.11", "LUK.22"]
+
+[[days]]
+day = 94
+title = "Yoshua 12–13 · Luka 23"
+passages = ["JOS.12", "JOS.13", "LUK.23"]
+
+[[days]]
+day = 95
+title = "Yoshua 14–15 · Zaburi 39"
+passages = ["JOS.14", "JOS.15", "PSA.39"]
+
+[[days]]
+day = 96
+title = "Yoshua 16–17 · Luka 24"
+passages = ["JOS.16", "JOS.17", "LUK.24"]
+
+[[days]]
+day = 97
+title = "Yoshua 18–20 · Zaburi 40"
+passages = ["JOS.18", "JOS.19", "JOS.20", "PSA.40"]
+
+[[days]]
+day = 98
+title = "Yoshua 21–22 · Yohana 1–2"
+passages = ["JOS.21", "JOS.22", "JHN.1", "JHN.2"]
+
+[[days]]
+day = 99
+title = "Yoshua 23–24 · Zaburi 41"
+passages = ["JOS.23", "JOS.24", "PSA.41"]
+
+[[days]]
+day = 100
+title = "Waamuzi 1–2 · Yohana 3"
+passages = ["JDG.1", "JDG.2", "JHN.3"]
+
+[[days]]
+day = 101
+title = "Waamuzi 3–4 · Yohana 4"
+passages = ["JDG.3", "JDG.4", "JHN.4"]
+
+[[days]]
+day = 102
+title = "Waamuzi 5–6 · Zaburi 42"
+passages = ["JDG.5", "JDG.6", "PSA.42"]
+
+[[days]]
+day = 103
+title = "Waamuzi 7–8 · Yohana 5"
+passages = ["JDG.7", "JDG.8", "JHN.5"]
+
+[[days]]
+day = 104
+title = "Waamuzi 9–10 · Yohana 6"
+passages = ["JDG.9", "JDG.10", "JHN.6"]
+
+[[days]]
+day = 105
+title = "Waamuzi 11–13 · Zaburi 43"
+passages = ["JDG.11", "JDG.12", "JDG.13", "PSA.43"]
+
+[[days]]
+day = 106
+title = "Waamuzi 14–15 · Yohana 7 · Zaburi 44"
+passages = ["JDG.14", "JDG.15", "JHN.7", "PSA.44"]
+
+[[days]]
+day = 107
+title = "Waamuzi 16–17 · Yohana 8"
+passages = ["JDG.16", "JDG.17", "JHN.8"]
+
+[[days]]
+day = 108
+title = "Waamuzi 18–19 · Yohana 9"
+passages = ["JDG.18", "JDG.19", "JHN.9"]
+
+[[days]]
+day = 109
+title = "Waamuzi 20–21 · Zaburi 45"
+passages = ["JDG.20", "JDG.21", "PSA.45"]
+
+[[days]]
+day = 110
+title = "Ruthu 1–2 · Yohana 10"
+passages = ["RUT.1", "RUT.2", "JHN.10"]
+
+[[days]]
+day = 111
+title = "Ruthu 3–4 · Yohana 11"
+passages = ["RUT.3", "RUT.4", "JHN.11"]
+
+[[days]]
+day = 112
+title = "1 Samweli 1–3 · Zaburi 46"
+passages = ["1SA.1", "1SA.2", "1SA.3", "PSA.46"]
+
+[[days]]
+day = 113
+title = "1 Samweli 4–5 · Yohana 12"
+passages = ["1SA.4", "1SA.5", "JHN.12"]
+
+[[days]]
+day = 114
+title = "1 Samweli 6–7 · Yohana 13 · Zaburi 47"
+passages = ["1SA.6", "1SA.7", "JHN.13", "PSA.47"]
+
+[[days]]
+day = 115
+title = "1 Samweli 8–9 · Yohana 14"
+passages = ["1SA.8", "1SA.9", "JHN.14"]
+
+[[days]]
+day = 116
+title = "1 Samweli 10–11 · Zaburi 48"
+passages = ["1SA.10", "1SA.11", "PSA.48"]
+
+[[days]]
+day = 117
+title = "1 Samweli 12–13 · Yohana 15"
+passages = ["1SA.12", "1SA.13", "JHN.15"]
+
+[[days]]
+day = 118
+title = "1 Samweli 14–15 · Yohana 16"
+passages = ["1SA.14", "1SA.15", "JHN.16"]
+
+[[days]]
+day = 119
+title = "1 Samweli 16–17 · Zaburi 49"
+passages = ["1SA.16", "1SA.17", "PSA.49"]
+
+[[days]]
+day = 120
+title = "1 Samweli 18–20 · Yohana 17"
+passages = ["1SA.18", "1SA.19", "1SA.20", "JHN.17"]
+
+[[days]]
+day = 121
+title = "1 Samweli 21–22 · Yohana 18"
+passages = ["1SA.21", "1SA.22", "JHN.18"]
+
+[[days]]
+day = 122
+title = "1 Samweli 23–24 · Zaburi 50 · Yohana 19"
+passages = ["1SA.23", "1SA.24", "PSA.50", "JHN.19"]
+
+[[days]]
+day = 123
+title = "1 Samweli 25–26 · Yohana 20"
+passages = ["1SA.25", "1SA.26", "JHN.20"]
+
+[[days]]
+day = 124
+title = "1 Samweli 27–28 · Zaburi 51"
+passages = ["1SA.27", "1SA.28", "PSA.51"]
+
+[[days]]
+day = 125
+title = "1 Samweli 29–30 · Yohana 21"
+passages = ["1SA.29", "1SA.30", "JHN.21"]
+
+[[days]]
+day = 126
+title = "1 Samweli 31 · 2 Samweli 1 · Zaburi 52"
+passages = ["1SA.31", "2SA.1", "PSA.52"]
+
+[[days]]
+day = 127
+title = "2 Samweli 2–4 · Matendo 1"
+passages = ["2SA.2", "2SA.3", "2SA.4", "ACT.1"]
+
+[[days]]
+day = 128
+title = "2 Samweli 5–6 · Matendo 2"
+passages = ["2SA.5", "2SA.6", "ACT.2"]
+
+[[days]]
+day = 129
+title = "2 Samweli 7–8 · Zaburi 53"
+passages = ["2SA.7", "2SA.8", "PSA.53"]
+
+[[days]]
+day = 130
+title = "2 Samweli 9–10 · Matendo 3–4"
+passages = ["2SA.9", "2SA.10", "ACT.3", "ACT.4"]
+
+[[days]]
+day = 131
+title = "2 Samweli 11–12 · Zaburi 54"
+passages = ["2SA.11", "2SA.12", "PSA.54"]
+
+[[days]]
+day = 132
+title = "2 Samweli 13–14 · Matendo 5"
+passages = ["2SA.13", "2SA.14", "ACT.5"]
+
+[[days]]
+day = 133
+title = "2 Samweli 15–16 · Zaburi 55"
+passages = ["2SA.15", "2SA.16", "PSA.55"]
+
+[[days]]
+day = 134
+title = "2 Samweli 17–18 · Matendo 6"
+passages = ["2SA.17", "2SA.18", "ACT.6"]
+
+[[days]]
+day = 135
+title = "2 Samweli 19–21 · Matendo 7"
+passages = ["2SA.19", "2SA.20", "2SA.21", "ACT.7"]
+
+[[days]]
+day = 136
+title = "2 Samweli 22–23 · Zaburi 56"
+passages = ["2SA.22", "2SA.23", "PSA.56"]
+
+[[days]]
+day = 137
+title = "2 Samweli 24 · 1 Wafalme 1 · Matendo 8"
+passages = ["2SA.24", "1KI.1", "ACT.8"]
+
+[[days]]
+day = 138
+title = "1 Wafalme 2–3 · Matendo 9 · Zaburi 57"
+passages = ["1KI.2", "1KI.3", "ACT.9", "PSA.57"]
+
+[[days]]
+day = 139
+title = "1 Wafalme 4–5 · Matendo 10"
+passages = ["1KI.4", "1KI.5", "ACT.10"]
+
+[[days]]
+day = 140
+title = "1 Wafalme 6–7 · Matendo 11"
+passages = ["1KI.6", "1KI.7", "ACT.11"]
+
+[[days]]
+day = 141
+title = "1 Wafalme 8–9 · Zaburi 58"
+passages = ["1KI.8", "1KI.9", "PSA.58"]
+
+[[days]]
+day = 142
+title = "1 Wafalme 10–12 · Matendo 12"
+passages = ["1KI.10", "1KI.11", "1KI.12", "ACT.12"]
+
+[[days]]
+day = 143
+title = "1 Wafalme 13–14 · Zaburi 59"
+passages = ["1KI.13", "1KI.14", "PSA.59"]
+
+[[days]]
+day = 144
+title = "1 Wafalme 15–16 · Matendo 13"
+passages = ["1KI.15", "1KI.16", "ACT.13"]
+
+[[days]]
+day = 145
+title = "1 Wafalme 17–18 · Matendo 14"
+passages = ["1KI.17", "1KI.18", "ACT.14"]
+
+[[days]]
+day = 146
+title = "1 Wafalme 19–20 · Zaburi 60 · Matendo 15"
+passages = ["1KI.19", "1KI.20", "PSA.60", "ACT.15"]
+
+[[days]]
+day = 147
+title = "1 Wafalme 21–22 · Matendo 16"
+passages = ["1KI.21", "1KI.22", "ACT.16"]
+
+[[days]]
+day = 148
+title = "2 Wafalme 1–2 · Zaburi 61"
+passages = ["2KI.1", "2KI.2", "PSA.61"]
+
+[[days]]
+day = 149
+title = "2 Wafalme 3–5 · Matendo 17"
+passages = ["2KI.3", "2KI.4", "2KI.5", "ACT.17"]
+
+[[days]]
+day = 150
+title = "2 Wafalme 6–7 · Matendo 18"
+passages = ["2KI.6", "2KI.7", "ACT.18"]
+
+[[days]]
+day = 151
+title = "2 Wafalme 8–9 · Zaburi 62"
+passages = ["2KI.8", "2KI.9", "PSA.62"]
+
+[[days]]
+day = 152
+title = "2 Wafalme 10–11 · Matendo 19"
+passages = ["2KI.10", "2KI.11", "ACT.19"]
+
+[[days]]
+day = 153
+title = "2 Wafalme 12–13 · Zaburi 63"
+passages = ["2KI.12", "2KI.13", "PSA.63"]
+
+[[days]]
+day = 154
+title = "2 Wafalme 14–15 · Matendo 20"
+passages = ["2KI.14", "2KI.15", "ACT.20"]
+
+[[days]]
+day = 155
+title = "2 Wafalme 16–17 · Matendo 21 · Zaburi 64"
+passages = ["2KI.16", "2KI.17", "ACT.21", "PSA.64"]
+
+[[days]]
+day = 156
+title = "2 Wafalme 18–19 · Matendo 22"
+passages = ["2KI.18", "2KI.19", "ACT.22"]
+
+[[days]]
+day = 157
+title = "2 Wafalme 20–22 · Matendo 23"
+passages = ["2KI.20", "2KI.21", "2KI.22", "ACT.23"]
+
+[[days]]
+day = 158
+title = "2 Wafalme 23–24 · Zaburi 65"
+passages = ["2KI.23", "2KI.24", "PSA.65"]
+
+[[days]]
+day = 159
+title = "2 Wafalme 25 · 1 Mambo ya Nyakati 1 · Matendo 24"
+passages = ["2KI.25", "1CH.1", "ACT.24"]
+
+[[days]]
+day = 160
+title = "1 Mambo ya Nyakati 2–3 · Matendo 25"
+passages = ["1CH.2", "1CH.3", "ACT.25"]
+
+[[days]]
+day = 161
+title = "1 Mambo ya Nyakati 4–5 · Zaburi 66"
+passages = ["1CH.4", "1CH.5", "PSA.66"]
+
+[[days]]
+day = 162
+title = "1 Mambo ya Nyakati 6–7 · Matendo 26"
+passages = ["1CH.6", "1CH.7", "ACT.26"]
+
+[[days]]
+day = 163
+title = "1 Mambo ya Nyakati 8–9 · Zaburi 67 · Matendo 27"
+passages = ["1CH.8", "1CH.9", "PSA.67", "ACT.27"]
+
+[[days]]
+day = 164
+title = "1 Mambo ya Nyakati 10–12 · Matendo 28"
+passages = ["1CH.10", "1CH.11", "1CH.12", "ACT.28"]
+
+[[days]]
+day = 165
+title = "1 Mambo ya Nyakati 13–14 · Zaburi 68"
+passages = ["1CH.13", "1CH.14", "PSA.68"]
+
+[[days]]
+day = 166
+title = "1 Mambo ya Nyakati 15–16 · Warumi 1"
+passages = ["1CH.15", "1CH.16", "ROM.1"]
+
+[[days]]
+day = 167
+title = "1 Mambo ya Nyakati 17–18 · Warumi 2"
+passages = ["1CH.17", "1CH.18", "ROM.2"]
+
+[[days]]
+day = 168
+title = "1 Mambo ya Nyakati 19–20 · Zaburi 69"
+passages = ["1CH.19", "1CH.20", "PSA.69"]
+
+[[days]]
+day = 169
+title = "1 Mambo ya Nyakati 21–22 · Warumi 3"
+passages = ["1CH.21", "1CH.22", "ROM.3"]
+
+[[days]]
+day = 170
+title = "1 Mambo ya Nyakati 23–24 · Zaburi 70"
+passages = ["1CH.23", "1CH.24", "PSA.70"]
+
+[[days]]
+day = 171
+title = "1 Mambo ya Nyakati 25–26 · Warumi 4–5"
+passages = ["1CH.25", "1CH.26", "ROM.4", "ROM.5"]
+
+[[days]]
+day = 172
+title = "1 Mambo ya Nyakati 27–29 · Zaburi 71"
+passages = ["1CH.27", "1CH.28", "1CH.29", "PSA.71"]
+
+[[days]]
+day = 173
+title = "2 Mambo ya Nyakati 1–2 · Warumi 6"
+passages = ["2CH.1", "2CH.2", "ROM.6"]
+
+[[days]]
+day = 174
+title = "2 Mambo ya Nyakati 3–4 · Warumi 7"
+passages = ["2CH.3", "2CH.4", "ROM.7"]
+
+[[days]]
+day = 175
+title = "2 Mambo ya Nyakati 5–6 · Zaburi 72"
+passages = ["2CH.5", "2CH.6", "PSA.72"]
+
+[[days]]
+day = 176
+title = "2 Mambo ya Nyakati 7–8 · Warumi 8"
+passages = ["2CH.7", "2CH.8", "ROM.8"]
+
+[[days]]
+day = 177
+title = "2 Mambo ya Nyakati 9–10 · Warumi 9"
+passages = ["2CH.9", "2CH.10", "ROM.9"]
+
+[[days]]
+day = 178
+title = "2 Mambo ya Nyakati 11–12 · Zaburi 73"
+passages = ["2CH.11", "2CH.12", "PSA.73"]
+
+[[days]]
+day = 179
+title = "2 Mambo ya Nyakati 13–15 · Warumi 10 · Zaburi 74"
+passages = ["2CH.13", "2CH.14", "2CH.15", "ROM.10", "PSA.74"]
+
+[[days]]
+day = 180
+title = "2 Mambo ya Nyakati 16–17 · Warumi 11"
+passages = ["2CH.16", "2CH.17", "ROM.11"]
+
+[[days]]
+day = 181
+title = "2 Mambo ya Nyakati 18–19 · Warumi 12"
+passages = ["2CH.18", "2CH.19", "ROM.12"]
+
+[[days]]
+day = 182
+title = "2 Mambo ya Nyakati 20–21 · Zaburi 75"
+passages = ["2CH.20", "2CH.21", "PSA.75"]
+
+[[days]]
+day = 183
+title = "2 Mambo ya Nyakati 22–23 · Warumi 13"
+passages = ["2CH.22", "2CH.23", "ROM.13"]
+
+[[days]]
+day = 184
+title = "2 Mambo ya Nyakati 24–25 · Warumi 14"
+passages = ["2CH.24", "2CH.25", "ROM.14"]
+
+[[days]]
+day = 185
+title = "2 Mambo ya Nyakati 26–27 · Zaburi 76"
+passages = ["2CH.26", "2CH.27", "PSA.76"]
+
+[[days]]
+day = 186
+title = "2 Mambo ya Nyakati 28–29 · Warumi 15"
+passages = ["2CH.28", "2CH.29", "ROM.15"]
+
+[[days]]
+day = 187
+title = "2 Mambo ya Nyakati 30–32 · Warumi 16 · Zaburi 77"
+passages = ["2CH.30", "2CH.31", "2CH.32", "ROM.16", "PSA.77"]
+
+[[days]]
+day = 188
+title = "2 Mambo ya Nyakati 33–34 · 1 Wakorintho 1"
+passages = ["2CH.33", "2CH.34", "1CO.1"]
+
+[[days]]
+day = 189
+title = "2 Mambo ya Nyakati 35–36 · Zaburi 78"
+passages = ["2CH.35", "2CH.36", "PSA.78"]
+
+[[days]]
+day = 190
+title = "Ezra 1–2 · 1 Wakorintho 2"
+passages = ["EZR.1", "EZR.2", "1CO.2"]
+
+[[days]]
+day = 191
+title = "Ezra 3–4 · 1 Wakorintho 3"
+passages = ["EZR.3", "EZR.4", "1CO.3"]
+
+[[days]]
+day = 192
+title = "Ezra 5–6 · Zaburi 79"
+passages = ["EZR.5", "EZR.6", "PSA.79"]
+
+[[days]]
+day = 193
+title = "Ezra 7–8 · 1 Wakorintho 4"
+passages = ["EZR.7", "EZR.8", "1CO.4"]
+
+[[days]]
+day = 194
+title = "Ezra 9–10 · Nehemia 1 · 1 Wakorintho 5"
+passages = ["EZR.9", "EZR.10", "NEH.1", "1CO.5"]
+
+[[days]]
+day = 195
+title = "Nehemia 2–3 · Zaburi 80 · 1 Wakorintho 6"
+passages = ["NEH.2", "NEH.3", "PSA.80", "1CO.6"]
+
+[[days]]
+day = 196
+title = "Nehemia 4–5 · 1 Wakorintho 7"
+passages = ["NEH.4", "NEH.5", "1CO.7"]
+
+[[days]]
+day = 197
+title = "Nehemia 6–7 · Zaburi 81"
+passages = ["NEH.6", "NEH.7", "PSA.81"]
+
+[[days]]
+day = 198
+title = "Nehemia 8–9 · 1 Wakorintho 8"
+passages = ["NEH.8", "NEH.9", "1CO.8"]
+
+[[days]]
+day = 199
+title = "Nehemia 10–11 · Zaburi 82"
+passages = ["NEH.10", "NEH.11", "PSA.82"]
+
+[[days]]
+day = 200
+title = "Nehemia 12–13 · 1 Wakorintho 9"
+passages = ["NEH.12", "NEH.13", "1CO.9"]
+
+[[days]]
+day = 201
+title = "Esta 1–2 · 1 Wakorintho 10"
+passages = ["EST.1", "EST.2", "1CO.10"]
+
+[[days]]
+day = 202
+title = "Esta 3–5 · Zaburi 83"
+passages = ["EST.3", "EST.4", "EST.5", "PSA.83"]
+
+[[days]]
+day = 203
+title = "Esta 6–7 · 1 Wakorintho 11–12"
+passages = ["EST.6", "EST.7", "1CO.11", "1CO.12"]
+
+[[days]]
+day = 204
+title = "Esta 8–9 · Zaburi 84"
+passages = ["EST.8", "EST.9", "PSA.84"]
+
+[[days]]
+day = 205
+title = "Esta 10 · Ayubu 1 · 1 Wakorintho 13"
+passages = ["EST.10", "JOB.1", "1CO.13"]
+
+[[days]]
+day = 206
+title = "Ayubu 2–3 · Zaburi 85"
+passages = ["JOB.2", "JOB.3", "PSA.85"]
+
+[[days]]
+day = 207
+title = "Ayubu 4–5 · 1 Wakorintho 14"
+passages = ["JOB.4", "JOB.5", "1CO.14"]
+
+[[days]]
+day = 208
+title = "Ayubu 6–7 · 1 Wakorintho 15"
+passages = ["JOB.6", "JOB.7", "1CO.15"]
+
+[[days]]
+day = 209
+title = "Ayubu 8–10 · Zaburi 86"
+passages = ["JOB.8", "JOB.9", "JOB.10", "PSA.86"]
+
+[[days]]
+day = 210
+title = "Ayubu 11–12 · 1 Wakorintho 16"
+passages = ["JOB.11", "JOB.12", "1CO.16"]
+
+[[days]]
+day = 211
+title = "Ayubu 13–14 · 2 Wakorintho 1 · Zaburi 87"
+passages = ["JOB.13", "JOB.14", "2CO.1", "PSA.87"]
+
+[[days]]
+day = 212
+title = "Ayubu 15–16 · 2 Wakorintho 2"
+passages = ["JOB.15", "JOB.16", "2CO.2"]
+
+[[days]]
+day = 213
+title = "Ayubu 17–18 · 2 Wakorintho 3"
+passages = ["JOB.17", "JOB.18", "2CO.3"]
+
+[[days]]
+day = 214
+title = "Ayubu 19–20 · Zaburi 88"
+passages = ["JOB.19", "JOB.20", "PSA.88"]
+
+[[days]]
+day = 215
+title = "Ayubu 21–22 · 2 Wakorintho 4"
+passages = ["JOB.21", "JOB.22", "2CO.4"]
+
+[[days]]
+day = 216
+title = "Ayubu 23–24 · Zaburi 89"
+passages = ["JOB.23", "JOB.24", "PSA.89"]
+
+[[days]]
+day = 217
+title = "Ayubu 25–27 · 2 Wakorintho 5"
+passages = ["JOB.25", "JOB.26", "JOB.27", "2CO.5"]
+
+[[days]]
+day = 218
+title = "Ayubu 28–29 · 2 Wakorintho 6"
+passages = ["JOB.28", "JOB.29", "2CO.6"]
+
+[[days]]
+day = 219
+title = "Ayubu 30–31 · Zaburi 90 · 2 Wakorintho 7"
+passages = ["JOB.30", "JOB.31", "PSA.90", "2CO.7"]
+
+[[days]]
+day = 220
+title = "Ayubu 32–33 · 2 Wakorintho 8"
+passages = ["JOB.32", "JOB.33", "2CO.8"]
+
+[[days]]
+day = 221
+title = "Ayubu 34–35 · Zaburi 91"
+passages = ["JOB.34", "JOB.35", "PSA.91"]
+
+[[days]]
+day = 222
+title = "Ayubu 36–37 · 2 Wakorintho 9"
+passages = ["JOB.36", "JOB.37", "2CO.9"]
+
+[[days]]
+day = 223
+title = "Ayubu 38–39 · 2 Wakorintho 10"
+passages = ["JOB.38", "JOB.39", "2CO.10"]
+
+[[days]]
+day = 224
+title = "Ayubu 40–42 · Zaburi 92"
+passages = ["JOB.40", "JOB.41", "JOB.42", "PSA.92"]
+
+[[days]]
+day = 225
+title = "Mithali 1–2 · 2 Wakorintho 11"
+passages = ["PRO.1", "PRO.2", "2CO.11"]
+
+[[days]]
+day = 226
+title = "Mithali 3–4 · Zaburi 93"
+passages = ["PRO.3", "PRO.4", "PSA.93"]
+
+[[days]]
+day = 227
+title = "Mithali 5–6 · 2 Wakorintho 12"
+passages = ["PRO.5", "PRO.6", "2CO.12"]
+
+[[days]]
+day = 228
+title = "Mithali 7–8 · 2 Wakorintho 13 · Zaburi 94"
+passages = ["PRO.7", "PRO.8", "2CO.13", "PSA.94"]
+
+[[days]]
+day = 229
+title = "Mithali 9–10 · Wagalatia 1"
+passages = ["PRO.9", "PRO.10", "GAL.1"]
+
+[[days]]
+day = 230
+title = "Mithali 11–12 · Wagalatia 2"
+passages = ["PRO.11", "PRO.12", "GAL.2"]
+
+[[days]]
+day = 231
+title = "Mithali 13–15 · Zaburi 95"
+passages = ["PRO.13", "PRO.14", "PRO.15", "PSA.95"]
+
+[[days]]
+day = 232
+title = "Mithali 16–17 · Wagalatia 3"
+passages = ["PRO.16", "PRO.17", "GAL.3"]
+
+[[days]]
+day = 233
+title = "Mithali 18–19 · Wagalatia 4"
+passages = ["PRO.18", "PRO.19", "GAL.4"]
+
+[[days]]
+day = 234
+title = "Mithali 20–21 · Zaburi 96"
+passages = ["PRO.20", "PRO.21", "PSA.96"]
+
+[[days]]
+day = 235
+title = "Mithali 22–23 · Wagalatia 5"
+passages = ["PRO.22", "PRO.23", "GAL.5"]
+
+[[days]]
+day = 236
+title = "Mithali 24–25 · Zaburi 97 · Wagalatia 6"
+passages = ["PRO.24", "PRO.25", "PSA.97", "GAL.6"]
+
+[[days]]
+day = 237
+title = "Mithali 26–27 · Waefeso 1"
+passages = ["PRO.26", "PRO.27", "EPH.1"]
+
+[[days]]
+day = 238
+title = "Mithali 28–29 · Zaburi 98"
+passages = ["PRO.28", "PRO.29", "PSA.98"]
+
+[[days]]
+day = 239
+title = "Mithali 30–31 · Mhubiri 1 · Waefeso 2"
+passages = ["PRO.30", "PRO.31", "ECC.1", "EPH.2"]
+
+[[days]]
+day = 240
+title = "Mhubiri 2–3 · Waefeso 3"
+passages = ["ECC.2", "ECC.3", "EPH.3"]
+
+[[days]]
+day = 241
+title = "Mhubiri 4–5 · Zaburi 99"
+passages = ["ECC.4", "ECC.5", "PSA.99"]
+
+[[days]]
+day = 242
+title = "Mhubiri 6–7 · Waefeso 4"
+passages = ["ECC.6", "ECC.7", "EPH.4"]
+
+[[days]]
+day = 243
+title = "Mhubiri 8–9 · Zaburi 100"
+passages = ["ECC.8", "ECC.9", "PSA.100"]
+
+[[days]]
+day = 244
+title = "Mhubiri 10–11 · Waefeso 5–6"
+passages = ["ECC.10", "ECC.11", "EPH.5", "EPH.6"]
+
+[[days]]
+day = 245
+title = "Mhubiri 12 · Wimbo Ulio Bora 1 · Zaburi 101"
+passages = ["ECC.12", "SNG.1", "PSA.101"]
+
+[[days]]
+day = 246
+title = "Wimbo Ulio Bora 2–4 · Wafilipi 1"
+passages = ["SNG.2", "SNG.3", "SNG.4", "PHP.1"]
+
+[[days]]
+day = 247
+title = "Wimbo Ulio Bora 5–6 · Wafilipi 2"
+passages = ["SNG.5", "SNG.6", "PHP.2"]
+
+[[days]]
+day = 248
+title = "Wimbo Ulio Bora 7–8 · Zaburi 102"
+passages = ["SNG.7", "SNG.8", "PSA.102"]
+
+[[days]]
+day = 249
+title = "Isaya 1–2 · Wafilipi 3"
+passages = ["ISA.1", "ISA.2", "PHP.3"]
+
+[[days]]
+day = 250
+title = "Isaya 3–4 · Wafilipi 4"
+passages = ["ISA.3", "ISA.4", "PHP.4"]
+
+[[days]]
+day = 251
+title = "Isaya 5–6 · Zaburi 103"
+passages = ["ISA.5", "ISA.6", "PSA.103"]
+
+[[days]]
+day = 252
+title = "Isaya 7–8 · Wakolosai 1 · Zaburi 104"
+passages = ["ISA.7", "ISA.8", "COL.1", "PSA.104"]
+
+[[days]]
+day = 253
+title = "Isaya 9–10 · Wakolosai 2"
+passages = ["ISA.9", "ISA.10", "COL.2"]
+
+[[days]]
+day = 254
+title = "Isaya 11–13 · Wakolosai 3"
+passages = ["ISA.11", "ISA.12", "ISA.13", "COL.3"]
+
+[[days]]
+day = 255
+title = "Isaya 14–15 · Zaburi 105"
+passages = ["ISA.14", "ISA.15", "PSA.105"]
+
+[[days]]
+day = 256
+title = "Isaya 16–17 · Wakolosai 4"
+passages = ["ISA.16", "ISA.17", "COL.4"]
+
+[[days]]
+day = 257
+title = "Isaya 18–19 · 1 Wathesalonike 1"
+passages = ["ISA.18", "ISA.19", "1TH.1"]
+
+[[days]]
+day = 258
+title = "Isaya 20–21 · Zaburi 106"
+passages = ["ISA.20", "ISA.21", "PSA.106"]
+
+[[days]]
+day = 259
+title = "Isaya 22–23 · 1 Wathesalonike 2"
+passages = ["ISA.22", "ISA.23", "1TH.2"]
+
+[[days]]
+day = 260
+title = "Isaya 24–25 · 1 Wathesalonike 3 · Zaburi 107"
+passages = ["ISA.24", "ISA.25", "1TH.3", "PSA.107"]
+
+[[days]]
+day = 261
+title = "Isaya 26–28 · 1 Wathesalonike 4"
+passages = ["ISA.26", "ISA.27", "ISA.28", "1TH.4"]
+
+[[days]]
+day = 262
+title = "Isaya 29–30 · Zaburi 108"
+passages = ["ISA.29", "ISA.30", "PSA.108"]
+
+[[days]]
+day = 263
+title = "Isaya 31–32 · 1 Wathesalonike 5"
+passages = ["ISA.31", "ISA.32", "1TH.5"]
+
+[[days]]
+day = 264
+title = "Isaya 33–34 · 2 Wathesalonike 1"
+passages = ["ISA.33", "ISA.34", "2TH.1"]
+
+[[days]]
+day = 265
+title = "Isaya 35–36 · Zaburi 109"
+passages = ["ISA.35", "ISA.36", "PSA.109"]
+
+[[days]]
+day = 266
+title = "Isaya 37–38 · 2 Wathesalonike 2"
+passages = ["ISA.37", "ISA.38", "2TH.2"]
+
+[[days]]
+day = 267
+title = "Isaya 39–40 · 2 Wathesalonike 3"
+passages = ["ISA.39", "ISA.40", "2TH.3"]
+
+[[days]]
+day = 268
+title = "Isaya 41–42 · Zaburi 110 · 1 Timotheo 1"
+passages = ["ISA.41", "ISA.42", "PSA.110", "1TI.1"]
+
+[[days]]
+day = 269
+title = "Isaya 43–45 · 1 Timotheo 2"
+passages = ["ISA.43", "ISA.44", "ISA.45", "1TI.2"]
+
+[[days]]
+day = 270
+title = "Isaya 46–47 · Zaburi 111"
+passages = ["ISA.46", "ISA.47", "PSA.111"]
+
+[[days]]
+day = 271
+title = "Isaya 48–49 · 1 Timotheo 3"
+passages = ["ISA.48", "ISA.49", "1TI.3"]
+
+[[days]]
+day = 272
+title = "Isaya 50–51 · Zaburi 112"
+passages = ["ISA.50", "ISA.51", "PSA.112"]
+
+[[days]]
+day = 273
+title = "Isaya 52–53 · 1 Timotheo 4"
+passages = ["ISA.52", "ISA.53", "1TI.4"]
+
+[[days]]
+day = 274
+title = "Isaya 54–55 · 1 Timotheo 5"
+passages = ["ISA.54", "ISA.55", "1TI.5"]
+
+[[days]]
+day = 275
+title = "Isaya 56–57 · Zaburi 113"
+passages = ["ISA.56", "ISA.57", "PSA.113"]
+
+[[days]]
+day = 276
+title = "Isaya 58–60 · 1 Timotheo 6 · 2 Timotheo 1"
+passages = ["ISA.58", "ISA.59", "ISA.60", "1TI.6", "2TI.1"]
+
+[[days]]
+day = 277
+title = "Isaya 61–62 · Zaburi 114"
+passages = ["ISA.61", "ISA.62", "PSA.114"]
+
+[[days]]
+day = 278
+title = "Isaya 63–64 · 2 Timotheo 2"
+passages = ["ISA.63", "ISA.64", "2TI.2"]
+
+[[days]]
+day = 279
+title = "Isaya 65–66 · Zaburi 115"
+passages = ["ISA.65", "ISA.66", "PSA.115"]
+
+[[days]]
+day = 280
+title = "Yeremia 1–2 · 2 Timotheo 3"
+passages = ["JER.1", "JER.2", "2TI.3"]
+
+[[days]]
+day = 281
+title = "Yeremia 3–4 · 2 Timotheo 4"
+passages = ["JER.3", "JER.4", "2TI.4"]
+
+[[days]]
+day = 282
+title = "Yeremia 5–6 · Zaburi 116"
+passages = ["JER.5", "JER.6", "PSA.116"]
+
+[[days]]
+day = 283
+title = "Yeremia 7–8 · Tito 1"
+passages = ["JER.7", "JER.8", "TIT.1"]
+
+[[days]]
+day = 284
+title = "Yeremia 9–11 · Tito 2 · Zaburi 117"
+passages = ["JER.9", "JER.10", "JER.11", "TIT.2", "PSA.117"]
+
+[[days]]
+day = 285
+title = "Yeremia 12–13 · Tito 3"
+passages = ["JER.12", "JER.13", "TIT.3"]
+
+[[days]]
+day = 286
+title = "Yeremia 14–15 · Filemoni 1"
+passages = ["JER.14", "JER.15", "PHM.1"]
+
+[[days]]
+day = 287
+title = "Yeremia 16–17 · Zaburi 118"
+passages = ["JER.16", "JER.17", "PSA.118"]
+
+[[days]]
+day = 288
+title = "Yeremia 18–19 · Waebrania 1"
+passages = ["JER.18", "JER.19", "HEB.1"]
+
+[[days]]
+day = 289
+title = "Yeremia 20–21 · Zaburi 119"
+passages = ["JER.20", "JER.21", "PSA.119"]
+
+[[days]]
+day = 290
+title = "Yeremia 22–23 · Waebrania 2"
+passages = ["JER.22", "JER.23", "HEB.2"]
+
+[[days]]
+day = 291
+title = "Yeremia 24–26 · Waebrania 3"
+passages = ["JER.24", "JER.25", "JER.26", "HEB.3"]
+
+[[days]]
+day = 292
+title = "Yeremia 27–28 · Zaburi 120 · Waebrania 4"
+passages = ["JER.27", "JER.28", "PSA.120", "HEB.4"]
+
+[[days]]
+day = 293
+title = "Yeremia 29–30 · Waebrania 5"
+passages = ["JER.29", "JER.30", "HEB.5"]
+
+[[days]]
+day = 294
+title = "Yeremia 31–32 · Zaburi 121"
+passages = ["JER.31", "JER.32", "PSA.121"]
+
+[[days]]
+day = 295
+title = "Yeremia 33–34 · Waebrania 6"
+passages = ["JER.33", "JER.34", "HEB.6"]
+
+[[days]]
+day = 296
+title = "Yeremia 35–36 · Waebrania 7"
+passages = ["JER.35", "JER.36", "HEB.7"]
+
+[[days]]
+day = 297
+title = "Yeremia 37–38 · Zaburi 122"
+passages = ["JER.37", "JER.38", "PSA.122"]
+
+[[days]]
+day = 298
+title = "Yeremia 39–41 · Waebrania 8"
+passages = ["JER.39", "JER.40", "JER.41", "HEB.8"]
+
+[[days]]
+day = 299
+title = "Yeremia 42–43 · Zaburi 123"
+passages = ["JER.42", "JER.43", "PSA.123"]
+
+[[days]]
+day = 300
+title = "Yeremia 44–45 · Waebrania 9"
+passages = ["JER.44", "JER.45", "HEB.9"]
+
+[[days]]
+day = 301
+title = "Yeremia 46–47 · Waebrania 10 · Zaburi 124"
+passages = ["JER.46", "JER.47", "HEB.10", "PSA.124"]
+
+[[days]]
+day = 302
+title = "Yeremia 48–49 · Waebrania 11"
+passages = ["JER.48", "JER.49", "HEB.11"]
+
+[[days]]
+day = 303
+title = "Yeremia 50–51 · Waebrania 12"
+passages = ["JER.50", "JER.51", "HEB.12"]
+
+[[days]]
+day = 304
+title = "Yeremia 52 · Maombolezo 1 · Zaburi 125"
+passages = ["JER.52", "LAM.1", "PSA.125"]
+
+[[days]]
+day = 305
+title = "Maombolezo 2–3 · Waebrania 13"
+passages = ["LAM.2", "LAM.3", "HEB.13"]
+
+[[days]]
+day = 306
+title = "Maombolezo 4–5 · Ezekieli 1 · Yakobo 1"
+passages = ["LAM.4", "LAM.5", "EZK.1", "JAS.1"]
+
+[[days]]
+day = 307
+title = "Ezekieli 2–3 · Zaburi 126"
+passages = ["EZK.2", "EZK.3", "PSA.126"]
+
+[[days]]
+day = 308
+title = "Ezekieli 4–5 · Yakobo 2"
+passages = ["EZK.4", "EZK.5", "JAS.2"]
+
+[[days]]
+day = 309
+title = "Ezekieli 6–7 · Zaburi 127 · Yakobo 3"
+passages = ["EZK.6", "EZK.7", "PSA.127", "JAS.3"]
+
+[[days]]
+day = 310
+title = "Ezekieli 8–9 · Yakobo 4"
+passages = ["EZK.8", "EZK.9", "JAS.4"]
+
+[[days]]
+day = 311
+title = "Ezekieli 10–11 · Zaburi 128"
+passages = ["EZK.10", "EZK.11", "PSA.128"]
+
+[[days]]
+day = 312
+title = "Ezekieli 12–13 · Yakobo 5"
+passages = ["EZK.12", "EZK.13", "JAS.5"]
+
+[[days]]
+day = 313
+title = "Ezekieli 14–16 · 1 Petro 1"
+passages = ["EZK.14", "EZK.15", "EZK.16", "1PE.1"]
+
+[[days]]
+day = 314
+title = "Ezekieli 17–18 · Zaburi 129"
+passages = ["EZK.17", "EZK.18", "PSA.129"]
+
+[[days]]
+day = 315
+title = "Ezekieli 19–20 · 1 Petro 2"
+passages = ["EZK.19", "EZK.20", "1PE.2"]
+
+[[days]]
+day = 316
+title = "Ezekieli 21–22 · Zaburi 130"
+passages = ["EZK.21", "EZK.22", "PSA.130"]
+
+[[days]]
+day = 317
+title = "Ezekieli 23–24 · 1 Petro 3–4"
+passages = ["EZK.23", "EZK.24", "1PE.3", "1PE.4"]
+
+[[days]]
+day = 318
+title = "Ezekieli 25–26 · Zaburi 131"
+passages = ["EZK.25", "EZK.26", "PSA.131"]
+
+[[days]]
+day = 319
+title = "Ezekieli 27–28 · 1 Petro 5"
+passages = ["EZK.27", "EZK.28", "1PE.5"]
+
+[[days]]
+day = 320
+title = "Ezekieli 29–30 · 2 Petro 1"
+passages = ["EZK.29", "EZK.30", "2PE.1"]
+
+[[days]]
+day = 321
+title = "Ezekieli 31–33 · Zaburi 132"
+passages = ["EZK.31", "EZK.32", "EZK.33", "PSA.132"]
+
+[[days]]
+day = 322
+title = "Ezekieli 34–35 · 2 Petro 2"
+passages = ["EZK.34", "EZK.35", "2PE.2"]
+
+[[days]]
+day = 323
+title = "Ezekieli 36–37 · 2 Petro 3"
+passages = ["EZK.36", "EZK.37", "2PE.3"]
+
+[[days]]
+day = 324
+title = "Ezekieli 38–39 · Zaburi 133"
+passages = ["EZK.38", "EZK.39", "PSA.133"]
+
+[[days]]
+day = 325
+title = "Ezekieli 40–41 · 1 Yohana 1 · Zaburi 134"
+passages = ["EZK.40", "EZK.41", "1JN.1", "PSA.134"]
+
+[[days]]
+day = 326
+title = "Ezekieli 42–43 · 1 Yohana 2"
+passages = ["EZK.42", "EZK.43", "1JN.2"]
+
+[[days]]
+day = 327
+title = "Ezekieli 44–45 · 1 Yohana 3"
+passages = ["EZK.44", "EZK.45", "1JN.3"]
+
+[[days]]
+day = 328
+title = "Ezekieli 46–48 · Zaburi 135"
+passages = ["EZK.46", "EZK.47", "EZK.48", "PSA.135"]
+
+[[days]]
+day = 329
+title = "Danieli 1–2 · 1 Yohana 4"
+passages = ["DAN.1", "DAN.2", "1JN.4"]
+
+[[days]]
+day = 330
+title = "Danieli 3–4 · 1 Yohana 5"
+passages = ["DAN.3", "DAN.4", "1JN.5"]
+
+[[days]]
+day = 331
+title = "Danieli 5–6 · Zaburi 136"
+passages = ["DAN.5", "DAN.6", "PSA.136"]
+
+[[days]]
+day = 332
+title = "Danieli 7–8 · 2 Yohana 1"
+passages = ["DAN.7", "DAN.8", "2JN.1"]
+
+[[days]]
+day = 333
+title = "Danieli 9–10 · 3 Yohana 1 · Zaburi 137"
+passages = ["DAN.9", "DAN.10", "3JN.1", "PSA.137"]
+
+[[days]]
+day = 334
+title = "Danieli 11–12 · Yuda 1"
+passages = ["DAN.11", "DAN.12", "JUD.1"]
+
+[[days]]
+day = 335
+title = "Hosea 1–2 · Zaburi 138"
+passages = ["HOS.1", "HOS.2", "PSA.138"]
+
+[[days]]
+day = 336
+title = "Hosea 3–5 · Ufunuo 1"
+passages = ["HOS.3", "HOS.4", "HOS.5", "REV.1"]
+
+[[days]]
+day = 337
+title = "Hosea 6–7 · Ufunuo 2"
+passages = ["HOS.6", "HOS.7", "REV.2"]
+
+[[days]]
+day = 338
+title = "Hosea 8–9 · Zaburi 139"
+passages = ["HOS.8", "HOS.9", "PSA.139"]
+
+[[days]]
+day = 339
+title = "Hosea 10–11 · Ufunuo 3"
+passages = ["HOS.10", "HOS.11", "REV.3"]
+
+[[days]]
+day = 340
+title = "Hosea 12–13 · Ufunuo 4"
+passages = ["HOS.12", "HOS.13", "REV.4"]
+
+[[days]]
+day = 341
+title = "Hosea 14 · Yoeli 1 · Zaburi 140 · Ufunuo 5"
+passages = ["HOS.14", "JOL.1", "PSA.140", "REV.5"]
+
+[[days]]
+day = 342
+title = "Yoeli 2–3 · Ufunuo 6"
+passages = ["JOL.2", "JOL.3", "REV.6"]
+
+[[days]]
+day = 343
+title = "Amosi 1–3 · Zaburi 141"
+passages = ["AMO.1", "AMO.2", "AMO.3", "PSA.141"]
+
+[[days]]
+day = 344
+title = "Amosi 4–5 · Ufunuo 7"
+passages = ["AMO.4", "AMO.5", "REV.7"]
+
+[[days]]
+day = 345
+title = "Amosi 6–7 · Zaburi 142"
+passages = ["AMO.6", "AMO.7", "PSA.142"]
+
+[[days]]
+day = 346
+title = "Amosi 8–9 · Ufunuo 8"
+passages = ["AMO.8", "AMO.9", "REV.8"]
+
+[[days]]
+day = 347
+title = "Obadia 1 · Yona 1 · Ufunuo 9"
+passages = ["OBA.1", "JON.1", "REV.9"]
+
+[[days]]
+day = 348
+title = "Yona 2–3 · Zaburi 143"
+passages = ["JON.2", "JON.3", "PSA.143"]
+
+[[days]]
+day = 349
+title = "Yona 4 · Mika 1 · Ufunuo 10–11"
+passages = ["JON.4", "MIC.1", "REV.10", "REV.11"]
+
+[[days]]
+day = 350
+title = "Mika 2–3 · Zaburi 144"
+passages = ["MIC.2", "MIC.3", "PSA.144"]
+
+[[days]]
+day = 351
+title = "Mika 4–6 · Ufunuo 12"
+passages = ["MIC.4", "MIC.5", "MIC.6", "REV.12"]
+
+[[days]]
+day = 352
+title = "Mika 7 · Nahumu 1 · Zaburi 145"
+passages = ["MIC.7", "NAM.1", "PSA.145"]
+
+[[days]]
+day = 353
+title = "Nahumu 2–3 · Ufunuo 13"
+passages = ["NAM.2", "NAM.3", "REV.13"]
+
+[[days]]
+day = 354
+title = "Habakuki 1–2 · Ufunuo 14"
+passages = ["HAB.1", "HAB.2", "REV.14"]
+
+[[days]]
+day = 355
+title = "Habakuki 3 · Sefania 1 · Zaburi 146"
+passages = ["HAB.3", "ZEP.1", "PSA.146"]
+
+[[days]]
+day = 356
+title = "Sefania 2–3 · Ufunuo 15"
+passages = ["ZEP.2", "ZEP.3", "REV.15"]
+
+[[days]]
+day = 357
+title = "Hagai 1–2 · Ufunuo 16 · Zaburi 147"
+passages = ["HAG.1", "HAG.2", "REV.16", "PSA.147"]
+
+[[days]]
+day = 358
+title = "Zekaria 1–3 · Ufunuo 17"
+passages = ["ZEC.1", "ZEC.2", "ZEC.3", "REV.17"]
+
+[[days]]
+day = 359
+title = "Zekaria 4–5 · Ufunuo 18"
+passages = ["ZEC.4", "ZEC.5", "REV.18"]
+
+[[days]]
+day = 360
+title = "Zekaria 6–7 · Zaburi 148"
+passages = ["ZEC.6", "ZEC.7", "PSA.148"]
+
+[[days]]
+day = 361
+title = "Zekaria 8–9 · Ufunuo 19"
+passages = ["ZEC.8", "ZEC.9", "REV.19"]
+
+[[days]]
+day = 362
+title = "Zekaria 10–11 · Zaburi 149"
+passages = ["ZEC.10", "ZEC.11", "PSA.149"]
+
+[[days]]
+day = 363
+title = "Zekaria 12–13 · Ufunuo 20"
+passages = ["ZEC.12", "ZEC.13", "REV.20"]
+
+[[days]]
+day = 364
+title = "Zekaria 14 · Malaki 1 · Ufunuo 21"
+passages = ["ZEC.14", "MAL.1", "REV.21"]
+
+[[days]]
+day = 365
+title = "Malaki 2–4 · Zaburi 150 · Ufunuo 22"
+passages = ["MAL.2", "MAL.3", "MAL.4", "PSA.150", "REV.22"]

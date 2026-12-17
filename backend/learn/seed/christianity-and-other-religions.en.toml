@@ -1,0 +1,317 @@
+kind = "course"
+slug = "christianity-and-other-religions"
+language = "en"
+title = "Christianity and other religions"
+summary = "Six lessons on what makes Christianity different: whether all religions are the same, grace instead of effort, Jesus in Islam and Judaism, karma and reincarnation, and those who have never heard."
+level = "beginner"
+passages = ["JHN.14.6", "ACT.4.12", "EPH.2.8-9"]
+body = """
+"Aren't all religions basically the same?" It is one of the most common things people say when faith comes up, and it sounds kind and humble. But is it true?
+
+This course looks at the world's great faiths with respect and honesty. In six lessons you will see where the religions really differ, why grace sets Christianity apart, what Islam and Judaism say about Jesus, how karma and reincarnation compare with the gospel, and what the Bible says about people who have never heard of Jesus.
+
+The aim is not to win arguments but to understand: your own faith, and the faith of the people you love. Many Christians have friends and family of other religions. Knowing what they believe, and why you believe what you do, makes real conversation possible.
+
+Each lesson takes about ten to fifteen minutes. Read the passages, work through the lesson, then answer a few questions. Sign in with your Open Word Bible account to keep your progress and receive a certificate when you finish.
+"""
+
+[[lessons]]
+slug = "all-the-same"
+title = "Are all religions the same?"
+summary = "Why the religions cannot all be true in the same way, and why that matters."
+minutes = 12
+passages = ["JHN.14.6", "ACT.4.12", "MAT.16.15-16"]
+body = """
+## A kind idea
+
+The idea that all religions are the same usually comes from a good place: a wish for peace and a dislike of arrogance. And there is real common ground. Most religions teach kindness, honesty and care for the poor.
+
+## Where they really differ
+
+But on the biggest questions, the religions say different things:
+
+- **Who is God?** One personal God (Judaism, Christianity, Islam), many gods (much of Hinduism), or no personal God at all (much of Buddhism).
+- **What is wrong with us?** Sin against a holy God, ignorance, or desire and attachment.
+- **How are we put right?** By grace, by keeping laws, or by escaping the cycle of rebirth.
+- **Who is Jesus?** A prophet, a wise teacher, a false messiah, or God made flesh.
+
+These are not small details. They cannot all be true at the same time. Jesus cannot both be God and not be God.
+
+## The elephant
+
+People sometimes tell the story of blind men touching an elephant: one feels the trunk, one the leg, one the tail, and each thinks he knows the whole. Every religion, they say, has a part of the truth. But notice: the story only works because the storyteller can see the whole elephant. Claiming all religions see only part is itself a claim to know the whole.
+
+## Jesus' question
+
+Jesus didn't let people stay vague about him. "And you, who do you say that I am?" he asked. Peter answered, "You are the Christ, the Son of the living God" ([Matthew 16:15-16](owb:MAT.16.15-16)). Later Jesus said, "I am the way, the truth, and the life. Only through me does anyone come to the Father" ([John 14:6](owb:JHN.14.6)).
+
+That is a big claim. It could be arrogant if Jesus were only a man. If he is who he said he is, it is the most generous claim ever made: God himself has come to find us.
+
+**This week:** if a friend says all religions are the same, ask them kindly what they think each one teaches about Jesus.
+
+See also: [Don't all religions teach basically the same thing?](/questions/all-religions-same/) and [John 14:6 explained](/articles/john-14-6-explained/)
+"""
+
+[[lessons.questions]]
+prompt = "Where do the world's religions most differ?"
+choices = ["On whether kindness matters", "On who God is, what is wrong with us and how we are put right", "They don't differ at all"]
+answer = 1
+explanation = "Religions share many moral teachings but give different answers to the biggest questions."
+
+[[lessons.questions]]
+prompt = "What is the problem with the story of the blind men and the elephant?"
+choices = ["Elephants don't exist", "The storyteller claims to see the whole, which is the very thing he denies anyone can do", "There is no problem with it"]
+answer = 1
+explanation = "Saying every religion sees only part of the truth is itself a claim to know the whole."
+
+[[lessons.questions]]
+prompt = "What did Jesus say in John 14:6?"
+choices = ["\"I am one way among many\"", "\"I am the way, the truth, and the life\"", "\"Find your own way to God\""]
+answer = 1
+explanation = "Jesus said only through him does anyone come to the Father."
+
+[[lessons]]
+slug = "grace-not-effort"
+title = "Grace, not effort"
+summary = "The difference between \"do\" and \"done.\""
+minutes = 12
+passages = ["EPH.2.8-9", "TIT.3.4-7", "ROM.6.23"]
+body = """
+## Do or done
+
+Someone once summed up the difference this way. Most religions are spelled *do*: do these things, and you may reach God. Christianity is spelled *done*: God has done what we could not.
+
+In many faiths, a person's good deeds are weighed against the bad, or a person climbs toward enlightenment by their own discipline. The burden is on us.
+
+## The gospel turns it around
+
+The Bible says we cannot climb high enough. "The wages sin pays are death, but God's free gift is eternal life in Christ Jesus our Lord" ([Romans 6:23](owb:ROM.6.23)). Wages are earned. A gift is not.
+
+"For it is by this grace that you have been saved, through faith. None of this comes from you; it is God's gift. It is not the result of what anyone has done, so there is no room for anyone to boast" ([Ephesians 2:8-9](owb:EPH.2.8-9)).
+
+Paul says the same to Titus: God "saved us, not because of righteous things we had done, but because of his mercy" ([Titus 3:5](owb:TIT.3.5)).
+
+## Why this matters
+
+Grace is good news for two kinds of people. For the person who thinks they are doing well, it is humbling: you cannot earn God. For the person crushed by failure, it is freeing: you do not have to earn God.
+
+Grace does not make good works pointless. It puts them in a new place. We don't obey God *in order to be* accepted. We obey because we *have been* accepted.
+
+**This week:** ask a friend of another faith (or none) how they think a person is put right with God. Listen first.
+
+See also: [Won't God accept me if I'm a good person?](/questions/good-enough/) and [Isn't karma fairer than grace?](/questions/karma-and-grace/)
+"""
+
+[[lessons.questions]]
+prompt = "What is the difference between \"do\" and \"done\"?"
+choices = ["Christianity says God has done what we could not do", "Christianity has more rules", "There is no difference"]
+answer = 0
+explanation = "Salvation in the gospel is God's gift, not something we achieve."
+
+[[lessons.questions]]
+prompt = "According to Ephesians 2:8-9, how are we saved?"
+choices = ["By doing more good than bad", "By grace, through faith, as God's gift", "By religious rituals"]
+answer = 1
+explanation = "It is God's gift, not the result of what anyone has done, so no one can boast."
+
+[[lessons.questions]]
+prompt = "Where do good works fit for a Christian?"
+choices = ["They earn God's acceptance", "They don't matter", "They are a response to being accepted, not a way to earn it"]
+answer = 2
+explanation = "Christians obey because they have been accepted, not in order to be accepted."
+
+[[lessons]]
+slug = "jesus-and-islam"
+title = "Jesus in Islam and Christianity"
+summary = "Respect for Muslim friends, and the two questions that matter most."
+minutes = 12
+passages = ["JHN.1.1-14", "1CO.15.3-4", "1CO.15.14"]
+body = """
+## Common ground
+
+Muslims honour Jesus (Isa) as a great prophet. The Qur'an speaks of his virgin birth, his miracles and his coming again. Muslims believe in one God, in prayer and in a day of judgement. A Christian can begin a conversation with real respect.
+
+## Two great differences
+
+**Who is Jesus?** Islam teaches that Jesus was a prophet and no more, and that calling him the Son of God is a grave error. The New Testament says, "In the beginning was the Word, and the Word was with God, and the Word was God" ([John 1:1](owb:JHN.1.1)). Then it says, "The Word became flesh and made his home among us" ([John 1:14](owb:JHN.1.14)). Christians do not believe a man became a god. They believe the one God came among us as a man.
+
+**Did Jesus die on the cross?** The Qur'an (Surah 4:157) says Jesus was not killed or crucified, though it was made to appear so. But the crucifixion is one of the best-attested events of ancient history, recorded by Roman and Jewish writers as well as by the Gospels. And it is the centre of the Christian message: "Christ died for our sins, in keeping with the Scriptures; that he was buried; that he has been raised on the third day" ([1 Corinthians 15:3-4](owb:1CO.15.3-4)).
+
+Paul admits everything depends on it: "if Christ has not been raised, then what we proclaim is empty, and your faith is empty too" ([1 Corinthians 15:14](owb:1CO.15.14)).
+
+## Same God?
+
+People often ask whether Christians and Muslims worship the same God. Both speak of the one Creator. But Christians know God as Father, Son and Holy Spirit, and as the God who loves sinners enough to die for them. The question is less "same God?" and more "who has made God truly known?"
+
+## In conversation
+
+Many Muslims have never read the Gospels. Inviting a friend to read one with you is often the best next step.
+
+**This week:** read John 1:1-14 and note what it says about who Jesus is.
+
+See also: [Do all religions worship the same God?](/questions/same-god/) and [Talking about Jesus with a Muslim friend](/share/talking-with-a-muslim-friend/)
+"""
+
+[[lessons.questions]]
+prompt = "How does Islam regard Jesus?"
+choices = ["As a great prophet, but not the Son of God", "As God made flesh", "It does not mention him"]
+answer = 0
+explanation = "The Qur'an honours Jesus as a prophet born of a virgin, but denies that he is the Son of God."
+
+[[lessons.questions]]
+prompt = "What does the Qur'an say about the crucifixion?"
+choices = ["That Jesus died and rose", "That Jesus was not killed or crucified", "Nothing at all"]
+answer = 1
+explanation = "Surah 4:157 says it only appeared so, while history and the New Testament affirm that he died."
+
+[[lessons.questions]]
+prompt = "Why does the cross matter so much in this conversation?"
+choices = ["It is a minor detail", "The death and resurrection of Jesus are the centre of the Christian message", "Because Christians like symbols"]
+answer = 1
+explanation = "Paul says that without the resurrection, Christian faith is empty."
+
+[[lessons]]
+slug = "jesus-and-judaism"
+title = "Jesus and the Jewish Scriptures"
+summary = "Christianity's Jewish roots, and the Messiah the prophets foretold."
+minutes = 12
+passages = ["ISA.53.3-6", "MIC.5.2", "ROM.1.16"]
+body = """
+## Jewish roots
+
+Jesus was Jewish. So were his first followers, and almost every writer of the New Testament. Christianity did not begin as a new religion but as the claim that Israel's Messiah had come. Christians share the Hebrew Scriptures, which they call the Old Testament, with the Jewish people.
+
+## The promised one
+
+The prophets spoke of a coming king and servant. Micah named his birthplace: "But you, Bethlehem Ephrathah, too small to be counted among the clans of Judah, from you one will come out for me to be ruler over Israel" ([Micah 5:2](owb:MIC.5.2)).
+
+Isaiah described a servant who would suffer for others: "Every one of us has wandered off like sheep; we have each turned aside down our own path, and the LORD has made all our guilt fall on him" ([Isaiah 53:6](owb:ISA.53.3-6)). Many Jewish readers understand this servant to be the nation of Israel. Christians see in it a portrait of one person who bears the sins of the people, and find that person in Jesus.
+
+## Where Jews and Christians differ
+
+Most Jewish people today do not accept Jesus as the Messiah. They often point out that the world is not yet at peace, as the prophets promised. Christians answer that the Messiah comes twice: first to suffer and save, and again to reign.
+
+## With love and humility
+
+Christians have a shameful history of mistreating Jewish people. Any conversation should begin with humility and love. Paul, himself a Jew, wrote: "I am not ashamed of the gospel. It is God's own power at work to save everyone who believes, the Jew first and the Greek as well" ([Romans 1:16](owb:ROM.1.16)).
+
+**This week:** read Isaiah 53 in full and list what it says about the servant.
+
+See also: [Is Jesus in the Old Testament?](/questions/jesus-in-the-old-testament/)
+"""
+
+[[lessons.questions]]
+prompt = "What was the background of Jesus and his first followers?"
+choices = ["Roman", "Jewish", "Greek philosophers"]
+answer = 1
+explanation = "Jesus and almost all the first Christians and New Testament writers were Jewish."
+
+[[lessons.questions]]
+prompt = "Where did Micah say the ruler of Israel would come from?"
+choices = ["Jerusalem", "Bethlehem", "Nazareth"]
+answer = 1
+explanation = "Micah 5:2 names Bethlehem Ephrathah."
+
+[[lessons.questions]]
+prompt = "How do Christians answer the point that the world is not yet at peace?"
+choices = ["They say peace doesn't matter", "The Messiah comes twice: first to save, then to reign", "They deny the prophets promised peace"]
+answer = 1
+explanation = "Christians believe Jesus came first to suffer and will return to bring the full peace the prophets promised."
+
+[[lessons]]
+slug = "karma-and-rebirth"
+title = "Karma, rebirth and grace"
+summary = "How the gospel compares with Hindu and Buddhist ideas."
+minutes = 12
+passages = ["HEB.9.27", "MAT.11.28", "ROM.6.23"]
+body = """
+## Karma
+
+In Hinduism and Buddhism, karma is the idea that every action has a consequence, carried from life to life. Good deeds lead to a better rebirth, bad deeds to a worse one. The goal is to escape the cycle altogether: *moksha* in Hinduism, *nirvana* in Buddhism.
+
+Karma takes right and wrong seriously, and so does the Bible. Paul says, "Whatever people sow, that is what they will reap" ([Galatians 6:7](owb:GAL.6.7)). Christians and their Hindu or Buddhist neighbours agree that our choices matter.
+
+## One life
+
+The Bible does not teach reincarnation. "It is in store for human beings to die once and after that to be judged" ([Hebrews 9:27](owb:HEB.9.27)). Each life is unique and unrepeatable. You are not a soul passing through many bodies but one person, known and loved by God.
+
+## A God who forgives
+
+The deepest difference is forgiveness. Karma, as an impersonal law, cannot forgive: every debt must be worked off. The gospel says a personal God has paid the debt himself. "The wages sin pays are death, but God's free gift is eternal life in Christ Jesus our Lord" ([Romans 6:23](owb:ROM.6.23)).
+
+## Rest
+
+Many people raised with karma feel the weight of it: how can I ever do enough? Jesus' invitation speaks straight into that: "Come to me, all of you who are worn out with work and weighed down with burdens, and I will give you rest" ([Matthew 11:28](owb:MAT.11.28)).
+
+**This week:** if you have a Hindu or Buddhist friend, ask what they hope for after this life, and listen.
+
+See also: [Isn't karma fairer than grace?](/questions/karma-and-grace/) and [Do we live more than one life?](/questions/reincarnation/)
+"""
+
+[[lessons.questions]]
+prompt = "What is karma?"
+choices = ["A Christian word for grace", "The idea that actions carry consequences from life to life", "A kind of prayer"]
+answer = 1
+explanation = "In Hinduism and Buddhism, karma links actions to their consequences across rebirths."
+
+[[lessons.questions]]
+prompt = "What does Hebrews 9:27 say?"
+choices = ["People live many lives", "People die once and after that face judgement", "Death is the end of everything"]
+answer = 1
+explanation = "The Bible teaches one life, followed by judgement, not reincarnation."
+
+[[lessons.questions]]
+prompt = "What can the gospel offer that karma cannot?"
+choices = ["Forgiveness from a personal God who paid the debt", "More rules", "Nothing different"]
+answer = 0
+explanation = "An impersonal law cannot forgive. God forgives freely through Jesus."
+
+[[lessons]]
+slug = "never-heard"
+title = "What about those who never hear?"
+summary = "God's justice, his mercy, and our part in his mission."
+minutes = 12
+passages = ["GEN.18.25", "ROM.1.20", "ROM.10.13-15"]
+body = """
+## A fair question
+
+If Jesus is the only way, what about people who lived before him, or who have never heard his name? It is a question asked out of care, and it deserves a careful answer.
+
+## The Judge of all the earth
+
+Abraham once asked God, "Will not the Judge of all the earth do what is right?" ([Genesis 18:25](owb:GEN.18.25)). Whatever else we say, we can be sure of this: no one will be treated unfairly by God. He knows every heart and every circumstance.
+
+## Everyone has some light
+
+The Bible says no one is left with nothing. Creation shows God's power ([Romans 1:20](owb:ROM.1.20)). And conscience speaks to everyone: "the work of the law is written in their hearts. Their conscience bears witness too" ([Romans 2:15](owb:ROM.2.14-15)). People will be judged by how they responded to the light they had.
+
+## Still only through Jesus
+
+The Bible is also clear that salvation comes only through Jesus: "Salvation comes through no one but him" ([Acts 4:12](owb:ACT.4.12)). Christians have held different views on how God deals with those who never heard. What they agree on is that if anyone is saved, it is through Christ's death, not their own goodness, and that God is both perfectly just and more merciful than we are.
+
+## The question that comes back to us
+
+The Bible turns this question around. "How are they to believe in him if they have never heard him? And how are they to hear without someone proclaiming?" ([Romans 10:14](owb:ROM.10.14)). The best answer to "what about those who have never heard?" is to make sure they do.
+
+**This week:** pray for one country or people group where few have heard of Jesus, and for one person near you.
+
+See also: [What about people who never heard of Jesus?](/questions/never-heard/) and [Isn't it arrogant to say Jesus is the only way?](/questions/only-one-way/)
+"""
+
+[[lessons.questions]]
+prompt = "What does Genesis 18:25 assure us about God?"
+choices = ["The Judge of all the earth will do what is right", "God doesn't judge", "God judges unfairly"]
+answer = 0
+explanation = "Abraham trusted that God would always act justly."
+
+[[lessons.questions]]
+prompt = "What light does everyone have, according to Romans 1 and 2?"
+choices = ["None at all", "Creation and conscience", "Only a written Bible"]
+answer = 1
+explanation = "Creation shows God's power, and conscience bears witness to his law."
+
+[[lessons.questions]]
+prompt = "How does Romans 10:14 turn the question back to us?"
+choices = ["It says hearing doesn't matter", "People cannot hear unless someone tells them", "It says only pastors should share"]
+answer = 1
+explanation = "The question becomes a call to go and tell others about Jesus."

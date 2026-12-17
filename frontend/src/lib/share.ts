@@ -7,7 +7,7 @@ import { apiGet } from './api';
 
 type Fetch = typeof fetch;
 
-export type ResourceKind = 'presentation' | 'conversation' | 'next_steps';
+export type ResourceKind = 'presentation' | 'conversation' | 'next_steps' | 'verses';
 
 export interface ResourceSummary {
 	slug: string;
@@ -45,7 +45,7 @@ export const getResource = (fetch: Fetch, slug: string) => apiGet<Resource>(fetc
 
 /** Where a resource lives on the site, before localizing. */
 export const resourcePath = (r: Pick<ResourceSummary, 'slug' | 'kind'>) =>
-	r.kind === 'next_steps' ? '/next-steps/' : `/share/${r.slug}/`;
+	r.kind === 'next_steps' ? '/next-steps/' : r.kind === 'verses' ? `/verses/${r.slug}/` : `/share/${r.slug}/`;
 
 /** A wa.me link that opens WhatsApp with the message and the page's link. */
 export function whatsappUrl(text: string, url: string): string {

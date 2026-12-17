@@ -22,7 +22,7 @@ export const load = async ({ fetch }) => {
 		// The home page's two lists come from the Questions hub and the Share
 		// resources, where the bundled content lives.
 		questions: [...questions].sort((a, b) => a.order - b.order).slice(0, 4),
-		resources: resources.slice(0, 4),
+		resources: resources.filter((r) => r.kind !== 'verses').slice(0, 4),
 		topics,
 		// The shelf: courses then plans, with what each asks of a reader.
 		courses: courses.slice(0, 3),

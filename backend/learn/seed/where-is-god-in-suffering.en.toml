@@ -1,0 +1,266 @@
+kind = "course"
+slug = "where-is-god-in-suffering"
+language = "en"
+title = "Where is God in suffering?"
+summary = "Five lessons on the hardest question of faith: honest lament, where evil comes from, the God who suffers with us, how he brings good from harm, and the day when every tear is wiped away."
+level = "beginner"
+passages = ["PSA.13.1-2", "ISA.53.3-5", "REV.21.4"]
+body = """
+"If God is good, why is there so much suffering?" Nearly everyone asks it, believers and sceptics alike. Often it is not a debating point but a cry from a hospital corridor or a graveside.
+
+This course takes the question seriously. In five lessons you will see that the Bible does not hide from pain, where it says evil comes from, how God entered our suffering in Jesus, how he brings good out of what was meant for harm, and the hope that suffering will one day end.
+
+It will not give you a neat formula that makes pain disappear. It will show you a God who is not distant from it.
+
+Each lesson takes about ten to fifteen minutes. Read the passages, work through the lesson, then answer a few questions. Sign in with your Open Word Bible account to keep your progress and receive a certificate when you finish.
+
+If you are suffering right now, go gently. You can take these lessons slowly, and you can bring every one of your questions to God.
+"""
+
+[[lessons]]
+slug = "how-long"
+title = "\"How long, Lord?\""
+summary = "The Bible gives words to our pain and lets us bring it to God."
+minutes = 10
+passages = ["PSA.13.1-2", "JOB.1.21", "PSA.34.18"]
+body = """
+## The Bible is honest about pain
+
+Some people imagine that faith means pretending everything is fine. The Bible does not. A third of the Psalms are laments: prayers of people in pain who tell God exactly how they feel.
+
+"How long, LORD? Will you go on forgetting me for good? How long will you turn your face away from me?" ([Psalm 13:1](owb:PSA.13.1-2)). That is a prayer God chose to keep in his book.
+
+Job lost his children, his wealth and his health. He argued with God for chapters. And at the end, God said Job had spoken rightly of him, more rightly than the friends who gave him tidy explanations.
+
+## Lament is faith, not its opposite
+
+To lament is to bring your pain to God rather than away from him. It assumes that God is there, that he cares, and that he can act. That is why most laments end in trust, even when nothing has changed yet.
+
+You do not have to choose between honesty and faith. "The LORD stays close to those whose hearts are broken, and rescues those whose spirits are crushed" ([Psalm 34:18](owb:PSA.34.18)).
+
+## Two kinds of question
+
+It helps to notice that the question of suffering comes in two forms. One is intellectual: *how can a good God allow evil?* The other is personal: *where is God in my pain?* The lessons ahead speak to both, but they meet in the same place: the cross of Jesus.
+
+**This week:** read Psalm 13 aloud as your own prayer, adding your own words where it fits.
+
+See also: [Where is God when I am suffering?](/questions/where-is-god-in-suffering/)
+"""
+
+[[lessons.questions]]
+prompt = "How does the Bible treat suffering?"
+choices = ["It pretends suffering doesn't happen", "It gives honest words to pain, including prayers of lament", "It says believers never suffer"]
+answer = 1
+explanation = "Many psalms are laments, and books like Job wrestle openly with pain."
+
+[[lessons.questions]]
+prompt = "What is lament?"
+choices = ["Complaining to other people about God", "Bringing your pain honestly to God, trusting that he hears", "Giving up on faith"]
+answer = 1
+explanation = "Lament takes pain to God rather than away from him, which is itself an act of faith."
+
+[[lessons.questions]]
+prompt = "According to Psalm 34:18, who does the Lord stay close to?"
+choices = ["Those whose hearts are broken", "Only those who never doubt", "Only the strong"]
+answer = 0
+explanation = "God stays close to the broken-hearted and rescues those whose spirits are crushed."
+
+[[lessons]]
+slug = "where-evil-comes-from"
+title = "Where evil comes from"
+summary = "A good world, a real choice, and a creation that groans."
+minutes = 12
+passages = ["GEN.1.31", "GEN.3.17-19", "ROM.8.20-22"]
+body = """
+## A good world
+
+The Bible's story begins with a world God calls "very good." Suffering and death were not part of the original design. They are intruders.
+
+## A real choice
+
+God made people able to love, and love must be free. A world where we could only ever do right would be a world of puppets, not of people. The first humans used that freedom to turn from God, and the damage spread: to their relationship with God, with each other, and with the world itself. God told Adam, "the ground is cursed because of you. Through painful work you will eat from it all the days of your life" ([Genesis 3:17](owb:GEN.3.17-19)).
+
+Much of the suffering in the world comes straight from human choices: war, cruelty, abuse, greed, neglect. God gets the blame for much of what people do.
+
+## A creation that groans
+
+Not all suffering is anyone's fault. Earthquakes, cancer and accidents are not chosen. The Bible says the whole creation has been caught up in the fall: "Creation was made subject to futility" and "all creation, to this very day, groans as one and suffers the pains of giving birth together" ([Romans 8:20-22](owb:ROM.8.20-22)).
+
+Notice the picture. Birth pains hurt, but they lead to new life. The world is broken, but it is not hopeless.
+
+## Not a punishment for each person
+
+When a tower fell and killed eighteen people, Jesus asked: "Do you suppose they were more guilty than everyone else living in Jerusalem? No, I tell you" ([Luke 13:4-5](owb:LUK.13.4-5)). Suffering is not a sign that the sufferer is worse than others. We live in a broken world together, and all of us need God's rescue.
+
+**This week:** think of one kind of suffering you have seen. Was it caused by human choice, by a broken world, or both?
+
+See also: [If God is good, why is there evil and suffering?](/questions/problem-of-evil/) and [Is my suffering a punishment from God?](/questions/is-suffering-punishment/)
+"""
+
+[[lessons.questions]]
+prompt = "How did God describe the world he made?"
+choices = ["Very good", "Already broken", "Meaningless"]
+answer = 0
+explanation = "Genesis says God saw everything he had made and it was very good. Suffering is an intruder."
+
+[[lessons.questions]]
+prompt = "Why would God make people free to choose wrong?"
+choices = ["He did not care what happened", "Real love has to be freely given", "He could not have done otherwise by accident"]
+answer = 1
+explanation = "Love that is forced is not love. Freedom made both love and evil possible."
+
+[[lessons.questions]]
+prompt = "What did Jesus say about the people killed when the tower fell?"
+choices = ["They were worse sinners than everyone else", "They were not more guilty than others", "God was punishing their families"]
+answer = 1
+explanation = "Jesus denied that disasters show the victims were worse than others (Luke 13:4-5)."
+
+[[lessons]]
+slug = "the-god-who-suffers"
+title = "The God who suffers with us"
+summary = "In Jesus, God did not stay distant from our pain."
+minutes = 12
+passages = ["JHN.11.32-36", "ISA.53.3-5", "HEB.4.15"]
+body = """
+## Jesus wept
+
+When Jesus came to the tomb of his friend Lazarus, he knew he was about to raise him. And yet, seeing Mary and the others weeping, he was deeply moved. "Jesus wept" ([John 11:35](owb:JHN.11.35)). It is the shortest verse in the Bible, and one of the most important. God is not cold toward our grief.
+
+## A man of pains
+
+Seven centuries before Jesus, Isaiah described a servant of God who would suffer: "He was despised and shunned by everyone, a man of pains, no stranger to sickness" ([Isaiah 53:3](owb:ISA.53.3-5)). Jesus was born in poverty, became a refugee, was misunderstood by his family, betrayed by a friend, tortured and executed.
+
+No other faith says that God himself has suffered like this. Christianity does not explain suffering from a distance. It says God came close enough to be wounded by it.
+
+## He understands
+
+"For the high priest we have is not one who cannot share the feeling of our weaknesses; he has been put to the test in every way, as we are" ([Hebrews 4:15](owb:HEB.4.15)). Whatever you are going through, you are not praying to someone who doesn't know what it feels like.
+
+## Suffering for us
+
+Isaiah goes further. The servant's suffering was not only *with* us but *for* us: "it was for our rebellions that he was pierced through, for our guilt that he was crushed" ([Isaiah 53:5](owb:ISA.53.3-5)). At the cross, God dealt with the root of all evil, human sin, by taking its cost on himself.
+
+We may not know why God allows a particular sorrow. But looking at the cross, we know it is not because he doesn't love us.
+
+**This week:** read Isaiah 53:3-5 slowly and thank Jesus for one thing he went through for you.
+
+See also: [Why did Jesus have to die?](/questions/why-did-jesus-die/)
+"""
+
+[[lessons.questions]]
+prompt = "What did Jesus do at the tomb of Lazarus?"
+choices = ["He stayed calm and distant", "He wept", "He rebuked the mourners for crying"]
+answer = 1
+explanation = "John 11:35 says simply, \"Jesus wept.\""
+
+[[lessons.questions]]
+prompt = "What makes the Christian answer to suffering unique?"
+choices = ["It says suffering is an illusion", "It says God himself entered suffering in Jesus", "It says God is not powerful enough to stop it"]
+answer = 1
+explanation = "In Jesus, God came close enough to suffer with us and for us."
+
+[[lessons.questions]]
+prompt = "According to Hebrews 4:15, why can Jesus understand us?"
+choices = ["He was put to the test in every way, as we are", "He never faced any hardship", "He only watched from heaven"]
+answer = 0
+explanation = "Jesus shared our weaknesses and was tested in every way, yet without sinning."
+
+[[lessons]]
+slug = "good-from-harm"
+title = "Good from what was meant for harm"
+summary = "How God works through suffering without calling evil good."
+minutes = 12
+passages = ["GEN.50.15-21", "ROM.8.28", "2CO.4.16-18"]
+body = """
+## Joseph's story
+
+Joseph's brothers sold him into slavery. He was falsely accused and spent years in prison. Yet God raised him to rule in Egypt, where he saved many lives from famine, including his brothers'. When they finally faced him, Joseph said: "Evil was what you planned against me; good was what God planned by it, so as to bring about what you see today: the lives of a great many people saved" ([Genesis 50:20](owb:GEN.50.20)).
+
+Notice what Joseph does *not* say. He doesn't call the evil good. It was evil. But God was at work in it, weaving it into a purpose larger than anyone could see at the time.
+
+## The cross again
+
+The greatest example is the death of Jesus: the worst crime in history, and the means of our rescue. If God could bring the world's salvation out of that, there is no darkness he cannot work in.
+
+## What God does with our pain
+
+Paul, who suffered beatings, shipwreck and prison, wrote that God works in all things for the good of those who love him ([Romans 8:28](owb:ROM.8.28)). Often that good is in us: suffering can deepen trust, make us more compassionate, and loosen our grip on things that cannot last.
+
+"Our troubles are light and last only a moment, and they are bringing about for us an eternal glory, weighty beyond all measure" ([2 Corinthians 4:17](owb:2CO.4.17)). Paul's troubles were not light in themselves. They were light only compared with what was coming.
+
+## Careful words
+
+This truth is for leaning on, not for throwing at people in pain. When a friend is grieving, sit with them first. Joseph only spoke these words years later.
+
+**This week:** think back to a hard season in your life. Can you see anything God did in you through it?
+
+See also: [Can God bring good out of suffering?](/questions/good-from-suffering/) and [Romans 8:28 explained](/articles/romans-8-28-explained/)
+"""
+
+[[lessons.questions]]
+prompt = "What did Joseph say to his brothers?"
+choices = ["What you did was actually good", "You planned evil, but God planned good by it", "God had nothing to do with it"]
+answer = 1
+explanation = "Joseph named the evil as evil, and saw God working through it to save many lives (Genesis 50:20)."
+
+[[lessons.questions]]
+prompt = "What is the greatest example of God bringing good out of evil?"
+choices = ["The death and resurrection of Jesus", "The building of the temple", "The flood"]
+answer = 0
+explanation = "The cross was the worst injustice in history and the means of our salvation."
+
+[[lessons.questions]]
+prompt = "How should we use this truth with a friend who is suffering?"
+choices = ["Quote it straight away so they stop being sad", "Be with them first, and share it gently in time", "Tell them their suffering is good"]
+answer = 1
+explanation = "It is a truth to lean on, not a quick answer to silence grief."
+
+[[lessons]]
+slug = "every-tear"
+title = "Every tear wiped away"
+summary = "The Christian hope that suffering will end."
+minutes = 10
+passages = ["ROM.8.18", "REV.21.1-5", "JHN.16.33"]
+body = """
+## Not the end of the story
+
+If this life were all there is, suffering would have the last word for millions of people. The Christian hope is that it will not.
+
+Jesus told his friends plainly: "In the world you have affliction. But have courage: I have overcome the world" ([John 16:33](owb:JHN.16.33)). His resurrection is the proof. Death was defeated in one man, and that victory will one day spread to all who belong to him.
+
+## The new creation
+
+The Bible ends not with souls floating away from a ruined world, but with God renewing all things. "Every tear he will wipe from their eyes. Death will be no more, and no more mourning, no crying, no pain" ([Revelation 21:4](owb:REV.21.4)). Notice that God himself wipes the tears. It is personal.
+
+## Weighed up
+
+Paul had suffered more than most. Yet he wrote: "what we suffer in this present time does not begin to balance the glory that is going to be revealed to us" ([Romans 8:18](owb:ROM.8.18)). That is not a denial of pain. It is a promise that pain will be outweighed.
+
+## Living now
+
+This hope does not make us passive. Because God will wipe away every tear, Christians have always been among the first to care for the sick, the poor and the grieving. We work now for what God will finish later.
+
+So where is God in suffering? He is present with the broken-hearted, he has suffered for us at the cross, he is at work even in our pain, and he is coming to end it for good.
+
+**This week:** read Revelation 21:1-5. If you know someone who is suffering, pray for them by name, and look for one way to show them care.
+
+See also: [Is there life after death?](/questions/life-after-death/) and [Bible verses about hope](/verses/hope/)
+"""
+
+[[lessons.questions]]
+prompt = "What did Jesus say about trouble in the world?"
+choices = ["Believers will never face trouble", "In the world you have affliction, but he has overcome the world", "Trouble is not real"]
+answer = 1
+explanation = "Jesus was honest about affliction and pointed to his victory over the world (John 16:33)."
+
+[[lessons.questions]]
+prompt = "What does Revelation 21:4 promise?"
+choices = ["Pain will be forgotten but continue", "God will wipe every tear, and death and pain will be no more", "Only some suffering will end"]
+answer = 1
+explanation = "The new creation has no death, mourning, crying or pain."
+
+[[lessons.questions]]
+prompt = "How does hope in the new creation affect how Christians live now?"
+choices = ["It makes them ignore suffering", "It moves them to care for those who suffer", "It means nothing matters now"]
+answer = 1
+explanation = "Because God will end suffering, Christians work to relieve it now."

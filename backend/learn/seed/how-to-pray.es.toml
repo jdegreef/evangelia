@@ -1,0 +1,268 @@
+kind = "course"
+slug = "how-to-pray"
+language = "es"
+title = "Cómo orar"
+summary = "Cinco lecciones sobre la oración: qué es y por qué importa, el Padrenuestro, orar con los Salmos, cuando Dios parece callar, y crear un hábito de oración que dure."
+level = "beginner"
+passages = ["LUK.11.1", "MAT.6.9-13", "PHP.4.6-7"]
+body = """
+«Señor, enséñanos a orar» ([Lucas 11:1](owb:LUK.11.1)). Los discípulos habían visto orar a Jesús y querían tener lo que Él tenía. Quizá te pase lo mismo: quieres orar pero no sabes por dónde empezar, o tus oraciones se sienten secas, o te preguntas si Dios de verdad te escucha.
+
+Este curso es para ti. En cinco lecciones aprenderás qué es la oración, cómo enseñó Jesús a orar a Sus seguidores, cómo los Salmos nos dan palabras para cada etapa, qué hacer cuando las oraciones parecen no tener respuesta, y cómo crear un hábito de oración que dure.
+
+La oración no es una habilidad para expertos. Es un hijo que habla con su Padre. Todos empezamos como principiantes, y la mejor manera de aprender es orar.
+
+Cada lección dura unos diez minutos. Lee los pasajes, trabaja la lección y responde unas preguntas. Inicia sesión con tu cuenta de Open Word Bible para guardar tu progreso y recibir un certificado al terminar.
+"""
+
+[[lessons]]
+slug = "what-prayer-is"
+title = "Qué es la oración"
+summary = "Hablar con Dios como tu Padre, con sinceridad y con confianza."
+minutes = 10
+passages = ["MAT.6.5-8", "ROM.8.15", "HEB.4.16"]
+body = """
+## Una conversación, no una actuación
+
+Jesús advirtió contra orar para impresionar a la gente, o amontonar «palabras vacías como hacen los gentiles. Ellos creen que serán escuchados por hablar mucho» ([Mateo 6:7](owb:MAT.6.7)). La oración no depende de las palabras, la postura o la duración correctas. Es una conversación con Dios.
+
+## Hablar con tu Padre
+
+Por medio de Jesús, Dios se convierte en nuestro Padre. «Recibieron el Espíritu de adopción como hijos» ([Romanos 8:15](owb:ROM.8.15)), y por eso clamamos: «¡Abba, Padre!». *Abba* es la palabra cariñosa con la que un niño llama a su papá. Así de cerca nos invita Dios a venir.
+
+«Su Padre ya sabe lo que necesitan antes de que Le pidan nada» ([Mateo 6:8](owb:MAT.6.8)). Entonces, ¿para qué orar? Porque la oración no consiste en informar a Dios. Consiste en una relación: confiar en Él, depender de Él, compartir la vida con Él.
+
+## Con confianza
+
+No te acercas a Dios porque seas lo bastante bueno. Te acercas por Jesús. «Así pues, con confianza, acerquémonos al trono de la gracia, para recibir misericordia y hallar una gracia que nos ayude justo cuando hace falta» ([Hebreos 4:16](owb:HEB.4.16)).
+
+## Con sinceridad
+
+Puedes decirle a Dios cualquier cosa: alegría, miedo, enojo, confusión. «Vacíen sus corazones delante de Él. Dios es nuestro amparo» ([Salmo 62:8](owb:PSA.62.8)).
+
+**Esta semana:** aparta cinco minutos cada día solo para hablar con Dios como tu Padre sobre lo que tengas en el corazón.
+
+Lee también: [Si Dios lo sabe todo, ¿para qué orar?](/questions/why-pray/)
+"""
+
+[[lessons.questions]]
+prompt = "¿Contra qué advirtió Jesús al hablar de la oración?"
+choices = ["Contra orar en privado", "Contra amontonar palabras vacías para ser escuchados", "Contra orar al Padre"]
+answer = 1
+explanation = "Jesús dijo que Dios no nos escucha por hablar mucho (Mateo 6:7)."
+
+[[lessons.questions]]
+prompt = "¿Qué expresa la palabra «Abba»?"
+choices = ["Distancia y miedo", "La cercanía de un hijo con su padre", "Un título formal para un rey"]
+answer = 1
+explanation = "Romanos 8:15 dice que el Espíritu nos lleva a llamar a Dios «Abba, Padre»."
+
+[[lessons.questions]]
+prompt = "¿Por qué podemos acercarnos a Dios con confianza?"
+choices = ["Porque somos lo bastante buenos", "Por Jesús y por la gracia de Dios", "Porque oramos lo suficiente"]
+answer = 1
+explanation = "Hebreos 4:16 nos invita al trono de la gracia para recibir misericordia."
+
+[[lessons]]
+slug = "the-lords-prayer"
+title = "El Padrenuestro"
+summary = "El modelo que Jesús dio a Sus discípulos, línea por línea."
+minutes = 12
+passages = ["MAT.6.9-13", "LUK.11.1-4"]
+body = """
+## El modelo de Jesús
+
+Cuando Sus discípulos Le pidieron que les enseñara, Jesús les dio una oración: «Padre nuestro que estás en el cielo, que Tu nombre sea tenido por santo. Que venga Tu reino. Que se haga Tu voluntad en la tierra, como se hace en el cielo. Danos hoy el pan que necesitamos. Perdónanos lo que Te debemos, como también nosotros hemos perdonado a los que nos deben. Y no nos hagas entrar en la prueba, sino rescátanos del maligno» ([Mateo 6:9-13](owb:MAT.6.9-13)).
+
+Puedes orarla palabra por palabra, como los cristianos han hecho durante dos mil años. También puedes usarla como modelo, orando con tus propias palabras a lo largo de cada línea.
+
+## Línea por línea
+
+- **«Padre nuestro que estás en el cielo».** Empieza por quién es Dios: cercano como un Padre, grande como el Rey del cielo. Y *nuestro*: oramos como parte de una familia.
+- **«Que Tu nombre sea tenido por santo».** Adoración. Pide que Dios sea honrado, en tu vida y en el mundo.
+- **«Que venga Tu reino. Que se haga Tu voluntad».** Pide a Dios que establezca Su reinado: en tu corazón, tu familia, tu ciudad, las naciones. Ora para que la gente llegue a conocer a Jesús.
+- **«Danos hoy el pan que necesitamos».** Pide lo que necesitas hoy: comida, trabajo, salud, sabiduría. Nada es demasiado común.
+- **«Perdónanos… como también nosotros hemos perdonado».** Confiesa tus pecados, recibe el perdón y perdona a otros.
+- **«No nos hagas entrar en la prueba, sino rescátanos del maligno».** Pide fuerza ante la tentación y protección del mal.
+
+## Dios primero
+
+Fíjate en el orden. La oración empieza con el nombre, el reino y la voluntad de Dios antes que con nuestras necesidades. La oración da nueva forma a nuestros deseos alrededor de los de Dios.
+
+**Esta semana:** ora el Padrenuestro cada día, haciendo una pausa después de cada línea para añadir tus propias palabras.
+
+Lee también: [Versículos de la Biblia sobre el amor y el perdón de Dios](/verses/gods-love/)
+"""
+
+[[lessons.questions]]
+prompt = "¿Cómo podemos usar el Padrenuestro?"
+choices = ["Solo palabra por palabra", "Palabra por palabra, o como modelo para nuestras propias oraciones", "Nunca, era solo para los primeros discípulos"]
+answer = 1
+explanation = "Los cristianos lo oran tal cual y también lo usan como modelo."
+
+[[lessons.questions]]
+prompt = "¿Qué pide la oración antes que nuestras necesidades diarias?"
+choices = ["Nada", "Que el nombre de Dios sea tenido por santo y que venga Su reino", "Riquezas"]
+answer = 1
+explanation = "La oración pone primero el nombre, el reino y la voluntad de Dios."
+
+[[lessons.questions]]
+prompt = "¿Qué nos pide la línea sobre el perdón?"
+choices = ["Perdonar a otros como somos perdonados", "Llevar la cuenta de las ofensas", "Nada"]
+answer = 0
+explanation = "Pedimos perdón y perdonamos a quienes nos ofenden."
+
+[[lessons]]
+slug = "praying-the-psalms"
+title = "Orar con los Salmos"
+summary = "El libro de oración de Dios nos da palabras para cada etapa."
+minutes = 10
+passages = ["PSA.103.1-5", "PSA.51.1-4", "PSA.142.1-2"]
+body = """
+## Un libro de oración dentro de la Biblia
+
+Los Salmos son 150 oraciones y cantos. Jesús los sabía de memoria y los oraba, incluso en la cruz. Son el regalo de Dios para cuando no sabemos qué decir.
+
+## Palabras para cada etapa
+
+- **Alabanza:** «Bendice al SEÑOR, alma mía; que todo lo que hay en lo hondo de mí bendiga Su santo nombre» ([Salmo 103:1](owb:PSA.103.1)).
+- **Confesión:** «Dios, sé bondadoso conmigo, como corresponde a Tu amor fiel; en la plenitud de Tu compasión, borra mis actos de rebeldía» ([Salmo 51:1](owb:PSA.51.1)).
+- **Angustia:** «Vacío mi queja delante de Él; Le cuento toda mi angustia» ([Salmo 142:2](owb:PSA.142.2)).
+- **Confianza:** «El SEÑOR es mi pastor; nunca pasaré necesidad» ([Salmo 23:1](owb:PSA.23.1)).
+
+## Cómo orar un salmo
+
+1. Lee el salmo despacio.
+2. Detente en una línea que te hable.
+3. Ora esa línea de vuelta a Dios con tus propias palabras, aplicándola a tu vida.
+
+Los Salmos nos enseñan que la oración puede ser en voz alta o en silencio, alegre, rota, enojada o en paz. Toda emoción se puede llevar a Dios.
+
+**Esta semana:** ora un salmo al día: prueba los Salmos 23, 51, 103, 121 y 142.
+
+Lee también: [Salmos para días difíciles: 7 días](/plans/psalms-for-hard-days/)
+"""
+
+[[lessons.questions]]
+prompt = "¿Qué son los Salmos?"
+choices = ["150 oraciones y cantos", "Un libro de leyes", "Cartas a iglesias"]
+answer = 0
+explanation = "Los Salmos son el libro de oración y de cantos de la Biblia."
+
+[[lessons.questions]]
+prompt = "¿Qué salmo es una oración de confesión?"
+choices = ["El Salmo 23", "El Salmo 51", "El Salmo 150"]
+answer = 1
+explanation = "El Salmo 51 pide a Dios que borre el pecado."
+
+[[lessons.questions]]
+prompt = "¿Qué nos enseñan los Salmos sobre las emociones en la oración?"
+choices = ["Solo se permiten los sentimientos alegres", "Toda emoción se puede llevar a Dios", "Los sentimientos no importan"]
+answer = 1
+explanation = "Los Salmos incluyen alabanza, dolor, enojo, miedo y confianza."
+
+[[lessons]]
+slug = "when-god-seems-silent"
+title = "Cuando Dios parece callar"
+summary = "La oración sin respuesta, la sabiduría de Dios y una gracia que basta."
+minutes = 12
+passages = ["2CO.12.7-10", "MAT.26.36-39", "1JN.5.14-15"]
+body = """
+## Una lucha sincera
+
+Todo el que ora ha conocido momentos en que Dios parece callar: la sanidad no llega, la relación no se restaura, la puerta sigue cerrada. Puede ser doloroso y confuso.
+
+## Sí, no y espera
+
+Dios escucha cada oración de Sus hijos. «Siempre que pedimos algo de acuerdo con Su voluntad, nos escucha» ([1 Juan 5:14](owb:1JN.5.14)). Pero Su respuesta no siempre es la que queremos. A veces es *sí*. A veces es *espera*. A veces es *no*, porque Él ve lo que nosotros no vemos.
+
+Un buen padre no le da a su hijo todo lo que pide. Jesús dijo: «¡cuánto más su Padre que está en el cielo dará cosas buenas a quienes Le piden!» ([Mateo 7:11](owb:MAT.7.11)).
+
+## La espina de Pablo
+
+Pablo tenía una dolorosa «espina en la carne». «Tres veces Le rogué al Señor por esto, pidiéndole que se apartara de mí. Pero Él me respondió» ([2 Corintios 12:8-9](owb:2CO.12.8-9)): «Mi gracia te basta, porque el poder llega a su plenitud en la debilidad». La respuesta de Dios no fue quitársela, sino darle gracia para llevarla.
+
+## Jesús en Getsemaní
+
+La noche antes de Su muerte, Jesús oró: «Padre Mío, si hay alguna manera, que esta copa pase lejos de Mí. Pero no lo que yo quiero, sino lo que Tú quieres» ([Mateo 26:39](owb:MAT.26.39)). La copa no pasó, y por medio de Su sufrimiento el mundo fue salvado. Hasta la oración de Jesús terminó en confianza.
+
+## Sigue orando
+
+Cuando Dios parezca callar, sigue acudiendo a Él. Dile con sinceridad cómo te sientes, como hacen los salmos de lamento. Y recuerda que Su silencio no es Su ausencia.
+
+**Esta semana:** lleva otra vez a Dios una oración que tengas desde hace tiempo, y termina con las palabras de Jesús: «no lo que yo quiero, sino lo que Tú quieres».
+
+Lee también: [¿Por qué Dios no responde mis oraciones?](/questions/unanswered-prayer/) y [Si Dios existe, ¿por qué no se hace evidente?](/questions/why-is-god-hidden/)
+"""
+
+[[lessons.questions]]
+prompt = "¿Qué tres respuestas puede dar Dios a la oración?"
+choices = ["Sí, espera y no", "Solo sí", "Dios nunca responde"]
+answer = 0
+explanation = "Dios escucha cada oración y responde con sabiduría."
+
+[[lessons.questions]]
+prompt = "¿Qué le dijo Dios a Pablo sobre su espina?"
+choices = ["«Te la quitaré enseguida»", "«Mi gracia te basta»", "«Deja de pedir»"]
+answer = 1
+explanation = "Dios dio a Pablo gracia para soportarla, mostrando Su poder en la debilidad."
+
+[[lessons.questions]]
+prompt = "¿Cómo terminó Jesús Su oración en Getsemaní?"
+choices = ["«No lo que yo quiero, sino lo que Tú quieres»", "«No iré»", "No oró"]
+answer = 0
+explanation = "Jesús confió en la voluntad del Padre, incluso en la angustia (Mateo 26:39)."
+
+[[lessons]]
+slug = "a-life-of-prayer"
+title = "Una vida de oración"
+summary = "Perseverar, orar por otros y un ritmo que dure."
+minutes = 10
+passages = ["LUK.18.1-8", "1TH.5.16-18", "1TI.2.1-4"]
+body = """
+## No te desanimes
+
+«Jesús les contó una parábola para enseñarles que debían orar en todo tiempo y no desanimarse» ([Lucas 18:1](owb:LUK.18.1)). En la historia, una viuda insistía ante un juez injusto hasta que él le hizo justicia. Si hasta ese juez cedió, dijo Jesús, ¡cuánto más Dios, que ama a Su pueblo! Perseverar en la oración no es fastidiar a Dios. Es confiar en Él lo suficiente como para seguir acudiendo.
+
+## Ora por otros
+
+«Ante todo, pues, pido que se hagan peticiones, oraciones, intercesiones y acciones de gracias por todas las personas» ([1 Timoteo 2:1](owb:1TI.2.1)). Ora por tu familia, por tus amigos que todavía no conocen a Jesús, por tu iglesia, por tus gobernantes, por los que sufren y por las naciones. Una lista corta ayuda.
+
+## Ora en todo tiempo
+
+«Estén siempre alegres. Oren sin cesar. Den gracias pase lo que pase» ([1 Tesalonicenses 5:16-18](owb:1TH.5.16-18)). Esto no significa estar de rodillas todo el día. Significa vivir conscientes de Dios: una palabra rápida de gratitud, un grito pidiendo ayuda, una oración por alguien con quien te cruzas.
+
+## Un ritmo que dure
+
+Daniel oraba «Tres veces al día» ([Daniel 6:10](owb:DAN.6.10)), y Jesús se iba antes del amanecer a orar. Encuentra tu ritmo:
+
+- **Un momento fijo:** por la mañana, al mediodía, por la noche, o los tres.
+- **Un lugar:** una silla, un paseo, el autobús.
+- **Un patrón:** el Padrenuestro; o gracias, perdón, por favor; o un salmo.
+- **Una lista:** personas y necesidades por las que oras, con espacio para anotar respuestas.
+- **Con otros:** ora con un amigo, tu familia o un grupo pequeño.
+
+Empieza en pequeño y sigue adelante. La oración crece como crecen las amistades: pasando tiempo juntos.
+
+**Esta semana:** escribe una lista de oración con cinco nombres, y ora por ellos cada día.
+
+Lee también: [Orar por amigos lejos de Dios: 7 días](/plans/praying-for-friends/) y el [muro de oración](/prayer-wall/)
+"""
+
+[[lessons.questions]]
+prompt = "¿Por qué contó Jesús la parábola de la viuda insistente?"
+choices = ["Para que oraran en todo tiempo y no se desanimaran", "Para mostrar que Dios es como un juez injusto", "Para desanimar a pedir"]
+answer = 0
+explanation = "Lucas 18:1 da la razón de la parábola."
+
+[[lessons.questions]]
+prompt = "Según 1 Timoteo 2:1, ¿por quién debemos orar?"
+choices = ["Solo por nosotros mismos", "Por todas las personas", "Solo por los cristianos"]
+answer = 1
+explanation = "Pablo pide oraciones y acciones de gracias por todas las personas."
+
+[[lessons.questions]]
+prompt = "¿Qué significa en la práctica «oren sin cesar»?"
+choices = ["Estar de rodillas todo el día", "Vivir conscientes de Dios y hablar con Él a lo largo del día", "Orar solo en la iglesia"]
+answer = 1
+explanation = "Significa una vida de conversación continua con Dios."

@@ -1,0 +1,268 @@
+kind = "course"
+slug = "how-to-pray"
+language = "en"
+title = "How to pray"
+summary = "Five lessons on prayer: what it is and why it matters, the Lord's Prayer, praying with the Psalms, when God seems silent, and building a habit of prayer that lasts."
+level = "beginner"
+passages = ["LUK.11.1", "MAT.6.9-13", "PHP.4.6-7"]
+body = """
+"Lord, teach us how to pray" ([Luke 11:1](owb:LUK.11.1)). The disciples had watched Jesus pray, and they wanted what he had. You may feel the same: you want to pray but don't know where to start, or your prayers feel dry, or you wonder whether God is really listening.
+
+This course is for you. In five lessons you will learn what prayer is, how Jesus taught his followers to pray, how the Psalms give us words for every season, what to do when prayers seem unanswered, and how to build a habit of prayer that lasts.
+
+Prayer is not a skill for experts. It is a child talking to a Father. Everyone starts as a beginner, and the best way to learn is to pray.
+
+Each lesson takes about ten minutes. Read the passages, work through the lesson, then answer a few questions. Sign in with your Open Word Bible account to keep your progress and receive a certificate when you finish.
+"""
+
+[[lessons]]
+slug = "what-prayer-is"
+title = "What prayer is"
+summary = "Talking with God as your Father, honestly and with confidence."
+minutes = 10
+passages = ["MAT.6.5-8", "ROM.8.15", "HEB.4.16"]
+body = """
+## A conversation, not a performance
+
+Jesus warned against praying to impress people, or "piling up empty words as the pagans do. They think they will be heard because they say so much" ([Matthew 6:7](owb:MAT.6.7-13)). Prayer is not about the right words, the right posture or the right length. It is a conversation with God.
+
+## Talking to your Father
+
+Through Jesus, God becomes our Father. "You received the Spirit of adoption as children, and in the Spirit we call out, \"Abba, Father!\"" ([Romans 8:15](owb:ROM.8.15)). *Abba* is the warm word a child uses for their dad. That is how close God invites us to come.
+
+"Your Father already knows what you need before you ask him" ([Matthew 6:8](owb:MAT.6.7-13)). So why pray? Because prayer is not about informing God. It is about relationship: trusting him, depending on him, sharing life with him.
+
+## With confidence
+
+You don't come to God because you are good enough. You come because of Jesus. "So let us, with confidence, approach the throne of grace, to receive mercy and to find grace that brings help just when we need it" ([Hebrews 4:16](owb:HEB.4.16)).
+
+## Honest
+
+You can tell God anything: joy, fear, anger, confusion. "Empty your hearts out before him. God is our shelter" ([Psalm 62:8](owb:PSA.62.8)).
+
+**This week:** set aside five minutes each day simply to talk to God as your Father about whatever is on your heart.
+
+See also: [If God knows everything, why pray?](/questions/why-pray/)
+"""
+
+[[lessons.questions]]
+prompt = "What did Jesus warn against in prayer?"
+choices = ["Praying in private", "Piling up empty words to be heard", "Praying to the Father"]
+answer = 1
+explanation = "Jesus said God does not hear us because we say a lot (Matthew 6:7)."
+
+[[lessons.questions]]
+prompt = "What does \"Abba\" express?"
+choices = ["Distance and fear", "The closeness of a child to their father", "A formal title for a king"]
+answer = 1
+explanation = "Romans 8:15 says the Spirit leads us to call God \"Abba, Father.\""
+
+[[lessons.questions]]
+prompt = "Why can we approach God with confidence?"
+choices = ["Because we are good enough", "Because of Jesus and God's grace", "Because we pray long enough"]
+answer = 1
+explanation = "Hebrews 4:16 invites us to the throne of grace to receive mercy."
+
+[[lessons]]
+slug = "the-lords-prayer"
+title = "The Lord's Prayer"
+summary = "The pattern Jesus gave his disciples, line by line."
+minutes = 12
+passages = ["MAT.6.9-13", "LUK.11.1-4"]
+body = """
+## Jesus' pattern
+
+When his disciples asked him to teach them, Jesus gave them a prayer: "Our Father in heaven, may your name be kept holy. May your kingdom come. May your will be done on earth, as it is done in heaven. Give us today the bread we need. Forgive us what we owe you, as we too have forgiven those who owe us. And do not lead us into testing, but rescue us from the evil one" ([Matthew 6:9-13](owb:MAT.6.7-13)).
+
+You can pray it word for word, and Christians have done so for two thousand years. You can also use it as a pattern, praying in your own words along each line.
+
+## Line by line
+
+- **"Our Father in heaven."** Start with who God is: near as a Father, great as the King of heaven. And *our*: we pray as part of a family.
+- **"May your name be kept holy."** Worship. Ask that God would be honoured, in your life and in the world.
+- **"May your kingdom come. May your will be done."** Ask God to bring his rule: in your heart, your family, your city, the nations. Pray for people to come to know Jesus.
+- **"Give us today the bread we need."** Ask for what you need today: food, work, health, wisdom. Nothing is too ordinary.
+- **"Forgive us… as we too have forgiven."** Confess your sins, receive forgiveness, and forgive others.
+- **"Do not lead us into testing, but rescue us from the evil one."** Ask for strength against temptation and protection from evil.
+
+## God first
+
+Notice the order. The prayer begins with God's name, kingdom and will before our needs. Prayer reshapes our desires around God's.
+
+**This week:** pray through the Lord's Prayer each day, pausing after each line to add your own words.
+
+See also: [Bible verses about God's love and forgiveness](/verses/gods-love/)
+"""
+
+[[lessons.questions]]
+prompt = "How can we use the Lord's Prayer?"
+choices = ["Only word for word", "Word for word, or as a pattern for our own prayers", "Never, it was only for the first disciples"]
+answer = 1
+explanation = "Christians both pray it as written and use it as a pattern."
+
+[[lessons.questions]]
+prompt = "What does the prayer ask for before our daily needs?"
+choices = ["Nothing", "That God's name be kept holy and his kingdom come", "Riches"]
+answer = 1
+explanation = "The prayer puts God's name, kingdom and will first."
+
+[[lessons.questions]]
+prompt = "What does the line about forgiveness ask of us?"
+choices = ["To forgive others as we are forgiven", "To keep a record of wrongs", "Nothing"]
+answer = 0
+explanation = "We ask for forgiveness and forgive those who wrong us."
+
+[[lessons]]
+slug = "praying-the-psalms"
+title = "Praying with the Psalms"
+summary = "God's own prayer book gives words for every season."
+minutes = 10
+passages = ["PSA.103.1-5", "PSA.51.1-4", "PSA.142.1-2"]
+body = """
+## A prayer book in the Bible
+
+The Psalms are 150 prayers and songs. Jesus knew them by heart and prayed them, even on the cross. They are God's gift for when we don't know what to say.
+
+## Words for every season
+
+- **Praise:** "Bless the LORD, my soul; let all that is deep within me bless his holy name" ([Psalm 103:1](owb:PSA.103.1-2)).
+- **Confession:** "God, be gracious to me in keeping with your loyal love; in the fullness of your compassion, wipe away my rebellious acts" ([Psalm 51:1](owb:PSA.51.1-2)).
+- **Distress:** "I spill out my complaint in front of him; I tell him all about my distress" ([Psalm 142:2](owb:PSA.142.1-2)).
+- **Trust:** "The LORD is my shepherd; I will never be in need" ([Psalm 23:1](owb:PSA.23.1)).
+
+## How to pray a psalm
+
+1. Read the psalm slowly.
+2. Stop at a line that speaks to you.
+3. Pray it back to God in your own words, applying it to your life.
+
+The Psalms teach us that prayer can be loud, quiet, joyful, broken, angry and peaceful. Every emotion can be brought to God.
+
+**This week:** pray one psalm a day: try Psalms 23, 51, 103, 121 and 142.
+
+See also: [Psalms for hard days: 7 days](/plans/psalms-for-hard-days/)
+"""
+
+[[lessons.questions]]
+prompt = "What are the Psalms?"
+choices = ["150 prayers and songs", "A book of laws", "Letters to churches"]
+answer = 0
+explanation = "The Psalms are the Bible's prayer and song book."
+
+[[lessons.questions]]
+prompt = "Which psalm is a prayer of confession?"
+choices = ["Psalm 23", "Psalm 51", "Psalm 150"]
+answer = 1
+explanation = "Psalm 51 asks God to wipe away sin."
+
+[[lessons.questions]]
+prompt = "What do the Psalms teach about emotions in prayer?"
+choices = ["Only happy feelings are allowed", "Every emotion can be brought to God", "Feelings don't matter"]
+answer = 1
+explanation = "The Psalms include praise, grief, anger, fear and trust."
+
+[[lessons]]
+slug = "when-god-seems-silent"
+title = "When God seems silent"
+summary = "Unanswered prayer, God's wisdom, and grace that is enough."
+minutes = 12
+passages = ["2CO.12.7-10", "MAT.26.36-39", "1JN.5.14-15"]
+body = """
+## An honest struggle
+
+Everyone who prays has known times when God seems silent: the healing doesn't come, the relationship isn't restored, the door stays shut. It can be painful and confusing.
+
+## Yes, no, and wait
+
+God hears every prayer of his children. "Whenever we ask for something in line with his will, he listens to us" ([1 John 5:14](owb:1JN.5.14)). But his answer is not always the one we want. Sometimes it is *yes*. Sometimes it is *wait*. Sometimes it is *no*, because he sees what we cannot.
+
+A good parent doesn't give a child everything they ask for. Jesus said, "how much more will your Father in heaven give good things to those who ask him!" ([Matthew 7:11](owb:MAT.7.7-11)).
+
+## Paul's thorn
+
+Paul had a painful "thorn in the flesh." "I begged the Lord three times about this, asking that it would leave me. But he answered me, \"My grace is enough for you, for power comes to its fullness in weakness\"" ([2 Corinthians 12:8-9](owb:2CO.12.8-9)). God's answer was not removal but grace to carry it.
+
+## Jesus in Gethsemane
+
+The night before his death, Jesus prayed, "My Father, if there is any way, let this cup pass by me. But not what I want; what you want" ([Matthew 26:39](owb:MAT.26.39)). The cup did not pass, and through his suffering the world was saved. Even Jesus' prayer ended in trust.
+
+## Keep praying
+
+When God seems silent, keep coming. Tell him honestly how you feel, as the psalms of lament do. And remember that his silence is not his absence.
+
+**This week:** bring one long-standing prayer to God again, and end with Jesus' words: "not what I want; what you want."
+
+See also: [Why doesn't God answer my prayers?](/questions/unanswered-prayer/) and [If God exists, why doesn't he make himself obvious?](/questions/why-is-god-hidden/)
+"""
+
+[[lessons.questions]]
+prompt = "What three answers can God give to prayer?"
+choices = ["Yes, wait and no", "Only yes", "God never answers"]
+answer = 0
+explanation = "God hears every prayer, and answers in his wisdom."
+
+[[lessons.questions]]
+prompt = "What did God say to Paul about his thorn?"
+choices = ["\"I will remove it at once\"", "\"My grace is enough for you\"", "\"Stop asking\""]
+answer = 1
+explanation = "God gave Paul grace to bear it, showing his power in weakness."
+
+[[lessons.questions]]
+prompt = "How did Jesus end his prayer in Gethsemane?"
+choices = ["\"Not what I want; what you want\"", "\"I will not go\"", "He didn't pray"]
+answer = 0
+explanation = "Jesus trusted the Father's will, even in agony (Matthew 26:39)."
+
+[[lessons]]
+slug = "a-life-of-prayer"
+title = "A life of prayer"
+summary = "Persistence, praying for others, and a rhythm that lasts."
+minutes = 10
+passages = ["LUK.18.1-8", "1TH.5.16-18", "1TI.2.1-4"]
+body = """
+## Don't lose heart
+
+"Jesus told them a parable about their need to pray at all times and not lose heart" ([Luke 18:1](owb:LUK.18.1)). In the story a widow kept coming to an unjust judge until he gave her justice. If even he gave in, Jesus said, how much more will God, who loves his people? Persistence in prayer is not nagging God. It is trusting him enough to keep coming.
+
+## Pray for others
+
+"I urge that requests, prayers, intercessions and thanks be offered for everyone" ([1 Timothy 2:1](owb:1TI.2.1)). Pray for your family, your friends who don't yet know Jesus, your church, your leaders, people who are suffering, and the nations. Keeping a short list helps.
+
+## Pray at all times
+
+"Be joyful at all times. Never stop praying. Whatever happens, give thanks" ([1 Thessalonians 5:16-18](owb:1TH.5.16-18)). This doesn't mean staying on your knees all day. It means living aware of God: a quick word of thanks, a cry for help, a prayer for someone you pass.
+
+## A rhythm that lasts
+
+Daniel prayed "three times a day" ([Daniel 6:10](owb:DAN.6.10)), and Jesus went off before daylight to pray. Find your rhythm:
+
+- **A set time:** morning, lunch, evening, or all three.
+- **A place:** a chair, a walk, the bus.
+- **A pattern:** the Lord's Prayer; or thank, sorry, ask; or a psalm.
+- **A list:** people and needs you are praying for, with space to note answers.
+- **Others:** pray with a friend, your family or a small group.
+
+Start small and keep going. Prayer grows the way friendships do: by spending time together.
+
+**This week:** write a prayer list with five names on it, and pray for them every day.
+
+See also: [Praying for friends far from God: 7 days](/plans/praying-for-friends/) and the [prayer wall](/prayer-wall/)
+"""
+
+[[lessons.questions]]
+prompt = "Why did Jesus tell the parable of the persistent widow?"
+choices = ["So they would pray at all times and not lose heart", "To show God is like an unjust judge", "To discourage asking"]
+answer = 0
+explanation = "Luke 18:1 gives the reason for the parable."
+
+[[lessons.questions]]
+prompt = "Who should we pray for, according to 1 Timothy 2:1?"
+choices = ["Only ourselves", "Everyone", "Only Christians"]
+answer = 1
+explanation = "Paul urges prayers and thanks for everyone."
+
+[[lessons.questions]]
+prompt = "What does \"never stop praying\" mean in practice?"
+choices = ["Staying on your knees all day", "Living aware of God and talking to him through the day", "Praying only in church"]
+answer = 1
+explanation = "It means a life of ongoing conversation with God."

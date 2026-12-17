@@ -1,0 +1,317 @@
+kind = "course"
+slug = "christianity-and-other-religions"
+language = "es"
+title = "El cristianismo y las otras religiones"
+summary = "Seis lecciones sobre lo que distingue al cristianismo: si todas las religiones son iguales, la gracia frente al esfuerzo, Jesús en el islam y el judaísmo, el karma y la reencarnación, y quienes nunca han oído."
+level = "beginner"
+passages = ["JHN.14.6", "ACT.4.12", "EPH.2.8-9"]
+body = """
+«¿No son todas las religiones básicamente iguales?» Es una de las cosas que más se dicen cuando sale el tema de la fe, y suena amable y humilde. Pero ¿es verdad?
+
+Este curso mira las grandes religiones del mundo con respeto y sinceridad. En seis lecciones verás dónde difieren realmente las religiones, por qué la gracia distingue al cristianismo, qué dicen el islam y el judaísmo sobre Jesús, cómo se comparan el karma y la reencarnación con el evangelio, y qué dice la Biblia de las personas que nunca han oído hablar de Jesús.
+
+El objetivo no es ganar discusiones, sino entender: tu propia fe y la fe de las personas que quieres. Muchos cristianos tienen amigos y familiares de otras religiones. Saber lo que creen, y por qué crees tú lo que crees, hace posible una conversación de verdad.
+
+Cada lección dura entre diez y quince minutos. Lee los pasajes, trabaja la lección y responde unas preguntas. Inicia sesión con tu cuenta de Open Word Bible para guardar tu progreso y recibir un certificado al terminar.
+"""
+
+[[lessons]]
+slug = "all-the-same"
+title = "¿Son iguales todas las religiones?"
+summary = "Por qué las religiones no pueden ser todas verdad de la misma manera, y por qué importa."
+minutes = 12
+passages = ["JHN.14.6", "ACT.4.12", "MAT.16.15-16"]
+body = """
+## Una idea amable
+
+La idea de que todas las religiones son iguales suele nacer de algo bueno: el deseo de paz y el rechazo a la arrogancia. Y hay un terreno común real. La mayoría de las religiones enseñan bondad, honestidad y cuidado de los pobres.
+
+## Dónde difieren de verdad
+
+Pero en las preguntas más grandes, las religiones dicen cosas distintas:
+
+- **¿Quién es Dios?** Un solo Dios personal (judaísmo, cristianismo, islam), muchos dioses (buena parte del hinduismo) o ningún Dios personal (buena parte del budismo).
+- **¿Qué anda mal en nosotros?** El pecado contra un Dios santo, la ignorancia, o el deseo y el apego.
+- **¿Cómo se nos pone en orden?** Por gracia, cumpliendo leyes o escapando del ciclo de renacimientos.
+- **¿Quién es Jesús?** Un profeta, un maestro sabio, un falso mesías, o Dios hecho carne.
+
+No son detalles pequeños. No pueden ser todos verdad a la vez. Jesús no puede ser Dios y no serlo al mismo tiempo.
+
+## El elefante
+
+A veces se cuenta la historia de unos ciegos que tocan un elefante: uno toca la trompa, otro una pata, otro la cola, y cada uno cree que conoce el todo. Cada religión, se dice, tiene una parte de la verdad. Pero fíjate: la historia solo funciona porque el que la cuenta puede ver el elefante entero. Decir que todas las religiones ven solo una parte ya es afirmar que se conoce el todo.
+
+## La pregunta de Jesús
+
+Jesús no dejaba que la gente se quedara en lo vago sobre Él. «Y ustedes, ¿quién dicen que soy yo?», preguntó. Pedro respondió: «Tú eres el Cristo, el Hijo del Dios vivo» ([Mateo 16:15-16](owb:MAT.16.15-16)). Más tarde Jesús dijo: «Yo soy el camino, la verdad y la vida. Solo por Mí se llega al Padre» ([Juan 14:6](owb:JHN.14.6)).
+
+Es una afirmación enorme. Podría ser arrogante si Jesús fuera solo un hombre. Si es quien dijo ser, es la afirmación más generosa jamás hecha: Dios mismo ha venido a buscarnos.
+
+**Esta semana:** si un amigo dice que todas las religiones son iguales, pregúntale con amabilidad qué cree que enseña cada una sobre Jesús.
+
+Lee también: [¿No enseñan todas las religiones básicamente lo mismo?](/questions/all-religions-same/) y [Juan 14:6 explicado](/articles/john-14-6-explained/)
+"""
+
+[[lessons.questions]]
+prompt = "¿Dónde difieren más las religiones del mundo?"
+choices = ["En si la bondad importa", "En quién es Dios, qué anda mal en nosotros y cómo se nos pone en orden", "No difieren en nada"]
+answer = 1
+explanation = "Las religiones comparten muchas enseñanzas morales, pero dan respuestas distintas a las preguntas más grandes."
+
+[[lessons.questions]]
+prompt = "¿Cuál es el problema de la historia de los ciegos y el elefante?"
+choices = ["Los elefantes no existen", "Quien la cuenta afirma ver el todo, justo lo que dice que nadie puede hacer", "No tiene ningún problema"]
+answer = 1
+explanation = "Decir que cada religión ve solo una parte de la verdad ya es afirmar que se conoce el todo."
+
+[[lessons.questions]]
+prompt = "¿Qué dijo Jesús en Juan 14:6?"
+choices = ["«Soy un camino entre muchos»", "«Yo soy el camino, la verdad y la vida»", "«Busca tu propio camino hacia Dios»"]
+answer = 1
+explanation = "Jesús dijo que solo por Él se llega al Padre."
+
+[[lessons]]
+slug = "grace-not-effort"
+title = "Gracia, no esfuerzo"
+summary = "La diferencia entre «haz» y «hecho»."
+minutes = 12
+passages = ["EPH.2.8-9", "TIT.3.4-7", "ROM.6.23"]
+body = """
+## Haz o hecho
+
+Alguien resumió así la diferencia. La mayoría de las religiones se escriben *haz*: haz estas cosas y quizá llegues a Dios. El cristianismo se escribe *hecho*: Dios ha hecho lo que nosotros no podíamos hacer.
+
+En muchas religiones, las buenas obras de una persona se pesan contra las malas, o la persona asciende hacia la iluminación con su propia disciplina. La carga recae sobre nosotros.
+
+## El evangelio le da la vuelta
+
+La Biblia dice que no podemos subir lo bastante alto. «El salario que paga el pecado es la muerte, pero el don que Dios da gratis es la vida eterna en Cristo Jesús, nuestro Señor» ([Romanos 6:23](owb:ROM.6.23)). El salario se gana. Un regalo, no.
+
+«Porque es por esta gracia que ustedes han sido salvados, por medio de la fe. Nada de esto sale de ustedes: es don de Dios. No es fruto de lo que alguien haya hecho; así nadie tiene de qué jactarse» ([Efesios 2:8-9](owb:EPH.2.8-9)).
+
+Pablo le dice lo mismo a Tito: Dios «nos salvó, no por las obras justas que hubiéramos hecho, sino por Su misericordia» ([Tito 3:5](owb:TIT.3.5)).
+
+## Por qué importa
+
+La gracia es una buena noticia para dos clases de personas. Para quien cree que le va bien, es humillante: no puedes ganarte a Dios. Para quien está aplastado por el fracaso, es liberadora: no tienes que ganarte a Dios.
+
+La gracia no hace inútiles las buenas obras. Las pone en otro lugar. No obedecemos a Dios *para ser* aceptados. Obedecemos porque *ya hemos sido* aceptados.
+
+**Esta semana:** pregúntale a un amigo de otra fe (o de ninguna) cómo cree que una persona se pone en paz con Dios. Escucha primero.
+
+Lee también: [¿No me aceptará Dios si soy buena persona?](/questions/good-enough/) y [¿No es el karma más justo que la gracia?](/questions/karma-and-grace/)
+"""
+
+[[lessons.questions]]
+prompt = "¿Cuál es la diferencia entre «haz» y «hecho»?"
+choices = ["El cristianismo dice que Dios ha hecho lo que nosotros no podíamos hacer", "El cristianismo tiene más reglas", "No hay diferencia"]
+answer = 0
+explanation = "En el evangelio, la salvación es un regalo de Dios, no un logro nuestro."
+
+[[lessons.questions]]
+prompt = "Según Efesios 2:8-9, ¿cómo somos salvados?"
+choices = ["Haciendo más bien que mal", "Por gracia, por medio de la fe, como don de Dios", "Por rituales religiosos"]
+answer = 1
+explanation = "Es don de Dios, no fruto de lo que alguien haya hecho, así que nadie puede jactarse."
+
+[[lessons.questions]]
+prompt = "¿Qué lugar tienen las buenas obras para un cristiano?"
+choices = ["Ganan la aceptación de Dios", "No importan", "Son una respuesta a haber sido aceptados, no una manera de ganárselo"]
+answer = 2
+explanation = "Los cristianos obedecen porque ya han sido aceptados, no para ser aceptados."
+
+[[lessons]]
+slug = "jesus-and-islam"
+title = "Jesús en el islam y en el cristianismo"
+summary = "Respeto por los amigos musulmanes, y las dos preguntas que más importan."
+minutes = 12
+passages = ["JHN.1.1-14", "1CO.15.3-4", "1CO.15.14"]
+body = """
+## Terreno común
+
+Los musulmanes honran a Jesús (Isa) como un gran profeta. El Corán habla de Su nacimiento virginal, de Sus milagros y de Su regreso. Los musulmanes creen en un solo Dios, en la oración y en un día del juicio. Un cristiano puede empezar la conversación con verdadero respeto.
+
+## Dos grandes diferencias
+
+**¿Quién es Jesús?** El islam enseña que Jesús fue un profeta y nada más, y que llamarle Hijo de Dios es un error grave. El Nuevo Testamento dice: «En el principio era el Verbo, y el Verbo estaba con Dios, y el Verbo era Dios» ([Juan 1:1](owb:JHN.1.1)). Luego dice: «El Verbo se hizo carne e hizo Su morada entre nosotros» ([Juan 1:14](owb:JHN.1.14)). Los cristianos no creen que un hombre se convirtiera en dios. Creen que el único Dios vino a nosotros como hombre.
+
+**¿Murió Jesús en la cruz?** El Corán (sura 4:157) dice que Jesús no fue muerto ni crucificado, aunque así lo pareció. Pero la crucifixión es uno de los hechos mejor documentados de la historia antigua, recogido por escritores romanos y judíos además de los Evangelios. Y es el centro del mensaje cristiano: «que Cristo murió por nuestros pecados, de acuerdo con las Escrituras; que fue sepultado; que ha sido resucitado al tercer día» ([1 Corintios 15:3-4](owb:1CO.15.3-4)).
+
+Pablo admite que todo depende de ello: «Y si Cristo no ha sido resucitado, lo que predicamos no tiene contenido, y la fe de ustedes tampoco» ([1 Corintios 15:14](owb:1CO.15.14)).
+
+## ¿El mismo Dios?
+
+A menudo se pregunta si cristianos y musulmanes adoran al mismo Dios. Ambos hablan del único Creador. Pero los cristianos conocen a Dios como Padre, Hijo y Espíritu Santo, y como el Dios que ama a los pecadores hasta morir por ellos. La pregunta no es tanto «¿el mismo Dios?» como «¿quién ha dado a conocer a Dios de verdad?».
+
+## En la conversación
+
+Muchos musulmanes nunca han leído los Evangelios. Invitar a un amigo a leer uno contigo suele ser el mejor siguiente paso.
+
+**Esta semana:** lee Juan 1:1-14 y anota lo que dice sobre quién es Jesús.
+
+Lee también: [¿Adoran todas las religiones al mismo Dios?](/questions/same-god/) y [Hablar de Jesús con un amigo musulmán](/share/talking-with-a-muslim-friend/)
+"""
+
+[[lessons.questions]]
+prompt = "¿Cómo considera el islam a Jesús?"
+choices = ["Como un gran profeta, pero no el Hijo de Dios", "Como Dios hecho carne", "No lo menciona"]
+answer = 0
+explanation = "El Corán honra a Jesús como profeta nacido de una virgen, pero niega que sea el Hijo de Dios."
+
+[[lessons.questions]]
+prompt = "¿Qué dice el Corán sobre la crucifixión?"
+choices = ["Que Jesús murió y resucitó", "Que Jesús no fue muerto ni crucificado", "Nada en absoluto"]
+answer = 1
+explanation = "La sura 4:157 dice que solo lo pareció, mientras que la historia y el Nuevo Testamento afirman que murió."
+
+[[lessons.questions]]
+prompt = "¿Por qué importa tanto la cruz en esta conversación?"
+choices = ["Es un detalle menor", "La muerte y resurrección de Jesús son el centro del mensaje cristiano", "Porque a los cristianos les gustan los símbolos"]
+answer = 1
+explanation = "Pablo dice que, sin la resurrección, la fe cristiana no tiene contenido."
+
+[[lessons]]
+slug = "jesus-and-judaism"
+title = "Jesús y las Escrituras judías"
+summary = "Las raíces judías del cristianismo, y el Mesías que anunciaron los profetas."
+minutes = 12
+passages = ["ISA.53.3-6", "MIC.5.2", "ROM.1.16"]
+body = """
+## Raíces judías
+
+Jesús era judío. También lo eran Sus primeros seguidores y casi todos los autores del Nuevo Testamento. El cristianismo no empezó como una religión nueva, sino como la afirmación de que el Mesías de Israel había llegado. Los cristianos comparten con el pueblo judío las Escrituras hebreas, a las que llaman Antiguo Testamento.
+
+## El prometido
+
+Los profetas hablaron de un rey y siervo que vendría. Miqueas nombró el lugar de su nacimiento: «Pero tú, Belén Efrata, demasiado pequeña para contarte entre los clanes de Judá, de ti Me saldrá el que ha de gobernar a Israel» ([Miqueas 5:2](owb:MIC.5.2)).
+
+Isaías describió a un siervo que sufriría por otros: «Cada uno de nosotros se descarrió como oveja perdida; cada cual se desvió por su propio sendero, y el SEÑOR hizo que toda nuestra culpa cayera sobre él» ([Isaías 53:6](owb:ISA.53.3-6)). Muchos lectores judíos entienden que este siervo es la nación de Israel. Los cristianos ven en él el retrato de una persona que carga con los pecados del pueblo, y encuentran a esa persona en Jesús.
+
+## Dónde difieren judíos y cristianos
+
+La mayoría de los judíos hoy no aceptan a Jesús como el Mesías. A menudo señalan que el mundo todavía no está en paz, como prometieron los profetas. Los cristianos responden que el Mesías viene dos veces: primero para sufrir y salvar, y otra vez para reinar.
+
+## Con amor y humildad
+
+Los cristianos tienen una historia vergonzosa de maltrato al pueblo judío. Cualquier conversación debe empezar con humildad y amor. Pablo, que era judío, escribió: «No me avergüenzo del evangelio. Es el poder mismo de Dios en acción para salvar a todo el que cree, al judío primero y también al griego» ([Romanos 1:16](owb:ROM.1.16)).
+
+**Esta semana:** lee Isaías 53 completo y haz una lista de lo que dice sobre el siervo.
+
+Lee también: [¿Está Jesús en el Antiguo Testamento?](/questions/jesus-in-the-old-testament/)
+"""
+
+[[lessons.questions]]
+prompt = "¿Cuál era el origen de Jesús y de Sus primeros seguidores?"
+choices = ["Romano", "Judío", "Filósofos griegos"]
+answer = 1
+explanation = "Jesús y casi todos los primeros cristianos y autores del Nuevo Testamento eran judíos."
+
+[[lessons.questions]]
+prompt = "¿De dónde dijo Miqueas que vendría el gobernante de Israel?"
+choices = ["De Jerusalén", "De Belén", "De Nazaret"]
+answer = 1
+explanation = "Miqueas 5:2 nombra a Belén Efrata."
+
+[[lessons.questions]]
+prompt = "¿Cómo responden los cristianos a que el mundo todavía no está en paz?"
+choices = ["Dicen que la paz no importa", "El Mesías viene dos veces: primero para salvar, luego para reinar", "Niegan que los profetas prometieran paz"]
+answer = 1
+explanation = "Los cristianos creen que Jesús vino primero a sufrir y volverá para traer la paz plena que prometieron los profetas."
+
+[[lessons]]
+slug = "karma-and-rebirth"
+title = "Karma, renacimiento y gracia"
+summary = "Cómo se compara el evangelio con las ideas hindúes y budistas."
+minutes = 12
+passages = ["HEB.9.27", "MAT.11.28", "ROM.6.23"]
+body = """
+## El karma
+
+En el hinduismo y el budismo, el karma es la idea de que cada acción tiene una consecuencia que pasa de una vida a otra. Las buenas obras llevan a un renacimiento mejor, y las malas a uno peor. La meta es escapar del ciclo por completo: el *moksha* en el hinduismo, el *nirvana* en el budismo.
+
+El karma toma en serio el bien y el mal, y la Biblia también. Pablo dice: «Lo que la gente siembre, eso cosechará» ([Gálatas 6:7](owb:GAL.6.7)). Los cristianos y sus vecinos hindúes o budistas coinciden en que nuestras decisiones importan.
+
+## Una sola vida
+
+La Biblia no enseña la reencarnación. «Está establecido que los seres humanos mueran una sola vez, y que después venga el juicio» ([Hebreos 9:27](owb:HEB.9.27)). Cada vida es única e irrepetible. No eres un alma que pasa por muchos cuerpos, sino una persona, conocida y amada por Dios.
+
+## Un Dios que perdona
+
+La diferencia más profunda es el perdón. El karma, como ley impersonal, no puede perdonar: toda deuda hay que pagarla. El evangelio dice que un Dios personal ha pagado la deuda Él mismo. «El salario que paga el pecado es la muerte, pero el don que Dios da gratis es la vida eterna en Cristo Jesús, nuestro Señor» ([Romanos 6:23](owb:ROM.6.23)).
+
+## Descanso
+
+Muchas personas criadas con el karma sienten su peso: ¿cómo voy a hacer alguna vez lo suficiente? La invitación de Jesús habla justo a eso: «Vengan a Mí, todos los que están rendidos por el trabajo y aplastados por el peso de la carga, y yo les daré alivio» ([Mateo 11:28](owb:MAT.11.28)).
+
+**Esta semana:** si tienes un amigo hindú o budista, pregúntale qué espera después de esta vida, y escucha.
+
+Lee también: [¿No es el karma más justo que la gracia?](/questions/karma-and-grace/) y [¿Vivimos más de una vida?](/questions/reincarnation/)
+"""
+
+[[lessons.questions]]
+prompt = "¿Qué es el karma?"
+choices = ["Una palabra cristiana para la gracia", "La idea de que las acciones tienen consecuencias que pasan de una vida a otra", "Un tipo de oración"]
+answer = 1
+explanation = "En el hinduismo y el budismo, el karma une las acciones con sus consecuencias a través de los renacimientos."
+
+[[lessons.questions]]
+prompt = "¿Qué dice Hebreos 9:27?"
+choices = ["Las personas viven muchas vidas", "Las personas mueren una sola vez y después viene el juicio", "La muerte es el final de todo"]
+answer = 1
+explanation = "La Biblia enseña una sola vida, seguida del juicio, no la reencarnación."
+
+[[lessons.questions]]
+prompt = "¿Qué puede ofrecer el evangelio que el karma no puede?"
+choices = ["El perdón de un Dios personal que pagó la deuda", "Más reglas", "Nada distinto"]
+answer = 0
+explanation = "Una ley impersonal no puede perdonar. Dios perdona gratuitamente por medio de Jesús."
+
+[[lessons]]
+slug = "never-heard"
+title = "¿Y los que nunca oyen?"
+summary = "La justicia de Dios, Su misericordia y nuestra parte en Su misión."
+minutes = 12
+passages = ["GEN.18.25", "ROM.1.20", "ROM.10.13-15"]
+body = """
+## Una pregunta justa
+
+Si Jesús es el único camino, ¿qué pasa con quienes vivieron antes que Él, o con quienes nunca han oído Su nombre? Es una pregunta que nace del cariño, y merece una respuesta cuidadosa.
+
+## El Juez de toda la tierra
+
+Abraham le preguntó una vez a Dios: «¿No hará lo justo el Juez de toda la tierra?» ([Génesis 18:25](owb:GEN.18.25)). Digamos lo que digamos, de esto podemos estar seguros: Dios no tratará a nadie injustamente. Conoce cada corazón y cada circunstancia.
+
+## Todos tienen algo de luz
+
+La Biblia dice que nadie se queda sin nada. La creación muestra el poder de Dios ([Romanos 1:20](owb:ROM.1.20)). Y la conciencia habla a todos: «la obra de la ley está escrita en sus corazones. Su conciencia también da testimonio» ([Romanos 2:15](owb:ROM.2.15)). Las personas serán juzgadas según cómo respondieron a la luz que tenían.
+
+## Solo por medio de Jesús
+
+La Biblia también es clara en que la salvación viene solo por medio de Jesús: «La salvación no viene por medio de nadie más que de Él» ([Hechos 4:12](owb:ACT.4.12)). Los cristianos han sostenido distintas posturas sobre cómo trata Dios a quienes nunca oyeron. En lo que coinciden es en que, si alguien se salva, es por la muerte de Cristo y no por su propia bondad, y en que Dios es a la vez perfectamente justo y más misericordioso que nosotros.
+
+## La pregunta que vuelve a nosotros
+
+La Biblia le da la vuelta a esta pregunta. «¿Y cómo creerán en Él si nunca Lo han oído? ¿Y cómo oirán si no hay quien anuncie?» ([Romanos 10:14](owb:ROM.10.14)). La mejor respuesta a «¿y los que nunca han oído?» es asegurarnos de que oigan.
+
+**Esta semana:** ora por un país o pueblo donde pocos han oído hablar de Jesús, y por una persona cercana a ti.
+
+Lee también: [¿Qué pasa con quienes nunca oyeron de Jesús?](/questions/never-heard/) y [¿No es arrogante decir que Jesús es el único camino?](/questions/only-one-way/)
+"""
+
+[[lessons.questions]]
+prompt = "¿Qué nos asegura Génesis 18:25 sobre Dios?"
+choices = ["El Juez de toda la tierra hará lo justo", "Dios no juzga", "Dios juzga injustamente"]
+answer = 0
+explanation = "Abraham confiaba en que Dios siempre actuaría con justicia."
+
+[[lessons.questions]]
+prompt = "Según Romanos 1 y 2, ¿qué luz tienen todos?"
+choices = ["Ninguna", "La creación y la conciencia", "Solo una Biblia escrita"]
+answer = 1
+explanation = "La creación muestra el poder de Dios, y la conciencia da testimonio de Su ley."
+
+[[lessons.questions]]
+prompt = "¿Cómo nos devuelve la pregunta Romanos 10:14?"
+choices = ["Dice que oír no importa", "La gente no puede oír si nadie se lo dice", "Dice que solo los pastores deben compartir"]
+answer = 1
+explanation = "La pregunta se convierte en un llamado a ir y hablar de Jesús a otros."

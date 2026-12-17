@@ -271,8 +271,13 @@ class SeedTests(TestCase):
             q.full_clean()
 
     def test_lessons_share_slugs_across_languages(self):
+        # A course still waiting for its Spanish (translations_pending.txt)
+        # has no Spanish lessons to compare yet.
+        translated = Course.objects.filter(language="es").values_list("slug", flat=True)
         en = list(
-            Lesson.objects.filter(course__language="en").values_list("slug", flat=True)
+            Lesson.objects.filter(
+                course__language="en", course__slug__in=list(translated)
+            ).values_list("slug", flat=True)
         )
         es = list(
             Lesson.objects.filter(course__language="es").values_list("slug", flat=True)

@@ -1,0 +1,53 @@
+kind = "plan"
+slug = "peace-for-anxious-hearts"
+language = "en"
+title = "Peace for anxious hearts: 7 days"
+summary = "Seven short readings for anyone weighed down by worry or anxiety: what Jesus says about it, and how to bring it to God."
+audience = "everyone"
+body = """
+Worry is one of the most common things people bring to the Bible, and the Bible speaks to it often. It never says that anxious people have weak faith. It shows us a Father who knows what we need, a Savior who stood in the storm with his friends, and a peace "beyond all our understanding" that God gives to those who bring him their worries.
+
+Each day, read the passage slowly, then the note, and then tell God honestly what is on your mind. If anxiety is constant or overwhelming, please also talk to a doctor or counselor; seeking help is not a lack of faith. See [How can I trust God when I'm anxious?](/questions/anxiety/) and [Does depression mean my faith is weak?](/questions/depression/)
+"""
+
+[[days]]
+day = 1
+title = "Bring it to God"
+passages = ["PHP.4.4-9"]
+note = "Paul wrote this from prison. He does not say \"stop feeling anxious\"; he says what to do with it: turn each worry into a request, with thanks. Then God's peace stands guard over your heart. What would you like to bring to him today?"
+
+[[days]]
+day = 2
+title = "Your Father knows"
+passages = ["MAT.6.25-34"]
+note = "Jesus points to birds and wildflowers. God cares for them, and you are worth far more. Notice the last line: tomorrow can take care of its own worries. What is one worry about tomorrow you can leave with him today?"
+
+[[days]]
+day = 3
+title = "Do not fear, I am with you"
+passages = ["ISA.43.1-7"]
+note = "God does not promise his people there will be no deep waters or fire. He promises to be with them in it. He also calls them by name and says, \"You are mine.\" Read verse 1 again with your own name in it."
+
+[[days]]
+day = 4
+title = "Throw your worries onto him"
+passages = ["1PE.5.6-11"]
+note = "Peter wrote to Christians who were suffering for their faith. His advice is simple: throw every worry onto God, because you matter to him. Picture handing each worry over, one at a time."
+
+[[days]]
+day = 5
+title = "Peace I leave with you"
+passages = ["JHN.14.1-27"]
+note = "Jesus said this on the night before he died, to friends who were about to be very afraid. His peace is not the absence of trouble but his own presence and promise. Where do you need his peace most today?"
+
+[[days]]
+day = 6
+title = "Jesus in the storm"
+passages = ["MRK.4.35-41"]
+note = "The disciples were in real danger, and Jesus was in the boat with them. They cried, \"Don't you care?\" He did, and he calmed the storm with a word. It is all right to cry out to him too."
+
+[[days]]
+day = 7
+title = "Nothing can separate us"
+passages = ["ROM.8.28-39"]
+note = "Paul lists everything that might frighten us, from trouble and danger to death itself, and says none of it can separate us from God's love in Christ. Read verses 38 and 39 out loud, slowly, as a prayer."

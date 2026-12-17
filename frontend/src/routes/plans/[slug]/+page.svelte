@@ -12,12 +12,21 @@
 	import { m } from '$lib/paraglide/messages';
 	import { getLocale, localizeHref } from '$lib/paraglide/runtime';
 	import { formatRef } from '$lib/scripture';
+	import { getPassages } from '$lib/api';
+	import type { Passage } from '$lib/types';
 
 	let { data } = $props();
 	const plan = $derived(data.plan);
 	// Written by the site's editors in the admin, so the Markdown is trusted.
 	const html = $derived(marked.parse(plan.body, { async: false }) as string);
 	const text = $derived(new Map(data.passages.map((p) => [p.ref, p])));
+	// A long plan's text is not in the page: fetch a passage when it is opened.
+	let fetched = $state<Record<string, Passage>>({});
+	async function open(ref: string, event: Event) {
+		if (!(event.currentTarget as HTMLDetailsElement).open || fetched[ref] || text.has(ref)) return;
+		const [found] = await getPassages(fetch, [ref]);
+		if (found) fetched = { ...fetched, [ref]: found };
+	}
 
 	let groupDay = $state(0);
 	let completed = $state<number[] | null>(null);
@@ -80,13 +89,15 @@
 				</p>
 				{#if day.note}<p class="mt-3 text-text">{day.note}</p>{/if}
 				{#each day.passages as ref (ref)}
-					{@const passage = text.get(ref)}
-					{#if passage}
-						<details class="mt-3">
+					{@const passage = text.get(ref) ?? fetched[ref]}
+					{#if passage || data.passages.length === 0}
+						<details class="mt-3" ontoggle={(e) => open(ref, e)}>
 							<summary class="cursor-pointer text-small text-accent">{m.plan_show_text()}: {formatRef(ref, getLocale())}</summary>
-							<blockquote class="passage mt-2">
-								{#each passage.verses as v (v.verse)}<sup>{v.verse}</sup>{v.text}{' '}{/each}
-							</blockquote>
+							{#if passage}
+								<blockquote class="passage mt-2">
+									{#each passage.verses as v (v.verse)}<sup>{v.verse}</sup>{v.text}{' '}{/each}
+								</blockquote>
+							{/if}
 						</details>
 					{/if}
 				{/each}

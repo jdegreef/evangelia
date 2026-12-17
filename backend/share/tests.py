@@ -18,12 +18,24 @@ class SeedFileTests(TestCase):
         self.seeds = seed.load_all()
 
     def test_every_seed_has_every_language(self):
+        # A translation still to write must be listed in
+        # editorial/translations_pending.txt (CLAUDE.md, "Languages").
+        from editorial.translations import pending
+
+        waiting = pending()
         by_language = {}
         for s in self.seeds:
             by_language.setdefault(s.language, set()).add(s.slug)
         self.assertEqual(set(by_language), set(settings.CONTENT_LANGUAGES))
         for language in settings.CONTENT_LANGUAGES:
-            self.assertEqual(by_language[language], by_language["en"], language)
+            listed = {
+                slug
+                for slug in by_language["en"]
+                if (language, f"share/seed/{language}/{slug}.md") in waiting
+            }
+            self.assertEqual(
+                by_language[language] | listed, by_language["en"], language
+            )
 
     def test_every_reference_reads_in_its_language(self):
         for s in self.seeds:

@@ -1,0 +1,1836 @@
+kind = "plan"
+slug = "bible-in-a-year"
+language = "ja"
+title = "一年で聖書通読"
+summary = "365日で聖書全体を読みます。毎日、旧約聖書を約三章、それと並んで新約聖書か詩編を読みます。"
+audience = "everyone"
+body = """
+毎日二つの箇所を読みます。創世記からマラキ書まで順に旧約聖書を数章、そして新約聖書か詩編を一章です。一年たつと、聖書のすべての章を一度ずつ読んだことになります。たいていの日は15分から20分ほどです。
+
+一日抜けてしまっても、一度に取り戻そうとしなくて大丈夫です。今いるところから続けるか、今日の箇所に進みましょう。目的は表を埋めることではなく、みことばによって語られる神を知ることです。読む前に、理解できるよう助けてくださいと祈り、読んだ後は、読んだことについて神に語りかけましょう。
+"""
+
+[[days]]
+day = 1
+title = "創世記 1–2 · マタイによる福音書 1"
+passages = ["GEN.1", "GEN.2", "MAT.1"]
+
+[[days]]
+day = 2
+title = "創世記 3–4 · 詩編 1"
+passages = ["GEN.3", "GEN.4", "PSA.1"]
+
+[[days]]
+day = 3
+title = "創世記 5–6 · マタイによる福音書 2"
+passages = ["GEN.5", "GEN.6", "MAT.2"]
+
+[[days]]
+day = 4
+title = "創世記 7–8 · マタイによる福音書 3"
+passages = ["GEN.7", "GEN.8", "MAT.3"]
+
+[[days]]
+day = 5
+title = "創世記 9–10 · 詩編 2"
+passages = ["GEN.9", "GEN.10", "PSA.2"]
+
+[[days]]
+day = 6
+title = "創世記 11–12 · マタイによる福音書 4"
+passages = ["GEN.11", "GEN.12", "MAT.4"]
+
+[[days]]
+day = 7
+title = "創世記 13–14 · 詩編 3"
+passages = ["GEN.13", "GEN.14", "PSA.3"]
+
+[[days]]
+day = 8
+title = "創世記 15–17 · マタイによる福音書 5"
+passages = ["GEN.15", "GEN.16", "GEN.17", "MAT.5"]
+
+[[days]]
+day = 9
+title = "創世記 18–19 · マタイによる福音書 6 · 詩編 4"
+passages = ["GEN.18", "GEN.19", "MAT.6", "PSA.4"]
+
+[[days]]
+day = 10
+title = "創世記 20–21 · マタイによる福音書 7"
+passages = ["GEN.20", "GEN.21", "MAT.7"]
+
+[[days]]
+day = 11
+title = "創世記 22–23 · マタイによる福音書 8"
+passages = ["GEN.22", "GEN.23", "MAT.8"]
+
+[[days]]
+day = 12
+title = "創世記 24–25 · 詩編 5"
+passages = ["GEN.24", "GEN.25", "PSA.5"]
+
+[[days]]
+day = 13
+title = "創世記 26–27 · マタイによる福音書 9"
+passages = ["GEN.26", "GEN.27", "MAT.9"]
+
+[[days]]
+day = 14
+title = "創世記 28–29 · マタイによる福音書 10"
+passages = ["GEN.28", "GEN.29", "MAT.10"]
+
+[[days]]
+day = 15
+title = "創世記 30–32 · 詩編 6"
+passages = ["GEN.30", "GEN.31", "GEN.32", "PSA.6"]
+
+[[days]]
+day = 16
+title = "創世記 33–34 · マタイによる福音書 11"
+passages = ["GEN.33", "GEN.34", "MAT.11"]
+
+[[days]]
+day = 17
+title = "創世記 35–36 · 詩編 7 · マタイによる福音書 12"
+passages = ["GEN.35", "GEN.36", "PSA.7", "MAT.12"]
+
+[[days]]
+day = 18
+title = "創世記 37–38 · マタイによる福音書 13"
+passages = ["GEN.37", "GEN.38", "MAT.13"]
+
+[[days]]
+day = 19
+title = "創世記 39–40 · 詩編 8"
+passages = ["GEN.39", "GEN.40", "PSA.8"]
+
+[[days]]
+day = 20
+title = "創世記 41–42 · マタイによる福音書 14"
+passages = ["GEN.41", "GEN.42", "MAT.14"]
+
+[[days]]
+day = 21
+title = "創世記 43–44 · マタイによる福音書 15"
+passages = ["GEN.43", "GEN.44", "MAT.15"]
+
+[[days]]
+day = 22
+title = "創世記 45–46 · 詩編 9"
+passages = ["GEN.45", "GEN.46", "PSA.9"]
+
+[[days]]
+day = 23
+title = "創世記 47–49 · マタイによる福音書 16"
+passages = ["GEN.47", "GEN.48", "GEN.49", "MAT.16"]
+
+[[days]]
+day = 24
+title = "創世記 50 · 出エジプト記 1 · 詩編 10"
+passages = ["GEN.50", "EXO.1", "PSA.10"]
+
+[[days]]
+day = 25
+title = "出エジプト記 2–3 · マタイによる福音書 17–18"
+passages = ["EXO.2", "EXO.3", "MAT.17", "MAT.18"]
+
+[[days]]
+day = 26
+title = "出エジプト記 4–5 · 詩編 11"
+passages = ["EXO.4", "EXO.5", "PSA.11"]
+
+[[days]]
+day = 27
+title = "出エジプト記 6–7 · マタイによる福音書 19"
+passages = ["EXO.6", "EXO.7", "MAT.19"]
+
+[[days]]
+day = 28
+title = "出エジプト記 8–9 · マタイによる福音書 20"
+passages = ["EXO.8", "EXO.9", "MAT.20"]
+
+[[days]]
+day = 29
+title = "出エジプト記 10–11 · 詩編 12"
+passages = ["EXO.10", "EXO.11", "PSA.12"]
+
+[[days]]
+day = 30
+title = "出エジプト記 12–14 · マタイによる福音書 21"
+passages = ["EXO.12", "EXO.13", "EXO.14", "MAT.21"]
+
+[[days]]
+day = 31
+title = "出エジプト記 15–16 · マタイによる福音書 22"
+passages = ["EXO.15", "EXO.16", "MAT.22"]
+
+[[days]]
+day = 32
+title = "出エジプト記 17–18 · 詩編 13"
+passages = ["EXO.17", "EXO.18", "PSA.13"]
+
+[[days]]
+day = 33
+title = "出エジプト記 19–20 · マタイによる福音書 23 · 詩編 14"
+passages = ["EXO.19", "EXO.20", "MAT.23", "PSA.14"]
+
+[[days]]
+day = 34
+title = "出エジプト記 21–22 · マタイによる福音書 24"
+passages = ["EXO.21", "EXO.22", "MAT.24"]
+
+[[days]]
+day = 35
+title = "出エジプト記 23–24 · マタイによる福音書 25"
+passages = ["EXO.23", "EXO.24", "MAT.25"]
+
+[[days]]
+day = 36
+title = "出エジプト記 25–26 · 詩編 15"
+passages = ["EXO.25", "EXO.26", "PSA.15"]
+
+[[days]]
+day = 37
+title = "出エジプト記 27–28 · マタイによる福音書 26"
+passages = ["EXO.27", "EXO.28", "MAT.26"]
+
+[[days]]
+day = 38
+title = "出エジプト記 29–31 · マタイによる福音書 27"
+passages = ["EXO.29", "EXO.30", "EXO.31", "MAT.27"]
+
+[[days]]
+day = 39
+title = "出エジプト記 32–33 · 詩編 16"
+passages = ["EXO.32", "EXO.33", "PSA.16"]
+
+[[days]]
+day = 40
+title = "出エジプト記 34–35 · マタイによる福音書 28"
+passages = ["EXO.34", "EXO.35", "MAT.28"]
+
+[[days]]
+day = 41
+title = "出エジプト記 36–37 · マルコによる福音書 1 · 詩編 17"
+passages = ["EXO.36", "EXO.37", "MRK.1", "PSA.17"]
+
+[[days]]
+day = 42
+title = "出エジプト記 38–39 · マルコによる福音書 2"
+passages = ["EXO.38", "EXO.39", "MRK.2"]
+
+[[days]]
+day = 43
+title = "出エジプト記 40 · レビ記 1 · 詩編 18"
+passages = ["EXO.40", "LEV.1", "PSA.18"]
+
+[[days]]
+day = 44
+title = "レビ記 2–3 · マルコによる福音書 3"
+passages = ["LEV.2", "LEV.3", "MRK.3"]
+
+[[days]]
+day = 45
+title = "レビ記 4–6 · マルコによる福音書 4"
+passages = ["LEV.4", "LEV.5", "LEV.6", "MRK.4"]
+
+[[days]]
+day = 46
+title = "レビ記 7–8 · 詩編 19"
+passages = ["LEV.7", "LEV.8", "PSA.19"]
+
+[[days]]
+day = 47
+title = "レビ記 9–10 · マルコによる福音書 5"
+passages = ["LEV.9", "LEV.10", "MRK.5"]
+
+[[days]]
+day = 48
+title = "レビ記 11–12 · マルコによる福音書 6"
+passages = ["LEV.11", "LEV.12", "MRK.6"]
+
+[[days]]
+day = 49
+title = "レビ記 13–14 · 詩編 20 · マルコによる福音書 7"
+passages = ["LEV.13", "LEV.14", "PSA.20", "MRK.7"]
+
+[[days]]
+day = 50
+title = "レビ記 15–16 · マルコによる福音書 8"
+passages = ["LEV.15", "LEV.16", "MRK.8"]
+
+[[days]]
+day = 51
+title = "レビ記 17–18 · 詩編 21"
+passages = ["LEV.17", "LEV.18", "PSA.21"]
+
+[[days]]
+day = 52
+title = "レビ記 19–20 · マルコによる福音書 9"
+passages = ["LEV.19", "LEV.20", "MRK.9"]
+
+[[days]]
+day = 53
+title = "レビ記 21–23 · 詩編 22"
+passages = ["LEV.21", "LEV.22", "LEV.23", "PSA.22"]
+
+[[days]]
+day = 54
+title = "レビ記 24–25 · マルコによる福音書 10"
+passages = ["LEV.24", "LEV.25", "MRK.10"]
+
+[[days]]
+day = 55
+title = "レビ記 26–27 · マルコによる福音書 11"
+passages = ["LEV.26", "LEV.27", "MRK.11"]
+
+[[days]]
+day = 56
+title = "民数記 1–2 · 詩編 23"
+passages = ["NUM.1", "NUM.2", "PSA.23"]
+
+[[days]]
+day = 57
+title = "民数記 3–4 · マルコによる福音書 12–13"
+passages = ["NUM.3", "NUM.4", "MRK.12", "MRK.13"]
+
+[[days]]
+day = 58
+title = "民数記 5–6 · 詩編 24"
+passages = ["NUM.5", "NUM.6", "PSA.24"]
+
+[[days]]
+day = 59
+title = "民数記 7–8 · マルコによる福音書 14"
+passages = ["NUM.7", "NUM.8", "MRK.14"]
+
+[[days]]
+day = 60
+title = "民数記 9–11 · 詩編 25"
+passages = ["NUM.9", "NUM.10", "NUM.11", "PSA.25"]
+
+[[days]]
+day = 61
+title = "民数記 12–13 · マルコによる福音書 15"
+passages = ["NUM.12", "NUM.13", "MRK.15"]
+
+[[days]]
+day = 62
+title = "民数記 14–15 · マルコによる福音書 16"
+passages = ["NUM.14", "NUM.15", "MRK.16"]
+
+[[days]]
+day = 63
+title = "民数記 16–17 · 詩編 26"
+passages = ["NUM.16", "NUM.17", "PSA.26"]
+
+[[days]]
+day = 64
+title = "民数記 18–19 · ルカによる福音書 1"
+passages = ["NUM.18", "NUM.19", "LUK.1"]
+
+[[days]]
+day = 65
+title = "民数記 20–21 · ルカによる福音書 2 · 詩編 27"
+passages = ["NUM.20", "NUM.21", "LUK.2", "PSA.27"]
+
+[[days]]
+day = 66
+title = "民数記 22–23 · ルカによる福音書 3"
+passages = ["NUM.22", "NUM.23", "LUK.3"]
+
+[[days]]
+day = 67
+title = "民数記 24–25 · ルカによる福音書 4"
+passages = ["NUM.24", "NUM.25", "LUK.4"]
+
+[[days]]
+day = 68
+title = "民数記 26–28 · 詩編 28"
+passages = ["NUM.26", "NUM.27", "NUM.28", "PSA.28"]
+
+[[days]]
+day = 69
+title = "民数記 29–30 · ルカによる福音書 5"
+passages = ["NUM.29", "NUM.30", "LUK.5"]
+
+[[days]]
+day = 70
+title = "民数記 31–32 · 詩編 29"
+passages = ["NUM.31", "NUM.32", "PSA.29"]
+
+[[days]]
+day = 71
+title = "民数記 33–34 · ルカによる福音書 6"
+passages = ["NUM.33", "NUM.34", "LUK.6"]
+
+[[days]]
+day = 72
+title = "民数記 35–36 · ルカによる福音書 7"
+passages = ["NUM.35", "NUM.36", "LUK.7"]
+
+[[days]]
+day = 73
+title = "申命記 1–2 · 詩編 30 · ルカによる福音書 8"
+passages = ["DEU.1", "DEU.2", "PSA.30", "LUK.8"]
+
+[[days]]
+day = 74
+title = "申命記 3–4 · ルカによる福音書 9"
+passages = ["DEU.3", "DEU.4", "LUK.9"]
+
+[[days]]
+day = 75
+title = "申命記 5–7 · 詩編 31"
+passages = ["DEU.5", "DEU.6", "DEU.7", "PSA.31"]
+
+[[days]]
+day = 76
+title = "申命記 8–9 · ルカによる福音書 10"
+passages = ["DEU.8", "DEU.9", "LUK.10"]
+
+[[days]]
+day = 77
+title = "申命記 10–11 · ルカによる福音書 11"
+passages = ["DEU.10", "DEU.11", "LUK.11"]
+
+[[days]]
+day = 78
+title = "申命記 12–13 · 詩編 32"
+passages = ["DEU.12", "DEU.13", "PSA.32"]
+
+[[days]]
+day = 79
+title = "申命記 14–15 · ルカによる福音書 12"
+passages = ["DEU.14", "DEU.15", "LUK.12"]
+
+[[days]]
+day = 80
+title = "申命記 16–17 · 詩編 33"
+passages = ["DEU.16", "DEU.17", "PSA.33"]
+
+[[days]]
+day = 81
+title = "申命記 18–19 · ルカによる福音書 13"
+passages = ["DEU.18", "DEU.19", "LUK.13"]
+
+[[days]]
+day = 82
+title = "申命記 20–22 · ルカによる福音書 14 · 詩編 34"
+passages = ["DEU.20", "DEU.21", "DEU.22", "LUK.14", "PSA.34"]
+
+[[days]]
+day = 83
+title = "申命記 23–24 · ルカによる福音書 15"
+passages = ["DEU.23", "DEU.24", "LUK.15"]
+
+[[days]]
+day = 84
+title = "申命記 25–26 · ルカによる福音書 16"
+passages = ["DEU.25", "DEU.26", "LUK.16"]
+
+[[days]]
+day = 85
+title = "申命記 27–28 · 詩編 35"
+passages = ["DEU.27", "DEU.28", "PSA.35"]
+
+[[days]]
+day = 86
+title = "申命記 29–30 · ルカによる福音書 17"
+passages = ["DEU.29", "DEU.30", "LUK.17"]
+
+[[days]]
+day = 87
+title = "申命記 31–32 · ルカによる福音書 18"
+passages = ["DEU.31", "DEU.32", "LUK.18"]
+
+[[days]]
+day = 88
+title = "申命記 33–34 · 詩編 36"
+passages = ["DEU.33", "DEU.34", "PSA.36"]
+
+[[days]]
+day = 89
+title = "ヨシュア記 1–2 · ルカによる福音書 19"
+passages = ["JOS.1", "JOS.2", "LUK.19"]
+
+[[days]]
+day = 90
+title = "ヨシュア記 3–5 · 詩編 37 · ルカによる福音書 20"
+passages = ["JOS.3", "JOS.4", "JOS.5", "PSA.37", "LUK.20"]
+
+[[days]]
+day = 91
+title = "ヨシュア記 6–7 · ルカによる福音書 21"
+passages = ["JOS.6", "JOS.7", "LUK.21"]
+
+[[days]]
+day = 92
+title = "ヨシュア記 8–9 · 詩編 38"
+passages = ["JOS.8", "JOS.9", "PSA.38"]
+
+[[days]]
+day = 93
+title = "ヨシュア記 10–11 · ルカによる福音書 22"
+passages = ["JOS.10", "JOS.11", "LUK.22"]
+
+[[days]]
+day = 94
+title = "ヨシュア記 12–13 · ルカによる福音書 23"
+passages = ["JOS.12", "JOS.13", "LUK.23"]
+
+[[days]]
+day = 95
+title = "ヨシュア記 14–15 · 詩編 39"
+passages = ["JOS.14", "JOS.15", "PSA.39"]
+
+[[days]]
+day = 96
+title = "ヨシュア記 16–17 · ルカによる福音書 24"
+passages = ["JOS.16", "JOS.17", "LUK.24"]
+
+[[days]]
+day = 97
+title = "ヨシュア記 18–20 · 詩編 40"
+passages = ["JOS.18", "JOS.19", "JOS.20", "PSA.40"]
+
+[[days]]
+day = 98
+title = "ヨシュア記 21–22 · ヨハネによる福音書 1–2"
+passages = ["JOS.21", "JOS.22", "JHN.1", "JHN.2"]
+
+[[days]]
+day = 99
+title = "ヨシュア記 23–24 · 詩編 41"
+passages = ["JOS.23", "JOS.24", "PSA.41"]
+
+[[days]]
+day = 100
+title = "士師記 1–2 · ヨハネによる福音書 3"
+passages = ["JDG.1", "JDG.2", "JHN.3"]
+
+[[days]]
+day = 101
+title = "士師記 3–4 · ヨハネによる福音書 4"
+passages = ["JDG.3", "JDG.4", "JHN.4"]
+
+[[days]]
+day = 102
+title = "士師記 5–6 · 詩編 42"
+passages = ["JDG.5", "JDG.6", "PSA.42"]
+
+[[days]]
+day = 103
+title = "士師記 7–8 · ヨハネによる福音書 5"
+passages = ["JDG.7", "JDG.8", "JHN.5"]
+
+[[days]]
+day = 104
+title = "士師記 9–10 · ヨハネによる福音書 6"
+passages = ["JDG.9", "JDG.10", "JHN.6"]
+
+[[days]]
+day = 105
+title = "士師記 11–13 · 詩編 43"
+passages = ["JDG.11", "JDG.12", "JDG.13", "PSA.43"]
+
+[[days]]
+day = 106
+title = "士師記 14–15 · ヨハネによる福音書 7 · 詩編 44"
+passages = ["JDG.14", "JDG.15", "JHN.7", "PSA.44"]
+
+[[days]]
+day = 107
+title = "士師記 16–17 · ヨハネによる福音書 8"
+passages = ["JDG.16", "JDG.17", "JHN.8"]
+
+[[days]]
+day = 108
+title = "士師記 18–19 · ヨハネによる福音書 9"
+passages = ["JDG.18", "JDG.19", "JHN.9"]
+
+[[days]]
+day = 109
+title = "士師記 20–21 · 詩編 45"
+passages = ["JDG.20", "JDG.21", "PSA.45"]
+
+[[days]]
+day = 110
+title = "ルツ記 1–2 · ヨハネによる福音書 10"
+passages = ["RUT.1", "RUT.2", "JHN.10"]
+
+[[days]]
+day = 111
+title = "ルツ記 3–4 · ヨハネによる福音書 11"
+passages = ["RUT.3", "RUT.4", "JHN.11"]
+
+[[days]]
+day = 112
+title = "サムエル記上 1–3 · 詩編 46"
+passages = ["1SA.1", "1SA.2", "1SA.3", "PSA.46"]
+
+[[days]]
+day = 113
+title = "サムエル記上 4–5 · ヨハネによる福音書 12"
+passages = ["1SA.4", "1SA.5", "JHN.12"]
+
+[[days]]
+day = 114
+title = "サムエル記上 6–7 · ヨハネによる福音書 13 · 詩編 47"
+passages = ["1SA.6", "1SA.7", "JHN.13", "PSA.47"]
+
+[[days]]
+day = 115
+title = "サムエル記上 8–9 · ヨハネによる福音書 14"
+passages = ["1SA.8", "1SA.9", "JHN.14"]
+
+[[days]]
+day = 116
+title = "サムエル記上 10–11 · 詩編 48"
+passages = ["1SA.10", "1SA.11", "PSA.48"]
+
+[[days]]
+day = 117
+title = "サムエル記上 12–13 · ヨハネによる福音書 15"
+passages = ["1SA.12", "1SA.13", "JHN.15"]
+
+[[days]]
+day = 118
+title = "サムエル記上 14–15 · ヨハネによる福音書 16"
+passages = ["1SA.14", "1SA.15", "JHN.16"]
+
+[[days]]
+day = 119
+title = "サムエル記上 16–17 · 詩編 49"
+passages = ["1SA.16", "1SA.17", "PSA.49"]
+
+[[days]]
+day = 120
+title = "サムエル記上 18–20 · ヨハネによる福音書 17"
+passages = ["1SA.18", "1SA.19", "1SA.20", "JHN.17"]
+
+[[days]]
+day = 121
+title = "サムエル記上 21–22 · ヨハネによる福音書 18"
+passages = ["1SA.21", "1SA.22", "JHN.18"]
+
+[[days]]
+day = 122
+title = "サムエル記上 23–24 · 詩編 50 · ヨハネによる福音書 19"
+passages = ["1SA.23", "1SA.24", "PSA.50", "JHN.19"]
+
+[[days]]
+day = 123
+title = "サムエル記上 25–26 · ヨハネによる福音書 20"
+passages = ["1SA.25", "1SA.26", "JHN.20"]
+
+[[days]]
+day = 124
+title = "サムエル記上 27–28 · 詩編 51"
+passages = ["1SA.27", "1SA.28", "PSA.51"]
+
+[[days]]
+day = 125
+title = "サムエル記上 29–30 · ヨハネによる福音書 21"
+passages = ["1SA.29", "1SA.30", "JHN.21"]
+
+[[days]]
+day = 126
+title = "サムエル記上 31 · サムエル記下 1 · 詩編 52"
+passages = ["1SA.31", "2SA.1", "PSA.52"]
+
+[[days]]
+day = 127
+title = "サムエル記下 2–4 · 使徒言行録 1"
+passages = ["2SA.2", "2SA.3", "2SA.4", "ACT.1"]
+
+[[days]]
+day = 128
+title = "サムエル記下 5–6 · 使徒言行録 2"
+passages = ["2SA.5", "2SA.6", "ACT.2"]
+
+[[days]]
+day = 129
+title = "サムエル記下 7–8 · 詩編 53"
+passages = ["2SA.7", "2SA.8", "PSA.53"]
+
+[[days]]
+day = 130
+title = "サムエル記下 9–10 · 使徒言行録 3–4"
+passages = ["2SA.9", "2SA.10", "ACT.3", "ACT.4"]
+
+[[days]]
+day = 131
+title = "サムエル記下 11–12 · 詩編 54"
+passages = ["2SA.11", "2SA.12", "PSA.54"]
+
+[[days]]
+day = 132
+title = "サムエル記下 13–14 · 使徒言行録 5"
+passages = ["2SA.13", "2SA.14", "ACT.5"]
+
+[[days]]
+day = 133
+title = "サムエル記下 15–16 · 詩編 55"
+passages = ["2SA.15", "2SA.16", "PSA.55"]
+
+[[days]]
+day = 134
+title = "サムエル記下 17–18 · 使徒言行録 6"
+passages = ["2SA.17", "2SA.18", "ACT.6"]
+
+[[days]]
+day = 135
+title = "サムエル記下 19–21 · 使徒言行録 7"
+passages = ["2SA.19", "2SA.20", "2SA.21", "ACT.7"]
+
+[[days]]
+day = 136
+title = "サムエル記下 22–23 · 詩編 56"
+passages = ["2SA.22", "2SA.23", "PSA.56"]
+
+[[days]]
+day = 137
+title = "サムエル記下 24 · 列王記上 1 · 使徒言行録 8"
+passages = ["2SA.24", "1KI.1", "ACT.8"]
+
+[[days]]
+day = 138
+title = "列王記上 2–3 · 使徒言行録 9 · 詩編 57"
+passages = ["1KI.2", "1KI.3", "ACT.9", "PSA.57"]
+
+[[days]]
+day = 139
+title = "列王記上 4–5 · 使徒言行録 10"
+passages = ["1KI.4", "1KI.5", "ACT.10"]
+
+[[days]]
+day = 140
+title = "列王記上 6–7 · 使徒言行録 11"
+passages = ["1KI.6", "1KI.7", "ACT.11"]
+
+[[days]]
+day = 141
+title = "列王記上 8–9 · 詩編 58"
+passages = ["1KI.8", "1KI.9", "PSA.58"]
+
+[[days]]
+day = 142
+title = "列王記上 10–12 · 使徒言行録 12"
+passages = ["1KI.10", "1KI.11", "1KI.12", "ACT.12"]
+
+[[days]]
+day = 143
+title = "列王記上 13–14 · 詩編 59"
+passages = ["1KI.13", "1KI.14", "PSA.59"]
+
+[[days]]
+day = 144
+title = "列王記上 15–16 · 使徒言行録 13"
+passages = ["1KI.15", "1KI.16", "ACT.13"]
+
+[[days]]
+day = 145
+title = "列王記上 17–18 · 使徒言行録 14"
+passages = ["1KI.17", "1KI.18", "ACT.14"]
+
+[[days]]
+day = 146
+title = "列王記上 19–20 · 詩編 60 · 使徒言行録 15"
+passages = ["1KI.19", "1KI.20", "PSA.60", "ACT.15"]
+
+[[days]]
+day = 147
+title = "列王記上 21–22 · 使徒言行録 16"
+passages = ["1KI.21", "1KI.22", "ACT.16"]
+
+[[days]]
+day = 148
+title = "列王記下 1–2 · 詩編 61"
+passages = ["2KI.1", "2KI.2", "PSA.61"]
+
+[[days]]
+day = 149
+title = "列王記下 3–5 · 使徒言行録 17"
+passages = ["2KI.3", "2KI.4", "2KI.5", "ACT.17"]
+
+[[days]]
+day = 150
+title = "列王記下 6–7 · 使徒言行録 18"
+passages = ["2KI.6", "2KI.7", "ACT.18"]
+
+[[days]]
+day = 151
+title = "列王記下 8–9 · 詩編 62"
+passages = ["2KI.8", "2KI.9", "PSA.62"]
+
+[[days]]
+day = 152
+title = "列王記下 10–11 · 使徒言行録 19"
+passages = ["2KI.10", "2KI.11", "ACT.19"]
+
+[[days]]
+day = 153
+title = "列王記下 12–13 · 詩編 63"
+passages = ["2KI.12", "2KI.13", "PSA.63"]
+
+[[days]]
+day = 154
+title = "列王記下 14–15 · 使徒言行録 20"
+passages = ["2KI.14", "2KI.15", "ACT.20"]
+
+[[days]]
+day = 155
+title = "列王記下 16–17 · 使徒言行録 21 · 詩編 64"
+passages = ["2KI.16", "2KI.17", "ACT.21", "PSA.64"]
+
+[[days]]
+day = 156
+title = "列王記下 18–19 · 使徒言行録 22"
+passages = ["2KI.18", "2KI.19", "ACT.22"]
+
+[[days]]
+day = 157
+title = "列王記下 20–22 · 使徒言行録 23"
+passages = ["2KI.20", "2KI.21", "2KI.22", "ACT.23"]
+
+[[days]]
+day = 158
+title = "列王記下 23–24 · 詩編 65"
+passages = ["2KI.23", "2KI.24", "PSA.65"]
+
+[[days]]
+day = 159
+title = "列王記下 25 · 歴代誌上 1 · 使徒言行録 24"
+passages = ["2KI.25", "1CH.1", "ACT.24"]
+
+[[days]]
+day = 160
+title = "歴代誌上 2–3 · 使徒言行録 25"
+passages = ["1CH.2", "1CH.3", "ACT.25"]
+
+[[days]]
+day = 161
+title = "歴代誌上 4–5 · 詩編 66"
+passages = ["1CH.4", "1CH.5", "PSA.66"]
+
+[[days]]
+day = 162
+title = "歴代誌上 6–7 · 使徒言行録 26"
+passages = ["1CH.6", "1CH.7", "ACT.26"]
+
+[[days]]
+day = 163
+title = "歴代誌上 8–9 · 詩編 67 · 使徒言行録 27"
+passages = ["1CH.8", "1CH.9", "PSA.67", "ACT.27"]
+
+[[days]]
+day = 164
+title = "歴代誌上 10–12 · 使徒言行録 28"
+passages = ["1CH.10", "1CH.11", "1CH.12", "ACT.28"]
+
+[[days]]
+day = 165
+title = "歴代誌上 13–14 · 詩編 68"
+passages = ["1CH.13", "1CH.14", "PSA.68"]
+
+[[days]]
+day = 166
+title = "歴代誌上 15–16 · ローマの信徒への手紙 1"
+passages = ["1CH.15", "1CH.16", "ROM.1"]
+
+[[days]]
+day = 167
+title = "歴代誌上 17–18 · ローマの信徒への手紙 2"
+passages = ["1CH.17", "1CH.18", "ROM.2"]
+
+[[days]]
+day = 168
+title = "歴代誌上 19–20 · 詩編 69"
+passages = ["1CH.19", "1CH.20", "PSA.69"]
+
+[[days]]
+day = 169
+title = "歴代誌上 21–22 · ローマの信徒への手紙 3"
+passages = ["1CH.21", "1CH.22", "ROM.3"]
+
+[[days]]
+day = 170
+title = "歴代誌上 23–24 · 詩編 70"
+passages = ["1CH.23", "1CH.24", "PSA.70"]
+
+[[days]]
+day = 171
+title = "歴代誌上 25–26 · ローマの信徒への手紙 4–5"
+passages = ["1CH.25", "1CH.26", "ROM.4", "ROM.5"]
+
+[[days]]
+day = 172
+title = "歴代誌上 27–29 · 詩編 71"
+passages = ["1CH.27", "1CH.28", "1CH.29", "PSA.71"]
+
+[[days]]
+day = 173
+title = "歴代誌下 1–2 · ローマの信徒への手紙 6"
+passages = ["2CH.1", "2CH.2", "ROM.6"]
+
+[[days]]
+day = 174
+title = "歴代誌下 3–4 · ローマの信徒への手紙 7"
+passages = ["2CH.3", "2CH.4", "ROM.7"]
+
+[[days]]
+day = 175
+title = "歴代誌下 5–6 · 詩編 72"
+passages = ["2CH.5", "2CH.6", "PSA.72"]
+
+[[days]]
+day = 176
+title = "歴代誌下 7–8 · ローマの信徒への手紙 8"
+passages = ["2CH.7", "2CH.8", "ROM.8"]
+
+[[days]]
+day = 177
+title = "歴代誌下 9–10 · ローマの信徒への手紙 9"
+passages = ["2CH.9", "2CH.10", "ROM.9"]
+
+[[days]]
+day = 178
+title = "歴代誌下 11–12 · 詩編 73"
+passages = ["2CH.11", "2CH.12", "PSA.73"]
+
+[[days]]
+day = 179
+title = "歴代誌下 13–15 · ローマの信徒への手紙 10 · 詩編 74"
+passages = ["2CH.13", "2CH.14", "2CH.15", "ROM.10", "PSA.74"]
+
+[[days]]
+day = 180
+title = "歴代誌下 16–17 · ローマの信徒への手紙 11"
+passages = ["2CH.16", "2CH.17", "ROM.11"]
+
+[[days]]
+day = 181
+title = "歴代誌下 18–19 · ローマの信徒への手紙 12"
+passages = ["2CH.18", "2CH.19", "ROM.12"]
+
+[[days]]
+day = 182
+title = "歴代誌下 20–21 · 詩編 75"
+passages = ["2CH.20", "2CH.21", "PSA.75"]
+
+[[days]]
+day = 183
+title = "歴代誌下 22–23 · ローマの信徒への手紙 13"
+passages = ["2CH.22", "2CH.23", "ROM.13"]
+
+[[days]]
+day = 184
+title = "歴代誌下 24–25 · ローマの信徒への手紙 14"
+passages = ["2CH.24", "2CH.25", "ROM.14"]
+
+[[days]]
+day = 185
+title = "歴代誌下 26–27 · 詩編 76"
+passages = ["2CH.26", "2CH.27", "PSA.76"]
+
+[[days]]
+day = 186
+title = "歴代誌下 28–29 · ローマの信徒への手紙 15"
+passages = ["2CH.28", "2CH.29", "ROM.15"]
+
+[[days]]
+day = 187
+title = "歴代誌下 30–32 · ローマの信徒への手紙 16 · 詩編 77"
+passages = ["2CH.30", "2CH.31", "2CH.32", "ROM.16", "PSA.77"]
+
+[[days]]
+day = 188
+title = "歴代誌下 33–34 · コリントの信徒への手紙一 1"
+passages = ["2CH.33", "2CH.34", "1CO.1"]
+
+[[days]]
+day = 189
+title = "歴代誌下 35–36 · 詩編 78"
+passages = ["2CH.35", "2CH.36", "PSA.78"]
+
+[[days]]
+day = 190
+title = "エズラ記 1–2 · コリントの信徒への手紙一 2"
+passages = ["EZR.1", "EZR.2", "1CO.2"]
+
+[[days]]
+day = 191
+title = "エズラ記 3–4 · コリントの信徒への手紙一 3"
+passages = ["EZR.3", "EZR.4", "1CO.3"]
+
+[[days]]
+day = 192
+title = "エズラ記 5–6 · 詩編 79"
+passages = ["EZR.5", "EZR.6", "PSA.79"]
+
+[[days]]
+day = 193
+title = "エズラ記 7–8 · コリントの信徒への手紙一 4"
+passages = ["EZR.7", "EZR.8", "1CO.4"]
+
+[[days]]
+day = 194
+title = "エズラ記 9–10 · ネヘミヤ記 1 · コリントの信徒への手紙一 5"
+passages = ["EZR.9", "EZR.10", "NEH.1", "1CO.5"]
+
+[[days]]
+day = 195
+title = "ネヘミヤ記 2–3 · 詩編 80 · コリントの信徒への手紙一 6"
+passages = ["NEH.2", "NEH.3", "PSA.80", "1CO.6"]
+
+[[days]]
+day = 196
+title = "ネヘミヤ記 4–5 · コリントの信徒への手紙一 7"
+passages = ["NEH.4", "NEH.5", "1CO.7"]
+
+[[days]]
+day = 197
+title = "ネヘミヤ記 6–7 · 詩編 81"
+passages = ["NEH.6", "NEH.7", "PSA.81"]
+
+[[days]]
+day = 198
+title = "ネヘミヤ記 8–9 · コリントの信徒への手紙一 8"
+passages = ["NEH.8", "NEH.9", "1CO.8"]
+
+[[days]]
+day = 199
+title = "ネヘミヤ記 10–11 · 詩編 82"
+passages = ["NEH.10", "NEH.11", "PSA.82"]
+
+[[days]]
+day = 200
+title = "ネヘミヤ記 12–13 · コリントの信徒への手紙一 9"
+passages = ["NEH.12", "NEH.13", "1CO.9"]
+
+[[days]]
+day = 201
+title = "エステル記 1–2 · コリントの信徒への手紙一 10"
+passages = ["EST.1", "EST.2", "1CO.10"]
+
+[[days]]
+day = 202
+title = "エステル記 3–5 · 詩編 83"
+passages = ["EST.3", "EST.4", "EST.5", "PSA.83"]
+
+[[days]]
+day = 203
+title = "エステル記 6–7 · コリントの信徒への手紙一 11–12"
+passages = ["EST.6", "EST.7", "1CO.11", "1CO.12"]
+
+[[days]]
+day = 204
+title = "エステル記 8–9 · 詩編 84"
+passages = ["EST.8", "EST.9", "PSA.84"]
+
+[[days]]
+day = 205
+title = "エステル記 10 · ヨブ記 1 · コリントの信徒への手紙一 13"
+passages = ["EST.10", "JOB.1", "1CO.13"]
+
+[[days]]
+day = 206
+title = "ヨブ記 2–3 · 詩編 85"
+passages = ["JOB.2", "JOB.3", "PSA.85"]
+
+[[days]]
+day = 207
+title = "ヨブ記 4–5 · コリントの信徒への手紙一 14"
+passages = ["JOB.4", "JOB.5", "1CO.14"]
+
+[[days]]
+day = 208
+title = "ヨブ記 6–7 · コリントの信徒への手紙一 15"
+passages = ["JOB.6", "JOB.7", "1CO.15"]
+
+[[days]]
+day = 209
+title = "ヨブ記 8–10 · 詩編 86"
+passages = ["JOB.8", "JOB.9", "JOB.10", "PSA.86"]
+
+[[days]]
+day = 210
+title = "ヨブ記 11–12 · コリントの信徒への手紙一 16"
+passages = ["JOB.11", "JOB.12", "1CO.16"]
+
+[[days]]
+day = 211
+title = "ヨブ記 13–14 · コリントの信徒への手紙二 1 · 詩編 87"
+passages = ["JOB.13", "JOB.14", "2CO.1", "PSA.87"]
+
+[[days]]
+day = 212
+title = "ヨブ記 15–16 · コリントの信徒への手紙二 2"
+passages = ["JOB.15", "JOB.16", "2CO.2"]
+
+[[days]]
+day = 213
+title = "ヨブ記 17–18 · コリントの信徒への手紙二 3"
+passages = ["JOB.17", "JOB.18", "2CO.3"]
+
+[[days]]
+day = 214
+title = "ヨブ記 19–20 · 詩編 88"
+passages = ["JOB.19", "JOB.20", "PSA.88"]
+
+[[days]]
+day = 215
+title = "ヨブ記 21–22 · コリントの信徒への手紙二 4"
+passages = ["JOB.21", "JOB.22", "2CO.4"]
+
+[[days]]
+day = 216
+title = "ヨブ記 23–24 · 詩編 89"
+passages = ["JOB.23", "JOB.24", "PSA.89"]
+
+[[days]]
+day = 217
+title = "ヨブ記 25–27 · コリントの信徒への手紙二 5"
+passages = ["JOB.25", "JOB.26", "JOB.27", "2CO.5"]
+
+[[days]]
+day = 218
+title = "ヨブ記 28–29 · コリントの信徒への手紙二 6"
+passages = ["JOB.28", "JOB.29", "2CO.6"]
+
+[[days]]
+day = 219
+title = "ヨブ記 30–31 · 詩編 90 · コリントの信徒への手紙二 7"
+passages = ["JOB.30", "JOB.31", "PSA.90", "2CO.7"]
+
+[[days]]
+day = 220
+title = "ヨブ記 32–33 · コリントの信徒への手紙二 8"
+passages = ["JOB.32", "JOB.33", "2CO.8"]
+
+[[days]]
+day = 221
+title = "ヨブ記 34–35 · 詩編 91"
+passages = ["JOB.34", "JOB.35", "PSA.91"]
+
+[[days]]
+day = 222
+title = "ヨブ記 36–37 · コリントの信徒への手紙二 9"
+passages = ["JOB.36", "JOB.37", "2CO.9"]
+
+[[days]]
+day = 223
+title = "ヨブ記 38–39 · コリントの信徒への手紙二 10"
+passages = ["JOB.38", "JOB.39", "2CO.10"]
+
+[[days]]
+day = 224
+title = "ヨブ記 40–42 · 詩編 92"
+passages = ["JOB.40", "JOB.41", "JOB.42", "PSA.92"]
+
+[[days]]
+day = 225
+title = "箴言 1–2 · コリントの信徒への手紙二 11"
+passages = ["PRO.1", "PRO.2", "2CO.11"]
+
+[[days]]
+day = 226
+title = "箴言 3–4 · 詩編 93"
+passages = ["PRO.3", "PRO.4", "PSA.93"]
+
+[[days]]
+day = 227
+title = "箴言 5–6 · コリントの信徒への手紙二 12"
+passages = ["PRO.5", "PRO.6", "2CO.12"]
+
+[[days]]
+day = 228
+title = "箴言 7–8 · コリントの信徒への手紙二 13 · 詩編 94"
+passages = ["PRO.7", "PRO.8", "2CO.13", "PSA.94"]
+
+[[days]]
+day = 229
+title = "箴言 9–10 · ガラテヤの信徒への手紙 1"
+passages = ["PRO.9", "PRO.10", "GAL.1"]
+
+[[days]]
+day = 230
+title = "箴言 11–12 · ガラテヤの信徒への手紙 2"
+passages = ["PRO.11", "PRO.12", "GAL.2"]
+
+[[days]]
+day = 231
+title = "箴言 13–15 · 詩編 95"
+passages = ["PRO.13", "PRO.14", "PRO.15", "PSA.95"]
+
+[[days]]
+day = 232
+title = "箴言 16–17 · ガラテヤの信徒への手紙 3"
+passages = ["PRO.16", "PRO.17", "GAL.3"]
+
+[[days]]
+day = 233
+title = "箴言 18–19 · ガラテヤの信徒への手紙 4"
+passages = ["PRO.18", "PRO.19", "GAL.4"]
+
+[[days]]
+day = 234
+title = "箴言 20–21 · 詩編 96"
+passages = ["PRO.20", "PRO.21", "PSA.96"]
+
+[[days]]
+day = 235
+title = "箴言 22–23 · ガラテヤの信徒への手紙 5"
+passages = ["PRO.22", "PRO.23", "GAL.5"]
+
+[[days]]
+day = 236
+title = "箴言 24–25 · 詩編 97 · ガラテヤの信徒への手紙 6"
+passages = ["PRO.24", "PRO.25", "PSA.97", "GAL.6"]
+
+[[days]]
+day = 237
+title = "箴言 26–27 · エフェソの信徒への手紙 1"
+passages = ["PRO.26", "PRO.27", "EPH.1"]
+
+[[days]]
+day = 238
+title = "箴言 28–29 · 詩編 98"
+passages = ["PRO.28", "PRO.29", "PSA.98"]
+
+[[days]]
+day = 239
+title = "箴言 30–31 · コヘレトの言葉 1 · エフェソの信徒への手紙 2"
+passages = ["PRO.30", "PRO.31", "ECC.1", "EPH.2"]
+
+[[days]]
+day = 240
+title = "コヘレトの言葉 2–3 · エフェソの信徒への手紙 3"
+passages = ["ECC.2", "ECC.3", "EPH.3"]
+
+[[days]]
+day = 241
+title = "コヘレトの言葉 4–5 · 詩編 99"
+passages = ["ECC.4", "ECC.5", "PSA.99"]
+
+[[days]]
+day = 242
+title = "コヘレトの言葉 6–7 · エフェソの信徒への手紙 4"
+passages = ["ECC.6", "ECC.7", "EPH.4"]
+
+[[days]]
+day = 243
+title = "コヘレトの言葉 8–9 · 詩編 100"
+passages = ["ECC.8", "ECC.9", "PSA.100"]
+
+[[days]]
+day = 244
+title = "コヘレトの言葉 10–11 · エフェソの信徒への手紙 5–6"
+passages = ["ECC.10", "ECC.11", "EPH.5", "EPH.6"]
+
+[[days]]
+day = 245
+title = "コヘレトの言葉 12 · 雅歌 1 · 詩編 101"
+passages = ["ECC.12", "SNG.1", "PSA.101"]
+
+[[days]]
+day = 246
+title = "雅歌 2–4 · フィリピの信徒への手紙 1"
+passages = ["SNG.2", "SNG.3", "SNG.4", "PHP.1"]
+
+[[days]]
+day = 247
+title = "雅歌 5–6 · フィリピの信徒への手紙 2"
+passages = ["SNG.5", "SNG.6", "PHP.2"]
+
+[[days]]
+day = 248
+title = "雅歌 7–8 · 詩編 102"
+passages = ["SNG.7", "SNG.8", "PSA.102"]
+
+[[days]]
+day = 249
+title = "イザヤ書 1–2 · フィリピの信徒への手紙 3"
+passages = ["ISA.1", "ISA.2", "PHP.3"]
+
+[[days]]
+day = 250
+title = "イザヤ書 3–4 · フィリピの信徒への手紙 4"
+passages = ["ISA.3", "ISA.4", "PHP.4"]
+
+[[days]]
+day = 251
+title = "イザヤ書 5–6 · 詩編 103"
+passages = ["ISA.5", "ISA.6", "PSA.103"]
+
+[[days]]
+day = 252
+title = "イザヤ書 7–8 · コロサイの信徒への手紙 1 · 詩編 104"
+passages = ["ISA.7", "ISA.8", "COL.1", "PSA.104"]
+
+[[days]]
+day = 253
+title = "イザヤ書 9–10 · コロサイの信徒への手紙 2"
+passages = ["ISA.9", "ISA.10", "COL.2"]
+
+[[days]]
+day = 254
+title = "イザヤ書 11–13 · コロサイの信徒への手紙 3"
+passages = ["ISA.11", "ISA.12", "ISA.13", "COL.3"]
+
+[[days]]
+day = 255
+title = "イザヤ書 14–15 · 詩編 105"
+passages = ["ISA.14", "ISA.15", "PSA.105"]
+
+[[days]]
+day = 256
+title = "イザヤ書 16–17 · コロサイの信徒への手紙 4"
+passages = ["ISA.16", "ISA.17", "COL.4"]
+
+[[days]]
+day = 257
+title = "イザヤ書 18–19 · テサロニケの信徒への手紙一 1"
+passages = ["ISA.18", "ISA.19", "1TH.1"]
+
+[[days]]
+day = 258
+title = "イザヤ書 20–21 · 詩編 106"
+passages = ["ISA.20", "ISA.21", "PSA.106"]
+
+[[days]]
+day = 259
+title = "イザヤ書 22–23 · テサロニケの信徒への手紙一 2"
+passages = ["ISA.22", "ISA.23", "1TH.2"]
+
+[[days]]
+day = 260
+title = "イザヤ書 24–25 · テサロニケの信徒への手紙一 3 · 詩編 107"
+passages = ["ISA.24", "ISA.25", "1TH.3", "PSA.107"]
+
+[[days]]
+day = 261
+title = "イザヤ書 26–28 · テサロニケの信徒への手紙一 4"
+passages = ["ISA.26", "ISA.27", "ISA.28", "1TH.4"]
+
+[[days]]
+day = 262
+title = "イザヤ書 29–30 · 詩編 108"
+passages = ["ISA.29", "ISA.30", "PSA.108"]
+
+[[days]]
+day = 263
+title = "イザヤ書 31–32 · テサロニケの信徒への手紙一 5"
+passages = ["ISA.31", "ISA.32", "1TH.5"]
+
+[[days]]
+day = 264
+title = "イザヤ書 33–34 · テサロニケの信徒への手紙二 1"
+passages = ["ISA.33", "ISA.34", "2TH.1"]
+
+[[days]]
+day = 265
+title = "イザヤ書 35–36 · 詩編 109"
+passages = ["ISA.35", "ISA.36", "PSA.109"]
+
+[[days]]
+day = 266
+title = "イザヤ書 37–38 · テサロニケの信徒への手紙二 2"
+passages = ["ISA.37", "ISA.38", "2TH.2"]
+
+[[days]]
+day = 267
+title = "イザヤ書 39–40 · テサロニケの信徒への手紙二 3"
+passages = ["ISA.39", "ISA.40", "2TH.3"]
+
+[[days]]
+day = 268
+title = "イザヤ書 41–42 · 詩編 110 · テモテへの手紙一 1"
+passages = ["ISA.41", "ISA.42", "PSA.110", "1TI.1"]
+
+[[days]]
+day = 269
+title = "イザヤ書 43–45 · テモテへの手紙一 2"
+passages = ["ISA.43", "ISA.44", "ISA.45", "1TI.2"]
+
+[[days]]
+day = 270
+title = "イザヤ書 46–47 · 詩編 111"
+passages = ["ISA.46", "ISA.47", "PSA.111"]
+
+[[days]]
+day = 271
+title = "イザヤ書 48–49 · テモテへの手紙一 3"
+passages = ["ISA.48", "ISA.49", "1TI.3"]
+
+[[days]]
+day = 272
+title = "イザヤ書 50–51 · 詩編 112"
+passages = ["ISA.50", "ISA.51", "PSA.112"]
+
+[[days]]
+day = 273
+title = "イザヤ書 52–53 · テモテへの手紙一 4"
+passages = ["ISA.52", "ISA.53", "1TI.4"]
+
+[[days]]
+day = 274
+title = "イザヤ書 54–55 · テモテへの手紙一 5"
+passages = ["ISA.54", "ISA.55", "1TI.5"]
+
+[[days]]
+day = 275
+title = "イザヤ書 56–57 · 詩編 113"
+passages = ["ISA.56", "ISA.57", "PSA.113"]
+
+[[days]]
+day = 276
+title = "イザヤ書 58–60 · テモテへの手紙一 6 · テモテへの手紙二 1"
+passages = ["ISA.58", "ISA.59", "ISA.60", "1TI.6", "2TI.1"]
+
+[[days]]
+day = 277
+title = "イザヤ書 61–62 · 詩編 114"
+passages = ["ISA.61", "ISA.62", "PSA.114"]
+
+[[days]]
+day = 278
+title = "イザヤ書 63–64 · テモテへの手紙二 2"
+passages = ["ISA.63", "ISA.64", "2TI.2"]
+
+[[days]]
+day = 279
+title = "イザヤ書 65–66 · 詩編 115"
+passages = ["ISA.65", "ISA.66", "PSA.115"]
+
+[[days]]
+day = 280
+title = "エレミヤ書 1–2 · テモテへの手紙二 3"
+passages = ["JER.1", "JER.2", "2TI.3"]
+
+[[days]]
+day = 281
+title = "エレミヤ書 3–4 · テモテへの手紙二 4"
+passages = ["JER.3", "JER.4", "2TI.4"]
+
+[[days]]
+day = 282
+title = "エレミヤ書 5–6 · 詩編 116"
+passages = ["JER.5", "JER.6", "PSA.116"]
+
+[[days]]
+day = 283
+title = "エレミヤ書 7–8 · テトスへの手紙 1"
+passages = ["JER.7", "JER.8", "TIT.1"]
+
+[[days]]
+day = 284
+title = "エレミヤ書 9–11 · テトスへの手紙 2 · 詩編 117"
+passages = ["JER.9", "JER.10", "JER.11", "TIT.2", "PSA.117"]
+
+[[days]]
+day = 285
+title = "エレミヤ書 12–13 · テトスへの手紙 3"
+passages = ["JER.12", "JER.13", "TIT.3"]
+
+[[days]]
+day = 286
+title = "エレミヤ書 14–15 · フィレモンへの手紙 1"
+passages = ["JER.14", "JER.15", "PHM.1"]
+
+[[days]]
+day = 287
+title = "エレミヤ書 16–17 · 詩編 118"
+passages = ["JER.16", "JER.17", "PSA.118"]
+
+[[days]]
+day = 288
+title = "エレミヤ書 18–19 · ヘブライ人への手紙 1"
+passages = ["JER.18", "JER.19", "HEB.1"]
+
+[[days]]
+day = 289
+title = "エレミヤ書 20–21 · 詩編 119"
+passages = ["JER.20", "JER.21", "PSA.119"]
+
+[[days]]
+day = 290
+title = "エレミヤ書 22–23 · ヘブライ人への手紙 2"
+passages = ["JER.22", "JER.23", "HEB.2"]
+
+[[days]]
+day = 291
+title = "エレミヤ書 24–26 · ヘブライ人への手紙 3"
+passages = ["JER.24", "JER.25", "JER.26", "HEB.3"]
+
+[[days]]
+day = 292
+title = "エレミヤ書 27–28 · 詩編 120 · ヘブライ人への手紙 4"
+passages = ["JER.27", "JER.28", "PSA.120", "HEB.4"]
+
+[[days]]
+day = 293
+title = "エレミヤ書 29–30 · ヘブライ人への手紙 5"
+passages = ["JER.29", "JER.30", "HEB.5"]
+
+[[days]]
+day = 294
+title = "エレミヤ書 31–32 · 詩編 121"
+passages = ["JER.31", "JER.32", "PSA.121"]
+
+[[days]]
+day = 295
+title = "エレミヤ書 33–34 · ヘブライ人への手紙 6"
+passages = ["JER.33", "JER.34", "HEB.6"]
+
+[[days]]
+day = 296
+title = "エレミヤ書 35–36 · ヘブライ人への手紙 7"
+passages = ["JER.35", "JER.36", "HEB.7"]
+
+[[days]]
+day = 297
+title = "エレミヤ書 37–38 · 詩編 122"
+passages = ["JER.37", "JER.38", "PSA.122"]
+
+[[days]]
+day = 298
+title = "エレミヤ書 39–41 · ヘブライ人への手紙 8"
+passages = ["JER.39", "JER.40", "JER.41", "HEB.8"]
+
+[[days]]
+day = 299
+title = "エレミヤ書 42–43 · 詩編 123"
+passages = ["JER.42", "JER.43", "PSA.123"]
+
+[[days]]
+day = 300
+title = "エレミヤ書 44–45 · ヘブライ人への手紙 9"
+passages = ["JER.44", "JER.45", "HEB.9"]
+
+[[days]]
+day = 301
+title = "エレミヤ書 46–47 · ヘブライ人への手紙 10 · 詩編 124"
+passages = ["JER.46", "JER.47", "HEB.10", "PSA.124"]
+
+[[days]]
+day = 302
+title = "エレミヤ書 48–49 · ヘブライ人への手紙 11"
+passages = ["JER.48", "JER.49", "HEB.11"]
+
+[[days]]
+day = 303
+title = "エレミヤ書 50–51 · ヘブライ人への手紙 12"
+passages = ["JER.50", "JER.51", "HEB.12"]
+
+[[days]]
+day = 304
+title = "エレミヤ書 52 · 哀歌 1 · 詩編 125"
+passages = ["JER.52", "LAM.1", "PSA.125"]
+
+[[days]]
+day = 305
+title = "哀歌 2–3 · ヘブライ人への手紙 13"
+passages = ["LAM.2", "LAM.3", "HEB.13"]
+
+[[days]]
+day = 306
+title = "哀歌 4–5 · エゼキエル書 1 · ヤコブの手紙 1"
+passages = ["LAM.4", "LAM.5", "EZK.1", "JAS.1"]
+
+[[days]]
+day = 307
+title = "エゼキエル書 2–3 · 詩編 126"
+passages = ["EZK.2", "EZK.3", "PSA.126"]
+
+[[days]]
+day = 308
+title = "エゼキエル書 4–5 · ヤコブの手紙 2"
+passages = ["EZK.4", "EZK.5", "JAS.2"]
+
+[[days]]
+day = 309
+title = "エゼキエル書 6–7 · 詩編 127 · ヤコブの手紙 3"
+passages = ["EZK.6", "EZK.7", "PSA.127", "JAS.3"]
+
+[[days]]
+day = 310
+title = "エゼキエル書 8–9 · ヤコブの手紙 4"
+passages = ["EZK.8", "EZK.9", "JAS.4"]
+
+[[days]]
+day = 311
+title = "エゼキエル書 10–11 · 詩編 128"
+passages = ["EZK.10", "EZK.11", "PSA.128"]
+
+[[days]]
+day = 312
+title = "エゼキエル書 12–13 · ヤコブの手紙 5"
+passages = ["EZK.12", "EZK.13", "JAS.5"]
+
+[[days]]
+day = 313
+title = "エゼキエル書 14–16 · ペトロの手紙一 1"
+passages = ["EZK.14", "EZK.15", "EZK.16", "1PE.1"]
+
+[[days]]
+day = 314
+title = "エゼキエル書 17–18 · 詩編 129"
+passages = ["EZK.17", "EZK.18", "PSA.129"]
+
+[[days]]
+day = 315
+title = "エゼキエル書 19–20 · ペトロの手紙一 2"
+passages = ["EZK.19", "EZK.20", "1PE.2"]
+
+[[days]]
+day = 316
+title = "エゼキエル書 21–22 · 詩編 130"
+passages = ["EZK.21", "EZK.22", "PSA.130"]
+
+[[days]]
+day = 317
+title = "エゼキエル書 23–24 · ペトロの手紙一 3–4"
+passages = ["EZK.23", "EZK.24", "1PE.3", "1PE.4"]
+
+[[days]]
+day = 318
+title = "エゼキエル書 25–26 · 詩編 131"
+passages = ["EZK.25", "EZK.26", "PSA.131"]
+
+[[days]]
+day = 319
+title = "エゼキエル書 27–28 · ペトロの手紙一 5"
+passages = ["EZK.27", "EZK.28", "1PE.5"]
+
+[[days]]
+day = 320
+title = "エゼキエル書 29–30 · ペトロの手紙二 1"
+passages = ["EZK.29", "EZK.30", "2PE.1"]
+
+[[days]]
+day = 321
+title = "エゼキエル書 31–33 · 詩編 132"
+passages = ["EZK.31", "EZK.32", "EZK.33", "PSA.132"]
+
+[[days]]
+day = 322
+title = "エゼキエル書 34–35 · ペトロの手紙二 2"
+passages = ["EZK.34", "EZK.35", "2PE.2"]
+
+[[days]]
+day = 323
+title = "エゼキエル書 36–37 · ペトロの手紙二 3"
+passages = ["EZK.36", "EZK.37", "2PE.3"]
+
+[[days]]
+day = 324
+title = "エゼキエル書 38–39 · 詩編 133"
+passages = ["EZK.38", "EZK.39", "PSA.133"]
+
+[[days]]
+day = 325
+title = "エゼキエル書 40–41 · ヨハネの手紙一 1 · 詩編 134"
+passages = ["EZK.40", "EZK.41", "1JN.1", "PSA.134"]
+
+[[days]]
+day = 326
+title = "エゼキエル書 42–43 · ヨハネの手紙一 2"
+passages = ["EZK.42", "EZK.43", "1JN.2"]
+
+[[days]]
+day = 327
+title = "エゼキエル書 44–45 · ヨハネの手紙一 3"
+passages = ["EZK.44", "EZK.45", "1JN.3"]
+
+[[days]]
+day = 328
+title = "エゼキエル書 46–48 · 詩編 135"
+passages = ["EZK.46", "EZK.47", "EZK.48", "PSA.135"]
+
+[[days]]
+day = 329
+title = "ダニエル書 1–2 · ヨハネの手紙一 4"
+passages = ["DAN.1", "DAN.2", "1JN.4"]
+
+[[days]]
+day = 330
+title = "ダニエル書 3–4 · ヨハネの手紙一 5"
+passages = ["DAN.3", "DAN.4", "1JN.5"]
+
+[[days]]
+day = 331
+title = "ダニエル書 5–6 · 詩編 136"
+passages = ["DAN.5", "DAN.6", "PSA.136"]
+
+[[days]]
+day = 332
+title = "ダニエル書 7–8 · ヨハネの手紙二 1"
+passages = ["DAN.7", "DAN.8", "2JN.1"]
+
+[[days]]
+day = 333
+title = "ダニエル書 9–10 · ヨハネの手紙三 1 · 詩編 137"
+passages = ["DAN.9", "DAN.10", "3JN.1", "PSA.137"]
+
+[[days]]
+day = 334
+title = "ダニエル書 11–12 · ユダの手紙 1"
+passages = ["DAN.11", "DAN.12", "JUD.1"]
+
+[[days]]
+day = 335
+title = "ホセア書 1–2 · 詩編 138"
+passages = ["HOS.1", "HOS.2", "PSA.138"]
+
+[[days]]
+day = 336
+title = "ホセア書 3–5 · ヨハネの黙示録 1"
+passages = ["HOS.3", "HOS.4", "HOS.5", "REV.1"]
+
+[[days]]
+day = 337
+title = "ホセア書 6–7 · ヨハネの黙示録 2"
+passages = ["HOS.6", "HOS.7", "REV.2"]
+
+[[days]]
+day = 338
+title = "ホセア書 8–9 · 詩編 139"
+passages = ["HOS.8", "HOS.9", "PSA.139"]
+
+[[days]]
+day = 339
+title = "ホセア書 10–11 · ヨハネの黙示録 3"
+passages = ["HOS.10", "HOS.11", "REV.3"]
+
+[[days]]
+day = 340
+title = "ホセア書 12–13 · ヨハネの黙示録 4"
+passages = ["HOS.12", "HOS.13", "REV.4"]
+
+[[days]]
+day = 341
+title = "ホセア書 14 · ヨエル書 1 · 詩編 140 · ヨハネの黙示録 5"
+passages = ["HOS.14", "JOL.1", "PSA.140", "REV.5"]
+
+[[days]]
+day = 342
+title = "ヨエル書 2–3 · ヨハネの黙示録 6"
+passages = ["JOL.2", "JOL.3", "REV.6"]
+
+[[days]]
+day = 343
+title = "アモス書 1–3 · 詩編 141"
+passages = ["AMO.1", "AMO.2", "AMO.3", "PSA.141"]
+
+[[days]]
+day = 344
+title = "アモス書 4–5 · ヨハネの黙示録 7"
+passages = ["AMO.4", "AMO.5", "REV.7"]
+
+[[days]]
+day = 345
+title = "アモス書 6–7 · 詩編 142"
+passages = ["AMO.6", "AMO.7", "PSA.142"]
+
+[[days]]
+day = 346
+title = "アモス書 8–9 · ヨハネの黙示録 8"
+passages = ["AMO.8", "AMO.9", "REV.8"]
+
+[[days]]
+day = 347
+title = "オバデヤ書 1 · ヨナ書 1 · ヨハネの黙示録 9"
+passages = ["OBA.1", "JON.1", "REV.9"]
+
+[[days]]
+day = 348
+title = "ヨナ書 2–3 · 詩編 143"
+passages = ["JON.2", "JON.3", "PSA.143"]
+
+[[days]]
+day = 349
+title = "ヨナ書 4 · ミカ書 1 · ヨハネの黙示録 10–11"
+passages = ["JON.4", "MIC.1", "REV.10", "REV.11"]
+
+[[days]]
+day = 350
+title = "ミカ書 2–3 · 詩編 144"
+passages = ["MIC.2", "MIC.3", "PSA.144"]
+
+[[days]]
+day = 351
+title = "ミカ書 4–6 · ヨハネの黙示録 12"
+passages = ["MIC.4", "MIC.5", "MIC.6", "REV.12"]
+
+[[days]]
+day = 352
+title = "ミカ書 7 · ナホム書 1 · 詩編 145"
+passages = ["MIC.7", "NAM.1", "PSA.145"]
+
+[[days]]
+day = 353
+title = "ナホム書 2–3 · ヨハネの黙示録 13"
+passages = ["NAM.2", "NAM.3", "REV.13"]
+
+[[days]]
+day = 354
+title = "ハバクク書 1–2 · ヨハネの黙示録 14"
+passages = ["HAB.1", "HAB.2", "REV.14"]
+
+[[days]]
+day = 355
+title = "ハバクク書 3 · ゼファニヤ書 1 · 詩編 146"
+passages = ["HAB.3", "ZEP.1", "PSA.146"]
+
+[[days]]
+day = 356
+title = "ゼファニヤ書 2–3 · ヨハネの黙示録 15"
+passages = ["ZEP.2", "ZEP.3", "REV.15"]
+
+[[days]]
+day = 357
+title = "ハガイ書 1–2 · ヨハネの黙示録 16 · 詩編 147"
+passages = ["HAG.1", "HAG.2", "REV.16", "PSA.147"]
+
+[[days]]
+day = 358
+title = "ゼカリヤ書 1–3 · ヨハネの黙示録 17"
+passages = ["ZEC.1", "ZEC.2", "ZEC.3", "REV.17"]
+
+[[days]]
+day = 359
+title = "ゼカリヤ書 4–5 · ヨハネの黙示録 18"
+passages = ["ZEC.4", "ZEC.5", "REV.18"]
+
+[[days]]
+day = 360
+title = "ゼカリヤ書 6–7 · 詩編 148"
+passages = ["ZEC.6", "ZEC.7", "PSA.148"]
+
+[[days]]
+day = 361
+title = "ゼカリヤ書 8–9 · ヨハネの黙示録 19"
+passages = ["ZEC.8", "ZEC.9", "REV.19"]
+
+[[days]]
+day = 362
+title = "ゼカリヤ書 10–11 · 詩編 149"
+passages = ["ZEC.10", "ZEC.11", "PSA.149"]
+
+[[days]]
+day = 363
+title = "ゼカリヤ書 12–13 · ヨハネの黙示録 20"
+passages = ["ZEC.12", "ZEC.13", "REV.20"]
+
+[[days]]
+day = 364
+title = "ゼカリヤ書 14 · マラキ書 1 · ヨハネの黙示録 21"
+passages = ["ZEC.14", "MAL.1", "REV.21"]
+
+[[days]]
+day = 365
+title = "マラキ書 2–4 · 詩編 150 · ヨハネの黙示録 22"
+passages = ["MAL.2", "MAL.3", "MAL.4", "PSA.150", "REV.22"]

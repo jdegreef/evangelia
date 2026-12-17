@@ -1,0 +1,59 @@
+kind = "plan"
+slug = "holy-week"
+language = "es"
+title = "Semana Santa: 8 días del Domingo de Ramos a la Pascua"
+summary = "Camina con Jesús por su última semana antes de la cruz, día a día, desde su entrada en Jerusalén hasta la tumba vacía."
+audience = "everyone"
+body = """
+Los Evangelios van más despacio cuando llegan a la última semana de la vida de Jesús. Cerca de un tercio de sus páginas cubren estos ocho días, porque todo lleva hasta aquí: la cruz y la resurrección.
+
+Empieza el Domingo de Ramos y lee un pasaje cada día, para llegar a la tumba vacía la mañana de Pascua. Cada nota cuenta lo que pasó ese día y hace una pregunta. Es un buen plan para leer con un amigo que siente curiosidad por la Semana Santa; ver [Invitar a tus amigos en Semana Santa](/es/guides/easter-invitation/).
+"""
+
+[[days]]
+day = 1
+title = "Domingo de Ramos: llega el Rey"
+passages = ["LUK.19.28-44"]
+note = "Jesús entra en Jerusalén montado en un burrito, como el profeta Zacarías dijo que vendría el rey, y la multitud grita alabanzas. Luego llora por la ciudad. ¿Qué clase de rey es Jesús, y qué clase de rey esperaba la multitud?"
+
+[[days]]
+day = 2
+title = "Lunes: el templo purificado"
+passages = ["MRK.11.12-19"]
+note = "Jesús echa a los comerciantes de los atrios del templo, el único lugar donde los no judíos podían orar. «Mi casa será conocida como casa de oración para todas las naciones». ¿Qué querría Jesús sacar de tu vida para hacerle lugar a Dios?"
+
+[[days]]
+day = 3
+title = "Martes: el mandamiento más importante"
+passages = ["MRK.12.28-37"]
+note = "Jesús pasa el día enseñando y respondiendo preguntas difíciles. Cuando le preguntan cuál es el mandamiento más importante, responde: ama a Dios con todo tu ser, y ama a tu prójimo como a ti mismo. Luego hace su propia pregunta sobre quién es el Mesías. ¿Cómo la responderías tú?"
+
+[[days]]
+day = 4
+title = "Miércoles: perfume y traición"
+passages = ["MRK.14.1-11"]
+note = "Dos respuestas a Jesús, una al lado de la otra: una mujer derrama sobre Él un perfume carísimo, y Judas va a venderlo. Jesús dice que ella ha preparado su cuerpo para la sepultura. ¿Cómo sería no guardarte nada para ti frente a Jesús?"
+
+[[days]]
+day = 5
+title = "Jueves: la Última Cena y el huerto"
+passages = ["LUK.22.14-23", "LUK.22.39-46"]
+note = "En la cena de Pascua, Jesús da un nuevo sentido al pan y al vino: su cuerpo entregado, su sangre derramada por nosotros. Luego, en el huerto, ora: «Que se cumpla Tu voluntad, no la Mía». Fue a la cruz sabiendo exactamente lo que le costaría."
+
+[[days]]
+day = 6
+title = "Viernes Santo: la cruz"
+passages = ["LUK.23.26-49"]
+note = "Jesús es crucificado entre dos criminales. Ora por quienes lo matan, y le promete a uno de los criminales: «Hoy mismo estarás conmigo en el paraíso». ¿Por qué los cristianos llaman santo a este viernes? Ver [¿Por qué tuvo que morir Jesús?](/es/questions/why-did-jesus-die/)"
+
+[[days]]
+day = 7
+title = "Sábado: el silencio de la tumba"
+passages = ["LUK.23.50-56", "ISA.53"]
+note = "El cuerpo de Jesús es puesto en una tumba prestada, y sus amigos descansan el sábado en medio del dolor. Siglos antes, Isaías escribió de un siervo al que «atravesaron» por nuestras rebeliones. Léelo despacio: ¿a quién describe?"
+
+[[days]]
+day = 8
+title = "Domingo de Pascua: ha resucitado"
+passages = ["LUK.24.1-35"]
+note = "La tumba está vacía. Dos discípulos que van camino a Emaús se encuentran con Jesús resucitado sin reconocerlo, hasta que parte el pan con ellos. Si Jesús resucitó de verdad, todo cambia. Ver [¿Resucitó Jesús de entre los muertos?](/es/questions/did-jesus-rise/) y el curso [La resurrección de Jesús](/es/courses/the-resurrection/)."
