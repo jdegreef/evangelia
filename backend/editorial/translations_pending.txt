@@ -208,8 +208,6 @@ tl learn/seed/is-there-a-god.tl.toml
 ko learn/seed/is-there-a-god.ko.toml
 ru learn/seed/is-there-a-god.ru.toml
 ja learn/seed/is-there-a-god.ja.toml
-es learn/seed/can-i-trust-the-bible.es.toml
-pt learn/seed/can-i-trust-the-bible.pt.toml
 fr learn/seed/can-i-trust-the-bible.fr.toml
 id learn/seed/can-i-trust-the-bible.id.toml
 sw learn/seed/can-i-trust-the-bible.sw.toml

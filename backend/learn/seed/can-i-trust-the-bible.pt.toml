@@ -1,0 +1,307 @@
+kind = "course"
+slug = "can-i-trust-the-bible"
+language = "pt"
+title = "Posso confiar na Bíblia?"
+summary = "Seis lições sobre se a Bíblia é confiável: como foi copiada, quem escreveu os Evangelhos, testemunhas e fontes externas, contradições aparentes, quais livros fazem parte dela e o que a arqueologia mostra."
+level = "beginner"
+passages = ["LUK.1.1-4", "2PE.1.16", "2TI.3.16"]
+body = """
+"A Bíblia é confiável?" é uma das perguntas mais buscadas sobre o cristianismo. E importa, porque quase tudo o que sabemos sobre Jesus vem dela. Se não dá para confiar na Bíblia, também não dá para confiar na mensagem cristã.
+
+Este curso examina a evidência. Em seis lições você vai ver como a Bíblia foi copiada e por que podemos ter confiança de que temos o que foi escrito; quem escreveu os Evangelhos e quão perto estavam dos acontecimentos; o que dizem as fontes não cristãs e a arqueologia; como pensar sobre contradições aparentes; e como os livros da Bíblia foram reconhecidos.
+
+Cada lição leva de dez a quinze minutos. Entre com a sua conta do Open Word Bible para guardar o seu progresso e receber um certificado ao terminar.
+
+Você não precisa supor que a Bíblia é verdadeira para começar. Trate-a como qualquer documento antigo e veja o que encontra.
+"""
+
+[[lessons]]
+slug = "has-it-changed"
+title = "A Bíblia mudou com o tempo?"
+summary = "Manuscritos, cópias e por que podemos saber o que foi escrito."
+minutes = 13
+passages = ["ISA.40.8"]
+body = """
+## Telefone sem fio?
+
+Às vezes se diz que a Bíblia é como a brincadeira do telefone sem fio: copiada e traduzida tantas vezes que a mensagem original se perdeu. É uma pergunta justa. Mas a evidência conta uma história muito diferente.
+
+## Uma montanha de manuscritos
+
+Não temos as páginas originais de nenhum livro antigo. Os historiadores avaliam quão bem um texto sobreviveu pelo número de cópias antigas que temos e por quão próximas elas estão do original.
+
+Para a maioria das obras clássicas, os números são pequenos. Temos algumas dezenas de cópias de Tácito ou de Júlio César, muitas vezes de séculos depois de eles terem escrito. Do Novo Testamento temos mais de 5.000 manuscritos gregos, além de milhares de traduções antigas e citações dos primeiros escritores cristãos. Alguns fragmentos são de cerca de um século depois dos originais.
+
+## Comparando as cópias
+
+Como há tantas cópias, de lugares e épocas diferentes, os estudiosos podem compará-las e ver onde diferem. A maioria das diferenças é mínima: ortografia, ordem das palavras, uma palavra faltando. Pouquíssimas afetam o sentido, e nenhuma muda uma crença central do cristianismo. As Bíblias modernas indicam os lugares onde os manuscritos diferem, então nada fica escondido.
+
+Com o Antigo Testamento a história é parecida. Quando os Manuscritos do Mar Morto foram encontrados em 1947, incluíam uma cópia de Isaías cerca de mil anos mais antiga que a mais antiga conhecida até então. O texto era quase idêntico.
+
+## As traduções
+
+Uma tradução não é a cópia de uma cópia de uma cópia. Boas traduções, incluindo a Open Word Bible usada neste site, partem dos textos hebraicos e gregos. Veja [Por que existem tantas traduções da Bíblia?](/questions/bible-translations/)
+
+"A erva seca e a flor murcha, mas a palavra do nosso Deus permanece firme para sempre" ([Isaías 40:8](owb:ISA.40.8)).
+
+Leia mais: [A Bíblia não foi alterada ao longo dos séculos?](/questions/has-the-bible-changed/) e [Os manuscritos](/evidence/manuscripts/)
+"""
+
+[[lessons.questions]]
+prompt = "Cerca de quantos manuscritos gregos do Novo Testamento sobreviveram?"
+choices = ["Cerca de 10", "Cerca de 500", "Mais de 5.000"]
+answer = 2
+explanation = "O Novo Testamento é o livro mais bem documentado do mundo antigo."
+
+[[lessons.questions]]
+prompt = "Em que consiste a maioria das diferenças entre os manuscritos?"
+choices = ["Em crenças centrais", "Em coisas pequenas, como ortografia e ordem das palavras", "Em livros inteiros faltando"]
+answer = 1
+explanation = "A maioria das variantes é pequena, e nenhuma muda uma crença central."
+
+[[lessons.questions]]
+prompt = "O que os Manuscritos do Mar Morto mostraram sobre o livro de Isaías?"
+choices = ["Que tinha mudado completamente", "Que uma cópia mil anos mais antiga era quase idêntica", "Que Isaías foi escrito mais tarde"]
+answer = 1
+explanation = "O rolo de Isaías mostrou que o texto tinha sido copiado com grande cuidado."
+
+[[lessons]]
+slug = "who-wrote-the-gospels"
+title = "Quem escreveu os Evangelhos?"
+summary = "Mateus, Marcos, Lucas e João, e quão perto estavam de Jesus."
+minutes = 13
+passages = ["LUK.1.1-4", "JHN.21.24"]
+body = """
+## Quatro relatos
+
+Os quatro Evangelhos são as nossas principais fontes sobre a vida de Jesus. Foram escritos no século I, dentro da memória viva dos acontecimentos: a maioria dos estudiosos data Marcos por volta de 60-70 d.C., Mateus e Lucas um pouco depois, e João perto do fim do século. Isso é muito próximo para os padrões da biografia antiga. As primeiras biografias de Alexandre, o Grande, foram escritas séculos depois da sua morte.
+
+## Os autores
+
+Desde muito cedo, a igreja indicou como autores Mateus, um cobrador de impostos que seguiu Jesus; Marcos, companheiro de Pedro; Lucas, um médico que viajou com Paulo; e João, um dos Doze. Não são nomes que alguém inventaria para dar prestígio aos livros: Marcos e Lucas não eram apóstolos, e Mateus tinha sido um cobrador de impostos desprezado.
+
+## Investigação, não lenda
+
+Lucas nos conta como trabalhou. Muitos já tinham escrito relatos "tal como nos foram transmitidos por aqueles que, desde o princípio, foram testemunhas oculares", e Lucas tinha "acompanhado de perto todo o curso dos fatos desde a origem" para que o seu leitor pudesse estar seguro da verdade ([Lucas 1:1-4](owb:LUK.1.1-4)). Essa é a linguagem de um historiador.
+
+O Evangelho de João termina com uma afirmação parecida: "Este é o discípulo que está dando testemunho dessas coisas e que as escreveu" ([João 21:24](owb:JHN.21.24)).
+
+## Por que quatro?
+
+Quatro relatos que concordam na história principal, mas diferem nos detalhes, são exatamente o que esperaríamos de testemunhas independentes. Se fossem idênticos palavra por palavra, suspeitaríamos de combinação.
+
+Leia mais: [Quem escreveu os Evangelhos?](/questions/who-wrote-the-gospels/) e [Por que há quatro Evangelhos que contam a história de formas diferentes?](/questions/four-gospels/)
+"""
+
+[[lessons.questions]]
+prompt = "Quando os Evangelhos foram escritos?"
+choices = ["Dentro da memória viva de Jesus, no século I", "Quinhentos anos depois", "Na Idade Média"]
+answer = 0
+explanation = "Os quatro foram escritos no século I."
+
+[[lessons.questions]]
+prompt = "Como Lucas descreve o seu método?"
+choices = ["Ele inventou histórias", "Ele acompanhou tudo de perto a partir de relatos de testemunhas", "Ele copiou um romance"]
+answer = 1
+explanation = "Lucas investigou relatos transmitidos por testemunhas oculares."
+
+[[lessons.questions]]
+prompt = "Por que as pequenas diferenças entre os Evangelhos contam a favor deles?"
+choices = ["Mostram que os Evangelhos são ficção", "São o que esperamos de testemunhas independentes", "Não importam nada"]
+answer = 1
+explanation = "Testemunhas independentes concordam no essencial, mas diferem nos detalhes."
+
+[[lessons]]
+slug = "eyewitnesses-and-outsiders"
+title = "Testemunhas e fontes externas"
+summary = "O que os apóstolos afirmaram, e o que escritores não cristãos confirmam."
+minutes = 12
+passages = ["2PE.1.16", "1JN.1.1-3", "1CO.15.6"]
+body = """
+## "Nós vimos"
+
+Os autores do Novo Testamento insistem que estão relatando o que viram. Pedro escreve: "não estávamos repassando histórias engenhosas que alguém inventou. Nós vimos a grandeza Dele com os nossos próprios olhos" ([2 Pedro 1:16](owb:2PE.1.16)). João fala do "que vimos com os nossos próprios olhos, o que contemplamos e tocamos com as nossas mãos" ([1 João 1:1](owb:1JN.1.1-3)).
+
+Paulo, escrevendo cerca de vinte anos depois da crucificação, diz que Jesus ressuscitado apareceu a mais de quinhentas pessoas de uma vez, e que "A maioria deles ainda está viva" ([1 Coríntios 15:6](owb:1CO.15.6)): em outras palavras, vão lá e perguntem.
+
+## Fora da Bíblia
+
+Escritores não cristãos dos séculos I e II também mencionam Jesus:
+
+- **Tácito**, historiador romano, escreve que "Cristo" foi executado sob Pôncio Pilatos durante o reinado de Tibério.
+- **Josefo**, historiador judeu, menciona Jesus e o seu irmão Tiago.
+- **Plínio, o Jovem**, governador romano, descreve cristãos que cantavam hinos "a Cristo como a um deus".
+
+Esses escritores não simpatizavam com o cristianismo, e mesmo assim confirmam o essencial: Jesus viveu, foi executado sob Pilatos e logo passou a ser adorado pelos Seus seguidores.
+
+## Dispostos a morrer
+
+Muitos dos apóstolos sofreram e morreram pelo que disseram ter visto. As pessoas podem morrer por uma mentira que acreditam ser verdade, mas não por algo que sabem que inventaram.
+
+Leia mais: [Jesus realmente existiu?](/questions/did-jesus-exist/), [Escritores antigos sobre Jesus](/evidence/historical-sources/) e [Os apóstolos morreriam por uma mentira?](/questions/apostles-martyrs/)
+"""
+
+[[lessons.questions]]
+prompt = "O que Paulo disse sobre os quinhentos que viram Jesus ressuscitado?"
+choices = ["Que todos tinham morrido", "Que a maioria ainda estava viva", "Que ninguém sabia quem eram"]
+answer = 1
+explanation = "Paulo convidou os leitores a conferir com testemunhas vivas."
+
+[[lessons.questions]]
+prompt = "Que historiador romano menciona a execução de Cristo sob Pôncio Pilatos?"
+choices = ["Tácito", "Homero", "Platão"]
+answer = 0
+explanation = "Tácito menciona Cristo sendo executado sob Pilatos."
+
+[[lessons.questions]]
+prompt = "Por que importa que os apóstolos estivessem dispostos a sofrer?"
+choices = ["As pessoas não morrem por algo que sabem que inventaram", "Isso prova tudo na Bíblia", "Não importa"]
+answer = 0
+explanation = "O sofrimento deles mostra que criam sinceramente no que contavam ter visto."
+
+[[lessons]]
+slug = "contradictions"
+title = "E as contradições?"
+summary = "Como pensar sobre passagens que parecem discordar."
+minutes = 12
+passages = ["MRK.16.1-8", "MAT.28.1-8"]
+body = """
+## Uma objeção comum
+
+"A Bíblia está cheia de contradições" é algo que se diz muito e se mostra pouco. Quando as pessoas dão exemplos, eles costumam cair em alguns tipos, e a maioria tem boas explicações.
+
+## Detalhes diferentes, o mesmo acontecimento
+
+Marcos diz que mulheres foram ao túmulo; João menciona só Maria Madalena. Isso não é contradição: João se concentra numa pessoa do grupo. Os escritores antigos, como os jornalistas de hoje, escolhiam quais detalhes incluir. Compare Marcos 16:1-8 com Mateus 28:1-8: ênfases diferentes, os mesmos fatos centrais.
+
+## Paráfrase e resumo
+
+Os Evangelhos muitas vezes registram o essencial do que Jesus disse, e não uma transcrição exata, ainda mais porque Ele costumava falar aramaico e eles escreveram em grego. Essa era a prática normal dos historiadores antigos.
+
+## Números e cópias
+
+Alguns números do Antigo Testamento diferem entre livros paralelos. Vários são provavelmente erros de cópia nos manuscritos, que estudiosos cuidadosos muitas vezes conseguem identificar. Os cristãos creem que a Bíblia, como foi dada no início, era verdadeira, e que Deus a preservou de modo que a sua mensagem é clara.
+
+## Tensões reais
+
+Algumas passagens são difíceis e exigem estudo cuidadoso. Isso vale para qualquer texto antigo. Muitas das "contradições" que circulam na internet foram discutidas por cristãos há séculos, e bons comentários as explicam. Uma pergunta difícil é motivo para cavar mais fundo, não para desistir.
+
+## Pergunte com justiça
+
+Trate a Bíblia como trataria qualquer outra fonte: suponha que os autores eram competentes e procure uma explicação razoável antes de concluir que se contradisseram a poucas páginas de distância.
+
+Leia mais: [A Bíblia não se contradiz?](/questions/bible-contradictions/) e [A Bíblia não está aberta a qualquer interpretação?](/questions/interpretation/)
+"""
+
+[[lessons.questions]]
+prompt = "Por que um Evangelho pode mencionar uma mulher no túmulo e outro várias?"
+choices = ["Um está mentindo", "Os escritores escolhiam em quais detalhes se concentrar", "O acontecimento nunca ocorreu"]
+answer = 1
+explanation = "Concentrar-se numa pessoa de um grupo não é contradição."
+
+[[lessons.questions]]
+prompt = "Como os historiadores antigos costumavam registrar discursos?"
+choices = ["Sempre palavra por palavra", "Muitas vezes dando o essencial com as próprias palavras", "Nunca registravam discursos"]
+answer = 1
+explanation = "Registrar a substância do que foi dito era a prática normal."
+
+[[lessons.questions]]
+prompt = "Qual é o jeito justo de lidar com uma contradição aparente?"
+choices = ["Supor que o escritor estava confuso", "Procurar uma explicação razoável, como com qualquer fonte", "Ignorá-la"]
+answer = 1
+explanation = "Leia com boa-fé e cuidado, como qualquer texto antigo."
+
+[[lessons]]
+slug = "which-books"
+title = "Quem escolheu os livros?"
+summary = "Como o Antigo e o Novo Testamento foram reconhecidos."
+minutes = 12
+passages = ["2TI.3.16", "2PE.3.15-16"]
+body = """
+## Não foi invenção de um concílio
+
+Uma ideia popular é que um concílio da igreja, ou o imperador Constantino, escolheu os livros da Bíblia séculos depois e suprimiu o resto. Não foi isso que aconteceu.
+
+## O Antigo Testamento
+
+As Escrituras hebraicas já eram reconhecidas pelo povo judeu antes de Jesus. Jesus as citou como palavra de Deus e falou da "Lei e dos Profetas". Os cristãos receberam os mesmos livros.
+
+## O Novo Testamento
+
+Desde muito cedo, os cristãos liam os Evangelhos e as cartas dos apóstolos junto com o Antigo Testamento. Pedro já coloca as cartas de Paulo ao lado das "outras Escrituras" ([2 Pedro 3:16](owb:2PE.3.15-16)). No século II, os quatro Evangelhos e a maioria das cartas de Paulo eram amplamente aceitos.
+
+A igreja usava testes simples: O livro estava ligado a um apóstolo ou testemunha ocular? Concordava com a fé transmitida? Era lido e respeitado pelas igrejas de toda parte? Os concílios posteriores reconheceram o que as igrejas já usavam; não criaram a lista.
+
+## E os outros evangelhos?
+
+Livros como o Evangelho de Tomé ou o Evangelho de Judas foram escritos mais tarde, a maioria no século II ou depois, por grupos com ideias muito diferentes. Mais do que suprimidos, nunca foram aceitos, porque não tinham as raízes antigas e apostólicas dos quatro Evangelhos.
+
+Leia mais: [Quem decidiu quais livros estão na Bíblia?](/questions/who-chose-the-books/), [E os "evangelhos perdidos"?](/questions/lost-gospels/) e [Por que as Bíblias católica e protestante são diferentes?](/questions/apocrypha/)
+"""
+
+[[lessons.questions]]
+prompt = "Um concílio inventou a lista de livros do Novo Testamento?"
+choices = ["Sim, séculos depois", "Não, os concílios reconheceram livros já amplamente usados", "O imperador os escreveu"]
+answer = 1
+explanation = "As igrejas usavam esses livros desde cedo; os concílios confirmaram isso."
+
+[[lessons.questions]]
+prompt = "Qual era um dos testes para um livro do Novo Testamento?"
+choices = ["A ligação com um apóstolo ou testemunha ocular", "O tamanho", "Se agradava ao imperador"]
+answer = 0
+explanation = "A origem apostólica era um teste-chave."
+
+[[lessons.questions]]
+prompt = "Por que livros como o Evangelho de Tomé não foram aceitos?"
+choices = ["Foram escritos mais tarde e não tinham raízes apostólicas", "Eram curtos demais", "Ninguém os conhecia"]
+answer = 0
+explanation = "Vieram depois, de grupos fora do ensino apostólico."
+
+[[lessons]]
+slug = "archaeology-and-trust"
+title = "A arqueologia, e confiar na Bíblia"
+summary = "O que o chão revelou, e por que isso importa para a fé."
+minutes = 12
+passages = ["2TI.3.14-17", "JHN.20.30-31"]
+body = """
+## Desenterrando o passado
+
+A arqueologia não pode provar que Deus falou, mas pode testar se os autores da Bíblia conheciam o mundo que descreviam. Vez após vez, conheciam.
+
+- O nome de **Pôncio Pilatos** foi encontrado numa inscrição em Cesareia em 1961.
+- **O tanque de Betesda**, com os cinco pórticos descritos em João 5, foi escavado em Jerusalém.
+- **Caifás**, o sumo sacerdote do julgamento de Jesus, aparece num ossuário encontrado em 1990.
+- A dinastia do **rei Davi** é mencionada na inscrição de Tel Dã, do século IX a.C.
+
+Lucas, em especial, acerta dezenas de pequenos detalhes: títulos de autoridades, nomes de lugares e costumes locais que um escritor posterior poderia facilmente ter errado.
+
+## Da evidência à confiança
+
+A evidência importa, mas a Bíblia não foi escrita só para passar numa prova de história. João diz: "Estes, porém, estão registrados para que vocês creiam que Jesus é o Cristo, o Filho de Deus, e para que, crendo, tenham vida no Seu nome" ([João 20:31](owb:JHN.20.30-31)).
+
+No fim, os cristãos confiam na Bíblia porque Jesus confiava. Ele tratou as Escrituras como palavra de Deus e prometeu aos Seus apóstolos o Espírito para guiá-los à verdade. Se Jesus ressuscitou dos mortos, a visão Dele sobre a Escritura merece ser levada a sério. Paulo diz: "Toda a Escritura procede do sopro de Deus e é útil para ensinar, para repreender, para corrigir e para treinar na justiça" ([2 Timóteo 3:16](owb:2TI.3.14-17)).
+
+## Leia você mesmo
+
+O melhor jeito de avaliar a Bíblia é lê-la. Comece por um Evangelho. Experimente [Conheça Jesus: 7 dias em João](/plans/meet-jesus/) e faça o curso [Como ler a Bíblia](/courses/how-to-read-the-bible/).
+
+Leia mais: [Arqueologia](/evidence/archaeology/) e [O que significa dizer que a Bíblia é inspirada?](/questions/inspiration/)
+"""
+
+[[lessons.questions]]
+prompt = "O que foi encontrado em Cesareia em 1961?"
+choices = ["Uma inscrição com o nome de Pôncio Pilatos", "A arca da aliança", "O túmulo de Jesus"]
+answer = 0
+explanation = "A pedra de Pilatos confirma o governador citado nos Evangelhos."
+
+[[lessons.questions]]
+prompt = "Segundo João 20:31, para que o seu Evangelho foi escrito?"
+choices = ["Para entreter", "Para que os leitores creiam e tenham vida", "Para registrar a história de Roma"]
+answer = 1
+explanation = "João escreveu para que as pessoas cressem em Jesus e tivessem vida."
+
+[[lessons.questions]]
+prompt = "Por que os cristãos, no fim, confiam na Bíblia?"
+choices = ["Porque Jesus tratou a Escritura como palavra de Deus", "Porque é antiga", "Porque é longa"]
+answer = 0
+explanation = "A confiança na Bíblia se apoia na confiança em Jesus, que confiava nela."
