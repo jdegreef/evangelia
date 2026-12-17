@@ -1,0 +1,316 @@
+kind = "course"
+slug = "is-there-a-god"
+language = "pt"
+title = "Deus existe?"
+summary = "Seis lições sobre a pergunta mais importante que existe: o começo do universo, o seu ajuste fino, a moral, a objeção do “Deus das lacunas” e que tipo de Deus a evidência indica."
+level = "beginner"
+passages = ["ROM.1.20", "PSA.19.1", "ACT.17.24-28"]
+body = """
+"Deus existe?" é a pergunta sobre fé mais buscada na internet, e a mais importante que qualquer um de nós pode fazer. Se não existe Deus, estamos sozinhos. Se existe, todo o resto depende de conhecê-Lo.
+
+Este curso examina a pergunta com honestidade. Em seis lições você vai pesar as principais razões que as pessoas dão para crer em Deus: o começo do universo, o seu ajuste fino para a vida, a realidade do certo e do errado. Vai conhecer as objeções mais fortes, incluindo a acusação de que Deus é só uma "lacuna" no nosso conhecimento. E vai se perguntar que tipo de Deus a evidência indica.
+
+Cada lição leva de dez a quinze minutos. Leia os textos, faça a lição e responda a algumas perguntas. Entre com a sua conta do Open Word Bible para guardar o seu progresso e receber um certificado ao terminar.
+
+Você não precisa crer em nada para começar. Só precisa estar disposto a seguir a evidência aonde ela levar.
+"""
+
+[[lessons]]
+slug = "why-ask"
+title = "Por que a pergunta importa"
+summary = "O que depende de Deus existir, e como podemos pensar nisso."
+minutes = 10
+passages = ["ACT.17.24-28", "JER.29.13"]
+body = """
+## A maior pergunta
+
+Algumas perguntas são interessantes. Esta muda tudo. Se existe um Deus que nos fez, a nossa vida tem um propósito que não inventamos, o certo e o errado são reais, e a morte talvez não seja o fim. Se não existe Deus, sentido, moral e esperança são coisas que nós mesmos fabricamos.
+
+A maioria das pessoas sente que isso importa, mesmo que raramente pare para pensar no assunto. As buscas mostram que "Deus existe?" está todo ano entre as perguntas sobre fé mais pesquisadas.
+
+## Dá para saber?
+
+Não podemos colocar Deus num laboratório. Mas raciocinamos sobre muitas coisas que não podemos testar diretamente: a história, a mente de outras pessoas, o começo do universo. Olhamos a evidência, pesamos as explicações e perguntamos qual delas dá mais sentido a tudo o que sabemos.
+
+É isso que este curso vai fazer. Os cristãos não creem em Deus *apesar* da evidência, mas por causa dela, e porque creem que Deus se deu a conhecer.
+
+## Deus quer ser encontrado
+
+Quando Paulo falou aos filósofos de Atenas, disse que Deus fez a humanidade "para que buscassem a Deus e, talvez tateando, chegassem até Ele e O encontrassem. E, no entanto, Ele não está longe de nenhum de nós" ([Atos 17:27](owb:ACT.17.24-28)). No Antigo Testamento Deus promete: "Vocês Me buscarão e Me acharão, quando Me procurarem de todo o coração" ([Jeremias 29:13](owb:JER.29.13)).
+
+Então isto não é um enigma que Deus escondeu de nós. É um convite.
+
+**Nesta semana:** pergunte a si mesmo com sinceridade: se Deus existe, eu gostaria de conhecê-Lo? O que mudaria?
+
+Leia também: [Deus existe?](/questions/does-god-exist/)
+"""
+
+[[lessons.questions]]
+prompt = "Por que a pergunta sobre Deus importa tanto?"
+choices = ["Só importa para pessoas religiosas", "Propósito, moral e esperança dependem da resposta", "Não dá para pensar nela"]
+answer = 1
+explanation = "Deus existir define se a nossa vida tem um propósito dado, se o certo e o errado são reais e o que acontece depois da morte."
+
+[[lessons.questions]]
+prompt = "Como podemos pensar se Deus existe?"
+choices = ["Só com um teste de laboratório", "Pesando a evidência e perguntando qual explicação se encaixa melhor", "Não podemos pensar nisso"]
+answer = 1
+explanation = "Como na história ou na cosmologia, pesamos a evidência e comparamos explicações."
+
+[[lessons.questions]]
+prompt = "Segundo Atos 17, para que Deus fez as pessoas?"
+choices = ["Para que O buscassem e O encontrassem", "Para que nunca O encontrassem", "Para mantê-las longe Dele"]
+answer = 0
+explanation = "Paulo disse aos atenienses que Deus fez as pessoas para buscá-Lo, e que Ele não está longe de nenhum de nós."
+
+[[lessons]]
+slug = "a-beginning"
+title = "O universo teve um começo"
+summary = "Por que o início do universo aponta para além dele."
+minutes = 12
+passages = ["GEN.1.1", "PSA.19.1", "HEB.11.3"]
+body = """
+## No princípio
+
+A primeira frase da Bíblia é uma afirmação sobre o universo: "No princípio de tudo, Deus criou os céus e a terra" ([Gênesis 1:1](owb:GEN.1.1)). Durante boa parte da história, muitos pensadores supuseram que o universo era eterno. No último século, a ciência deu fortes razões para pensar que ele teve um começo.
+
+## O que a ciência descobriu
+
+Na década de 1920, os astrônomos descobriram que as galáxias estão se afastando umas das outras: o universo está se expandindo. Volte o filme e tudo converge para um começo, há cerca de 13,8 bilhões de anos, que os cientistas chamam de Big Bang. Evidências posteriores, como a radiação cósmica de fundo, confirmaram isso. No início, alguns cientistas não gostaram da ideia justamente porque soava como criação.
+
+## O argumento
+
+O raciocínio é simples:
+
+1. Tudo o que começa a existir tem uma causa.
+2. O universo começou a existir.
+3. Portanto, o universo tem uma causa.
+
+Essa causa tem de estar fora do espaço, do tempo e da matéria, já que os trouxe à existência. Tem de ser imensamente poderosa. E, como escolheu criar, parece mais um alguém do que um algo. É isso que as pessoas sempre quiseram dizer com Deus.
+
+## Objeções
+
+"Então quem fez Deus?" O argumento diz que o que *começa* tem uma causa. Deus, por definição, não começou. Veja [Se Deus fez tudo, quem fez Deus?](/questions/who-made-god/)
+
+"Talvez o universo tenha vindo de um vácuo quântico." Mas um vácuo, na física, não é o nada: tem energia e leis. A pergunta só recua um passo: de onde vieram essas coisas? Veja [O que causou o universo?](/questions/what-caused-the-universe/)
+
+**Nesta semana:** numa noite limpa, olhe para cima. Leia o Salmo 19:1-6 e pergunte de onde tudo isso veio.
+"""
+
+[[lessons.questions]]
+prompt = "O que os astrônomos descobriram nos anos 1920 que apontava para um começo?"
+choices = ["Que o universo está se expandindo", "Que a terra é plana", "Que as estrelas nunca mudam"]
+answer = 0
+explanation = "Um universo em expansão, rastreado para trás, aponta para um começo."
+
+[[lessons.questions]]
+prompt = "Por que “Quem fez Deus?” não derruba o argumento?"
+choices = ["Porque Deus começou há muito tempo", "Porque o argumento trata do que começa a existir, e Deus não começou", "Porque nada precisa de causa"]
+answer = 1
+explanation = "Só o que começa a existir precisa de uma causa; Deus é eterno."
+
+[[lessons.questions]]
+prompt = "Como deve ser a causa do universo?"
+choices = ["Feita de matéria e dentro do tempo", "Além do espaço, do tempo e da matéria, e imensamente poderosa", "Menor que um átomo"]
+answer = 1
+explanation = "O que trouxe à existência o espaço, o tempo e a matéria precisa estar além deles."
+
+[[lessons]]
+slug = "fine-tuning"
+title = "Um universo próprio para a vida"
+summary = "As leis finamente equilibradas que tornam a vida possível."
+minutes = 12
+passages = ["ISA.40.26", "ISA.45.18"]
+body = """
+## Uma janela muito estreita
+
+Os físicos descobriram que os números básicos do nosso universo, como a força da gravidade, as forças dentro do átomo e a taxa de expansão depois do Big Bang, ficam dentro de uma faixa extraordinariamente estreita. Mude ligeiramente muitos deles e não haveria estrelas, nem química, nem vida de espécie alguma.
+
+Isso se chama ajuste fino, e é aceito por cientistas de todas as crenças. A pergunta é o que o explica.
+
+## Três explicações
+
+**Necessidade.** Talvez os números tivessem de ser assim. Mas nada na física até agora mostra que precisem; parecem livres para ter sido diferentes.
+
+**Acaso.** Talvez simplesmente tivemos sorte. Mas as chances são tão pequenas que é como ganhar na loteria muitas vezes seguidas. Alguns sugerem que existem incontáveis outros universos (um "multiverso"), então um tinha de dar certo. Mas não há evidência direta de outros universos, e uma máquina de fazer universos também precisaria de ajuste fino.
+
+**Projeto.** Talvez o universo pareça projetado para a vida porque foi. Isaías diz que Deus "não a criou para ser um vazio deserto, mas a formou para ser habitada" ([Isaías 45:18](owb:ISA.45.18)).
+
+## O que mostra e o que não mostra
+
+O ajuste fino sozinho não prova o Deus da Bíblia. Mas combina naturalmente com uma mente por trás do universo, e combina mal com a ideia de que tudo é um acidente. Como disse o astrônomo Fred Hoyle, nada amigo da religião, parece que "um superintelecto andou mexendo na física".
+
+Leia mais: [O universo é ajustado com precisão para a vida?](/questions/fine-tuning/)
+
+**Nesta semana:** leia Isaías 40:12-26. O que ele diz sobre o Deus que fez as estrelas?
+"""
+
+[[lessons.questions]]
+prompt = "O que é o ajuste fino?"
+choices = ["Mudar as leis da natureza", "Os números básicos da física estarem numa faixa estreita que permite a vida", "Uma teoria de que a vida é impossível"]
+answer = 1
+explanation = "As constantes da física estão numa faixa minúscula que permite a vida."
+
+[[lessons.questions]]
+prompt = "Qual é uma fraqueza da explicação do multiverso?"
+choices = ["Não há evidência direta de outros universos, e ele também precisaria de ajuste fino", "Ela prova que Deus existe", "É o mesmo que o Big Bang"]
+answer = 0
+explanation = "O multiverso é especulativo e só empurra a pergunta um passo para trás."
+
+[[lessons.questions]]
+prompt = "Segundo Isaías 45:18, para que Deus formou a terra?"
+choices = ["Para ser um vazio deserto", "Para ser habitada", "Por acidente"]
+answer = 1
+explanation = "Deus formou a terra para ser habitada."
+
+[[lessons]]
+slug = "right-and-wrong"
+title = "Certo e errado"
+summary = "Por que uma moral real aponta para um Legislador moral."
+minutes = 12
+passages = ["ROM.2.14-15", "MIC.6.8"]
+body = """
+## Todos sabemos que algumas coisas são erradas
+
+Torturar uma criança por diversão é errado. Não só impopular, não só contra as regras da nossa cultura, mas errado de verdade, em todo lugar e sempre. Quase todo mundo sabe disso, e vivemos como se fosse verdade: protestamos contra a injustiça, exigimos o que é justo e sentimos culpa quando falhamos.
+
+## De onde vem isso?
+
+Se não existe Deus, é difícil explicar por que algo é *realmente* certo ou errado. A evolução poderia explicar por que *sentimos* que algumas coisas são erradas, porque esses sentimentos ajudaram os nossos antepassados a sobreviver. Mas sentir que algo é errado é diferente de ser errado. Nessa visão, a moral é, no fim, uma ilusão útil.
+
+Mas pouquíssimas pessoas conseguem viver assim. Quando dizemos "o Holocausto foi mau", não queremos dizer "eu não gosto" ou "não ajudou a sobreviver". Queremos dizer que foi mau, independentemente do que alguém pensasse.
+
+## O argumento
+
+1. Se não existe Deus, não existem verdades morais objetivas.
+2. Existem verdades morais objetivas.
+3. Portanto, Deus existe.
+
+Uma lei moral real sugere um Legislador moral: um Deus bom cujo próprio caráter é o padrão do bem. Paulo diz que até as pessoas sem a Bíblia mostram "que a obra da Lei está escrita no seu coração" ([Romanos 2:15](owb:ROM.2.14-15)).
+
+## O outro lado
+
+"Ateus não podem ser bons?" Claro que podem, e muitos são mais gentis que muitos cristãos. A pergunta não é se as pessoas podem *ser* boas sem crer em Deus, mas se o bem é *real* sem Deus. Veja [Não posso ser bom sem Deus?](/questions/good-without-god/)
+
+A lei moral também levanta uma pergunta incômoda: se todos ficamos aquém dela, como ficamos, o que fazemos com a nossa culpa? Isso nos leva a Jesus.
+
+**Nesta semana:** repare na próxima vez que você pensar "isso não é justo". A que padrão você está apelando?
+"""
+
+[[lessons.questions]]
+prompt = "O que o argumento moral afirma?"
+choices = ["Que os ateus são sempre maus", "Que verdades morais objetivas apontam para um Legislador moral", "Que a moral é só um sentimento"]
+answer = 1
+explanation = "Se algumas coisas são realmente certas ou erradas, a melhor explicação é um Deus bom."
+
+[[lessons.questions]]
+prompt = "O que Paulo diz em Romanos 2:15 sobre quem não tem a Lei?"
+choices = ["Não têm noção de certo e errado", "A obra da Lei está escrita no seu coração", "Não podem ser bons"]
+answer = 1
+explanation = "A consciência mostra que a lei de Deus está escrita em todo coração."
+
+[[lessons.questions]]
+prompt = "Ateus podem ser boas pessoas?"
+choices = ["Não, nunca", "Sim; a pergunta é se o bem é real sem Deus", "Só se forem à igreja"]
+answer = 1
+explanation = "O argumento trata do fundamento da moral, não de quem se comporta bem."
+
+[[lessons]]
+slug = "god-of-the-gaps"
+title = "Deus não é só uma lacuna no nosso conhecimento?"
+summary = "Por que crer em Deus não depende do que a ciência ainda não explicou."
+minutes = 11
+passages = ["PSA.104.24", "COL.1.16-17"]
+body = """
+## A objeção
+
+No passado, as pessoas explicavam o raio, as doenças e as estações recorrendo a deuses. À medida que a ciência os explicou, os deuses recuaram. Deus não é só um tapa-buraco para o que ainda não sabemos, um "Deus das lacunas" que vai encolher à medida que a ciência cresce?
+
+## Uma parte está certa
+
+Os cristãos não devem usar Deus para tapar buracos no nosso conhecimento. Se a nossa fé se apoia em "a ciência não consegue explicar isso", vai ter problemas quando a ciência explicar. Muitos dos primeiros cientistas, como Kepler e Newton, estudaram a natureza *porque* criam que ela era a obra ordenada de um Deus racional. Para eles, a ciência era pensar os pensamentos de Deus depois Dele.
+
+## Por que os argumentos não são lacunas
+
+Os argumentos deste curso não tratam do que não sabemos, mas do que sabemos:
+
+- Sabemos que o universo teve um começo.
+- Sabemos que as suas leis estão finamente equilibradas para a vida.
+- Sabemos que algumas coisas são realmente certas ou erradas.
+
+E algumas perguntas não são lacunas que a ciência vai preencher um dia, porque nem são perguntas científicas: Por que existe algo em vez de nada? Por que o universo segue leis matemáticas? Por que a nossa mente consegue entendê-lo?
+
+## O Deus do quadro inteiro
+
+A Bíblia não apresenta Deus como uma causa entre outras, escondida nas lacunas. Ele é a razão de existir qualquer coisa. "Pois Nele foi criado tudo o que há no céu e na terra", e "Nele todas as coisas se mantêm unidas" ([Colossenses 1:16-17](owb:COL.1.16-17)). A ciência descreve como o mundo funciona; não pode nos dizer por que existe um mundo.
+
+Leia mais: [Deus não é só um "Deus das lacunas"?](/questions/god-of-the-gaps/) e [A ciência pode explicar tudo?](/questions/can-science-explain-everything/)
+
+**Nesta semana:** leia o Salmo 104. Repare como o salmista vê Deus no funcionamento comum da natureza, não só nos mistérios.
+"""
+
+[[lessons.questions]]
+prompt = "O que é a objeção do “Deus das lacunas”?"
+choices = ["Que Deus preenche lacunas na Bíblia", "Que crer em Deus só explica o que a ciência ainda não explicou", "Que existem lacunas no universo"]
+answer = 1
+explanation = "A objeção diz que Deus é um tapa-buraco para a ignorância."
+
+[[lessons.questions]]
+prompt = "Por que os argumentos deste curso não são argumentos de “lacunas”?"
+choices = ["Eles se baseiam no que sabemos, como o começo e o ajuste fino do universo", "Eles se baseiam no que não sabemos", "Eles evitam a ciência"]
+answer = 0
+explanation = "Partem de fatos estabelecidos, não da ignorância."
+
+[[lessons.questions]]
+prompt = "O que muitos dos primeiros cientistas criam?"
+choices = ["Que a ciência refutava Deus", "Que a natureza era a obra ordenada de um Deus racional, digna de estudo", "Que a ciência não servia para nada"]
+answer = 1
+explanation = "A fé num Criador racional incentivou o estudo da natureza."
+
+[[lessons]]
+slug = "what-kind-of-god"
+title = "Que tipo de Deus?"
+summary = "De um Criador ao Deus que se deu a conhecer em Jesus."
+minutes = 12
+passages = ["JHN.1.1-18", "HEB.1.1-3"]
+body = """
+## Juntando as peças
+
+O começo do universo aponta para uma causa além do espaço e do tempo, imensamente poderosa e pessoal. O ajuste fino aponta para uma mente inteligente. A lei moral aponta para um Legislador bom. Juntos, descrevem algo parecido com o Deus da Bíblia: eterno, poderoso, sábio e bom.
+
+Mas os argumentos só nos levam até certo ponto. Podem apontar para um Criador; não podem nos dizer o Seu nome nem se Ele se importa conosco.
+
+## Deus falou
+
+Os cristãos creem que Deus não nos deixou adivinhando. "Há muito tempo, Deus falou aos antepassados por meio dos profetas, em muitas etapas distintas e por meios variados. Mas, no fim destes dias, Ele nos falou por meio do Filho" ([Hebreus 1:1-2](owb:HEB.1.1-3)). O Evangelho de João diz assim: "Ninguém jamais viu a Deus. O Filho único, que é Ele mesmo Deus e está bem junto do Pai, foi quem O revelou" ([João 1:18](owb:JHN.1.1-18)).
+
+Se você quer saber como Deus é, olhe para Jesus: a Sua compaixão pelos excluídos, a Sua indignação diante da injustiça, a Sua autoridade sobre a doença e a morte, o Seu amor que foi até a cruz.
+
+## A pergunta decisiva
+
+Então a pergunta "Deus existe?" leva a outra: "Quem é Jesus?" Se Ele ressuscitou dos mortos, como os Seus seguidores afirmaram, então Deus não só falou, mas agiu, e pode ser conhecido pessoalmente.
+
+É aí que estão os próximos passos. Faça o curso [Quem é Jesus?](/courses/who-is-jesus/) ou [A ressurreição de Jesus](/courses/the-resurrection/), ou leia [Como Deus é?](/questions/what-is-god-like/)
+
+## Uma oração para começar
+
+Se você não tem certeza de que Deus está aí, ainda assim pode orar com sinceridade: "Deus, se Você é real, mostre-me. Eu quero conhecer a verdade." Deus promete que quem O busca de todo o coração O encontra.
+"""
+
+[[lessons.questions]]
+prompt = "O que os argumentos sobre Deus podem mostrar, e o que não podem?"
+choices = ["Podem mostrar tudo sobre Deus", "Podem apontar para um Criador, mas não nos dizer o Seu nome nem se Ele se importa conosco", "Não mostram nada"]
+answer = 1
+explanation = "Os argumentos apontam para um Criador; a revelação nos mostra quem Ele é."
+
+[[lessons.questions]]
+prompt = "Segundo Hebreus 1, como Deus falou nestes últimos dias?"
+choices = ["Por meio do Seu Filho", "Só por meio da natureza", "Ele não falou"]
+answer = 0
+explanation = "Deus nos falou por meio do Seu Filho, Jesus."
+
+[[lessons.questions]]
+prompt = "A que pergunta “Deus existe?” leva?"
+choices = ["Quem é Jesus?", "Qual a idade da terra?", "Qual é a melhor igreja?"]
+answer = 0
+explanation = "Se Deus se deu a conhecer em Jesus, a pergunta-chave é quem Jesus é."

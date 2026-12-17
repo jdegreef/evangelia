@@ -197,8 +197,6 @@ tl share/seed/tl/gods-love.md
 ko share/seed/ko/gods-love.md
 ru share/seed/ru/gods-love.md
 ja share/seed/ja/gods-love.md
-es learn/seed/is-there-a-god.es.toml
-pt learn/seed/is-there-a-god.pt.toml
 fr learn/seed/is-there-a-god.fr.toml
 id learn/seed/is-there-a-god.id.toml
 sw learn/seed/is-there-a-god.sw.toml
