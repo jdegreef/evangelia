@@ -27,7 +27,10 @@ class SearchApiTests(TestCase):
             language="en",
             name="Resurrection",
             question="Did Jesus rise from the dead?",
+            summary="Why it matters so much.",
         )
+        # A topic not yet introduced in a language is not listed there.
+        TopicTranslation.objects.create(topic=topic, language="es", name="Resurrección")
         publish(
             Article,
             slug="empty-tomb",

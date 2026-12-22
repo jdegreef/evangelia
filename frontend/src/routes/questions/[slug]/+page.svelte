@@ -2,6 +2,7 @@
 	import Passages from '$lib/components/apologetics/Passages.svelte';
 	import Prose from '$lib/components/apologetics/Prose.svelte';
 	import RelatedQuestions from '$lib/components/apologetics/RelatedQuestions.svelte';
+	import LinkCards, { type LinkCard } from '$lib/components/LinkCards.svelte';
 	import { CATEGORIES } from '$lib/components/apologetics/sections';
 	import Seo from '$lib/components/Seo.svelte';
 	import ReadingProgress from '$lib/components/ReadingProgress.svelte';
@@ -16,6 +17,7 @@
 	import { breadcrumbLd, faqLd, graphLd, plainText } from '$lib/seo';
 	import { videoEmbedUrl } from '$lib/learnHelpers';
 	import { markQuestionRead } from '$lib/readQuestions';
+	import { linkTerms } from '$lib/glossaryLinks';
 
 	let { data } = $props();
 	const q = $derived(data.question);
@@ -24,6 +26,28 @@
 	const video = $derived(q.video_url ? videoEmbedUrl(q.video_url) : null);
 	// Ticked on the Questions hub, on this device only ($lib/readQuestions).
 	$effect(() => markQuestionRead(q.slug));
+	// Where the answer leads on to: the lesson on the same question, the
+	// courses, Bible verses, articles and guides on its topics (content/links.py).
+	const onward = $derived.by((): LinkCard[] => {
+		const l = q.links;
+		if (!l) return [];
+		const card = (href: string, kind: string, r: { title: string; summary?: string }) => ({ href, kind, title: r.title, summary: r.summary });
+		return [
+			...(l.lesson
+				? [{ href: `/courses/${l.lesson.course.slug}/${l.lesson.slug}/`, kind: `${m.kind_lessons()} · ${l.lesson.course.title}`, title: l.lesson.title }]
+				: []),
+			...l.courses.filter((c) => c.slug !== l.lesson?.course.slug).map((c) => card(`/courses/${c.slug}/`, m.kind_courses(), c)),
+			...(l.verses ? [card(`/verses/${l.verses.slug}/`, m.kind_verses(), l.verses)] : []),
+			...l.articles.map((a) => card(`/articles/${a.slug}/`, m.kind_articles(), a)),
+			...l.guides.map((g) => card(`/guides/${g.slug}/`, m.kind_guides(), g))
+		];
+	});
+	// Glossary words linked where the answer first uses them ($lib/glossaryLinks).
+	const linked = $derived.by(() => {
+		const seen = new Set<string>();
+		const href = (slug: string) => `/glossary/#${slug}`;
+		return { short: linkTerms(q.short_answer, data.terms, href, seen), body: linkTerms(q.body ?? '', data.terms, href, seen) };
+	});
 	const sections = $derived(
 		q.body ? sectionsOf(nestHeadings(renderMarkdown(q.body, getLocale(), localizeHref))) : []
 	);
@@ -81,18 +105,31 @@
 
 	<section class="panel" aria-labelledby="short-answer">
 		<h2 id="short-answer" class="panel-label">{m.short_answer()}</h2>
-		<Prose source={q.short_answer} />
+		<Prose source={linked.short} />
 	</section>
 
 	{#if q.body}
 		<section class="mt-10" aria-labelledby="long-answer">
 			<h2 id="long-answer" class="font-serif text-2xl font-semibold">{m.long_answer()}</h2>
-			<Prose source={q.body} dropcap nested />
+			<Prose source={linked.body} dropcap nested />
 		</section>
 	{/if}
 
 	<aside class="reading-aside"><Passages passages={data.passages} /></aside>
 	<RelatedQuestions questions={q.related} />
+	{#if onward.length}
+		<section class="mt-10 no-print" aria-labelledby="go-deeper">
+			<h2 id="go-deeper" class="panel-label">{m.testimony_go_deeper()}</h2>
+			<LinkCards cards={onward} />
+		</section>
+	{/if}
+	{#if q.links?.topics.length}
+		<ul class="no-print mt-8 flex flex-wrap gap-2" aria-label={m.topics_title()}>
+			{#each q.links.topics as t (t.slug)}
+				<li><a class="pill" href={localizeHref(`/topics/${t.slug}/`)}>{t.name}</a></li>
+			{/each}
+		</ul>
+	{/if}
 	<p class="no-print mt-10 text-center text-muted">
 		{m.ask_still()} <a href={localizeHref('/questions/ask/')}>{m.ask_title()}</a>
 	</p>

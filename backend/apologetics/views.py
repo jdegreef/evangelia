@@ -62,14 +62,17 @@ def question_list(request):
 
 @api_view(["GET"])
 def question_detail(request, slug):
-    return Response(
-        _detail(
-            Question,
-            request,
-            slug,
-            [*DETAIL, "category", "short_answer", "from_reader", "video_url"],
-        )
+    from content.links import question_links
+
+    data = _detail(
+        Question,
+        request,
+        slug,
+        [*DETAIL, "category", "short_answer", "from_reader", "video_url"],
     )
+    row = _published(Question, _language(request)).get(slug=slug)
+    data["links"] = question_links(row)
+    return Response(data)
 
 
 @api_view(["GET"])

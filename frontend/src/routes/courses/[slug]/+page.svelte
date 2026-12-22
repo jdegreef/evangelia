@@ -3,7 +3,7 @@
 	import Cover from '$lib/components/art/Cover.svelte';
 	import ReadTogether from '$lib/components/ReadTogether.svelte';
 	import KeepOffline from '$lib/components/KeepOffline.svelte';
-	import { marked } from 'marked';
+	import { renderMarkdown } from '$lib/markdown';
 	import { page } from '$app/state';
 	import { auth, signInUrl } from '$lib/auth.svelte';
 	import Passages from '$lib/components/Passages.svelte';
@@ -18,7 +18,7 @@
 	let { data } = $props();
 	const course = $derived(data.course);
 	// Written by the site's editors in the admin, so the Markdown is trusted.
-	const html = $derived(marked.parse(course.body, { async: false }) as string);
+	const html = $derived(renderMarkdown(course.body, getLocale(), localizeHref));
 	const minutes = $derived(course.lessons.reduce((sum, l) => sum + l.minutes, 0));
 
 	let groupLesson = $state(0);

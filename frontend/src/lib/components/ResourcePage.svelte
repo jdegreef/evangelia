@@ -1,6 +1,6 @@
 <script lang="ts">
 	import Seo from '$lib/components/Seo.svelte';
-	import { marked } from 'marked';
+	import { renderMarkdown } from '$lib/markdown';
 	import ShareTools from '$lib/components/ShareTools.svelte';
 	import SendToFriend from '$lib/components/SendToFriend.svelte';
 	import ActionBar from '$lib/components/ActionBar.svelte';
@@ -38,7 +38,7 @@
 	});
 
 	// Written by the site's editors (or loaded from the repository's seed files), so trusted.
-	const md = (text: string) => marked.parse(text, { async: false }) as string;
+	const md = (text: string) => renderMarkdown(text, getLocale(), localizeHref);
 </script>
 
 <Seo

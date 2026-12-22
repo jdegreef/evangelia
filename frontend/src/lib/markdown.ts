@@ -27,14 +27,15 @@ export function slugify(text: string): string {
 }
 
 /**
- * Sections within an answer: its headings move down one level, so they sit
- * under the page's own "The longer answer", and each gets an anchor for the
- * page's "On this page" links.
+ * Sections within an answer: its headings move down `shift` levels (one, so
+ * they sit under the page's own "The longer answer"; none for an article whose
+ * text follows its title), and each gets an anchor for the page's "On this
+ * page" links.
  */
-export function nestHeadings(html: string): string {
+export function nestHeadings(html: string, shift = 1): string {
 	const used = new Set<string>();
 	return html.replace(/<h([1-5])>([\s\S]*?)<\/h\1>/g, (_, level: string, inner: string) => {
-		const next = Number(level) + 1;
+		const next = Number(level) + shift;
 		let id = slugify(inner) || 'section';
 		for (let n = 2; used.has(id); n++) id = `${slugify(inner) || 'section'}-${n}`;
 		used.add(id);

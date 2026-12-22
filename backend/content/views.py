@@ -8,6 +8,7 @@ from rest_framework.response import Response
 from rest_framework.throttling import ScopedRateThrottle
 
 from . import serializers as s
+from .links import topic_pieces
 from .models import (
     Article,
     Entry,
@@ -295,4 +296,5 @@ def topic_detail(request, slug):
         data[kind] = list_serializer(
             _published(model, language).filter(topics=topic), many=True
         ).data
+    data.update(topic_pieces(topic, language))
     return Response(data)

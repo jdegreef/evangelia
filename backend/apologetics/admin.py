@@ -19,6 +19,7 @@ class PieceAdmin(admin.ModelAdmin):
 class QuestionAdmin(PieceAdmin):
     list_display = [*PieceAdmin.list_display, "category", "from_reader"]
     list_filter = [*PieceAdmin.list_filter, "category", "from_reader"]
+    filter_horizontal = ["topics"]
 
 
 @admin.register(Study)

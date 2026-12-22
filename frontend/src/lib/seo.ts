@@ -228,3 +228,24 @@ export const definedTermSetLd = (url: string, name: string, terms: { term: strin
 		inDefinedTermSet: url
 	}))
 });
+
+/**
+ * A summary cut to fit a search result (about 155 characters): whole
+ * sentences when they fit, else whole words and an ellipsis. Search engines
+ * cut longer descriptions themselves, mid-word.
+ */
+export function metaDescription(text: string, max = 155): string {
+	const clean = text.replace(/\s+/g, ' ').trim();
+	if (clean.length <= max) return clean;
+	// Sentences, in any script ("。" and "।" end sentences too).
+	const sentences = clean.match(/[^.!?。！？।]+[.!?。！？।]+["'”’»)]*\s*/g) ?? [];
+	let out = '';
+	for (const s of sentences) {
+		if ((out + s).trim().length > max) break;
+		out += s;
+	}
+	if (out.trim().length >= max * 0.5) return out.trim();
+	const cut = clean.slice(0, max - 1);
+	const space = cut.lastIndexOf(' ');
+	return `${(space > max * 0.6 ? cut.slice(0, space) : cut).replace(/[\s,;:–—-]+$/, '')}…`;
+}

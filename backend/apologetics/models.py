@@ -119,6 +119,13 @@ class Question(Piece):
         "short answer. Set here in the admin; the library files never change it.",
     )
 
+    topics = models.ManyToManyField(
+        "content.Topic",
+        blank=True,
+        related_name="+",
+        help_text="The topic pages that list it (/topics/<slug>/).",
+    )
+
     # from_reader is set in the admin, not by the library loader.
     LOADED_FIELDS = [*Piece.LOADED_FIELDS, "category", "short_answer"]
     # Paths the site uses under /questions/, so no question may take them.
