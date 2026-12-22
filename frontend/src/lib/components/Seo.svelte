@@ -5,7 +5,8 @@
 	import { page } from '$app/state';
 	import { SITE_URL } from '$lib/config';
 	import { m } from '$lib/paraglide/messages';
-	import { jsonLdTag, metaDescription } from '$lib/seo';
+	import { isIndexed, jsonLdTag, metaDescription } from '$lib/seo';
+	import { getLocale } from '$lib/paraglide/runtime';
 
 	let {
 		title,
@@ -35,7 +36,7 @@
 <svelte:head>
 	<title>{full}</title>
 	{#if summary}<meta name="description" content={summary} />{/if}
-	{#if noindex}<meta name="robots" content="noindex" />{/if}
+	{#if noindex || !isIndexed(getLocale())}<meta name="robots" content="noindex" />{/if}
 	<meta property="og:type" content={type} />
 	<meta property="og:title" content={title ?? m.site_name()} />
 	<meta property="og:description" content={summary || m.site_tagline()} />

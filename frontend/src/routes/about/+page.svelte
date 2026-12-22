@@ -6,11 +6,12 @@
 	import { m } from '$lib/paraglide/messages';
 	import { getLocale, localizeHref } from '$lib/paraglide/runtime';
 
-	// What Evangelia holds to, in three cards.
+	// What Evangelia holds to, and how it is written.
 	const values: [IconName, () => string, () => string][] = [
 		['courses', m.about_scripture, m.about_scripture_text],
 		['testimonies', m.about_true, m.about_true_text],
-		['prayer', m.about_free, m.about_free_text]
+		['prayer', m.about_free, m.about_free_text],
+		['guides', m.about_ai, m.about_ai_text]
 	];
 	const ochorus = $derived(getLocale() === 'en' ? `${OCHORUS_URL}/` : `${OCHORUS_URL}/${getLocale()}/`);
 </script>

@@ -846,5 +846,9 @@
 	"about_free_text": "Sin anuncios, sin muro de pago y sin rastreo que te siga por la web.",
 	"about_help": "Ayúdanos",
 	"about_help_text": "Haz una pregunta que no hemos respondido, cuéntanos una historia verdadera o lleva Evangelia a tu iglesia.",
+	"reviewed_by": "Revisado por {name}",
+	"ai_translated": "Traducido con ayuda de IA",
+	"about_ai": "Cómo escribimos",
+	"about_ai_text": "Muchas páginas se redactan o traducen con ayuda de IA. La Escritura siempre se cita de la Open Word Bible, nunca se genera, y cada página nombra a la persona que la revisó cuando alguien lo ha hecho. Si ves un error, avísanos.",
 	"library_card_text": "Una biblioteca gratuita de clásicos y sermones cristianos, de la misma familia que Evangelia. Nuestras páginas recomiendan allí libros por su nombre."
 }

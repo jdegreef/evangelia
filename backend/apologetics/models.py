@@ -25,6 +25,8 @@ from django.conf import settings
 from django.core.exceptions import ValidationError
 from django.db import models
 
+from content.models import Reviewed
+
 
 def language_choices():
     return [(code, code) for code in settings.CONTENT_LANGUAGES]
@@ -92,7 +94,7 @@ class Piece(models.Model):
         return hashlib.sha256(blob.encode()).hexdigest()
 
 
-class Question(Piece):
+class Question(Reviewed, Piece):
     """A common objection, with a short answer and a longer essay (`body`)."""
 
     class Category(models.TextChoices):

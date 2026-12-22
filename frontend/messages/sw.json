@@ -846,5 +846,9 @@
 	"about_free_text": "Bila matangazo, bila malipo, na bila ufuatiliaji unaokufuata mtandaoni.",
 	"about_help": "Tusaidie",
 	"about_help_text": "Uliza swali ambalo hatujajibu, tuambie hadithi ya kweli, au leta Evangelia kanisani kwako.",
+	"reviewed_by": "Imekaguliwa na {name}",
+	"ai_translated": "Imetafsiriwa kwa msaada wa AI",
+	"about_ai": "Jinsi tunavyoandika",
+	"about_ai_text": "Kurasa nyingi zinaandikwa au kutafsiriwa kwa msaada wa AI. Maandiko hunukuliwa daima kutoka Open Word Bible, kamwe hayatungwi, na ukurasa humtaja mtu aliyeukagua mara mtu anapofanya hivyo. Ukiona kosa, tafadhali tuambie.",
 	"library_card_text": "Maktaba ya bure ya vitabu vya zamani na mahubiri ya Kikristo, ya familia moja na Evangelia. Kurasa zetu zinapendekeza vitabu vya huko kwa majina."
 }

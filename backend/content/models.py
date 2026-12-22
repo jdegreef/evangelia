@@ -107,7 +107,24 @@ class Entry(models.Model):
         return f"{self.title} ({self.language})"
 
 
-class Article(Entry):
+class Reviewed(models.Model):
+    """Who checked a piece, shown to readers ("Reviewed by …") and to search
+    engines (reviewedBy). Left blank until a named person has reviewed it:
+    the site never claims a review that did not happen."""
+
+    reviewed_by = models.CharField(
+        max_length=120,
+        blank=True,
+        help_text="The person who checked this page, as readers should see it, "
+        'e.g. "Rev. Ana Ruiz, pastor, Iglesia Vida". Leave blank until reviewed.',
+    )
+    reviewed_at = models.DateField(null=True, blank=True)
+
+    class Meta:
+        abstract = True
+
+
+class Article(Reviewed, Entry):
     """A focused answer to one question."""
 
     class Meta(Entry.Meta):
@@ -118,7 +135,7 @@ class Article(Entry):
         ]
 
 
-class Guide(Entry):
+class Guide(Reviewed, Entry):
     """A practical how-to, printable."""
 
     class Meta(Entry.Meta):

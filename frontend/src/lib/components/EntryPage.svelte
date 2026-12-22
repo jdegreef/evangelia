@@ -8,6 +8,7 @@
 	import { articleLd, breadcrumbLd, graphLd } from '$lib/seo';
 	import { formatFullDate } from '$lib/dates';
 	import EntryList from './EntryList.svelte';
+	import Provenance from './Provenance.svelte';
 	import { m } from '$lib/paraglide/messages';
 	import { getLocale, localizeHref } from '$lib/paraglide/runtime';
 	import { formatRef, owbUrl } from '$lib/scripture';
@@ -56,7 +57,9 @@
 			language: entry.language,
 			published: entry.published_at,
 			updated: entry.updated_at,
-			citation: entry.passages.map((ref) => owbUrl(ref, entry.language))
+			citation: entry.passages.map((ref) => owbUrl(ref, entry.language)),
+			reviewedBy: entry.reviewed_by,
+			reviewedAt: entry.reviewed_at
 		}),
 		breadcrumbLd(SITE_URL, getLocale(), m.nav_home(), [
 			{ name: section[kind](), path: `/${kind}/` },
@@ -75,6 +78,7 @@
 		<p class="reading-meta">
 			{m.reading_time({ minutes })}{#if updated}&ensp;·&ensp;<time datetime={entry.updated_at}>{m.updated_on({ date: updated })}</time>{/if}
 		</p>
+		<Provenance reviewedBy={entry.reviewed_by} reviewedAt={entry.reviewed_at} aiTranslated={entry.source_type === 'ai_translation'} />
 		{#if printable}
 			<button class="button ghost no-print mt-6" onclick={() => window.print()}>{m.print()}</button>
 		{/if}
