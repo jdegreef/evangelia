@@ -8,6 +8,11 @@
 			<stop offset="0" class="sun-glow" stop-opacity="0.75" />
 			<stop offset="1" class="sun-glow" stop-opacity="0" />
 		</radialGradient>
+		<!-- Rays thin out to nothing rather than ending at an edge. -->
+		<radialGradient id="hero-ray-fade" gradientUnits="userSpaceOnUse" cx="720" cy="230" r="190">
+			<stop offset="0.3" class="ray" />
+			<stop offset="1" class="ray" stop-opacity="0" />
+		</radialGradient>
 	</defs>
 	<circle class="glow" cx="720" cy="230" r="230" fill="url(#hero-sun-glow)" />
 	<g class="rays">
@@ -27,9 +32,10 @@
 	/>
 	<path class="hill-near" d="M0 352C210 318 420 346 600 334S900 316 1060 340 1330 360 1440 340V420H0Z" />
 	<path class="road" d="M700 420C760 394 630 370 690 344S735 288 718 262h4C744 290 760 322 730 346S842 396 790 420Z" />
+	<!-- Low in the sky, clear of the buttons above the picture. -->
 	<g class="birds">
-		<path d="M380 120q7-7 14 0q7-7 14 0" />
-		<path d="M418 98q5-5 10 0q5-5 10 0" />
-		<path d="M1010 140q6-6 12 0q6-6 12 0" />
+		<path d="M290 182q7-7 14 0q7-7 14 0" />
+		<path d="M328 166q5-5 10 0q5-5 10 0" />
+		<path d="M1216 176q6-6 12 0q6-6 12 0" />
 	</g>
 </svg>

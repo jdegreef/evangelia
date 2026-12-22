@@ -2025,6 +2025,9 @@ footer.site .foot-family a:hover {
 	color: inherit;
 }
 .hero-full .hero-inner {
+	/* Above the landscape, whose glow reaches up behind the words. */
+	position: relative;
+	z-index: 1;
 	max-width: 880px;
 	margin: 0 auto;
 }
@@ -2053,8 +2056,14 @@ footer.site .foot-family a:hover {
 	/* Edge to edge, past the hero's side padding. */
 	width: calc(100% + 40px);
 	margin-inline: -20px;
-	height: clamp(150px, 18vw, 280px);
-	margin-top: -12px;
+	/* In step with the width, which scales the drawing: a fixed cap crops the
+	   sun and the cross on wide screens. */
+	height: max(150px, 18vw);
+	margin-top: 20px;
+	/* The dawn's glow and rays fade out above the box, behind the words; the
+	   other sides stay cut to it. */
+	overflow: visible;
+	clip-path: inset(-100vh 0 0);
 }
 .hero-art .sun-glow {
 	stop-color: var(--art-glow);
@@ -2063,9 +2072,12 @@ footer.site .foot-family a:hover {
 	fill: var(--art-sun);
 }
 .hero-art .rays path {
-	stroke: var(--gold);
+	stroke: url(#hero-ray-fade);
 	stroke-opacity: 0.16;
 	stroke-width: 1.4;
+}
+.hero-art .ray {
+	stop-color: var(--gold);
 }
 .hero-art .hill-far {
 	fill: var(--art-far);
@@ -2179,9 +2191,6 @@ footer.site .foot-family a:hover {
 	}
 	.hero-full .hero-sub {
 		font-size: 17px;
-	}
-	.hero-art {
-		height: 150px;
 	}
 }
 
@@ -2798,8 +2807,8 @@ main > .block ~ .block {
 		justify-content: center;
 	}
 	.hero-art {
-		height: 104px;
-		margin-top: -4px;
+		height: max(104px, 18vw);
+		margin-top: 16px;
 	}
 	/* Section tiles two by two, with their line kept short. */
 	.tiles-home {
