@@ -6,6 +6,7 @@ import {
 	definedTermSetLd,
 	faqLd,
 	graphLd,
+	isIndexed,
 	itemListLd,
 	jsonLdTag,
 	localePath,
@@ -118,5 +119,13 @@ describe('metaDescription', () => {
 		const out = metaDescription(`${'word '.repeat(60)}end.`);
 		expect(out.length).toBeLessThanOrEqual(155);
 		expect(out.endsWith('word…')).toBe(true);
+	});
+});
+
+describe('isIndexed', () => {
+	it('opens only the checked languages to search engines', () => {
+		expect(isIndexed('en')).toBe(true);
+		expect(isIndexed('pt')).toBe(true);
+		expect(isIndexed('fr')).toBe(false);
 	});
 });

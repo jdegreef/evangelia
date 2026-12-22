@@ -30,7 +30,9 @@ class ArticleSerializer(serializers.ModelSerializer):
 
     class Meta:
         model = Article
-        fields = ENTRY_DETAIL
+        # Who reviewed it is shown to readers on articles and guides; on a
+        # testimony `reviewed_by` is an editorial record and never sent.
+        fields = [*ENTRY_DETAIL, "reviewed_by", "reviewed_at"]
 
 
 class GuideListSerializer(ArticleListSerializer):

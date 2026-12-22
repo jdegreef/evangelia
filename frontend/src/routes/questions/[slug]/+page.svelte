@@ -3,6 +3,7 @@
 	import Prose from '$lib/components/apologetics/Prose.svelte';
 	import RelatedQuestions from '$lib/components/apologetics/RelatedQuestions.svelte';
 	import LinkCards, { type LinkCard } from '$lib/components/LinkCards.svelte';
+	import Provenance from '$lib/components/Provenance.svelte';
 	import { CATEGORIES } from '$lib/components/apologetics/sections';
 	import Seo from '$lib/components/Seo.svelte';
 	import ReadingProgress from '$lib/components/ReadingProgress.svelte';
@@ -58,7 +59,10 @@
 	description={q.summary}
 	type="article"
 	jsonLd={graphLd(
-		faqLd(q.title, plainText(q.short_answer), getLocale()),
+		{
+			...faqLd(q.title, plainText(q.short_answer), getLocale()),
+			...(q.reviewed_by ? { reviewedBy: { '@type': 'Person', name: q.reviewed_by }, lastReviewed: q.reviewed_at ?? undefined } : {})
+		},
 		breadcrumbLd(SITE_URL, getLocale(), m.nav_home(), [
 			{ name: m.questions_title(), path: '/questions/' },
 			{ name: q.title, path: `/questions/${q.slug}/` }
@@ -77,6 +81,7 @@
 		<p class="reading-meta">
 			{#if q.from_reader}{m.ask_a_reader_asked()}&ensp;·&ensp;{/if}{m.reading_time({ minutes })}
 		</p>
+		<Provenance reviewedBy={q.reviewed_by} reviewedAt={q.reviewed_at} />
 	</header>
 
 	{#if sections.length > 1}

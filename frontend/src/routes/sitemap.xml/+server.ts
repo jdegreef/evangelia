@@ -1,7 +1,7 @@
 import { listSitemapPages } from '$lib/api';
 import { SITE_URL } from '$lib/config';
 import { locales } from '$lib/paraglide/runtime';
-import { sitemapXml } from '$lib/seo';
+import { isIndexed, sitemapXml } from '$lib/seo';
 
 // Written once at build time, like every public page.
 export const prerender = true;
@@ -45,11 +45,14 @@ const SECTIONS = [
 ];
 
 export const GET = async ({ fetch }) => {
-	const pieces = await listSitemapPages(fetch);
+	// Only the languages open to search engines ($lib/seo INDEXED_LOCALES).
+	const pieces = (await listSitemapPages(fetch))
+		.map((p) => ({ ...p, languages: Object.fromEntries(Object.entries(p.languages).filter(([l]) => isIndexed(l))) }))
+		.filter((p) => Object.keys(p.languages).length);
 	// English when the API could not say (the build then still writes a sitemap).
 	const written = new Set(pieces.length ? pieces.flatMap((p) => Object.keys(p.languages)) : ['en']);
 	const withContent = Object.fromEntries(
-		locales.filter((locale) => written.has(locale)).map((locale) => [locale, null])
+		locales.filter((locale) => written.has(locale) && isIndexed(locale)).map((locale) => [locale, null])
 	);
 	const pages = [...SECTIONS.map((path) => ({ path, languages: withContent })), ...pieces];
 	return new Response(sitemapXml(SITE_URL, pages), {

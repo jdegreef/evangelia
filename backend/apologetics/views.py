@@ -68,7 +68,15 @@ def question_detail(request, slug):
         Question,
         request,
         slug,
-        [*DETAIL, "category", "short_answer", "from_reader", "video_url"],
+        [
+            *DETAIL,
+            "category",
+            "short_answer",
+            "from_reader",
+            "video_url",
+            "reviewed_by",
+            "reviewed_at",
+        ],
     )
     row = _published(Question, _language(request)).get(slug=slug)
     data["links"] = question_links(row)

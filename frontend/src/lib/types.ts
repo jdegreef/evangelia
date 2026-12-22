@@ -16,6 +16,9 @@ export interface Entry extends EntrySummary {
   ochorus_links: string[];
   topics: string[];
   languages: string[];
+  /** The person who checked it, shown to readers once someone has (articles and guides). */
+  reviewed_by?: string;
+  reviewed_at?: string | null;
   /** Further reading on the same topics (articles and guides only). */
   related_articles?: EntrySummary[];
   related_guides?: EntrySummary[];
@@ -145,6 +148,8 @@ export interface Question extends QuestionSummary {
   updated_at: string;
   related: QuestionSummary[];
   languages: string[];
+  reviewed_by?: string;
+  reviewed_at?: string | null;
   /** Where the question leads on to (content/links.py). */
   links?: QuestionLinks;
 }

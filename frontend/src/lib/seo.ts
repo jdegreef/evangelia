@@ -7,6 +7,15 @@
  */
 export const BASE_LOCALE = 'en';
 
+/**
+ * The languages shown to search engines. Every language is built and
+ * readable, but a page in any other is `noindex`, left out of the sitemap,
+ * llms.txt and hreflang links, until a fluent speaker has checked that
+ * language's pages. To open a language to search, add it here.
+ */
+export const INDEXED_LOCALES: readonly string[] = ['en', 'es', 'pt'];
+export const isIndexed = (locale: string) => INDEXED_LOCALES.includes(locale);
+
 /** A de-localized path in a locale: ("/stories/", "es") → "/es/stories/". */
 export const localePath = (path: string, locale: string) => (locale === BASE_LOCALE ? path : `/${locale}${path}`);
 
@@ -71,6 +80,9 @@ export function articleLd(opts: {
 	updated: string | null;
 	/** Pages it quotes or rests on, such as the Open Word Bible passages. */
 	citation?: string[];
+	/** The person who checked it, once someone has. */
+	reviewedBy?: string;
+	reviewedAt?: string | null;
 }) {
 	return {
 		'@context': 'https://schema.org',
@@ -84,7 +96,9 @@ export function articleLd(opts: {
 		image: `${opts.siteUrl}/og.png`,
 		author: organizationLd(opts.siteUrl),
 		publisher: organizationLd(opts.siteUrl),
-		citation: opts.citation?.length ? opts.citation : undefined
+		citation: opts.citation?.length ? opts.citation : undefined,
+		reviewedBy: opts.reviewedBy ? { '@type': 'Person', name: opts.reviewedBy } : undefined,
+		lastReviewed: opts.reviewedBy && opts.reviewedAt ? opts.reviewedAt : undefined
 	};
 }
 

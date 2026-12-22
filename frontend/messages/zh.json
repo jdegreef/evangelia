@@ -846,5 +846,9 @@
 	"about_free_text": "没有广告，没有付费墙，也没有在网上到处跟踪你的追踪工具。",
 	"about_help": "帮助我们",
 	"about_help_text": "提出一个我们还没回答的问题，告诉我们一个真实的故事，或把 Evangelia 带到你的教会。",
+	"reviewed_by": "审阅：{name}",
+	"ai_translated": "借助 AI 翻译",
+	"about_ai": "我们如何写作",
+	"about_ai_text": "许多页面借助 AI 起草或翻译。经文一律引自 Open Word Bible，绝不由 AI 生成；页面一经审阅，便会注明审阅者。若发现错误，请告诉我们。",
 	"library_card_text": "一个免费的基督教经典与讲道图书馆，和 Evangelia 同属一个家族。我们的页面会按书名推荐那里的书。"
 }

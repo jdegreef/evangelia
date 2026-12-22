@@ -134,11 +134,17 @@ class TestimonyApiTests(TestCase):
         data = self.client.get("/api/content/testimonies/a/?language=en").json()
         self.assertNotIn("editor_notes", data)
         self.assertNotIn("consent_on_file", data)
+        self.assertNotIn("reviewed_by", data)
         self.assertTrue(data["has_video"])
         self.assertEqual([r["slug"] for r in data["related"]], ["c", "b"])
         self.assertEqual(
             [r["slug"] for r in data["related_articles"]], ["is-jesus-god"]
         )
+
+    def test_article_says_who_reviewed_it(self):
+        Article.objects.filter(pk=self.article.pk).update(reviewed_by="Ana Ruiz")
+        data = self.client.get("/api/content/articles/is-jesus-god/?language=en").json()
+        self.assertEqual(data["reviewed_by"], "Ana Ruiz")
 
     def test_article_brings_further_reading(self):
         other = publish(Article, slug="trinity", language="en", title="The Trinity")

@@ -162,6 +162,9 @@ class EditorialAdmin(admin.ModelAdmin):
         copy.language = language
         copy.status = "draft"
         copy.published_at = None
+        # A review covers the words that were checked, not a translation of them.
+        if hasattr(copy, "reviewed_by"):
+            copy.reviewed_by, copy.reviewed_at = "", None
         copy.save()
         copy.topics.set(topics)
         self.copy_children(row, copy)

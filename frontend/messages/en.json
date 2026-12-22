@@ -846,5 +846,9 @@
 	"about_free_text": "No adverts, no paywall, and no tracking that follows you around the web.",
 	"about_help": "Help us",
 	"about_help_text": "Ask a question we have not answered, tell us a true story, or bring Evangelia to your church.",
+	"reviewed_by": "Reviewed by {name}",
+	"ai_translated": "Translated with the help of AI",
+	"about_ai": "How we write",
+	"about_ai_text": "Many pages are drafted or translated with the help of AI. Scripture is always quoted from the Open Word Bible, never generated, and a page names the person who reviewed it once someone has. If you spot a mistake, please tell us.",
 	"library_card_text": "A free library of Christian classics and sermons, in the same family as Evangelia. Our pages recommend books there by name."
 }

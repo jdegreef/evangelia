@@ -88,3 +88,20 @@ whatever is registered in `backend/search/registry.py`, so a new content type
 appears there as soon as it registers. Visits that AI assistants send show up
 in Cloudflare Web Analytics under referrers (chatgpt.com, perplexity.ai,
 claude.ai, gemini.google.com…).
+
+## Languages open to search engines
+
+Every language is built and readable, but only those in `INDEXED_LOCALES`
+(`$lib/seo.ts`; English, Spanish and Portuguese today) are open to search
+engines. A page in any other language says `noindex` and is left out of the
+sitemap, llms.txt and the hreflang links. Open a language by adding it to the
+list once a fluent speaker has checked its pages.
+
+## Who reviewed a page
+
+Articles, guides and questions have `reviewed_by` and `reviewed_at`, filled in
+the admin once a named person has checked the page. The page then says
+"Reviewed by …" and its structured data carries `reviewedBy`. Until then
+nothing is claimed. A translation never inherits the review of the text it was
+copied from. Pages whose `source_type` is `ai_translation` say "Translated with
+the help of AI", and the About page explains how the site is written.
