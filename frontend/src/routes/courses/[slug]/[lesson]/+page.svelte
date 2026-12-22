@@ -2,7 +2,8 @@
 	import Seo from '$lib/components/Seo.svelte';
 	import ReadingProgress from '$lib/components/ReadingProgress.svelte';
 	import { readingMinutes } from '$lib/reading';
-	import { marked } from 'marked';
+	import { renderMarkdown } from '$lib/markdown';
+	import { linkTerms } from '$lib/glossaryLinks';
 	import { auth } from '$lib/auth.svelte';
 	import Passages from '$lib/components/Passages.svelte';
 	import Quiz from '$lib/components/Quiz.svelte';
@@ -10,13 +11,19 @@
 	import { courseProgress, type CourseProgress, type QuizResult } from '$lib/learn';
 	import { videoEmbedUrl } from '$lib/learnHelpers';
 	import { m } from '$lib/paraglide/messages';
-	import { localizeHref } from '$lib/paraglide/runtime';
+	import { getLocale, localizeHref } from '$lib/paraglide/runtime';
+	import { page } from '$app/state';
+	import { SITE_URL } from '$lib/config';
+	import { articleLd, breadcrumbLd, graphLd } from '$lib/seo';
+	import LinkCards from '$lib/components/LinkCards.svelte';
+
+	const glossaryHref = (slug: string) => `/glossary/#${slug}`;
 
 	let { data } = $props();
 	const lesson = $derived(data.lesson);
 	const course = $derived(lesson.course.slug);
 	// Written by the site's editors in the admin, so the Markdown is trusted.
-	const html = $derived(marked.parse(lesson.body, { async: false }) as string);
+	const html = $derived(renderMarkdown(linkTerms(lesson.body, data.terms, glossaryHref), getLocale(), localizeHref));
 	const minutes = $derived(readingMinutes(lesson.body));
 	const embed = $derived(lesson.video_url ? videoEmbedUrl(lesson.video_url) : null);
 
@@ -36,7 +43,32 @@
 	}
 </script>
 
-<Seo title={`${lesson.title} · ${lesson.course.title}`} description={lesson.summary} type="article" />
+<Seo
+	title={`${lesson.title} · ${lesson.course.title}`}
+	description={lesson.summary}
+	type="article"
+	jsonLd={graphLd(
+		{
+			...articleLd({
+				url: SITE_URL + page.url.pathname,
+				siteUrl: SITE_URL,
+				title: lesson.title,
+				summary: lesson.summary,
+				language: getLocale(),
+				published: null,
+				updated: null
+			}),
+			// A lesson is one part of its course.
+			isPartOf: { '@type': 'Course', name: lesson.course.title, url: `${SITE_URL}${localizeHref(`/courses/${course}/`)}` },
+			position: lesson.number
+		},
+		breadcrumbLd(SITE_URL, getLocale(), m.nav_home(), [
+			{ name: m.courses_title(), path: '/courses/' },
+			{ name: lesson.course.title, path: `/courses/${course}/` },
+			{ name: lesson.title, path: `/courses/${course}/${lesson.slug}/` }
+		])
+	)}
+/>
 
 <ReadingProgress {minutes} />
 
@@ -69,6 +101,15 @@
 	<div class="reading dropcap">{@html html}</div>
 
 	<aside class="reading-aside"><Passages passages={data.passages} heading={m.lesson_read_first()} /></aside>
+
+	{#if lesson.question}
+		<section class="no-print mt-10" aria-labelledby="full-answer">
+			<h2 id="full-answer" class="panel-label">{m.lesson_full_answer()}</h2>
+			<LinkCards
+				cards={[{ href: `/questions/${lesson.question.slug}/`, kind: m.kind_questions(), title: lesson.question.title, summary: lesson.question.summary }]}
+			/>
+		</section>
+	{/if}
 
 	<Quiz {course} lesson={lesson.slug} questions={lesson.questions} {done} {onresult} />
 

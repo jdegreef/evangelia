@@ -15,6 +15,7 @@ const SECTIONS = [
 	'/plans/',
 	'/presentations/',
 	'/questions/',
+	'/topics/',
 	'/questions/ask/',
 	'/why-i-believe/',
 	'/compare/',

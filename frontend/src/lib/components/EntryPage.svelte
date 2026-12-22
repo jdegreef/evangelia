@@ -1,7 +1,8 @@
 <script lang="ts">
 	import Seo from '$lib/components/Seo.svelte';
 	import ShareBar from '$lib/components/ShareBar.svelte';
-	import { marked } from 'marked';
+	import { nestHeadings, renderMarkdown, sectionsOf } from '$lib/markdown';
+	import { linkTerms, type GlossaryTerm } from '$lib/glossaryLinks';
 	import { page } from '$app/state';
 	import { OCHORUS_URL, SITE_URL } from '$lib/config';
 	import { articleLd, breadcrumbLd, graphLd } from '$lib/seo';
@@ -14,15 +15,27 @@
 	import ReadingProgress from './ReadingProgress.svelte';
 	import type { Entry, Kind, Passage } from '$lib/types';
 
+	const glossaryHref = (slug: string) => `/glossary/#${slug}`;
+
 	let {
 		kind,
 		entry,
 		passages,
-		printable = false
-	}: { kind: Exclude<Kind, 'testimonies'>; entry: Entry; passages: Passage[]; printable?: boolean } = $props();
+		printable = false,
+		terms = []
+	}: {
+		kind: Exclude<Kind, 'testimonies'>;
+		entry: Entry;
+		passages: Passage[];
+		printable?: boolean;
+		/** The glossary, linked where the text first uses a term. */
+		terms?: GlossaryTerm[];
+	} = $props();
 
 	// Bodies are written by the site's editors in the admin, so their Markdown is trusted.
-	const html = $derived(marked.parse(entry.body, { async: false }) as string);
+	// Headings get anchors, and a long piece gets "On this page" links to them.
+	const html = $derived(nestHeadings(renderMarkdown(linkTerms(entry.body, terms, glossaryHref), getLocale(), localizeHref), 0));
+	const sections = $derived(sectionsOf(html));
 	const section = { articles: m.articles_title, guides: m.guides_title };
 	const minutes = $derived(readingMinutes(entry.body));
 	// When it was last looked over, as search engines read it in dateModified.
@@ -66,6 +79,16 @@
 			<button class="button ghost no-print mt-6" onclick={() => window.print()}>{m.print()}</button>
 		{/if}
 	</header>
+
+	{#if sections.length > 2}
+		<nav class="toc no-print" aria-label={m.toc_title()}>
+			<ul class="pill-row">
+				{#each sections as s (s.id)}
+					<li><a class="pill" href="#{s.id}">{s.title}</a></li>
+				{/each}
+			</ul>
+		</nav>
+	{/if}
 
 	<div class="reading dropcap">{@html html}</div>
 

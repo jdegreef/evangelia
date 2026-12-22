@@ -93,10 +93,20 @@ export interface Topic {
   summary: string;
 }
 
+/** A piece listed by slug, title and summary (a question, course or plan). */
+export interface PieceSummary {
+  slug: string;
+  title: string;
+  summary: string;
+}
+
 export interface TopicPage extends Topic {
   articles: EntrySummary[];
   guides: EntrySummary[];
   testimonies: TestimonySummary[];
+  questions: (PieceSummary & { category: string })[];
+  courses: PieceSummary[];
+  plans: PieceSummary[];
   languages: string[];
 }
 
@@ -135,6 +145,17 @@ export interface Question extends QuestionSummary {
   updated_at: string;
   related: QuestionSummary[];
   languages: string[];
+  /** Where the question leads on to (content/links.py). */
+  links?: QuestionLinks;
+}
+
+export interface QuestionLinks {
+  topics: { slug: string; name: string }[];
+  courses: PieceSummary[];
+  articles: PieceSummary[];
+  guides: PieceSummary[];
+  lesson: { slug: string; title: string; course: { slug: string; title: string } } | null;
+  verses: PieceSummary | null;
 }
 
 export interface StudySummary {

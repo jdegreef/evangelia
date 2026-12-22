@@ -14,13 +14,18 @@ class ContentConfig(AppConfig):
                 language=language, status=Entry.Status.PUBLISHED
             )
 
-        # Topic pages gather articles, guides and testimonies (/topics/<slug>/).
+        # Topic pages gather questions, courses, plans, articles, guides and
+        # testimonies (/topics/<slug>/). A topic counts as published in a
+        # language once its summary is written there: without one the page is
+        # only a list, kept out of search results (noindex) and the sitemap.
         register(
             Searchable(
                 kind="topics",
-                published=lambda language: TopicTranslation.objects.filter(
-                    language=language
-                ).select_related("topic"),
+                published=lambda language: (
+                    TopicTranslation.objects.filter(language=language)
+                    .exclude(summary="")
+                    .select_related("topic")
+                ),
                 path=lambda row: f"/topics/{row.topic.slug}/",
                 fields={"question": "A", "name": "A", "summary": "B"},
                 title=lambda row: row.question or row.name,

@@ -27,6 +27,7 @@ export interface Section {
 
 export const SECTIONS: Section[] = [
 	{ href: '/questions/', key: 'questions', icon: 'questions', group: 'learn', primary: true },
+	{ href: '/topics/', key: 'topics', icon: 'library', group: 'learn' },
 	{ href: '/courses/', key: 'courses', icon: 'courses', group: 'learn', primary: true },
 	{ href: '/plans/', key: 'plans', icon: 'plans', group: 'learn', primary: true },
 	{ href: '/verses/', key: 'verses', icon: 'library', group: 'learn' },

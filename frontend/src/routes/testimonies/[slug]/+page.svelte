@@ -1,7 +1,7 @@
 <script lang="ts">
 	import Seo from '$lib/components/Seo.svelte';
 	import { articleLd, breadcrumbLd, graphLd } from '$lib/seo';
-	import { marked } from 'marked';
+	import { renderMarkdown } from '$lib/markdown';
 	import EntryList from '$lib/components/EntryList.svelte';
 	import ShareBar from '$lib/components/ShareBar.svelte';
 	import ShareStoryCta from '$lib/components/ShareStoryCta.svelte';
@@ -16,7 +16,7 @@
 	let { data } = $props();
 	const t = $derived(data.testimony);
 	// Written by the site's editors in the admin, so the Markdown is trusted.
-	const md = (text: string) => (text ? (marked.parse(text, { async: false }) as string) : '');
+	const md = (text: string) => (text ? renderMarkdown(text, getLocale(), localizeHref) : '');
 	const parts = $derived(
 		[
 			[m.testimony_before, md(t.before)],

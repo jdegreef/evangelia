@@ -64,6 +64,7 @@
 	// The sections, grouped, less any that hold nothing yet in this language ($lib/menu).
 	const words: Record<string, [() => string, () => string]> = {
 		questions: [m.nav_questions, m.menu_text_questions],
+		topics: [m.topics_title, m.menu_text_topics],
 		courses: [m.nav_courses, m.menu_text_courses],
 		plans: [m.nav_plans, m.menu_text_plans],
 		verses: [m.verses_title, m.menu_text_verses],

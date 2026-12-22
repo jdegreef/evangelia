@@ -12,6 +12,7 @@ from rest_framework.permissions import IsAuthenticated
 from rest_framework.response import Response
 from rest_framework.throttling import ScopedRateThrottle
 
+from content.links import question_for
 from content.models import Entry
 from content.views import _language, _published
 
@@ -152,6 +153,8 @@ def lesson_detail(request, slug, lesson):
                 for q in found.questions.all()
             ],
             "course": {"slug": course.slug, "title": course.title},
+            # The question page on the same thing, for the full answer.
+            "question": question_for(found.slug, course.language),
             "previous": ref(lessons[i - 1] if i > 0 else None),
             "next": ref(lessons[i + 1] if i + 1 < len(lessons) else None),
             # A lesson exists in a language when its course does and has the same lesson slug.

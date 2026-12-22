@@ -1,6 +1,6 @@
 <script lang="ts">
 	import Seo from '$lib/components/Seo.svelte';
-	import { marked } from 'marked';
+	import { renderMarkdown } from '$lib/markdown';
 	import { pptxUrl } from '$lib/learn';
 	import { slideForKey } from '$lib/learnHelpers';
 	import { m } from '$lib/paraglide/messages';
@@ -10,7 +10,7 @@
 	const deck = $derived(data.presentation);
 	const slides = $derived(deck.slides);
 	// Written by the site's editors in the admin, so the Markdown is trusted.
-	const md = (text: string) => marked.parse(text, { async: false }) as string;
+	const md = (text: string) => renderMarkdown(text, getLocale(), localizeHref);
 
 	let index = $state(0);
 	let showNotes = $state(false);

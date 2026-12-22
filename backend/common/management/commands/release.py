@@ -27,6 +27,8 @@ class Command(BaseCommand):
         # Articles and guides in content/seed/ that are missing are created
         # published; existing ones are never touched.
         call_command("load_content_seed")
+        # Topics, and tags on pieces that have none yet; keeps admin edits.
+        call_command("load_topics")
         # Testimony drafts for editors to check and publish; never publishes.
         call_command("load_testimony_drafts")
         ensure_groups()

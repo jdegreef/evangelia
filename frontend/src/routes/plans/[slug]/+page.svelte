@@ -3,7 +3,7 @@
 	import Cover from '$lib/components/art/Cover.svelte';
 	import ReadTogether from '$lib/components/ReadTogether.svelte';
 	import KeepOffline from '$lib/components/KeepOffline.svelte';
-	import { marked } from 'marked';
+	import { renderMarkdown } from '$lib/markdown';
 	import { page } from '$app/state';
 	import { auth, signInUrl } from '$lib/auth.svelte';
 	import { OWB_SITE_URL } from '$lib/config';
@@ -18,7 +18,7 @@
 	let { data } = $props();
 	const plan = $derived(data.plan);
 	// Written by the site's editors in the admin, so the Markdown is trusted.
-	const html = $derived(marked.parse(plan.body, { async: false }) as string);
+	const html = $derived(renderMarkdown(plan.body, getLocale(), localizeHref));
 	const text = $derived(new Map(data.passages.map((p) => [p.ref, p])));
 	// A long plan's text is not in the page: fetch a passage when it is opened.
 	let fetched = $state<Record<string, Passage>>({});

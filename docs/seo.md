@@ -58,7 +58,25 @@ engines points there): it opens the pop-up with the query.
 - The two faces every page opens with (Fraunces and Hanken Grotesk, Latin)
   are preloaded (`hooks.server.ts`).
 - Articles and guides show when they were last updated and end with further
-  reading on the same topics.
+  reading on the same topics; long ones get "On this page" links.
+- **Topics** tie the site together. `content/seed/topics.toml` names each
+  topic in every language and tags questions, articles, guides, courses,
+  plans and presentations by slug; `load_topics` (run on deploy) creates what
+  is missing and tags only untagged pieces, so admin edits survive. A topic
+  page (/topics/<slug>/) lists everything on it; it is indexed, searched and
+  in the sitemap only in languages where its summary is written.
+- **Links between kinds** (`content/links.py`): a question links to its
+  topics, the courses, articles and guides on them, the lesson that shares
+  its slug and the Bible-verses page of the same name; that lesson links back
+  to the question as "The full answer".
+- **Glossary terms** are linked where a question, lesson, article or guide
+  first uses them, at most four a page (`$lib/glossaryLinks.ts`).
+- Internal links in editors' Markdown get the reader's language prefix
+  (`renderMarkdown`), so a Spanish page never links to an English one.
+- Meta descriptions are cut to about 155 characters at a sentence or word
+  (`metaDescription`).
+- `search/test_links.py` fails when a seed file links to a page that does
+  not exist.
 - New pages: use `<Seo title=… description=… />` instead of `<svelte:head><title>`.
 
 ## llms.txt

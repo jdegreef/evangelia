@@ -5,7 +5,7 @@
 	import { page } from '$app/state';
 	import { SITE_URL } from '$lib/config';
 	import { m } from '$lib/paraglide/messages';
-	import { jsonLdTag } from '$lib/seo';
+	import { jsonLdTag, metaDescription } from '$lib/seo';
 
 	let {
 		title,
@@ -27,16 +27,18 @@
 
 	// scripts/og-images.mjs writes build/og/<path>/card.png for every page that uses this.
 	const card = $derived(`${SITE_URL}/og${page.url.pathname.replace(/\/$/, '')}/card.png`);
+	// Cut to what a search result shows, at a sentence or word.
+	const summary = $derived(metaDescription(description));
 	const full = $derived(title ? `${title} · ${m.site_name()}` : `${m.site_name()}: ${m.site_tagline()}`);
 </script>
 
 <svelte:head>
 	<title>{full}</title>
-	{#if description}<meta name="description" content={description} />{/if}
+	{#if summary}<meta name="description" content={summary} />{/if}
 	{#if noindex}<meta name="robots" content="noindex" />{/if}
 	<meta property="og:type" content={type} />
 	<meta property="og:title" content={title ?? m.site_name()} />
-	<meta property="og:description" content={description || m.site_tagline()} />
+	<meta property="og:description" content={summary || m.site_tagline()} />
 	<meta property="og:image" content={image || card} />
 	{#if !image}
 		<meta property="og:image:width" content="1200" />

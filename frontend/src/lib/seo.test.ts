@@ -9,6 +9,7 @@ import {
 	itemListLd,
 	jsonLdTag,
 	localePath,
+	metaDescription,
 	organizationLd,
 	plainText,
 	sitemapXml
@@ -102,5 +103,20 @@ describe('structured data', () => {
 		expect(ld['@context']).toBe('https://schema.org');
 		expect(ld['@graph'].map((g) => (g as { '@type': string })['@type'])).toEqual(['ItemList', 'Organization']);
 		expect(ld['@graph'][0]).not.toHaveProperty('@context');
+	});
+});
+
+describe('metaDescription', () => {
+	it('keeps a short summary as it is', () => {
+		expect(metaDescription('  One line.  ')).toBe('One line.');
+	});
+	it('keeps whole sentences that fit', () => {
+		const text = `${'A'.repeat(100)}. ${'B'.repeat(80)}.`;
+		expect(metaDescription(text)).toBe(`${'A'.repeat(100)}.`);
+	});
+	it('cuts at a word with an ellipsis when no sentence fits', () => {
+		const out = metaDescription(`${'word '.repeat(60)}end.`);
+		expect(out.length).toBeLessThanOrEqual(155);
+		expect(out.endsWith('word…')).toBe(true);
 	});
 });

@@ -330,3 +330,76 @@ class ContentSeedTests(TestCase):
         self.assertEqual(Article.objects.count() + Guide.objects.count(), total)
         row.refresh_from_db()
         self.assertEqual(row.title, "Edited")
+
+
+class TopicSeedTests(TestCase):
+    @classmethod
+    def setUpTestData(cls):
+        from io import StringIO
+
+        from django.core.management import call_command
+
+        for command, kwargs in [
+            ("load_share_seed", {}),
+            ("load_learning_seed", {"publish": True}),
+            ("load_apologetics", {}),
+            ("load_content_seed", {}),
+            ("load_topics", {}),
+        ]:
+            call_command(command, stdout=StringIO(), **kwargs)
+
+    def test_every_topic_is_named_in_every_language_and_tags_real_pieces(self):
+        from django.conf import settings
+
+        from content.management.commands.load_topics import KINDS, read
+
+        for spec in read():
+            self.assertEqual(
+                set(spec["names"]), set(settings.CONTENT_LANGUAGES), spec["slug"]
+            )
+            for kind, model in KINDS.items():
+                for slug in spec.get(kind, []):
+                    self.assertTrue(
+                        model.objects.filter(slug=slug, language="en").exists(),
+                        f"{spec['slug']}: no {kind} {slug}",
+                    )
+
+    def test_tags_only_untagged_pieces(self):
+        from io import StringIO
+
+        from django.core.management import call_command
+
+        from apologetics.models import Question
+
+        q = Question.objects.get(slug="did-jesus-rise", language="en")
+        self.assertEqual([t.slug for t in q.topics.all()], ["resurrection"])
+        q.topics.set([Topic.objects.get(slug="the-bible")])
+        call_command("load_topics", stdout=StringIO())
+        self.assertEqual([t.slug for t in q.topics.all()], ["the-bible"])
+
+    def test_topic_page_lists_questions_courses_and_plans(self):
+        data = self.client.get("/api/content/topics/resurrection/?language=es").json()
+        self.assertEqual(data["name"], "La resurrección")
+        self.assertIn("did-jesus-rise", [q["slug"] for q in data["questions"]])
+        self.assertEqual([c["slug"] for c in data["courses"]], ["the-resurrection"])
+        self.assertIn("holy-week", [p["slug"] for p in data["plans"]])
+
+    def test_question_links_to_its_lesson_courses_and_verses(self):
+        links = self.client.get(
+            "/api/apologetics/questions/anxiety/?language=en"
+        ).json()["links"]
+        self.assertEqual([t["slug"] for t in links["topics"]], ["suffering"])
+        self.assertIn(
+            "where-is-god-in-suffering", [c["slug"] for c in links["courses"]]
+        )
+        self.assertEqual(links["verses"]["slug"], "anxiety")
+        fine = self.client.get(
+            "/api/apologetics/questions/fine-tuning/?language=en"
+        ).json()["links"]
+        self.assertEqual(fine["lesson"]["course"]["slug"], "is-there-a-god")
+
+    def test_lesson_links_to_the_question_on_the_same_thing(self):
+        data = self.client.get(
+            "/api/learn/courses/is-there-a-god/lessons/fine-tuning/?language=en"
+        ).json()
+        self.assertEqual(data["question"]["slug"], "fine-tuning")

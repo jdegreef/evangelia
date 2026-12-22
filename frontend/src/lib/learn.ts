@@ -54,6 +54,8 @@ export interface Lesson {
 	passages: string[];
 	questions: { prompt: string; choices: string[] }[];
 	course: { slug: string; title: string };
+	/** The question page on the same thing, for the full answer. */
+	question?: { slug: string; title: string; summary: string } | null;
 	previous: { slug: string; title: string } | null;
 	next: { slug: string; title: string } | null;
 	languages: string[];
