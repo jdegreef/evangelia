@@ -52,7 +52,7 @@ La tumba vacía por sí sola no convenció a los discípulos; lo hicieron las ap
 Casi todas están en inglés.
 
 - [Contemporary scholarship and Jesus' resurrection](https://www.reasonablefaith.org/question-answer/P90/contemporary-scholarship-and-jesus-resurrection), sobre cuántos estudiosos aceptan la tumba vacía
-- [Why the "minimal facts" can't establish the resurrection](https://secularfrontier.infidels.org/?p=9466), la respuesta de un escéptico
+- [Gary Habermas shows why the "minimal facts" of Jesus' death can't establish the resurrection](https://secularfrontier.infidels.org/?p=9466), la respuesta de un escéptico
 - [In a stone box, the only trace of crucifixion](https://www.timesofisrael.com/in-a-stone-box-a-rare-trace-of-crucifixion/), *The Times of Israel*, sobre el crucificado enterrado en la tumba de su familia
 - Josefo, *La guerra de los judíos* 4.317, sobre el entierro de los crucificados antes de la puesta del sol
 - Justino Mártir, *Diálogo con Trifón* 108, sobre la acusación de que los discípulos robaron el cuerpo

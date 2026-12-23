@@ -21,7 +21,7 @@ The "copycat" theory became popular in the nineteenth century and has had a seco
 
 ## Check the sources
 
-The most common lists of parallels rarely cite ancient texts. When we check, they often turn out to be false. In the Egyptian myths, Horus is conceived after Isis restores the body of the murdered Osiris; no virgin birth. He has no twelve disciples, no crucifixion and no resurrection after three days. Mithras, in the Roman myth, is born out of a rock, fully grown. Dionysus is born from Zeus's thigh, among other versions. December 25 is not given as Jesus' birth date in the Gospels at all.
+The most common lists of parallels rarely cite ancient texts. When we check, they often turn out to be false. In the Egyptian myths, Horus is conceived after Isis restores the body of the murdered Osiris; no virgin birth. He has no twelve disciples, no crucifixion and no resurrection after three days. Mithras, in the Roman myth, is born out of a rock, already a young man. Dionysus is born from Zeus's thigh, among other versions. December 25 is not given as Jesus' birth date in the Gospels at all.
 
 ## Dying and rising?
 

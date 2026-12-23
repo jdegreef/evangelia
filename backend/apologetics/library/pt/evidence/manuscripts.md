@@ -30,7 +30,7 @@ O resultado é que o texto do Novo Testamento é conhecido com grande segurança
 
 Os escribas judeus copiavam as suas Escrituras com um cuidado extraordinário, e os escribas medievais contavam letras e palavras para evitar erros. O texto hebraico padrão, o Texto Massorético, está preservado em manuscritos como o Códice de Alepo (por volta de 930 d.C.) e o Códice de Leningrado (1008 d.C.).
 
-**Os Manuscritos do Mar Morto.** Entre 1947 e 1956, foram encontrados rolos em onze cavernas perto de Qumran, junto ao Mar Morto. Eles incluem mais de 200 manuscritos bíblicos, representando todos os livros do Antigo Testamento, exceto Ester, copiados entre cerca de 250 a.C. e 70 d.C. O Grande Rolo de Isaías, de por volta do século II a.C., contém Isaías inteiro. É uns mil anos mais antigo do que os manuscritos mais antigos conhecidos até então, e mostra que Isaías tinha sido copiado com notável fidelidade, com diferenças principalmente de ortografia e de pequenos detalhes. Outros rolos mostram mais variedade. De Jeremias, por exemplo, algumas cópias seguem uma forma mais curta do livro, como a que está por trás da tradução grega.
+**Os Manuscritos do Mar Morto.** Entre 1947 e 1956, foram encontrados rolos em onze cavernas perto de Qumran, junto ao Mar Morto. Eles incluem mais de 200 manuscritos bíblicos, representando todos os livros do Antigo Testamento, exceto Ester, copiados entre cerca de 250 a.C. e 70 d.C. O Grande Rolo de Isaías, de cerca de 100 a.C. ou um pouco antes, contém Isaías inteiro. É uns mil anos mais antigo do que os manuscritos mais antigos conhecidos até então, e mostra que Isaías tinha sido copiado com notável fidelidade, com diferenças principalmente de ortografia e de pequenos detalhes. Outros rolos mostram mais variedade. De Jeremias, por exemplo, algumas cópias seguem uma forma mais curta do livro, como a que está por trás da tradução grega.
 
 **Outras testemunhas.** A Septuaginta, uma tradução grega feita nos séculos antes de Cristo, também ajuda os estudiosos a verificar o texto hebraico.
 
@@ -43,6 +43,7 @@ Os manuscritos não podem provar que a Bíblia é verdadeira. Mas mostram que po
 Quase todas estão em inglês.
 
 - [How many Greek New Testament manuscripts are there really?](https://ntvmr.uni-muenster.de/intfblog/-/blogs/how-many-greek-new-testament-manuscripts-are-there-really-the-latest-numbers), Instituto de Pesquisa Textual do Novo Testamento, Münster
-- [The number of variants in the Greek New Testament](https://www.repository.cam.ac.uk/handle/1810/250445), Peter Gurry
+- [The number of variants in the Greek New Testament: a proposed estimate](https://www.repository.cam.ac.uk/handle/1810/250445), Peter Gurry
 - [The use and abuse of P52](https://www.cambridge.org/core/journals/harvard-theological-review/article/use-and-abuse-of-p52-papyrological-pitfalls-in-the-dating-of-the-fourth-gospel/676A4EA909EB03046F89DB8CE1F050BE), Brent Nongbri, sobre a data do fragmento mais antigo
 - [The Dead Sea Scrolls: appreciating the diverse evidence](https://textandcanon.org/appreciating-the-diverse-evidence-from-the-dead-sea-scrolls/), Text & Canon Institute
+- [The book of Jeremiah: a work in progress](https://library.biblicalarchaeology.org/article/the-book-of-jeremiah-a-work-in-progress/), Emanuel Tov, sobre a forma mais curta de Jeremias

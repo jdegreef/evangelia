@@ -21,7 +21,7 @@ A teoria da "cópia" ficou popular no século 19 e ganhou uma segunda vida na in
 
 ## Verifique as fontes
 
-As listas mais comuns de paralelos raramente citam textos antigos. Quando verificamos, muitas vezes elas se revelam falsas. Nos mitos egípcios, Hórus é concebido depois que Ísis restaura o corpo de Osíris, que tinha sido assassinado; não há nascimento virginal. Ele não tem doze discípulos, nem crucificação, nem ressurreição depois de três dias. Mitra, no mito romano, nasce de uma rocha, já adulto. Dionísio nasce da coxa de Zeus, entre outras versões. E os Evangelhos nem sequer dão 25 de dezembro como a data de nascimento de Jesus.
+As listas mais comuns de paralelos raramente citam textos antigos. Quando verificamos, muitas vezes elas se revelam falsas. Nos mitos egípcios, Hórus é concebido depois que Ísis restaura o corpo de Osíris, que tinha sido assassinado; não há nascimento virginal. Ele não tem doze discípulos, nem crucificação, nem ressurreição depois de três dias. Mitra, no mito romano, nasce de uma rocha, já jovem. Dionísio nasce da coxa de Zeus, entre outras versões. E os Evangelhos nem sequer dão 25 de dezembro como a data de nascimento de Jesus.
 
 ## Morrer e ressurgir?
 

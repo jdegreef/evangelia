@@ -51,4 +51,4 @@ La Biblia es una biblioteca de 66 libros escritos a lo largo de más de mil año
 Casi todas están en inglés.
 
 - [Was Luke wrong about the census?](https://tyndale.cam.ac.uk/explore/articles/was-luke-wrong-about-the-census/), Tyndale House, Cambridge
-- [Apparent contradictions in the Gospels](https://www.thegospelcoalition.org/article/apparent-contradictions-gospels/), The Gospel Coalition
+- [How to face apparent contradictions in the Gospels](https://www.thegospelcoalition.org/article/apparent-contradictions-gospels/), Michael Kruger, The Gospel Coalition

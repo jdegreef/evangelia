@@ -50,7 +50,7 @@ The empty tomb on its own did not convince the disciples; the appearances of the
 ## Sources
 
 - [Contemporary scholarship and Jesus' resurrection](https://www.reasonablefaith.org/question-answer/P90/contemporary-scholarship-and-jesus-resurrection), on how many scholars accept the empty tomb
-- [Why the "minimal facts" can't establish the resurrection](https://secularfrontier.infidels.org/?p=9466), a skeptic's reply
+- [Gary Habermas shows why the "minimal facts" of Jesus' death can't establish the resurrection](https://secularfrontier.infidels.org/?p=9466), a skeptic's reply
 - [In a stone box, the only trace of crucifixion](https://www.timesofisrael.com/in-a-stone-box-a-rare-trace-of-crucifixion/), *The Times of Israel*, on the crucified man buried in his family tomb
 - Josephus, *Jewish War* 4.317, on burying the crucified before sunset
 - Justin Martyr, *Dialogue with Trypho* 108, on the charge that the disciples stole the body

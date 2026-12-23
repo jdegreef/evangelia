@@ -60,5 +60,5 @@ Por último, vale la pena preguntar qué pasa con el problema si no hay Dios. El
 
 Casi todas están en inglés.
 
-- [The problem of evil](https://plato.stanford.edu/entries/evil/), *Stanford Encyclopedia of Philosophy*, de un filósofo que cree que el argumento del mal funciona
+- [The problem of evil](https://plato.stanford.edu/entries/evil/), *Stanford Encyclopedia of Philosophy*, que sostiene que las respuestas habituales no bastan
 - William Rowe, «The Problem of Evil and Some Varieties of Atheism», *American Philosophical Quarterly* 16 (1979), sobre el cervatillo

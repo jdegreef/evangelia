@@ -60,5 +60,5 @@ Por fim, vale a pena perguntar o que acontece com o problema se não existe Deus
 
 Quase todas estão em inglês.
 
-- [The problem of evil](https://plato.stanford.edu/entries/evil/), *Stanford Encyclopedia of Philosophy*, de um filósofo que acha que o argumento do mal funciona
+- [The problem of evil](https://plato.stanford.edu/entries/evil/), *Stanford Encyclopedia of Philosophy*, que defende que as respostas habituais não bastam
 - William Rowe, "The Problem of Evil and Some Varieties of Atheism", *American Philosophical Quarterly* 16 (1979), sobre o filhote de cervo

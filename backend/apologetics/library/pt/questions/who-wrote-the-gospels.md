@@ -51,5 +51,5 @@ Mesmo que os autores tradicionais não fossem certos, os Evangelhos ainda seriam
 
 Quase todas estão em inglês.
 
-- [Eusébio, *História eclesiástica* 3.39](https://en.wikisource.org/wiki/Nicene_and_Post-Nicene_Fathers:_Series_II/Volume_I/Church_History_of_Eusebius/Book_III/Chapter_39), que preserva o que Papias escreveu sobre Marcos e Mateus
+- [Fragments of Papias](https://www.newadvent.org/fathers/0125.htm), com o que Papias escreveu sobre Marcos e Mateus, preservado por Eusébio (*História eclesiástica* 3.39)
 - Ireneu, *Contra as heresias* 3.1.1, sobre os quatro autores

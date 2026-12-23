@@ -30,7 +30,7 @@ The result is that the New Testament text is known with great confidence. Where 
 
 Jewish scribes copied their Scriptures with extraordinary care, and medieval scribes counted letters and words to avoid errors. The standard Hebrew text, the Masoretic Text, is preserved in manuscripts such as the Aleppo Codex (about AD 930) and the Leningrad Codex (AD 1008).
 
-**The Dead Sea Scrolls.** Between 1947 and 1956, scrolls were found in eleven caves near Qumran by the Dead Sea. They include more than 200 biblical manuscripts, representing every book of the Old Testament except Esther, copied between about 250 BC and AD 70. The Great Isaiah Scroll, from around the second century BC, contains the whole of Isaiah. It is about a thousand years older than the earlier oldest manuscripts, and it shows that Isaiah had been copied with remarkable faithfulness, with differences mainly in spelling and small details. Other scrolls show more variety. For Jeremiah, for example, some copies follow a shorter form of the book, like the one behind the Greek translation.
+**The Dead Sea Scrolls.** Between 1947 and 1956, scrolls were found in eleven caves near Qumran by the Dead Sea. They include more than 200 biblical manuscripts, representing every book of the Old Testament except Esther, copied between about 250 BC and AD 70. The Great Isaiah Scroll, from about 100 BC or a little earlier, contains the whole of Isaiah. It is about a thousand years older than the earlier oldest manuscripts, and it shows that Isaiah had been copied with remarkable faithfulness, with differences mainly in spelling and small details. Other scrolls show more variety. For Jeremiah, for example, some copies follow a shorter form of the book, like the one behind the Greek translation.
 
 **Other witnesses.** The Septuagint, a Greek translation made in the centuries before Christ, also helps scholars check the Hebrew text.
 
@@ -41,6 +41,7 @@ The manuscripts cannot prove that the Bible is true. But they do show that we ca
 ## Sources
 
 - [How many Greek New Testament manuscripts are there really?](https://ntvmr.uni-muenster.de/intfblog/-/blogs/how-many-greek-new-testament-manuscripts-are-there-really-the-latest-numbers), Institute for New Testament Textual Research, Münster
-- [The number of variants in the Greek New Testament](https://www.repository.cam.ac.uk/handle/1810/250445), Peter Gurry
+- [The number of variants in the Greek New Testament: a proposed estimate](https://www.repository.cam.ac.uk/handle/1810/250445), Peter Gurry
 - [The use and abuse of P52](https://www.cambridge.org/core/journals/harvard-theological-review/article/use-and-abuse-of-p52-papyrological-pitfalls-in-the-dating-of-the-fourth-gospel/676A4EA909EB03046F89DB8CE1F050BE), Brent Nongbri
 - [The Dead Sea Scrolls: appreciating the diverse evidence](https://textandcanon.org/appreciating-the-diverse-evidence-from-the-dead-sea-scrolls/), Text & Canon Institute
+- [The book of Jeremiah: a work in progress](https://library.biblicalarchaeology.org/article/the-book-of-jeremiah-a-work-in-progress/), Emanuel Tov, on the shorter form of Jeremiah

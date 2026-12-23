@@ -49,5 +49,5 @@ Even if the traditional authors were not certain, the Gospels would still be ear
 
 ## Sources
 
-- [Eusebius, *Church History* 3.39](https://en.wikisource.org/wiki/Nicene_and_Post-Nicene_Fathers:_Series_II/Volume_I/Church_History_of_Eusebius/Book_III/Chapter_39), which preserves what Papias wrote about Mark and Matthew
+- [Fragments of Papias](https://www.newadvent.org/fathers/0125.htm), with what he wrote about Mark and Matthew, preserved by Eusebius (*Church History* 3.39)
 - Irenaeus, *Against Heresies* 3.1.1, on all four authors

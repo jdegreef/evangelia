@@ -38,7 +38,7 @@ Os estudiosos do Novo Testamento têm crenças muito variadas, mas a maioria ace
 
 - **Os discípulos roubaram o corpo.** Então eles morreram por uma mentira que sabiam ser mentira, e isso não explica a conversão de Tiago e de Paulo.
 - **Eles foram ao túmulo errado.** Então as autoridades poderiam ter ido ao túmulo certo. E um túmulo vazio, sozinho, não criaria a crença em aparições.
-- **Alucinações.** Pessoas de luto às vezes veem ou ouvem quem morreu. Mas essas experiências costumam ser particulares e breves, enquanto os relatos sobre Jesus incluem grupos, refeições e conversas. Não explicam o túmulo vazio. E os seguidores de Jesus esperavam a ressurreição só no fim do mundo, e não a de um homem no meio da história.
+- **Alucinações.** Pessoas de luto às vezes veem ou ouvem quem morreu. Mas essas experiências costumam ser particulares, enquanto os relatos sobre Jesus incluem grupos, refeições e conversas. Não explicam o túmulo vazio. E os seguidores de Jesus esperavam a ressurreição só no fim do mundo, e não a de um homem no meio da história.
 - **Jesus não morreu de verdade.** Um homem meio morto, que tinha sido açoitado e crucificado, precisaria de cuidados médicos, e não de ser adorado como vencedor da morte.
 
 Cada teoria explica uma parte das evidências. Os cristãos creem que a ressurreição é o que melhor explica todas elas.
@@ -64,4 +64,4 @@ Quase todas estão em inglês.
 - [Tácito, *Anais* 15.44](https://www.livius.org/sources/content/tacitus/tacitus-on-the-christians/)
 - [Josephus on Christianity](https://www.worldhistory.org/article/1848/josephus-on-christianity/), World History Encyclopedia, sobre o que é original nas duas passagens de Josefo
 - [Contemporary scholarship and Jesus' resurrection](https://www.reasonablefaith.org/question-answer/P90/contemporary-scholarship-and-jesus-resurrection), sobre o levantamento de Gary Habermas. Ele conta publicações, e não todos os historiadores.
-- [Why the "minimal facts" can't establish the resurrection](https://secularfrontier.infidels.org/?p=9466), a resposta de um cético
+- [Gary Habermas shows why the "minimal facts" of Jesus' death can't establish the resurrection](https://secularfrontier.infidels.org/?p=9466), a resposta de um cético

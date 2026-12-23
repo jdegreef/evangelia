@@ -11,7 +11,7 @@ Depois de ressuscitar, Jesus caminhou com dois discípulos e, "começando por Mo
 
 Isaías 52:13-53:12 descreve um servo de Deus que é "desprezado e evitado por todos", que carrega os pecados dos outros, é "perfurado" pelas rebeldias deles, morre, fica "junto de um rico" na morte, e ainda assim "verá filhos e terá vida longa" ([Isaías 53:3-10](owb:ISA.53.3-10)). Os cristãos sempre viram aqui um retrato impressionante da morte e da ressurreição de Jesus.
 
-A passagem foi escrita ou editada depois de Jesus? Não. O Grande Rolo de Isaías, do Mar Morto, copiado por volta do século II a.C., a contém por inteiro.
+A passagem foi escrita ou editada depois de Jesus? Não. O Grande Rolo de Isaías, do Mar Morto, copiado por volta de 100 a.C. ou um pouco antes, a contém por inteiro.
 
 Os intérpretes judeus muitas vezes entenderam o servo como a nação de Israel, e essa leitura merece respeito: em outras partes de Isaías, Israel é chamado de servo de Deus. Mas nesta passagem o servo sofre *pelo* povo, em que "cada um tomou o seu próprio rumo" ([Isaías 53:6](owb:ISA.53.6)), e ele é inocente. Muitos, incluindo alguns intérpretes judeus antigos, entenderam que ela fala de um indivíduo, o Messias.
 

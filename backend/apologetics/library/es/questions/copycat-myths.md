@@ -21,7 +21,7 @@ La teoría de la «copia» se popularizó en el siglo XIX y ha tenido una segund
 
 ## Comprobar las fuentes
 
-Las listas de paralelos más comunes casi nunca citan textos antiguos. Cuando las comprobamos, muchas veces resultan falsas. En los mitos egipcios, Horus es concebido después de que Isis restaura el cuerpo de Osiris asesinado; no hay nacimiento virginal. No tiene doce discípulos, ni crucifixión, ni resurrección a los tres días. Mitra, en el mito romano, nace de una roca, ya adulto. Dioniso nace del muslo de Zeus, entre otras versiones. Y los Evangelios ni siquiera dan el 25 de diciembre como fecha del nacimiento de Jesús.
+Las listas de paralelos más comunes casi nunca citan textos antiguos. Cuando las comprobamos, muchas veces resultan falsas. En los mitos egipcios, Horus es concebido después de que Isis restaura el cuerpo de Osiris asesinado; no hay nacimiento virginal. No tiene doce discípulos, ni crucifixión, ni resurrección a los tres días. Mitra, en el mito romano, nace de una roca, ya joven. Dioniso nace del muslo de Zeus, entre otras versiones. Y los Evangelios ni siquiera dan el 25 de diciembre como fecha del nacimiento de Jesús.
 
 ## ¿Morir y resucitar?
 

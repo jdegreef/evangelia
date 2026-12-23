@@ -1,6 +1,6 @@
 ---
 title: Os discípulos podem ter tido alucinações?
-summary: Alucinações são experiências individuais, não compartilhadas por grupos. Jesus apareceu a indivíduos e a multidões, a amigos e a céticos, ao longo de muitas semanas, e comeu com eles. E alucinações não esvaziam um túmulo.
+summary: Alucinações normalmente são experiências individuais, não compartilhadas em detalhe por grupos. Jesus apareceu a indivíduos e a multidões, a amigos e a céticos, ao longo de muitas semanas, e comeu com eles. E alucinações não esvaziam um túmulo.
 category: jesus
 order: 90
 passages: 1CO.15.3-8, LUK.24.39-43, JHN.20.27, ACT.10.41, LUK.24.11, ACT.2.32
@@ -27,7 +27,7 @@ Os relatos dos Evangelhos não são visões de luz nem vozes na noite. Jesus and
 
 ## A objeção mais forte
 
-Estudos mostram que é comum que pessoas de luto sintam, vejam ou ouçam quem perderam. Será que Pedro teve uma experiência assim, e os outros foram levados pela convicção dele? Além disso, Paulo não dá detalhes do que os quinhentos viram, e as descrições físicas mais completas estão em Evangelhos escritos décadas depois.
+Estudos mostram que é comum que pessoas de luto sintam, vejam ou ouçam quem perderam. Numa pesquisa ampla, alguns disseram que outra pessoa presente também tinha percebido. Será que Pedro teve uma experiência assim, e os outros foram levados pela convicção dele? Além disso, Paulo não dá detalhes do que os quinhentos viram, e as descrições físicas mais completas estão em Evangelhos escritos décadas depois.
 
 Essa é a melhor explicação natural já proposta. Mas quem sente a presença do marido ou da esposa que morreu não costuma concluir que a pessoa saiu do túmulo; sabe que ela morreu. A teoria também precisa de explicações separadas para Paulo, que não estava de luto, para Tiago e para o túmulo. Ela pode ser esticada até cobrir cada fato, mas não os prevê.
 
@@ -47,5 +47,5 @@ Por fim, as alucinações não explicam nada sobre o túmulo vazio. Se o corpo a
 
 Quase todas estão em inglês.
 
-- [Hallucinations and other experiences of the bereaved](https://pmc.ncbi.nlm.nih.gov/articles/PMC7707065), uma revisão de estudos
+- [Sensory and quasi-sensory experiences of the deceased in bereavement](https://pmc.ncbi.nlm.nih.gov/articles/PMC7707065), uma revisão de estudos
 - [The phenomenology and impact of hallucinations concerning the deceased](https://pmc.ncbi.nlm.nih.gov/articles/PMC8388006), um estudo sobre o que relatam pessoas de luto

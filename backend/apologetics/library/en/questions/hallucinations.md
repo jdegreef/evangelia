@@ -1,6 +1,6 @@
 ---
 title: Could the disciples have hallucinated?
-summary: Hallucinations are private experiences, not shared by groups. Jesus appeared to individuals and crowds, to friends and sceptics, over many weeks, and he ate with them. And hallucinations cannot empty a tomb.
+summary: Hallucinations are normally private experiences, not shared in detail by groups. Jesus appeared to individuals and crowds, to friends and sceptics, over many weeks, and he ate with them. And hallucinations cannot empty a tomb.
 category: jesus
 order: 90
 passages: 1CO.15.3-8, LUK.24.39-43, JHN.20.27, ACT.10.41, LUK.24.11, ACT.2.32
@@ -27,7 +27,7 @@ The Gospel accounts are not visions of light or voices in the night. Jesus walks
 
 ## The strongest objection
 
-Studies show that it is common for bereaved people to sense, see or hear someone they have lost. Could Peter have had such an experience, and the others have been swept along by his conviction? Paul also gives no detail about what the 500 saw, and the fullest physical descriptions are in Gospels written decades later.
+Studies show that it is common for bereaved people to sense, see or hear someone they have lost. In one large survey, some said that another person present had noticed it too. Could Peter have had such an experience, and the others have been swept along by his conviction? Paul also gives no detail about what the 500 saw, and the fullest physical descriptions are in Gospels written decades later.
 
 This is the best natural explanation on offer. But people who sense a dead husband or wife do not usually conclude that he or she has left the grave; they know the person is dead. The theory also needs separate explanations for Paul, who was not grieving, for James, and for the tomb. It can be stretched to cover each fact, but it does not predict them.
 
@@ -45,5 +45,5 @@ Finally, hallucinations do nothing to explain the empty tomb. If the body was st
 
 ## Sources
 
-- [Hallucinations and other experiences of the bereaved](https://pmc.ncbi.nlm.nih.gov/articles/PMC7707065), a research review
+- [Sensory and quasi-sensory experiences of the deceased in bereavement](https://pmc.ncbi.nlm.nih.gov/articles/PMC7707065), a research review
 - [The phenomenology and impact of hallucinations concerning the deceased](https://pmc.ncbi.nlm.nih.gov/articles/PMC8388006), a study of what bereaved people report

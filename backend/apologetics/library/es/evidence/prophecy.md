@@ -11,7 +11,7 @@ Después de Su resurrección, Jesús caminó con dos discípulos y, «comenzando
 
 Isaías 52:13-53:12 describe a un siervo de Dios que fue «despreciado y rehuido por todos», que carga con los pecados de otros, a quien «atravesaron» por las rebeliones de ellos, que muere, que «en la muerte estuvo con un rico», y que sin embargo «verá hijos y vivirá muchos días» ([Isaías 53:3-10](owb:ISA.53.3-10)). Los cristianos siempre han visto aquí un retrato notable de la muerte y resurrección de Jesús.
 
-¿Se escribió o editó el pasaje después de Jesús? No. El Gran Rollo de Isaías del Mar Muerto, copiado hacia el siglo II a. C., lo contiene completo.
+¿Se escribió o editó el pasaje después de Jesús? No. El Gran Rollo de Isaías del Mar Muerto, copiado hacia el año 100 a. C. o un poco antes, lo contiene completo.
 
 Los intérpretes judíos a menudo han leído al siervo como la nación de Israel, y esa lectura merece respeto: Israel es llamado siervo de Dios en otras partes de Isaías. Pero en este pasaje el siervo sufre *por* el pueblo, que «se desvió por su propio sendero» ([Isaías 53:6](owb:ISA.53.6)), y es inocente. Muchos, incluidos algunos intérpretes judíos antiguos, lo han leído como referido a una persona, el Mesías.
 

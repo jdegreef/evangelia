@@ -11,7 +11,7 @@ After his resurrection, Jesus walked with two disciples and, "starting with Mose
 
 Isaiah 52:13-53:12 describes a servant of God who is "despised and shunned by everyone," who bears the sins of others, is "pierced through" for their rebellions, dies, lies "with a rich man in death," and yet "will see children and live long days" ([Isaiah 53:3-10](owb:ISA.53.3-10)). Christians have always seen here a remarkable portrait of Jesus' death and resurrection.
 
-Was the passage written or edited after Jesus? No. The Great Isaiah Scroll from the Dead Sea, copied around the second century BC, contains it in full.
+Was the passage written or edited after Jesus? No. The Great Isaiah Scroll from the Dead Sea, copied about 100 BC or a little earlier, contains it in full.
 
 Jewish interpreters have often read the servant as the nation of Israel, and that reading deserves respect: Israel is called God's servant elsewhere in Isaiah. But in this passage the servant suffers *for* the people, who "have each turned aside down our own path" ([Isaiah 53:6](owb:ISA.53.6)), and he is innocent. Many, including some ancient Jewish interpreters, have read it as speaking of an individual, the Messiah.
 

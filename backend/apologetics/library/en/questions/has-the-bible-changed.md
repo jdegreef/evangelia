@@ -43,7 +43,7 @@ The number is large because there are so many copies: each new manuscript adds d
 
 ## The Old Testament
 
-Before 1947 the oldest complete Hebrew manuscripts of the Old Testament dated from about the tenth century AD. Then the Dead Sea Scrolls were found in caves near Qumran. Among them was a complete scroll of Isaiah from around the second century BC, about a thousand years older. When scholars compared the two, they found the same book, with differences mostly of spelling and small details. Jewish scribes had copied their Scriptures with extraordinary care. For more, see [The manuscripts](/evidence/manuscripts/).
+Before 1947 the oldest complete Hebrew manuscripts of the Old Testament dated from about the tenth century AD. Then the Dead Sea Scrolls were found in caves near Qumran. Among them was a complete scroll of Isaiah from about 100 BC or a little earlier, about a thousand years older. When scholars compared the two, they found the same book, with differences mostly of spelling and small details. Jewish scribes had copied their Scriptures with extraordinary care. For more, see [The manuscripts](/evidence/manuscripts/).
 
 ## Why it matters
 
@@ -52,7 +52,7 @@ Christians believe that "all Scripture is breathed out by God" ([2 Timothy 3:16]
 ## Sources
 
 - [How many Greek New Testament manuscripts are there really?](https://ntvmr.uni-muenster.de/intfblog/-/blogs/how-many-greek-new-testament-manuscripts-are-there-really-the-latest-numbers), Institute for New Testament Textual Research, Münster
-- [The number of variants in the Greek New Testament](https://www.repository.cam.ac.uk/handle/1810/250445), Peter Gurry
+- [The number of variants in the Greek New Testament: a proposed estimate](https://www.repository.cam.ac.uk/handle/1810/250445), Peter Gurry
 - [The use and abuse of P52](https://www.cambridge.org/core/journals/harvard-theological-review/article/use-and-abuse-of-p52-papyrological-pitfalls-in-the-dating-of-the-fourth-gospel/676A4EA909EB03046F89DB8CE1F050BE), Brent Nongbri, on dating the earliest fragment
 - [Church fathers who quote the New Testament](https://ehrmanblog.org/church-fathers-who-quote-the-new-testament/), Bart Ehrman
 - [The Dead Sea Scrolls: appreciating the diverse evidence](https://textandcanon.org/appreciating-the-diverse-evidence-from-the-dead-sea-scrolls/), Text & Canon Institute

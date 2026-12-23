@@ -58,5 +58,5 @@ Finally, it is worth asking what happens to the problem if there is no God. Suff
 
 ## Sources
 
-- [The problem of evil](https://plato.stanford.edu/entries/evil/), *Stanford Encyclopedia of Philosophy*, by a philosopher who thinks the argument from evil succeeds
+- [The problem of evil](https://plato.stanford.edu/entries/evil/), *Stanford Encyclopedia of Philosophy*, which argues that the usual replies fall short
 - William Rowe, "The Problem of Evil and Some Varieties of Atheism", *American Philosophical Quarterly* 16 (1979), on the fawn

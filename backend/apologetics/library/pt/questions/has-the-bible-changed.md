@@ -43,7 +43,7 @@ O número é grande porque há muitíssimas cópias: cada novo manuscrito acresc
 
 ## O Antigo Testamento
 
-Antes de 1947, os manuscritos hebraicos completos mais antigos do Antigo Testamento eram de por volta do século X d.C. Então os Manuscritos do Mar Morto foram encontrados em cavernas perto de Qumran. Entre eles havia um rolo completo de Isaías de por volta do século II a.C., uns mil anos mais antigo. Quando os estudiosos compararam os dois, encontraram o mesmo livro, com diferenças principalmente de ortografia e de pequenos detalhes. Os escribas judeus tinham copiado as suas Escrituras com um cuidado extraordinário. Para saber mais, veja [Os manuscritos](/evidence/manuscripts/).
+Antes de 1947, os manuscritos hebraicos completos mais antigos do Antigo Testamento eram de por volta do século X d.C. Então os Manuscritos do Mar Morto foram encontrados em cavernas perto de Qumran. Entre eles havia um rolo completo de Isaías de cerca de 100 a.C. ou um pouco antes, uns mil anos mais antigo. Quando os estudiosos compararam os dois, encontraram o mesmo livro, com diferenças principalmente de ortografia e de pequenos detalhes. Os escribas judeus tinham copiado as suas Escrituras com um cuidado extraordinário. Para saber mais, veja [Os manuscritos](/evidence/manuscripts/).
 
 ## Por que isso importa
 
@@ -54,7 +54,7 @@ Os cristãos creem que "toda a Escritura procede do sopro de Deus" ([2 Timóteo 
 Quase todas estão em inglês.
 
 - [How many Greek New Testament manuscripts are there really?](https://ntvmr.uni-muenster.de/intfblog/-/blogs/how-many-greek-new-testament-manuscripts-are-there-really-the-latest-numbers), Instituto de Pesquisa Textual do Novo Testamento, Münster
-- [The number of variants in the Greek New Testament](https://www.repository.cam.ac.uk/handle/1810/250445), Peter Gurry
+- [The number of variants in the Greek New Testament: a proposed estimate](https://www.repository.cam.ac.uk/handle/1810/250445), Peter Gurry
 - [The use and abuse of P52](https://www.cambridge.org/core/journals/harvard-theological-review/article/use-and-abuse-of-p52-papyrological-pitfalls-in-the-dating-of-the-fourth-gospel/676A4EA909EB03046F89DB8CE1F050BE), Brent Nongbri, sobre a data do fragmento mais antigo
 - [Church fathers who quote the New Testament](https://ehrmanblog.org/church-fathers-who-quote-the-new-testament/), Bart Ehrman
 - [The Dead Sea Scrolls: appreciating the diverse evidence](https://textandcanon.org/appreciating-the-diverse-evidence-from-the-dead-sea-scrolls/), Text & Canon Institute

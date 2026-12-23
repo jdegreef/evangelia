@@ -52,7 +52,7 @@ O túmulo vazio, sozinho, não convenceu os discípulos; as aparições de Jesus
 Quase todas estão em inglês.
 
 - [Contemporary scholarship and Jesus' resurrection](https://www.reasonablefaith.org/question-answer/P90/contemporary-scholarship-and-jesus-resurrection), sobre quantos estudiosos aceitam o túmulo vazio
-- [Why the "minimal facts" can't establish the resurrection](https://secularfrontier.infidels.org/?p=9466), a resposta de um cético
+- [Gary Habermas shows why the "minimal facts" of Jesus' death can't establish the resurrection](https://secularfrontier.infidels.org/?p=9466), a resposta de um cético
 - [In a stone box, the only trace of crucifixion](https://www.timesofisrael.com/in-a-stone-box-a-rare-trace-of-crucifixion/), *The Times of Israel*, sobre o crucificado sepultado no túmulo da família
 - Josefo, *A guerra dos judeus* 4.317, sobre o sepultamento dos crucificados antes do pôr do sol
 - Justino Mártir, *Diálogo com Trifão* 108, sobre a acusação de que os discípulos roubaram o corpo
