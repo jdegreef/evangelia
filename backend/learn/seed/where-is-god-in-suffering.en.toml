@@ -23,6 +23,10 @@ title = "\"How long, Lord?\""
 summary = "The Bible gives words to our pain and lets us bring it to God."
 minutes = 10
 passages = ["PSA.13.1-2", "JOB.1.21", "PSA.34.18"]
+discussion = [
+    "Were you ever told not to complain to God? What do the psalms say about that?",
+    "If you wrote one line of a lament today, what would it say? Share it only if you want to.",
+]
 body = """
 ## The Bible is honest about pain
 
@@ -71,6 +75,10 @@ title = "Where evil comes from"
 summary = "A good world, a real choice, and a creation that groans."
 minutes = 12
 passages = ["GEN.1.31", "GEN.3.17-19", "ROM.8.20-22"]
+discussion = [
+    "Would you want a world where no one could choose wrong? What would be lost?",
+    "Has anyone ever told you that your pain was a punishment? How would you answer that now?",
+]
 body = """
 ## A good world
 
@@ -121,6 +129,10 @@ title = "The God who suffers with us"
 summary = "In Jesus, God did not stay distant from our pain."
 minutes = 12
 passages = ["JHN.11.32-36", "ISA.53.3-5", "HEB.4.15"]
+discussion = [
+    "Jesus wept, even though he was about to raise Lazarus. What does that tell you about him?",
+    "Who has comforted you best in a hard time? What did they do?",
+]
 body = """
 ## Jesus wept
 
@@ -171,6 +183,10 @@ title = "Good from what was meant for harm"
 summary = "How God works through suffering without calling evil good."
 minutes = 12
 passages = ["GEN.50.15-21", "ROM.8.28", "2CO.4.16-18"]
+discussion = [
+    "Joseph could say \"God meant it for good\" only years later. Why is timing important when we speak to someone in pain?",
+    "What words have hurt you when you were suffering? What words, or silence, helped?",
+]
 body = """
 ## Joseph's story
 
@@ -221,6 +237,10 @@ title = "Every tear wiped away"
 summary = "The Christian hope that suffering will end."
 minutes = 10
 passages = ["ROM.8.18", "REV.21.1-5", "JHN.16.33"]
+discussion = [
+    "What do you most long for God to put right?",
+    "How can hope for the future help us care about suffering now, instead of ignoring it?",
+]
 body = """
 ## Not the end of the story
 

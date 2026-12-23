@@ -21,6 +21,10 @@ title = "O que é a oração"
 summary = "Conversar com Deus como seu Pai, com sinceridade e confiança."
 minutes = 10
 passages = ["MAT.6.5-8", "ROM.8.15", "HEB.4.16"]
+discussion = [
+    "O que você aprendeu sobre oração quando era criança? Isso ajudou ou atrapalhou você?",
+    "Há alguma coisa que você acha difícil dizer a Deus com sinceridade?",
+]
 body = """
 ## Uma conversa, não uma apresentação
 
@@ -69,6 +73,10 @@ title = "O Pai-Nosso"
 summary = "O modelo que Jesus deu aos discípulos, linha por linha."
 minutes = 12
 passages = ["MAT.6.9-13", "LUK.11.1-4"]
+discussion = [
+    "De qual linha do Pai-Nosso você mais precisa nesta semana? Por quê?",
+    "A oração começa com Deus antes de chegar a nós. Em que isso é diferente do jeito que você costuma orar?",
+]
 body = """
 ## O modelo de Jesus
 
@@ -118,6 +126,10 @@ title = "Orando com os Salmos"
 summary = "O livro de oração de Deus nos dá palavras para cada fase da vida."
 minutes = 10
 passages = ["PSA.103.1-5", "PSA.51.1-4", "PSA.142.1-2"]
+discussion = [
+    "Qual salmo, ou qual sentimento dos salmos, está mais perto de como você se sente hoje?",
+    "Alguns salmos estão cheios de raiva ou desespero. O que diz a você o fato de estarem na Bíblia?",
+]
 body = """
 ## Um livro de oração dentro da Bíblia
 
@@ -167,6 +179,10 @@ title = "Quando Deus parece calado"
 summary = "A oração sem resposta, a sabedoria de Deus e uma graça que basta."
 minutes = 12
 passages = ["2CO.12.7-10", "MAT.26.36-39", "1JN.5.14-15"]
+discussion = [
+    "Que oração você ainda está esperando? Compartilhe só se quiser.",
+    "Jesus orou no Getsêmani e mesmo assim a cruz veio. Como isso ajuda você, ou inquieta?",
+]
 body = """
 ## Uma luta sincera
 
@@ -219,6 +235,10 @@ title = "Uma vida de oração"
 summary = "Perseverança, orar pelos outros e um ritmo que dure."
 minutes = 10
 passages = ["LUK.18.1-8", "1TH.5.16-18", "1TI.2.1-4"]
+discussion = [
+    "Que pequeno hábito de oração você conseguiria mesmo manter?",
+    "Quem está orando por você? Por quem Deus colocou no seu coração orar?",
+]
 body = """
 ## Não desanime
 

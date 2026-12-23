@@ -1,4 +1,6 @@
 <script lang="ts">
+	import { tick } from 'svelte';
+	import OnePage from '$lib/components/apologetics/OnePage.svelte';
 	import Passages from '$lib/components/apologetics/Passages.svelte';
 	import Prose from '$lib/components/apologetics/Prose.svelte';
 	import RelatedQuestions from '$lib/components/apologetics/RelatedQuestions.svelte';
@@ -52,6 +54,15 @@
 	const sections = $derived(
 		q.body ? sectionsOf(nestHeadings(renderMarkdown(q.body, getLocale(), localizeHref))) : []
 	);
+
+	// "Print on one page": the sheet takes the page's place while it prints.
+	let onePage = $state(false);
+	async function printOnePage() {
+		onePage = true;
+		await tick();
+		window.addEventListener('afterprint', () => (onePage = false), { once: true });
+		window.print();
+	}
 </script>
 
 <Seo
@@ -72,7 +83,11 @@
 
 <ReadingProgress {minutes} />
 
-<article class="reading-layout">
+{#if onePage}
+	<OnePage title={q.title} short={q.short_answer} body={q.body ?? ''} passages={data.passages} url={SITE_URL + page.url.pathname} />
+{/if}
+
+<article class="reading-layout" class:no-print={onePage}>
 	<header class="page-head">
 		<p class="eyebrow">
 			<a href={localizeHref('/questions/')}>{m.questions_title()}</a>{#if category}&ensp;·&ensp;{category()}{/if}
@@ -111,6 +126,9 @@
 	<section class="panel" aria-labelledby="short-answer">
 		<h2 id="short-answer" class="panel-label">{m.short_answer()}</h2>
 		<Prose source={linked.short} />
+		<p class="no-print mt-4">
+			<button type="button" class="button ghost" onclick={printOnePage}>{m.print_one_page()}</button>
+		</p>
 	</section>
 
 	{#if q.body}

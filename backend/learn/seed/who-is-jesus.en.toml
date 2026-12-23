@@ -21,6 +21,10 @@ title = "Did Jesus really exist?"
 summary = "What historians of every belief agree on."
 minutes = 11
 passages = ["LUK.3.1-2", "LUK.1.1-4"]
+discussion = [
+    "What did you know about Jesus as a child? Where did it come from?",
+    "Why does it matter that Jesus lived in a real place and time, and is not only a symbol?",
+]
 body = """
 ## Not a serious doubt among historians
 
@@ -67,6 +71,10 @@ title = "What Jesus claimed"
 summary = "Forgiving sins, \"I am\", and the answer at his trial."
 minutes = 13
 passages = ["MRK.2.1-12", "JHN.8.56-59", "MRK.14.60-64"]
+discussion = [
+    "If a friend of yours forgave someone for hurting you, how would you react? What does that show about Jesus?",
+    "Which claim of Jesus do you find hardest to accept?",
+]
 body = """
 ## More than a good teacher
 
@@ -115,6 +123,10 @@ title = "Promised long before"
 summary = "How the Old Testament points forward to Jesus."
 minutes = 12
 passages = ["LUK.24.25-27", "ISA.53.3-6", "MIC.5.2"]
+discussion = [
+    "Read Isaiah 53:3-6 aloud. Which words make you think of Jesus?",
+    "What does it tell you about God that he kept a promise over so many centuries?",
+]
 body = """
 ## The whole story is about him
 
@@ -162,6 +174,10 @@ title = "Why he died"
 summary = "The cross: not a tragedy but a rescue."
 minutes = 13
 passages = ["MRK.10.45", "ROM.5.6-8", "1PE.3.18"]
+discussion = [
+    "How would you explain to a child why Jesus died?",
+    "Is it easier for you to believe that you need forgiveness, or that you have it?",
+]
 body = """
 ## The centre of the story
 
@@ -212,6 +228,10 @@ title = "He is risen"
 summary = "Why the resurrection is the best explanation of the facts."
 minutes = 12
 passages = ["1CO.15.3-8", "LUK.24.1-12"]
+discussion = [
+    "What is the best reason you have heard for not believing in the resurrection? How strong is it?",
+    "If it is true, what does it change about the way you see your own future?",
+]
 body = """
 ## Everything depends on it
 
@@ -262,6 +282,10 @@ title = "What Jesus asks of you"
 summary = "Who do you say he is?"
 minutes = 11
 passages = ["MRK.8.27-38", "JHN.20.24-31"]
+discussion = [
+    "Who do you say Jesus is? Has your answer changed during this course?",
+    "What would following him cost you? What would you gain?",
+]
 body = """
 ## His question to you
 

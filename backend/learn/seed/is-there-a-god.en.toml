@@ -21,6 +21,10 @@ title = "Why the question matters"
 summary = "What hangs on whether God exists, and how we can think about it."
 minutes = 10
 passages = ["ACT.17.24-28", "JER.29.13"]
+discussion = [
+    "If you found out for certain that God exists, what would you do differently tomorrow?",
+    "Do you want God to exist? How might your answer affect the way you weigh the evidence?",
+]
 body = """
 ## The biggest question
 
@@ -69,6 +73,10 @@ title = "The universe had a beginning"
 summary = "Why the start of the universe points beyond it."
 minutes = 12
 passages = ["GEN.1.1", "PSA.19.1", "HEB.11.3"]
+discussion = [
+    "Which part of the argument seems strongest to you? Which seems weakest?",
+    "When have you looked at nature and wondered where it all came from?",
+]
 body = """
 ## In the beginning
 
@@ -121,6 +129,10 @@ title = "A universe fit for life"
 summary = "The finely balanced laws that make life possible."
 minutes = 12
 passages = ["ISA.40.26", "ISA.45.18"]
+discussion = [
+    "Chance, necessity or design: which would you choose, and what would change your mind?",
+    "What can fine-tuning not tell us about God?",
+]
 body = """
 ## A very narrow window
 
@@ -169,6 +181,10 @@ title = "Right and wrong"
 summary = "Why real morality points to a moral Lawgiver."
 minutes = 12
 passages = ["ROM.2.14-15", "MIC.6.8"]
+discussion = [
+    "Name something you are sure is wrong everywhere, for everyone. How do you know?",
+    "Can a person be good without believing in God? What is the argument really about?",
+]
 body = """
 ## We all know some things are wrong
 
@@ -221,6 +237,10 @@ title = "Isn't God just a gap in our knowledge?"
 summary = "Why belief in God isn't about what science hasn't explained yet."
 minutes = 11
 passages = ["PSA.104.24", "COL.1.16-17"]
+discussion = [
+    "Have you ever used God to explain something that science later explained? What did you learn?",
+    "Does knowing how a rainbow forms make it less wonderful to you? Why?",
+]
 body = """
 ## The objection
 
@@ -273,6 +293,10 @@ title = "What kind of God?"
 summary = "From a Creator to the God who made himself known in Jesus."
 minutes = 12
 passages = ["JHN.1.1-18", "HEB.1.1-3"]
+discussion = [
+    "What did you picture God to be like before this course? What do you picture now?",
+    "If God is like Jesus, what would you want to say to him?",
+]
 body = """
 ## Putting it together
 

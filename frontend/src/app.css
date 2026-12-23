@@ -2923,6 +2923,7 @@ main > .block ~ .block {
 @media print {
 	header.site,
 	footer.site,
+	.tabbar,
 	.no-print {
 		display: none !important;
 	}

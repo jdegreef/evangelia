@@ -21,6 +21,10 @@ title = "Certeza da salvação"
 summary = "Como você pode saber que pertence a Deus, nos dias bons e nos ruins."
 minutes = 12
 passages = ["1JN.5.11-13", "JHN.10.27-29", "ROM.8.1"]
+discussion = [
+    "O que faz você duvidar de que Deus o aceitou? O que diria a um amigo que sentisse o mesmo?",
+    "Que sinais de vida nova você tem notado em si mesmo, ou em outra pessoa do grupo?",
+]
 body = """
 ## Dá para saber mesmo?
 
@@ -71,6 +75,10 @@ title = "Conversando com Deus"
 summary = "Orar é simplesmente conversar com o seu Pai."
 minutes = 10
 passages = ["MAT.6.6-13", "PHP.4.6-7", "MRK.1.35"]
+discussion = [
+    "Quando é mais fácil para você orar? Quando é mais difícil?",
+    "O que mudaria se você cresse que o seu Pai se alegra em ouvir você?",
+]
 body = """
 ## O seu Pai está ouvindo
 
@@ -121,6 +129,10 @@ title = "Lendo a palavra de Deus"
 summary = "Por que a Bíblia importa e como começar a lê-la."
 minutes = 12
 passages = ["2TI.3.16-17", "PSA.119.105", "JAS.1.22"]
+discussion = [
+    "Que hora e que lugar funcionariam para você ler a Bíblia nesta semana?",
+    "Quando algo da Bíblia falou à sua própria vida?",
+]
 body = """
 ## Deus fala
 
@@ -173,6 +185,10 @@ title = "Você pertence a uma família"
 summary = "Por que seguir Jesus nunca é uma caminhada solitária."
 minutes = 10
 passages = ["ACT.2.42-47", "HEB.10.24-25", "1CO.12.27"]
+discussion = [
+    "O que tem sido bom e o que tem sido difícil para você na igreja?",
+    "O que você poderia dar a uma igreja, além de receber dela?",
+]
 body = """
 ## Nascido numa família
 
@@ -223,6 +239,10 @@ title = "O batismo"
 summary = "O que o batismo significa e por que Jesus o ordena."
 minutes = 10
 passages = ["MAT.28.19-20", "ACT.2.38-41", "ROM.6.3-4"]
+discussion = [
+    "Se você já foi batizado, o que lembra ou lhe contaram sobre esse dia? Se não, que perguntas você tem?",
+    "O batismo é público. Para quem seria mais difícil contar que você segue Jesus?",
+]
 body = """
 ## Jesus o ordena
 
@@ -273,6 +293,10 @@ title = "Falando de Jesus aos outros"
 summary = "Contar o que Jesus fez por você, começando pelas pessoas que você conhece."
 minutes = 12
 passages = ["MRK.5.18-20", "ACT.1.8", "1PE.3.15"]
+discussion = [
+    "O que você diria se alguém perguntasse: \"Que diferença Jesus fez para você?\"",
+    "Do que você tem mais medo quando pensa em contar aos outros?",
+]
 body = """
 ## Vá para casa e conte
 

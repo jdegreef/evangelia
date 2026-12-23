@@ -266,6 +266,19 @@ class SeedTests(TestCase):
         self.assertEqual(load(apps.get_model), [])
         self.assertEqual(course.get().title, "Edited")
 
+    def test_a_loaded_course_gets_discussion_questions_it_lacks(self):
+        lessons = Lesson.objects.filter(
+            course__slug="how-to-pray", course__language="en"
+        )
+        first, second = lessons[:2]
+        lessons.update(discussion=[])
+        lessons.filter(pk=second.pk).update(discussion=["An editor's question?"])
+        load(apps.get_model)
+        first.refresh_from_db()
+        second.refresh_from_db()
+        self.assertEqual(len(first.discussion), 2)
+        self.assertEqual(second.discussion, ["An editor's question?"])
+
     def test_every_starter_quiz_answer_is_one_of_its_choices(self):
         for q in QuizQuestion.objects.all():
             q.full_clean()

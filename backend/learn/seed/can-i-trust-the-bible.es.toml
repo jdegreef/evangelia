@@ -21,6 +21,10 @@ title = "¿Ha cambiado la Biblia con el tiempo?"
 summary = "Manuscritos, copias y por qué podemos saber lo que se escribió."
 minutes = 13
 passages = ["ISA.40.8"]
+discussion = [
+    "Antes de esta lección, ¿cómo pensabas que nos había llegado la Biblia? ¿Qué cambió, si algo cambió?",
+    "¿Te ayuda o te preocupa que las Biblias tengan notas sobre palabras dudosas? ¿Por qué?",
+]
 body = """
 ## ¿El juego del teléfono descompuesto?
 
@@ -71,6 +75,10 @@ title = "¿Quién escribió los Evangelios?"
 summary = "Mateo, Marcos, Lucas y Juan, y lo cerca que estaban de Jesús."
 minutes = 13
 passages = ["LUK.1.1-4", "JHN.21.24"]
+discussion = [
+    "Lucas dice que investigó todo con cuidado. ¿Cómo influye eso en tu manera de leerlo?",
+    "¿Cuál de los cuatro Evangelios conoces mejor, y qué crees que te pierdes por no conocer igual de bien los otros?",
+]
 body = """
 ## Cuatro relatos
 
@@ -117,6 +125,10 @@ title = "Testigos y fuentes externas"
 summary = "Lo que afirmaron los apóstoles, y lo que confirman los escritores no cristianos."
 minutes = 12
 passages = ["2PE.1.16", "1JN.1.1-3", "1CO.15.6"]
+discussion = [
+    "¿Qué te hace confiar o dudar de alguien que dice: «Yo estuve allí»?",
+    "¿Creerías más fácilmente los mismos datos sobre Jesús si los dijera un escritor romano y no uno cristiano? ¿Por qué?",
+]
 body = """
 ## «Lo vimos»
 
@@ -165,6 +177,10 @@ title = "¿Y las contradicciones?"
 summary = "Cómo pensar en pasajes que parecen no coincidir."
 minutes = 12
 passages = ["MRK.16.1-8", "MAT.28.1-8"]
+discussion = [
+    "Piensa en un suceso familiar que dos parientes cuentan de forma distinta. ¿Qué te enseña eso sobre leer los Evangelios?",
+    "¿Qué pasaje de la Biblia te desconcierta más? ¿Qué te ayudaría a vivir con una pregunta que todavía no puedes responder?",
+]
 body = """
 ## Una objeción común
 
@@ -217,6 +233,10 @@ title = "¿Quién eligió los libros?"
 summary = "Cómo se reconocieron el Antiguo y el Nuevo Testamento."
 minutes = 12
 passages = ["2TI.3.16", "2PE.3.15-16"]
+discussion = [
+    "¿Qué diferencia hay entre que la iglesia elija sus libros y que los reconozca?",
+    "Si mañana se descubriera un nuevo «evangelio», ¿qué querrías saber de él?",
+]
 body = """
 ## No fue un invento de un concilio
 
@@ -263,6 +283,10 @@ title = "La arqueología, y confiar en la Biblia"
 summary = "Lo que ha mostrado la tierra, y por qué importa para la fe."
 minutes = 12
 passages = ["2TI.3.14-17", "JHN.20.30-31"]
+discussion = [
+    "¿Qué puede mostrar la arqueología sobre la Biblia, y qué no puede mostrar nunca?",
+    "¿Qué impide a la gente leer la Biblia por sí misma? ¿Qué te lo ha impedido a ti?",
+]
 body = """
 ## Desenterrar el pasado
 

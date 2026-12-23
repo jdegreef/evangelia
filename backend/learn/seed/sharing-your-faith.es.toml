@@ -21,6 +21,10 @@ title = "¿Por qué compartir?"
 summary = "Jesús envía a su pueblo, y el amor por los demás nos mueve a hablar."
 minutes = 12
 passages = ["MAT.28.18-20", "2CO.5.14-20", "ROM.10.13-15"]
+discussion = [
+    "¿Quién te habló de Jesús, y cómo lo hizo?",
+    "¿Qué suele impedirte hablar de Él?",
+]
 body = """
 ## Jesús nos envía
 
@@ -71,6 +75,10 @@ title = "El mensaje en cuatro palabras"
 summary = "Dios, pecado, Jesús, respuesta: el evangelio que puedes explicar en una servilleta."
 minutes = 15
 passages = ["1CO.15.1-8", "ROM.3.21-26", "ROM.6.23", "EPH.2.8-10"]
+discussion = [
+    "¿Cuál de las cuatro palabras te cuesta más explicar? Inténtalo ahora con el grupo.",
+    "¿Cómo le explicarías qué es el pecado a alguien que nunca ha ido a la iglesia?",
+]
 body = """
 Antes de compartir el evangelio, necesitas poder decir qué es. Pablo lo resumió como «lo primero y más importante»: que Cristo murió por nuestros pecados de acuerdo con las Escrituras, que fue sepultado, que resucitó al tercer día y que se apareció a muchos testigos (1 Corintios 15:3–8).
 
@@ -125,6 +133,10 @@ title = "Cuenta tu propia historia"
 summary = "Cómo contar en tres minutos lo que Jesús ha hecho por ti."
 minutes = 15
 passages = ["ACT.26.1-29", "MRK.5.18-20", "1PE.3.15-16"]
+discussion = [
+    "Cuéntale tu historia a otra persona en tres minutos. ¿Qué fue lo que oyó con más claridad?",
+    "¿Te parece tu historia demasiado normal para contarla? ¿Por qué podría ayudar a alguien una historia normal?",
+]
 body = """
 Cuando Jesús sanó al hombre de la región de los gerasenos, el hombre le rogó que lo dejara ir con él. Jesús le dijo que no: «Vete a tu casa, con tu gente, y cuéntales todo lo que el Señor ha hecho por ti» (Marcos 5:19). No necesitaba un título en teología. Tenía una historia.
 
@@ -179,6 +191,10 @@ title = "La oración y el Espíritu Santo"
 summary = "Ora por personas con nombre y apellido, y confía en el Espíritu que va delante de ti."
 minutes = 12
 passages = ["COL.4.2-6", "JHN.16.7-11", "ACT.1.8", "1TI.2.1-6"]
+discussion = [
+    "¿Qué nombres hay en tu lista? ¿Qué anhelas que Dios haga por ellos?",
+    "¿Qué cambia al saber que el Espíritu ya está obrando antes de que hables?",
+]
 body = """
 ## Habla con Dios de las personas antes de hablar con las personas de Dios
 
@@ -232,6 +248,10 @@ title = "Cómo empezar conversaciones"
 summary = "Aprende de cómo habló Jesús con la mujer junto al pozo: fíjate, pregunta, escucha."
 minutes = 15
 passages = ["JHN.4.1-42", "COL.4.5-6"]
+discussion = [
+    "¿Qué notas en la forma en que Jesús trata a la mujer del pozo?",
+    "¿Qué buena pregunta podrías hacerle a alguien esta semana, solo para conocerlo mejor?",
+]
 body = """
 Muchos cristianos se bloquean no por lo que van a decir de Jesús, sino por cómo llegar ahí. La conversación de Jesús con una mujer samaritana en Juan 4 es un modelo.
 
@@ -295,6 +315,10 @@ title = "Responder preguntas difíciles"
 summary = "Amabilidad, respeto, honestidad, y siempre volver a Jesús."
 minutes = 15
 passages = ["1PE.3.15-16", "2TI.2.24-26", "ACT.17.16-34", "JUD.1.22"]
+discussion = [
+    "¿Qué pregunta esperas que nadie te haga? Háblenla juntos.",
+    "¿Cómo te sientes cuando alguien te dice «no lo sé»? ¿Baja o sube tu confianza?",
+]
 body = """
 Tarde o temprano, alguien te hará una pregunta difícil. ¿Y el sufrimiento? ¿Y las otras religiones? ¿No está la Biblia llena de errores? ¿Cómo sabes que Jesús resucitó?
 
@@ -349,6 +373,10 @@ title = "Distintas personas, distintas conversaciones"
 summary = "Familia, compañeros de trabajo y amigos de otras religiones: el mismo evangelio, otro punto de partida."
 minutes = 15
 passages = ["1CO.9.19-23", "ACT.17.22-31"]
+discussion = [
+    "¿Con qué persona de tu vida te cuesta más hablar de la fe? ¿Qué es lo que más le importa?",
+    "Pablo empezó en Atenas con algo que sus oyentes conocían. ¿Por dónde podrías empezar tú?",
+]
 body = """
 Pablo escribió: «Me he hecho todo para todos, para que, de una manera o de otra, salve a algunos» (1 Corintios 9:22). Nunca cambió el mensaje. Cambió el punto de partida, para que la gente pudiera escucharlo.
 
@@ -399,6 +427,10 @@ title = "Invitar a responder"
 summary = "Cómo preguntarle a alguien si quiere seguir a Jesús, y qué viene después."
 minutes = 15
 passages = ["ROM.10.9-13", "ACT.2.36-42", "MAT.28.19-20", "LUK.15.1-10"]
+discussion = [
+    "¿Cómo podrías preguntarle a alguien si quiere seguir a Jesús sin presionarlo?",
+    "Si alguien dijera que sí hoy, ¿qué harías con él la próxima semana?",
+]
 body = """
 ## No tengas miedo de preguntar
 

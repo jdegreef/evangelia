@@ -21,6 +21,10 @@ title = "Sure of your salvation"
 summary = "How you can know you belong to God, on the good days and the bad."
 minutes = 12
 passages = ["1JN.5.11-13", "JHN.10.27-29", "ROM.8.1"]
+discussion = [
+    "What makes you doubt that God has accepted you? What would you say to a friend who felt the same?",
+    "What signs of new life have you noticed in yourself, or in someone else in the group?",
+]
 body = """
 ## Can I really know?
 
@@ -71,6 +75,10 @@ title = "Talking with God"
 summary = "Prayer is simply talking with your Father."
 minutes = 10
 passages = ["MAT.6.6-13", "PHP.4.6-7", "MRK.1.35"]
+discussion = [
+    "When do you find it easiest to pray? When is it hardest?",
+    "What would change if you believed your Father was glad to hear from you?",
+]
 body = """
 ## Your Father is listening
 
@@ -121,6 +129,10 @@ title = "Reading God's word"
 summary = "Why the Bible matters and how to start reading it."
 minutes = 12
 passages = ["2TI.3.16-17", "PSA.119.105", "JAS.1.22"]
+discussion = [
+    "What time and place could work for you to read the Bible this week?",
+    "When has something in the Bible spoken to your own life?",
+]
 body = """
 ## God speaks
 
@@ -173,6 +185,10 @@ title = "You belong to a family"
 summary = "Why following Jesus is never a solo journey."
 minutes = 10
 passages = ["ACT.2.42-47", "HEB.10.24-25", "1CO.12.27"]
+discussion = [
+    "What has been good, and what has been hard, about church for you?",
+    "What could you give to a church, as well as receive from it?",
+]
 body = """
 ## Born into a family
 
@@ -223,6 +239,10 @@ title = "Baptism"
 summary = "What baptism means and why Jesus commands it."
 minutes = 10
 passages = ["MAT.28.19-20", "ACT.2.38-41", "ROM.6.3-4"]
+discussion = [
+    "If you have been baptized, what do you remember or have you been told about it? If not, what questions do you have?",
+    "Baptism is public. Who would it be hardest to tell that you follow Jesus?",
+]
 body = """
 ## Jesus commands it
 
@@ -273,6 +293,10 @@ title = "Telling others about Jesus"
 summary = "Sharing what Jesus has done for you, starting with the people you know."
 minutes = 12
 passages = ["MRK.5.18-20", "ACT.1.8", "1PE.3.15"]
+discussion = [
+    "What would you say if someone asked, \"What difference has Jesus made to you?\"",
+    "What are you most afraid of when you think about telling others?",
+]
 body = """
 ## Go home and tell
 

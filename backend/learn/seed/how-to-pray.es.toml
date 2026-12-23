@@ -21,6 +21,10 @@ title = "Qué es la oración"
 summary = "Hablar con Dios como tu Padre, con sinceridad y con confianza."
 minutes = 10
 passages = ["MAT.6.5-8", "ROM.8.15", "HEB.4.16"]
+discussion = [
+    "¿Qué aprendiste sobre la oración de niño? ¿Te ha ayudado o te ha frenado?",
+    "¿Hay algo que te cueste decirle a Dios con sinceridad?",
+]
 body = """
 ## Una conversación, no una actuación
 
@@ -69,6 +73,10 @@ title = "El Padrenuestro"
 summary = "El modelo que Jesús dio a Sus discípulos, línea por línea."
 minutes = 12
 passages = ["MAT.6.9-13", "LUK.11.1-4"]
+discussion = [
+    "¿Qué línea del Padrenuestro necesitas más esta semana? ¿Por qué?",
+    "La oración empieza por Dios antes de llegar a nosotros. ¿En qué se diferencia de como sueles orar?",
+]
 body = """
 ## El modelo de Jesús
 
@@ -118,6 +126,10 @@ title = "Orar con los Salmos"
 summary = "El libro de oración de Dios nos da palabras para cada etapa."
 minutes = 10
 passages = ["PSA.103.1-5", "PSA.51.1-4", "PSA.142.1-2"]
+discussion = [
+    "¿Qué salmo, o qué estado de ánimo de los salmos, se parece más a cómo te sientes hoy?",
+    "Algunos salmos están llenos de enojo o desesperación. ¿Qué te dice que estén en la Biblia?",
+]
 body = """
 ## Un libro de oración dentro de la Biblia
 
@@ -167,6 +179,10 @@ title = "Cuando Dios parece callar"
 summary = "La oración sin respuesta, la sabiduría de Dios y una gracia que basta."
 minutes = 12
 passages = ["2CO.12.7-10", "MAT.26.36-39", "1JN.5.14-15"]
+discussion = [
+    "¿Qué oración sigues esperando? Compártela solo si quieres.",
+    "Jesús oró en Getsemaní y aun así llegó la cruz. ¿Cómo te ayuda eso, o te inquieta?",
+]
 body = """
 ## Una lucha sincera
 
@@ -219,6 +235,10 @@ title = "Una vida de oración"
 summary = "Perseverar, orar por otros y un ritmo que dure."
 minutes = 10
 passages = ["LUK.18.1-8", "1TH.5.16-18", "1TI.2.1-4"]
+discussion = [
+    "¿Qué pequeño hábito de oración podrías mantener de verdad?",
+    "¿Quién está orando por ti? ¿Por quién ha puesto Dios en tu corazón orar?",
+]
 body = """
 ## No te desanimes
 

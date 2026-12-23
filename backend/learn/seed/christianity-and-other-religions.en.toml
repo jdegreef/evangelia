@@ -21,6 +21,10 @@ title = "Are all religions the same?"
 summary = "Why the religions cannot all be true in the same way, and why that matters."
 minutes = 12
 passages = ["JHN.14.6", "ACT.4.12", "MAT.16.15-16"]
+discussion = [
+    "Why do you think it feels kind to say that all religions are the same? Is it?",
+    "What have you learned to respect in someone whose faith is different from yours?",
+]
 body = """
 ## A kind idea
 
@@ -76,6 +80,10 @@ title = "Grace, not effort"
 summary = "The difference between \"do\" and \"done.\""
 minutes = 12
 passages = ["EPH.2.8-9", "TIT.3.4-7", "ROM.6.23"]
+discussion = [
+    "Where in your life do you still feel you must earn God's approval?",
+    "If forgiveness is free, why would anyone try to live a good life?",
+]
 body = """
 ## Do or done
 
@@ -126,6 +134,10 @@ title = "Jesus in Islam and Christianity"
 summary = "Respect for Muslim friends, and the two questions that matter most."
 minutes = 12
 passages = ["JHN.1.1-14", "1CO.15.3-4", "1CO.15.14"]
+discussion = [
+    "What would you want a Muslim friend to understand about your faith? What would you want to understand about theirs?",
+    "Why does it matter so much whether Jesus really died on the cross?",
+]
 body = """
 ## Common ground
 
@@ -176,6 +188,10 @@ title = "Jesus and the Jewish Scriptures"
 summary = "Christianity's Jewish roots, and the Messiah the prophets foretold."
 minutes = 12
 passages = ["ISA.53.3-6", "MIC.5.2", "ROM.1.16"]
+discussion = [
+    "How does it change your picture of Jesus to remember that he was a Jew?",
+    "Christians have often treated Jewish people badly. How should that shape the way we speak today?",
+]
 body = """
 ## Jewish roots
 
@@ -224,6 +240,10 @@ title = "Karma, rebirth and grace"
 summary = "How the gospel compares with Hindu and Buddhist ideas."
 minutes = 12
 passages = ["HEB.9.27", "MAT.11.28", "ROM.6.23"]
+discussion = [
+    "Would you rather receive what you deserve, or grace? What makes grace hard to accept?",
+    "Jesus offers rest. What are you tired of carrying?",
+]
 body = """
 ## Karma
 
@@ -272,6 +292,10 @@ title = "What about those who never hear?"
 summary = "God's justice, his mercy, and our part in his mission."
 minutes = 12
 passages = ["GEN.18.25", "ROM.1.20", "ROM.10.13-15"]
+discussion = [
+    "Is it enough for you to know that God will judge fairly, even without knowing how? Why or why not?",
+    "Who first told you about Jesus? Who might hear about him from you?",
+]
 body = """
 ## A fair question
 

@@ -21,6 +21,10 @@ title = "Why it matters so much"
 summary = "Paul staked the whole Christian faith on one event."
 minutes = 12
 passages = ["1CO.15.12-20"]
+discussion = [
+    "Would your life look different if Jesus had not risen? How?",
+    "Paul stakes everything on one event. Do you find that brave or risky?",
+]
 body = """
 ## Everything rests on it
 
@@ -71,6 +75,10 @@ title = "He really died"
 summary = "Roman crucifixion, the spear, and the burial."
 minutes = 14
 passages = ["JHN.19.28-42", "MRK.15.42-47"]
+discussion = [
+    "Which detail in John's account stays with you most?",
+    "Joseph of Arimathea came forward when it was dangerous. When is it hard for you to be known as a follower of Jesus?",
+]
 body = """
 ## A public execution
 
@@ -117,6 +125,10 @@ title = "The empty tomb"
 summary = "Why the tomb was found empty, and why even Jesus' opponents admitted it."
 minutes = 15
 passages = ["MRK.16.1-8", "MAT.28.11-15"]
+discussion = [
+    "Which explanation for the empty tomb would a friend of yours give? How would you answer kindly?",
+    "Why do you think the women were trusted with the news first?",
+]
 body = """
 ## Women at dawn
 
@@ -161,6 +173,10 @@ title = "He appeared to many"
 summary = "An early list of witnesses, and appearances to groups, skeptics and enemies."
 minutes = 15
 passages = ["1CO.15.1-11", "LUK.24.36-49", "JHN.20.24-29"]
+discussion = [
+    "Thomas wanted to see for himself. What would you have wanted?",
+    "Which of the witnesses do you find most convincing, and why?",
+]
 body = """
 ## A very early creed
 
@@ -209,6 +225,10 @@ title = "Frightened people made bold"
 summary = "What turned scared disciples into fearless witnesses, and launched the church."
 minutes = 13
 passages = ["ACT.2.22-36", "ACT.4.1-22"]
+discussion = [
+    "What would it take to turn you from hiding to speaking in public?",
+    "Have you seen a life changed by Jesus? What did you notice?",
+]
 body = """
 ## From hiding to preaching
 
@@ -261,6 +281,10 @@ title = "What it means for you"
 summary = "New birth, a living hope, and an invitation to believe."
 minutes = 12
 passages = ["JHN.11.17-27", "1PE.1.3-9", "JHN.20.24-31"]
+discussion = [
+    "\"Do you believe this?\" Jesus asked Martha. How would you answer him today?",
+    "Who do you know who needs hope in the face of death? How could you be there for them?",
+]
 body = """
 ## A living hope
 
