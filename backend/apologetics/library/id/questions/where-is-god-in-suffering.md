@@ -3,12 +3,12 @@ title: Di mana Allah ketika saya menderita?
 summary: Allah tidak jauh dari rasa sakit Anda. Yesus menangis, menderita dan mati, dan Ia berjanji menyertai umat-Nya dalam setiap pencobaan. Ia mungkin tidak menjelaskan setiap alasan, tetapi Ia tidak meninggalkan Anda sendirian.
 category: suffering
 order: 70
-passages: PSA.34.19, JHN.11.35, ISA.43.2, PSA.23.4, HEB.13.5
+passages: PSA.34.18, JHN.11.35, ISA.43.2, PSA.23.4, HEB.13.5
 related: problem-of-evil, unanswered-prayer, grief, good-from-suffering
 ---
 Ketika kita sedang terluka, argumen bisa terasa dingin. Alkitab melakukan lebih dari berargumen; Alkitab menawarkan Allah yang datang mendekat.
 
-- **Ia dekat dengan orang yang patah hati.** "TUHAN tetap dekat dengan orang-orang yang hatinya hancur, dan menyelamatkan orang-orang yang semangatnya remuk" ([Mazmur 34:18](owb:PSA.34.19)).
+- **Ia dekat dengan orang yang patah hati.** "TUHAN tetap dekat dengan orang-orang yang hatinya hancur, dan menyelamatkan orang-orang yang semangatnya remuk" ([Mazmur 34:18](owb:PSA.34.18)).
 - **Ia mengenal penderitaan dari dalam.** Di kubur sahabat-Nya, "Yesus menangis" ([Yohanes 11:35](owb:JHN.11.35)). Di kayu salib Ia menanggung rasa sakit, pengkhianatan dan ditinggalkan.
 - **Ia melaluinya bersama Anda.** "Ketika engkau berjalan melalui air, aku akan ada di sampingmu" ([Yesaya 43:2](owb:ISA.43.2)). Ia tidak selalu menyingkirkan lembah itu, tetapi Ia berjalan melaluinya bersama kita ([Mazmur 23:4](owb:PSA.23.4)).
 - **Ia tidak akan pernah pergi.** "Aku sekali-kali tidak akan membiarkan engkau, dan aku sekali-kali tidak akan meninggalkan engkau" ([Ibrani 13:5](owb:HEB.13.5)).
@@ -37,6 +37,6 @@ Allah tidak berjanji bahwa umat-Nya akan luput dari setiap pencobaan. Ia berjanj
 
 ## Allah yang akan mengakhirinya
 
-Penderitaan bukanlah kata terakhir. Yesus yang telah bangkit adalah jaminan bahwa suatu hari Allah akan menghapus segala air mata. Sampai saat itu, "TUHAN tetap dekat dengan orang-orang yang hatinya hancur" ([Mazmur 34:18](owb:PSA.34.19)).
+Penderitaan bukanlah kata terakhir. Yesus yang telah bangkit adalah jaminan bahwa suatu hari Allah akan menghapus segala air mata. Sampai saat itu, "TUHAN tetap dekat dengan orang-orang yang hatinya hancur" ([Mazmur 34:18](owb:PSA.34.18)).
 
 Jika Anda sedang kesakitan, pertimbangkan untuk berbicara dengan gembala sidang, sahabat Kristen yang Anda percayai, atau konselor. Anda tidak perlu memikulnya sendirian. (Untuk pertanyaan yang lebih besar, lihat [Jika Allah baik, mengapa ada kejahatan dan penderitaan?](/questions/problem-of-evil/).)

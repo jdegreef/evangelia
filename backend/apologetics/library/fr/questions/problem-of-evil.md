@@ -18,7 +18,7 @@ Et s’il n’y a pas de Dieu, le mal n’est pas vraiment « mal », seulement 
 
 <!-- essay -->
 
-Si vous posez cette question parce que vous souffrez, il faut d’abord dire ceci : la Bible ne vous demande pas de faire semblant d’aller bien. Des livres entiers, comme Job et beaucoup de Psaumes, sont des cris de douleur honnêtes. « Jusqu’à quand, SEIGNEUR ? Vas-tu m’oublier pour de bon ? » ([Psaume 13.2](owb:PSA.13.2)). Dieu peut recevoir vos questions et votre colère.
+Si vous posez cette question parce que vous souffrez, il faut d’abord dire ceci : la Bible ne vous demande pas de faire semblant d’aller bien. Des livres entiers, comme Job et beaucoup de Psaumes, sont des cris de douleur honnêtes. « Jusqu’à quand, SEIGNEUR ? Vas-tu m’oublier pour de bon ? » ([Psaume 13.1](owb:PSA.13.1)). Dieu peut recevoir vos questions et votre colère.
 
 Ce qui suit n’est pas une explication bien rangée qui ferait disparaître la douleur. Ce sont des raisons pour lesquelles les chrétiens croient que Dieu est bon, même dans un monde comme le nôtre.
 

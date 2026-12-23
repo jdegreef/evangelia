@@ -3,7 +3,7 @@ title: Paano ako magtitiwala sa Diyos kapag ako'y nababalisa?
 summary: Nauunawaan ni Jesus ang ating mga alalahanin at inaanyayahan Niya tayong dalhin ang mga ito sa Kaniya; kilala tayo ng ating Ama. Ang magtiwala ay hindi nangangahulugang hindi na mababalisa, kundi dalhin sa Kaniya ang bawat alalahanin, araw-araw. Bahagi rin ng tulong Niya ang medikal na tulong.
 category: suffering
 order: 150
-passages: MAT.6.25-27, MAT.6.34, PHP.4.6-7, 1PE.5.7, PSA.62.9, JHN.16.33
+passages: MAT.6.25-27, MAT.6.34, PHP.4.6-7, 1PE.5.7, PSA.62.8, JHN.16.33
 related: depression, why-pray, where-is-god-in-suffering, doubt
 ---
 Pag-aalala sa pera, sa kalusugan, sa pamilya, sa kinabukasan: ang pagkabalisa ay isa sa pinakakaraniwang pinagdaraanan ng mga tao sa panahon natin. Ano ang masasabi ng pananampalataya tungkol dito?
@@ -26,7 +26,7 @@ Hindi sinasabi ni Jesus na hindi mahalaga ang ating mga pangangailangan. Ang sin
 
 ## Dalhin mo ito sa Kaniya
 
-Isinulat ni Pedro: "Gawin ninyo ito sa pamamagitan ng paghahagis sa Kaniya ng lahat ng inyong alalahanin, sapagkat mahalaga kayo sa Kaniya" ([1 Pedro 5:7](owb:1PE.5.7)). Ang larawan dito ay ang paghahagis ng mabigat na pasanin sa isang mas malakas. Ganito rin ang sinasabi ng Mga Awit: "Bayan, umasa kayo sa Kaniya sa bawat panahon; ibuhos ninyo ang inyong mga puso sa harap Niya. Ang Diyos ang ating silungan" ([Awit 62:8](owb:PSA.62.9)).
+Isinulat ni Pedro: "Gawin ninyo ito sa pamamagitan ng paghahagis sa Kaniya ng lahat ng inyong alalahanin, sapagkat mahalaga kayo sa Kaniya" ([1 Pedro 5:7](owb:1PE.5.7)). Ang larawan dito ay ang paghahagis ng mabigat na pasanin sa isang mas malakas. Ganito rin ang sinasabi ng Mga Awit: "Bayan, umasa kayo sa Kaniya sa bawat panahon; ibuhos ninyo ang inyong mga puso sa harap Niya. Ang Diyos ang ating silungan" ([Awit 62:8](owb:PSA.62.8)).
 
 Nagbibigay si Pablo ng praktikal na paraan: "Huwag kayong mag-alala tungkol sa anuman. Sa halip, sa lahat ng bagay ay idulog ninyo sa Diyos ang inyong mga kahilingan sa pamamagitan ng panalangin at pagsamo, na may pasasalamat. At ang kapayapaan ng Diyos, na hindi kayang abutin ng ating pagkaunawa, ang tatanod sa inyong mga puso at isipan kay Cristo Jesus" ([Mga Taga-Filipos 4:6-7](owb:PHP.4.6-7)). Pangalanan mo ang tiyak na alalahanin. Humingi ka ng tulong sa Diyos. Pasalamatan mo Siya sa nagawa na Niya. Pagkatapos, hayaan mong tanuran ka ng Kaniyang kapayapaan.
 

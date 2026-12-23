@@ -3,7 +3,7 @@ title: Dieu existe-t-il ?
 summary: L’univers a eu un commencement, il est finement réglé pour la vie, et il contient des esprits qui distinguent le bien du mal. La meilleure explication de ces trois faits, c’est Dieu.
 category: god
 order: 10
-passages: ROM.1.20, PSA.19.2-5, ACT.17.24-28
+passages: ROM.1.20, PSA.19.1-4, ACT.17.24-28
 related: who-made-god, is-faith-blind, science-and-faith, good-without-god
 ---
 Les chrétiens croient que Dieu existe, non par un saut dans le noir, mais parce que le monde pointe au-delà de lui-même.
@@ -17,7 +17,7 @@ Rien de cela n’oblige à croire, mais ensemble, ces raisons font de Dieu l’e
 
 <!-- essay -->
 
-On parle parfois de la foi en Dieu comme d’une question de goût, comme préférer le café au thé. Mais la question de Dieu porte sur ce qui est réel, et elle mérite la même réflexion honnête que tout ce qui compte. La Bible elle-même dit que le monde n’est pas muet sur son Créateur : « Les cieux redisent sans cesse combien Dieu est glorieux » ([Psaume 19.2](owb:PSA.19.2)), et la « puissance éternelle et sa nature divine » de Dieu « se laissent voir clairement et se comprennent par ce qu’il a fait » ([Romains 1.20](owb:ROM.1.20)).
+On parle parfois de la foi en Dieu comme d’une question de goût, comme préférer le café au thé. Mais la question de Dieu porte sur ce qui est réel, et elle mérite la même réflexion honnête que tout ce qui compte. La Bible elle-même dit que le monde n’est pas muet sur son Créateur : « Les cieux redisent sans cesse combien Dieu est glorieux » ([Psaume 19.1](owb:PSA.19.1)), et la « puissance éternelle et sa nature divine » de Dieu « se laissent voir clairement et se comprennent par ce qu’il a fait » ([Romains 1.20](owb:ROM.1.20)).
 
 ## Pourquoi y a-t-il quelque chose plutôt que rien ?
 

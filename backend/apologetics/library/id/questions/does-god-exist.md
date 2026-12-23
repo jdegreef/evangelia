@@ -3,7 +3,7 @@ title: Apakah Allah ada?
 summary: Alam semesta memiliki permulaan, tertata dengan sangat tepat bagi kehidupan, dan berisi pikiran-pikiran yang dapat membedakan benar dan salah. Penjelasan terbaik bagi ketiganya adalah Allah.
 category: god
 order: 10
-passages: ROM.1.20, PSA.19.2-5, ACT.17.24-28
+passages: ROM.1.20, PSA.19.1-4, ACT.17.24-28
 related: who-made-god, is-faith-blind, science-and-faith, good-without-god
 ---
 Orang Kristen percaya bahwa Allah ada, bukan sebagai lompatan dalam gelap, tetapi karena dunia ini menunjuk kepada sesuatu di luar dirinya.
@@ -17,7 +17,7 @@ Semua ini tidak memaksa orang untuk percaya, tetapi bersama-sama menjadikan Alla
 
 <!-- essay -->
 
-Kadang orang berbicara seakan-akan percaya kepada Allah adalah soal selera, seperti lebih suka kopi daripada teh. Tetapi pertanyaan tentang Allah adalah pertanyaan tentang apa yang nyata, dan layak dipikirkan dengan kejujuran yang sama seperti hal-hal penting lainnya. Alkitab sendiri mengatakan bahwa dunia tidak bungkam tentang Penciptanya: "Langit terus-menerus mengisahkan betapa mulianya Allah" ([Mazmur 19:1](owb:PSA.19.2)), dan "kuasa-nya yang kekal dan keilahian-nya, sudah tampak dengan jelas, dapat dipahami dari apa yang telah dia jadikan" ([Roma 1:20](owb:ROM.1.20)).
+Kadang orang berbicara seakan-akan percaya kepada Allah adalah soal selera, seperti lebih suka kopi daripada teh. Tetapi pertanyaan tentang Allah adalah pertanyaan tentang apa yang nyata, dan layak dipikirkan dengan kejujuran yang sama seperti hal-hal penting lainnya. Alkitab sendiri mengatakan bahwa dunia tidak bungkam tentang Penciptanya: "Langit terus-menerus mengisahkan betapa mulianya Allah" ([Mazmur 19:1](owb:PSA.19.1)), dan "kuasa-nya yang kekal dan keilahian-nya, sudah tampak dengan jelas, dapat dipahami dari apa yang telah dia jadikan" ([Roma 1:20](owb:ROM.1.20)).
 
 ## Mengapa ada sesuatu, bukan tidak ada apa-apa?
 

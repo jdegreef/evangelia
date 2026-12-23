@@ -3,7 +3,7 @@ title: 우주는 무엇 때문에 생겨났는가?
 summary: 존재하기 시작한 모든 것에는 원인이 있으며, 우주는 존재하기 시작했습니다. 가장 좋은 설명은 공간, 시간, 물질을 넘어서는 원인, 곧 성경의 하나님과 매우 닮은 원인입니다.
 category: god
 order: 50
-passages: GEN.1.1, HEB.11.3, PSA.19.2, ROM.1.20
+passages: GEN.1.1, HEB.11.3, PSA.19.1, ROM.1.20
 related: does-god-exist, who-made-god, fine-tuning, science-and-faith
 ---
 흔히 *kalam*(칼람) 논증이라고 부르는 간단한 논증은 이렇게 진행됩니다.

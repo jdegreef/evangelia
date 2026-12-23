@@ -3,7 +3,7 @@ title: ¿Contradice el Génesis a la ciencia?
 summary: Los cristianos tienen distintas opiniones sobre cómo leer Génesis 1 y sobre la edad de la tierra. Coinciden en lo esencial: Dios hizo todo, hizo a las personas a Su imagen, y el mundo fue dañado por el pecado.
 category: science
 order: 20
-passages: GEN.1.1, GEN.1.27, PSA.19.2-5, ROM.5.12
+passages: GEN.1.1, GEN.1.27, PSA.19.1-4, ROM.5.12
 related: science-and-faith, miracles, does-god-exist
 ---
 Cristianos fieles que creen que la Biblia es palabra de Dios leen los primeros capítulos del Génesis de distintas maneras.
@@ -50,4 +50,4 @@ Estas son las verdades que más le importa enseñar al Génesis, y ninguna está
 
 ## Dos libros
 
-Los cristianos han hablado a menudo de los «dos libros» de Dios: el libro de la Escritura y el libro de la naturaleza. «Los cielos dicen una y otra vez lo glorioso que es Dios» ([Salmo 19:1](owb:PSA.19.2)). Como ambos vienen del mismo autor, no pueden contradecirse en última instancia. Cuando parecen hacerlo, el problema está en nuestra lectura de uno u otro, y hace falta humildad en ambos lados.
+Los cristianos han hablado a menudo de los «dos libros» de Dios: el libro de la Escritura y el libro de la naturaleza. «Los cielos dicen una y otra vez lo glorioso que es Dios» ([Salmo 19:1](owb:PSA.19.1)). Como ambos vienen del mismo autor, no pueden contradecirse en última instancia. Cuando parecen hacerlo, el problema está en nuestra lectura de uno u otro, y hace falta humildad en ambos lados.

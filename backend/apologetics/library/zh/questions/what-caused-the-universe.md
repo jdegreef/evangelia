@@ -3,7 +3,7 @@ title: 宇宙是怎么来的？
 summary: 凡开始存在的事物都有一个起因，而宇宙是开始存在的。最好的解释是一个超越空间、时间和物质的起因：这与圣经中的神非常相像。
 category: god
 order: 50
-passages: GEN.1.1, HEB.11.3, PSA.19.2, ROM.1.20
+passages: GEN.1.1, HEB.11.3, PSA.19.1, ROM.1.20
 related: does-god-exist, who-made-god, fine-tuning, science-and-faith
 ---
 有一个简单的论证，通常被称为“*卡拉姆*（kalam）宇宙论论证”，大致是这样的：

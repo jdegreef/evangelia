@@ -3,7 +3,7 @@ title: Bukankah sains sudah membuktikan bahwa Allah tidak ada?
 summary: Sains menjelaskan bagaimana alam bekerja; sains tidak dapat memberi tahu kita mengapa alam itu ada. Banyak pendiri sains modern adalah orang Kristen, dan banyak ilmuwan masa kini juga percaya.
 category: science
 order: 10
-passages: GEN.1.1, PSA.19.2-5, PSA.104.24, ROM.1.20
+passages: GEN.1.1, PSA.19.1-4, PSA.104.24, ROM.1.20
 related: does-god-exist, genesis-and-science, miracles, who-made-god
 ---
 Tidak. Sains dan iman Kristen menjawab jenis pertanyaan yang berbeda, dan keduanya memiliki sejarah panjang yang bersahabat.

@@ -3,7 +3,7 @@ title: Apa penyebab alam semesta?
 summary: Segala sesuatu yang mulai ada memiliki penyebab, dan alam semesta mulai ada. Penjelasan terbaik adalah penyebab di luar ruang, waktu dan materi: sangat mirip dengan Allah Alkitab.
 category: god
 order: 50
-passages: GEN.1.1, HEB.11.3, PSA.19.2, ROM.1.20
+passages: GEN.1.1, HEB.11.3, PSA.19.1, ROM.1.20
 related: does-god-exist, who-made-god, fine-tuning, science-and-faith
 ---
 Sebuah argumen sederhana, yang sering disebut argumen *kalam*, berjalan seperti ini:

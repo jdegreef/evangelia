@@ -3,7 +3,7 @@ title: Je, kumwamini Mungu si sawa na kuamini hadithi za mazimwi?
 summary: Viumbe kama hao wangekuwa kitu kimoja zaidi ndani ya ulimwengu, na hakuna ushahidi wao. Mungu ndiye maelezo ya kwa nini kuna ulimwengu kabisa, na Ukristo umesimama juu ya matukio ya wazi katika historia.
 category: god
 order: 110
-passages: GEN.1.1, ROM.1.20, PSA.19.2, 1CO.15.6, ACT.26.26
+passages: GEN.1.1, ROM.1.20, PSA.19.1, 1CO.15.6, ACT.26.26
 related: does-god-exist, what-caused-the-universe, is-faith-blind, did-jesus-rise
 ---
 Baadhi ya wenye mashaka husema: "Wewe humwamini Zeu, Thor wala mungu wa kubuni wa tambi. Mimi naongeza mungu mmoja tu zaidi." Lakini Mungu si kitu cha aina hiyo.
@@ -26,7 +26,7 @@ Mungu wa Biblia si kitu kikubwa zaidi ndani ya ulimwengu. Yeye ndiye sababu ya k
 
 ## Sababu, si matamanio
 
-Hatuna sababu ya kufikiri kwamba viumbe wa hadithi wapo, na tuna sababu nzuri za kufikiri kwamba hawapo: hakuna alama zao, na hawahitajiki katika maelezo yoyote. Mungu ni tofauti. Watu wenye busara wametoa sababu nzito za kumwamini kwa maelfu ya miaka: ulimwengu ulikuwa na mwanzo na unahitaji chanzo ([Nini kilisababisha ulimwengu?](/questions/what-caused-the-universe/)); vipimo vyake vya fizikia vimesawazishwa kwa usahihi kwa ajili ya uhai; maadili ya kweli yanaonekana kuhitaji mtoa sheria wa maadili; na akili ya mwanadamu inaweza kuuelewa ulimwengu wenye mpangilio. "Mbingu zinasema tena na tena jinsi Mungu alivyo mtukufu" ([Zaburi 19:1](owb:PSA.19.2)). Unaweza kuziona hoja hizi zina nguvu zaidi au kidogo, lakini ni hoja, na wanafalsafa na wanasayansi wengi wakuu katika historia wameziona zinashawishi. Hakuna mtu aliyewahi kutoa hoja hivyo kwa ajili ya viumbe wa hadithi.
+Hatuna sababu ya kufikiri kwamba viumbe wa hadithi wapo, na tuna sababu nzuri za kufikiri kwamba hawapo: hakuna alama zao, na hawahitajiki katika maelezo yoyote. Mungu ni tofauti. Watu wenye busara wametoa sababu nzito za kumwamini kwa maelfu ya miaka: ulimwengu ulikuwa na mwanzo na unahitaji chanzo ([Nini kilisababisha ulimwengu?](/questions/what-caused-the-universe/)); vipimo vyake vya fizikia vimesawazishwa kwa usahihi kwa ajili ya uhai; maadili ya kweli yanaonekana kuhitaji mtoa sheria wa maadili; na akili ya mwanadamu inaweza kuuelewa ulimwengu wenye mpangilio. "Mbingu zinasema tena na tena jinsi Mungu alivyo mtukufu" ([Zaburi 19:1](owb:PSA.19.1)). Unaweza kuziona hoja hizi zina nguvu zaidi au kidogo, lakini ni hoja, na wanafalsafa na wanasayansi wengi wakuu katika historia wameziona zinashawishi. Hakuna mtu aliyewahi kutoa hoja hivyo kwa ajili ya viumbe wa hadithi.
 
 ## Imani iliyofungamana na historia
 

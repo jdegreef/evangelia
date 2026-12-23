@@ -3,7 +3,7 @@ title: Apakah Kejadian bertentangan dengan sains?
 summary: Orang Kristen memegang pandangan yang berbeda tentang cara membaca Kejadian 1 dan tentang umur bumi. Mereka sepakat tentang hal yang paling penting: Allah menciptakan segala sesuatu, menciptakan manusia menurut gambar-Nya, dan dunia dirusak oleh dosa.
 category: science
 order: 20
-passages: GEN.1.1, GEN.1.27, PSA.19.2-5, ROM.5.12
+passages: GEN.1.1, GEN.1.27, PSA.19.1-4, ROM.5.12
 related: science-and-faith, miracles, does-god-exist
 ---
 Orang-orang Kristen yang setia, yang percaya bahwa Alkitab adalah firman Allah, membaca pasal-pasal pembukaan Kejadian dengan cara yang berbeda.
@@ -50,4 +50,4 @@ Inilah kebenaran-kebenaran yang paling ingin diajarkan Kejadian, dan tidak satu 
 
 ## Dua kitab
 
-Orang Kristen sering berbicara tentang "dua kitab" Allah: kitab Suci dan kitab alam. "Langit terus-menerus mengisahkan betapa mulianya Allah" ([Mazmur 19:1](owb:PSA.19.2)). Karena keduanya berasal dari Pengarang yang sama, pada akhirnya keduanya tidak mungkin bertentangan. Ketika keduanya tampak bertentangan, masalahnya ada pada cara kita membaca salah satunya, dan kerendahan hati dibutuhkan di kedua pihak.
+Orang Kristen sering berbicara tentang "dua kitab" Allah: kitab Suci dan kitab alam. "Langit terus-menerus mengisahkan betapa mulianya Allah" ([Mazmur 19:1](owb:PSA.19.1)). Karena keduanya berasal dari Pengarang yang sama, pada akhirnya keduanya tidak mungkin bertentangan. Ketika keduanya tampak bertentangan, masalahnya ada pada cara kita membaca salah satunya, dan kerendahan hati dibutuhkan di kedua pihak.

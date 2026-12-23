@@ -3,7 +3,7 @@ title: La science n’a-t-elle pas réfuté Dieu ?
 summary: La science explique comment fonctionne la nature ; elle ne peut pas dire pourquoi il existe une nature. Beaucoup des fondateurs de la science moderne étaient chrétiens, et beaucoup de scientifiques croient aujourd’hui.
 category: science
 order: 10
-passages: GEN.1.1, PSA.19.2-5, PSA.104.24, ROM.1.20
+passages: GEN.1.1, PSA.19.1-4, PSA.104.24, ROM.1.20
 related: does-god-exist, genesis-and-science, miracles, who-made-god
 ---
 Non. La science et la foi chrétienne répondent à des questions de nature différente, et elles ont une longue histoire commune, plutôt amicale.

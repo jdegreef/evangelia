@@ -3,7 +3,7 @@ title: Je, ulimwengu umerekebishwa kwa ustadi kwa ajili ya uhai?
 summary: Vipimo vingi vya fizikia viko ndani ya mipaka myembamba sana inayoruhusu uhai kuwepo. Bahati inaonekana kuwa jambo lisilowezekana kabisa, na "ulimwengu mwingi" unaleta maswali yake wenyewe. Mbunifu ni maelezo yenye busara.
 category: science
 order: 40
-passages: ISA.45.18, PSA.19.2, PSA.104.24, COL.1.16-17
+passages: ISA.45.18, PSA.19.1, PSA.104.24, COL.1.16-17
 related: what-caused-the-universe, does-god-exist, science-and-faith, god-of-the-gaps
 ---
 Wanafizikia wamegundua kwamba namba za msingi za maumbile, kama nguvu ya mvutano, kipimo cha upanuzi wa ulimwengu na uwiano wa uzito wa chembe, zimesawazishwa kama juu ya ukingo wa kisu. Kama zingekuwa tofauti kidogo, kusingekuwa na nyota, kemia wala uhai.
@@ -43,6 +43,6 @@ Wanasayansi wanajadili hesabu kamili, lakini picha ya jumla inakubalika sana: ul
 
 ## Kubuniwa
 
-Maelezo rahisi zaidi ni kwamba ulimwengu uliumbwa na akili iliyokusudia uhai. Hilo ndilo Biblia inalofundisha. "Mbingu zinasema tena na tena jinsi Mungu alivyo mtukufu" ([Zaburi 19:1](owb:PSA.19.2)). Mungu "aliifanyiza ili watu waishi juu yake" ([Isaya 45:18](owb:ISA.45.18)). Paulo anasema kuhusu Kristo, "ndani yake vitu vyote viliumbwa, vya mbinguni na vya duniani... na vitu vyote vinashikamana pamoja ndani yake" ([Wakolosai 1:16-17](owb:COL.1.16-17)).
+Maelezo rahisi zaidi ni kwamba ulimwengu uliumbwa na akili iliyokusudia uhai. Hilo ndilo Biblia inalofundisha. "Mbingu zinasema tena na tena jinsi Mungu alivyo mtukufu" ([Zaburi 19:1](owb:PSA.19.1)). Mungu "aliifanyiza ili watu waishi juu yake" ([Isaya 45:18](owb:ISA.45.18)). Paulo anasema kuhusu Kristo, "ndani yake vitu vyote viliumbwa, vya mbinguni na vya duniani... na vitu vyote vinashikamana pamoja ndani yake" ([Wakolosai 1:16-17](owb:COL.1.16-17)).
 
 Kupangwa kwa usahihi peke yake hakuthibitishi Mungu wa Biblia. Lakini pamoja na mwanzo wa ulimwengu na ushahidi mwingine, ni kiashiria chenye nguvu kuelekea Muumba (ona [Nini kilisababisha ulimwengu?](/questions/what-caused-the-universe/)). Si "pengo" katika maarifa bali ni ugunduzi wa fizikia ya kisasa (ona [Je, Mungu si "Mungu wa mapengo" tu?](/questions/god-of-the-gaps/)).

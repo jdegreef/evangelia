@@ -3,12 +3,12 @@ title: Où est Dieu quand je souffre ?
 summary: Dieu n’est pas loin de votre douleur. Jésus a pleuré, souffert et il est mort, et il promet d’être avec les siens dans chaque épreuve. Il n’explique peut-être pas toutes les raisons, mais il ne vous laisse pas seul.
 category: suffering
 order: 70
-passages: PSA.34.19, JHN.11.35, ISA.43.2, PSA.23.4, HEB.13.5
+passages: PSA.34.18, JHN.11.35, ISA.43.2, PSA.23.4, HEB.13.5
 related: problem-of-evil, unanswered-prayer, grief, good-from-suffering
 ---
 Quand nous souffrons, les arguments peuvent sembler froids. La Bible fait plus qu’argumenter : elle présente un Dieu qui se fait proche.
 
-- **Il est près de ceux qui ont le cœur brisé.** « Le SEIGNEUR reste près de ceux qui ont le cœur brisé, et il sauve ceux dont l’esprit est écrasé » ([Psaumes 34.19](owb:PSA.34.19)).
+- **Il est près de ceux qui ont le cœur brisé.** « Le SEIGNEUR reste près de ceux qui ont le cœur brisé, et il sauve ceux dont l’esprit est écrasé » ([Psaumes 34.18](owb:PSA.34.18)).
 - **Il connaît la souffrance de l’intérieur.** Devant la tombe de son ami, « Jésus pleura » ([Jean 11.35](owb:JHN.11.35)). Sur la croix, il a enduré la douleur, la trahison et l’abandon.
 - **Il la traverse avec vous.** « Si tu traverses les eaux, je serai à tes côtés » ([Ésaïe 43.2](owb:ISA.43.2)). Il n’enlève pas toujours la vallée, mais il la traverse avec nous ([Psaumes 23.4](owb:PSA.23.4)).
 - **Il ne partira jamais.** « Jamais je ne te lâcherai, et jamais, non jamais, je ne t’abandonnerai » ([Hébreux 13.5](owb:HEB.13.5)).
@@ -37,6 +37,6 @@ Dieu ne promet pas aux siens qu’ils échapperont à toute épreuve. Il promet 
 
 ## Un Dieu qui y mettra fin
 
-La souffrance n’a pas le dernier mot. Jésus ressuscité est la promesse qu’un jour Dieu essuiera toute larme. D’ici là, « le SEIGNEUR reste près de ceux qui ont le cœur brisé » ([Psaumes 34.19](owb:PSA.34.19)).
+La souffrance n’a pas le dernier mot. Jésus ressuscité est la promesse qu’un jour Dieu essuiera toute larme. D’ici là, « le SEIGNEUR reste près de ceux qui ont le cœur brisé » ([Psaumes 34.18](owb:PSA.34.18)).
 
 Si vous souffrez, pensez à en parler avec un pasteur, un ami chrétien de confiance ou un professionnel de l’accompagnement. Vous n’avez pas à porter cela seul. (Pour la question plus large, voir [Si Dieu est bon, pourquoi le mal et la souffrance ?](/questions/problem-of-evil/))

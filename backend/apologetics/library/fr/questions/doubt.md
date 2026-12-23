@@ -3,14 +3,14 @@ title: Et si j’ai des doutes ?
 summary: Le doute n’est pas le contraire de la foi. Beaucoup de fidèles dans la Bible ont douté. Apportez honnêtement vos questions à Dieu et cherchez des réponses.
 category: life
 order: 40
-passages: MRK.9.24, JHN.20.24-29, PSA.42.6, JUD.1.22
+passages: MRK.9.24, JHN.20.24-29, PSA.42.5, JUD.1.22
 related: is-faith-blind, unanswered-prayer, did-jesus-rise
 ---
 Le doute fait partie de la vie de beaucoup de croyants, et poser des questions difficiles n’est pas un péché.
 
 - **La Bible est pleine de gens qui doutent.** Un père a crié à Jésus : « Je crois ! Viens au secours de mon incrédulité ! » ([Marc 9.24](owb:MRK.9.24)). Jésus l’a aidé.
 - **Jésus a été patient avec Thomas.** Thomas refusait de croire à la résurrection sans preuve. Jésus lui est apparu et l’a invité à voir et à toucher ([Jean 20.27](owb:JHN.20.27)).
-- **Les Psaumes montrent comment bien douter.** « Pourquoi es-tu si abattue, mon âme ?… Espère en Dieu » ([Psaume 42.6](owb:PSA.42.6)). Les questions honnêtes sont apportées *à* Dieu, pas loin de lui.
+- **Les Psaumes montrent comment bien douter.** « Pourquoi es-tu si abattue, mon âme ?… Espère en Dieu » ([Psaume 42.5](owb:PSA.42.5)). Les questions honnêtes sont apportées *à* Dieu, pas loin de lui.
 - **Les chrétiens sont appelés à la douceur envers ceux qui doutent :** « Soyez miséricordieux envers certains qui hésitent » ([Jude 1.22](owb:JUD.1.22)).
 
 Nommez clairement votre doute. Cherchez de bonnes réponses ; ce site est un début. Parlez-en avec un chrétien mûr en qui vous avez confiance. Continuez à prier, même si c’est seulement : « Dieu, si tu existes, montre-toi. » La foi n’est pas une certitude sur tout. C’est faire confiance à celui qui est digne de confiance.
@@ -39,7 +39,7 @@ Il est utile de savoir quel genre de doute on a.
 
 ## Bien douter
 
-Le psalmiste se parle à lui-même dans son doute : « Pourquoi es-tu si abattue, mon âme ? Pourquoi ce trouble au-dedans de moi ? Espère en Dieu » ([Psaume 42.6](owb:PSA.42.6)). Il apporte son doute à Dieu, il ne s’éloigne pas de lui. Quelques pas concrets :
+Le psalmiste se parle à lui-même dans son doute : « Pourquoi es-tu si abattue, mon âme ? Pourquoi ce trouble au-dedans de moi ? Espère en Dieu » ([Psaume 42.5](owb:PSA.42.5)). Il apporte son doute à Dieu, il ne s’éloigne pas de lui. Quelques pas concrets :
 
 1. Nommez clairement le doute. Des peurs vagues sont plus difficiles à affronter que des questions précises.
 2. Cherchez des réponses auprès de gens qui prennent la question au sérieux.

@@ -3,7 +3,7 @@ title: Je, kama nimeumizwa na kanisa?
 summary: Kuumizwa na kanisa ni halisi, na wakati mwingine ni zito. Mungu hayuko upande wa wanaotumia vibaya mamlaka yao: Yesu aliweka maneno yake makali zaidi kwa viongozi wa dini waliowakandamiza watu. Maumivu yako ni muhimu kwake. Uponyaji huchukua muda, na Yesu si kama wale waliokuumiza kwa jina lake.
 category: suffering
 order: 170
-passages: MAT.23.4, EZK.34.4, MAT.18.6, 1PE.5.2-3, MAT.12.20, PSA.34.19
+passages: MAT.23.4, EZK.34.4, MAT.18.6, 1PE.5.2-3, MAT.12.20, PSA.34.18
 related: christian-hypocrites, why-church, forgiveness, shame
 ---
 Majeraha makubwa zaidi ya baadhi ya watu yalitoka kanisani: hukumu kali, ujanja wa kuwatawala, usaliti, au hata unyanyasaji. Je, bado wanaweza kumwamini Mungu?
@@ -34,7 +34,7 @@ Kama ulinyanyaswa, kilichotokea kilikuwa kibaya na si kosa lako. Unyanyasaji ni 
 
 ## Yesu si sawa na wale waliokuumiza
 
-Inaweza kuchukua muda mrefu kumtenganisha Yesu na watu waliotumia vibaya jina lake. Chukua muda huo. Soma Injili na uangalie jinsi Yesu anavyowatendea watu waliojeruhiwa: kwa upole, kwa uvumilivu, kwa heshima. "Hatalivunja tete lililopindika, wala hatauzima utambi unaowaka kwa shida" ([Mathayo 12:20](owb:MAT.12.20)). "BWANA hukaa karibu na wale ambao mioyo yao imevunjika" ([Zaburi 34:18](owb:PSA.34.19)).
+Inaweza kuchukua muda mrefu kumtenganisha Yesu na watu waliotumia vibaya jina lake. Chukua muda huo. Soma Injili na uangalie jinsi Yesu anavyowatendea watu waliojeruhiwa: kwa upole, kwa uvumilivu, kwa heshima. "Hatalivunja tete lililopindika, wala hatauzima utambi unaowaka kwa shida" ([Mathayo 12:20](owb:MAT.12.20)). "BWANA hukaa karibu na wale ambao mioyo yao imevunjika" ([Zaburi 34:18](owb:PSA.34.18)).
 
 ## Kupata kanisa salama
 

@@ -18,7 +18,7 @@ Y si no hay Dios, el mal no es realmente «mal», solo sucesos que no nos gustan
 
 <!-- essay -->
 
-Si haces esta pregunta porque estás sufriendo, conviene decir primero: la Biblia no te pide que finjas estar bien. Libros enteros de ella, como Job y muchos Salmos, son gritos sinceros de dolor. «¿Hasta cuándo, SEÑOR? ¿Vas a seguir olvidándote de mí para siempre?» ([Salmo 13:1](owb:PSA.13.2)). Dios puede con tus preguntas y con tu enojo.
+Si haces esta pregunta porque estás sufriendo, conviene decir primero: la Biblia no te pide que finjas estar bien. Libros enteros de ella, como Job y muchos Salmos, son gritos sinceros de dolor. «¿Hasta cuándo, SEÑOR? ¿Vas a seguir olvidándote de mí para siempre?» ([Salmo 13:1](owb:PSA.13.1)). Dios puede con tus preguntas y con tu enojo.
 
 Lo que sigue no es una explicación ordenada que haga desaparecer el dolor. Son razones por las que los cristianos creen que Dios es bueno aun en un mundo como el nuestro.
 

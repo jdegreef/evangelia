@@ -3,7 +3,7 @@ title: Ninawezaje kumwamini Mungu ninapokuwa na wasiwasi?
 summary: Yesu anaelewa wasiwasi wetu na anatualika tumletee. Baba yetu anajua na anatujali. Kumwamini Mungu hakumaanishi kutokuwa na wasiwasi kamwe; kunamaanisha kumpelekea kila wasiwasi, siku moja baada ya nyingine. Msaada wa vitendo na wa kitabibu unaweza kuwa sehemu ya jinsi Mungu anavyosaidia.
 category: suffering
 order: 150
-passages: MAT.6.25-27, MAT.6.34, PHP.4.6-7, 1PE.5.7, PSA.62.9, JHN.16.33
+passages: MAT.6.25-27, MAT.6.34, PHP.4.6-7, 1PE.5.7, PSA.62.8, JHN.16.33
 related: depression, why-pray, where-is-god-in-suffering, doubt
 ---
 Wasiwasi kuhusu pesa, afya, familia, wakati ujao: wasiwasi ni mojawapo ya mapambano ya kawaida zaidi ya wakati wetu. Imani ina nini cha kusema?
@@ -26,7 +26,7 @@ Yesu hasemi kwamba mahitaji yetu si muhimu. Anasema kwamba tuna Baba anayeyajua 
 
 ## Mpelekee yeye
 
-Petro aliandika: "Fanyeni hivyo kwa kumtupia yeye kila wasiwasi mlio nao, kwa sababu ninyi ni wa thamani kwake" ([1 Petro 5:7](owb:1PE.5.7)). Picha ni ya kumtupia mtu mwenye nguvu zaidi mzigo mzito. Zaburi zinasema vivyo hivyo: "Enyi watu, mtegemeeni yeye kila wakati; mwagieni mioyo yenu mbele yake. Mungu ni kimbilio letu" ([Zaburi 62:8](owb:PSA.62.9)).
+Petro aliandika: "Fanyeni hivyo kwa kumtupia yeye kila wasiwasi mlio nao, kwa sababu ninyi ni wa thamani kwake" ([1 Petro 5:7](owb:1PE.5.7)). Picha ni ya kumtupia mtu mwenye nguvu zaidi mzigo mzito. Zaburi zinasema vivyo hivyo: "Enyi watu, mtegemeeni yeye kila wakati; mwagieni mioyo yenu mbele yake. Mungu ni kimbilio letu" ([Zaburi 62:8](owb:PSA.62.8)).
 
 Paulo anatoa mwongozo wa vitendo: "Msiwe na wasiwasi kuhusu jambo lolote. Badala yake, katika kila jambo, mpelekeeni Mungu haja zenu kwa sala na maombi, pamoja na shukrani. Na amani ya Mungu, iliyo juu ya ufahamu wetu wote, itailinda kama mlinzi mioyo yenu na mawazo yenu katika Kristo Yesu" ([Wafilipi 4:6-7](owb:PHP.4.6-7)). Utaje wasiwasi wako mahususi. Mwombe Mungu msaada. Mshukuru kwa yale ambayo tayari amefanya. Kisha uiache amani yake ikulinde.
 

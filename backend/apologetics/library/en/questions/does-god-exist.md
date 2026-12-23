@@ -3,7 +3,7 @@ title: Does God exist?
 summary: The universe had a beginning, is finely tuned for life, and contains minds that know right from wrong. The best explanation of all three is God.
 category: god
 order: 10
-passages: ROM.1.20, PSA.19.2-5, ACT.17.24-28
+passages: ROM.1.20, PSA.19.1-4, ACT.17.24-28
 related: who-made-god, is-faith-blind, science-and-faith, good-without-god
 ---
 Christians believe God exists not as a leap in the dark but because the world points beyond itself.
@@ -17,7 +17,7 @@ None of this forces belief, but together it makes God the most reasonable explan
 
 <!-- essay -->
 
-People sometimes speak as though belief in God were a matter of taste, like preferring coffee to tea. But the question of God is a question about what is real, and it deserves the same honest thinking we give to anything else that matters. The Bible itself says the world is not silent about its Maker: "the heavens tell over and over how glorious God is" ([Psalm 19:1](owb:PSA.19.2)), and God's "everlasting power and divine nature" have been "in plain view, understood from the things he made" ([Romans 1:20](owb:ROM.1.20)).
+People sometimes speak as though belief in God were a matter of taste, like preferring coffee to tea. But the question of God is a question about what is real, and it deserves the same honest thinking we give to anything else that matters. The Bible itself says the world is not silent about its Maker: "the heavens tell over and over how glorious God is" ([Psalm 19:1](owb:PSA.19.1)), and God's "everlasting power and divine nature" have been "in plain view, understood from the things he made" ([Romans 1:20](owb:ROM.1.20)).
 
 ## Why is there something rather than nothing?
 

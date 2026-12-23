@@ -2,7 +2,7 @@
 title: Apakah Allah ada?
 summary: Keberadaan alam semesta, kecocokannya bagi kehidupan, dan pengetahuan kita tentang benar dan salah semuanya menunjuk kepada seorang Pencipta.
 order: 2
-passages: ROM.1.20, PSA.19.2-5
+passages: ROM.1.20, PSA.19.1-4
 related: does-god-exist, who-made-god, science-and-faith, good-without-god
 ---
 Sebelum bertanya tentang Yesus, kita perlu bertanya apakah Allah itu ada. Inilah tiga petunjuk yang dianggap meyakinkan oleh banyak orang. Tidak satu pun merupakan bukti matematis, tetapi bersama-sama ketiganya membentuk alasan yang kuat.

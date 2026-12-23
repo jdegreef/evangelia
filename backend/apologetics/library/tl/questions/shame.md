@@ -3,7 +3,7 @@ title: Kaya pa ba akong mahalin ng Diyos sa kabila ng nagawa ko?
 summary: Sinasabi sa atin ng hiya na masyado tayong marumi o wasak para mahalin. Sinasabi ng ebanghelyo na alam ng Diyos ang pinakamasama tungkol sa atin at mahal pa rin Niya tayo. Pinasan ni Jesus ang ating kahihiyan sa krus, at bawat lumalapit sa Kaniya ay tinatanggap gaya ng nawawalang anak na umuwi.
 category: suffering
 order: 130
-passages: LUK.15.21-24, ISA.1.18, ROM.8.1, HEB.12.2, 1TI.1.15, PSA.34.19
+passages: LUK.15.21-24, ISA.1.18, ROM.8.1, HEB.12.2, 1TI.1.15, PSA.34.18
 related: forgiveness, assurance, what-is-sin, good-enough
 ---
 May mga taong nagpapasan ng lihim na bigat: isang bagay na ginawa nila, o isang bagay na ginawa sa kanila, na nagpaparamdam sa kanila na wala silang halaga o hindi sila kamahal-mahal. Kaya ba talaga ng Diyos na mahalin ang isang tulad ko?
@@ -12,7 +12,7 @@ May mga taong nagpapasan ng lihim na bigat: isang bagay na ginawa nila, o isang 
 - **Pinasan ni Jesus ang kahihiyan para sa atin.** "Tiniis Niya ang krus at hindi Niya inalintana ang kahihiyan nito" ([Mga Hebreo 12:2](owb:HEB.12.2)).
 - **Wala nang hatol na parusa.** "Ang mga na kay Cristo Jesus ay wala nang hatol na parusa ngayon" ([Mga Taga-Roma 8:1](owb:ROM.8.1)).
 - **Hindi ka pa huli.** Isinulat ni Pablo, na dating umuusig sa mga Kristiyano: "si Cristo Jesus ay dumating sa sanlibutan upang iligtas ang mga makasalanan, at ako ang pinakamasama sa kanila" ([1 Timoteo 1:15](owb:1TI.1.15)).
-- **Malapit ang Diyos sa mga wasak.** "Nananatiling malapit ang PANGINOON sa mga taong wasak ang puso" ([Awit 34:18](owb:PSA.34.19)).
+- **Malapit ang Diyos sa mga wasak.** "Nananatiling malapit ang PANGINOON sa mga taong wasak ang puso" ([Awit 34:18](owb:PSA.34.18)).
 
 <!-- essay -->
 
@@ -30,7 +30,7 @@ Ginawa ang pagpapako sa krus upang manghiya. Hinuhubaran ang mga biktima at ibin
 
 ## Kapag ang hiya ay nagmumula sa ginawa ng iba
 
-Hindi lahat ng hiya ay nagmumula sa sarili nating pagkakamali. Maraming tao ang nagpapasan ng hiya dahil sa pang-aabuso, pagtanggi o pagpapahiya na ginawa sa kanila. Kung ikaw iyan, pakinggan mo ito nang malinaw: hindi mo kasalanan ang ginawa sa iyo, at hindi ka itinuturing ng Diyos na marumi. Hinipo ni Jesus ang mga ketongin, tinanggap ang mga itinakwil, at ipinagtanggol ang mga babaeng hinahamak ng iba. "Nananatiling malapit ang PANGINOON sa mga taong wasak ang puso, at sinasagip ang mga taong durog ang espiritu" ([Awit 34:18](owb:PSA.34.19)). Kung inabuso ka, pakiusap, kausapin mo ang isang taong pinagkakatiwalaan mo at, kung kailangan, humingi ka ng tulong at proteksyon mula sa mga propesyonal.
+Hindi lahat ng hiya ay nagmumula sa sarili nating pagkakamali. Maraming tao ang nagpapasan ng hiya dahil sa pang-aabuso, pagtanggi o pagpapahiya na ginawa sa kanila. Kung ikaw iyan, pakinggan mo ito nang malinaw: hindi mo kasalanan ang ginawa sa iyo, at hindi ka itinuturing ng Diyos na marumi. Hinipo ni Jesus ang mga ketongin, tinanggap ang mga itinakwil, at ipinagtanggol ang mga babaeng hinahamak ng iba. "Nananatiling malapit ang PANGINOON sa mga taong wasak ang puso, at sinasagip ang mga taong durog ang espiritu" ([Awit 34:18](owb:PSA.34.18)). Kung inabuso ka, pakiusap, kausapin mo ang isang taong pinagkakatiwalaan mo at, kung kailangan, humingi ka ng tulong at proteksyon mula sa mga propesyonal.
 
 ## Walang hindi Niya maaabot
 

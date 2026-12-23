@@ -2,7 +2,7 @@
 title: 神はいるのか？
 summary: 宇宙が存在すること、宇宙が生命に適していること、そして私たちが善悪を知っていること。そのすべてが創造者を指し示しています。
 order: 2
-passages: ROM.1.20, PSA.19.2-5
+passages: ROM.1.20, PSA.19.1-4
 related: does-god-exist, who-made-god, science-and-faith, good-without-god
 ---
 イエスについて問う前に、そもそも神がいるのかどうかを問う必要があります。ここでは、多くの人が説得力があると感じてきた三つの手がかりを紹介します。どれも数学的な証明ではありませんが、合わせると強い論拠になります。

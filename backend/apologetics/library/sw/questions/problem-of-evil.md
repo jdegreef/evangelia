@@ -18,7 +18,7 @@ Na ikiwa hakuna Mungu, uovu si "uovu" kweli hata kidogo, ni matukio tu tusiyoyap
 
 <!-- essay -->
 
-Ikiwa unauliza swali hili kwa sababu unateseka, inafaa kusema kwanza: Biblia haikuombi ujifanye uko salama. Vitabu vyake vizima, kama Ayubu na Zaburi nyingi, ni vilio vya kweli vya maumivu. "Hata lini, Ee BWANA? Je, utaendelea kunisahau kabisa?" ([Zaburi 13:1](owb:PSA.13.2)). Mungu anaweza kuyapokea maswali yako na hasira yako.
+Ikiwa unauliza swali hili kwa sababu unateseka, inafaa kusema kwanza: Biblia haikuombi ujifanye uko salama. Vitabu vyake vizima, kama Ayubu na Zaburi nyingi, ni vilio vya kweli vya maumivu. "Hata lini, Ee BWANA? Je, utaendelea kunisahau kabisa?" ([Zaburi 13:1](owb:PSA.13.1)). Mungu anaweza kuyapokea maswali yako na hasira yako.
 
 Kinachofuata si maelezo nadhifu yanayofanya maumivu yatoweke. Ni sababu kadhaa kwa nini Wakristo wanaamini kwamba Mungu ni mwema hata katika ulimwengu kama wetu.
 

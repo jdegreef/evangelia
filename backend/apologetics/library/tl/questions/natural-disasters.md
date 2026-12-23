@@ -3,7 +3,7 @@ title: Bakit pinahihintulutan ng Diyos ang mga natural na kalamidad?
 summary: Ang mga lindol at bagyo ay hindi parusang nakatutok sa mga biktima. Sinasabi ng Bibliya na sira ang sangnilikha mismo at "dumaraing", naghihintay na mapalaya. Ang mga prosesong kung minsan ay sumisira ay siya ring nagpapangyari ng buhay, at nangangako ang Diyos na babaguhin ang mundo.
 category: suffering
 order: 60
-passages: ROM.8.20-22, LUK.13.4-5, PSA.46.2-4, REV.21.4
+passages: ROM.8.20-22, LUK.13.4-5, PSA.46.1-3, REV.21.4
 related: problem-of-evil, is-suffering-punishment, where-is-god-in-suffering, animal-suffering
 ---
 Ang kasamaang ginagawa ng mga tao ay maipaliliwanag, kahit bahagya, ng kalayaan ng tao. Pero paano naman ang mga tsunami, lindol at kanser?
@@ -13,7 +13,7 @@ Ang kasamaang ginagawa ng mga tao ay maipaliliwanag, kahit bahagya, ng kalayaan 
 - **Ang parehong mga puwersa ang nagpapanatili ng buhay.** Ang paggalaw ng mga tectonic plate, na sanhi ng mga lindol, ay nagpapaikot ng mga sustansya at nagpapanatiling matitirhan ang ating planeta. Ang isang mundong may matatag at regular na mga batas ay maaaring mapanganib at mabuti rin.
 - **Gagawing bago ng Diyos ang lahat ng bagay.** Balang araw, "wala nang kamatayan, at wala na ring pagdadalamhati, pagtangis, o kirot" ([Pahayag 21:4](owb:REV.21.4)).
 
-Habang hinihintay iyon, "Ang Diyos ang aming kanlungan at kalakasan... kahit bumaligtad ang lupa" ([Awit 46:1-2](owb:PSA.46.2-4)).
+Habang hinihintay iyon, "Ang Diyos ang aming kanlungan at kalakasan... kahit bumaligtad ang lupa" ([Awit 46:1-2](owb:PSA.46.1-3)).
 
 <!-- essay -->
 
@@ -35,4 +35,4 @@ Itinuturo ng ilang palaisip na ang isang mundong kung saan makakikilos nang maka
 
 Hindi tayo binibigyan ng Bibliya ng kumpletong paliwanag para sa bawat kalamidad. May iba itong ibinibigay. Ipinapakita nito ang Diyos na pumapasok sa isang sirang mundo kay Jesus, nagdurusang kasama natin at para sa atin. Nangangako ito na babaguhin ang mundo, at wala nang kamatayan o luha ([Pahayag 21:4](owb:REV.21.4)). At tinatawag nito ang bayan ng Diyos na tumugon sa mga kalamidad nang may malasakit at praktikal na tulong, gaya ng ginawa ng mga Kristiyano sa buong kasaysayan.
 
-Hanggang sa panahong iyon, masasabi natin kasama ng mang-aawit: "Ang Diyos ang aming kanlungan at kalakasan, isang saklolong laging malapit sa panahon ng kagipitan. Kaya hindi kami matatakot, kahit bumaligtad ang lupa at dumausdos ang mga bundok sa kailaliman ng dagat" ([Awit 46:1-2](owb:PSA.46.2-4)). (Tingnan din ang [Kung mabuti ang Diyos, bakit may kasamaan at paghihirap?](/questions/problem-of-evil/).)
+Hanggang sa panahong iyon, masasabi natin kasama ng mang-aawit: "Ang Diyos ang aming kanlungan at kalakasan, isang saklolong laging malapit sa panahon ng kagipitan. Kaya hindi kami matatakot, kahit bumaligtad ang lupa at dumausdos ang mga bundok sa kailaliman ng dagat" ([Awit 46:1-2](owb:PSA.46.1-3)). (Tingnan din ang [Kung mabuti ang Diyos, bakit may kasamaan at paghihirap?](/questions/problem-of-evil/).)

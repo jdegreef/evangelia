@@ -3,7 +3,7 @@ title: Qu’est-ce qui a causé l’univers ?
 summary: Tout ce qui commence à exister a une cause, et l’univers a commencé à exister. La meilleure explication est une cause au-delà de l’espace, du temps et de la matière : une cause qui ressemble beaucoup au Dieu de la Bible.
 category: god
 order: 50
-passages: GEN.1.1, HEB.11.3, PSA.19.2, ROM.1.20
+passages: GEN.1.1, HEB.11.3, PSA.19.1, ROM.1.20
 related: does-god-exist, who-made-god, fine-tuning, science-and-faith
 ---
 Un argument simple, souvent appelé l’argument *kalam*, se présente ainsi :

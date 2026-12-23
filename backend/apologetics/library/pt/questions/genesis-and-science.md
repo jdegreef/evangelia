@@ -3,7 +3,7 @@ title: Gênesis está em conflito com a ciência?
 summary: Os cristãos têm visões diferentes sobre como ler Gênesis 1 e sobre a idade da Terra. Concordam no que mais importa: Deus fez tudo, criou as pessoas à sua imagem, e o mundo foi estragado pelo pecado.
 category: science
 order: 20
-passages: GEN.1.1, GEN.1.27, PSA.19.2-5, ROM.5.12
+passages: GEN.1.1, GEN.1.27, PSA.19.1-4, ROM.5.12
 related: science-and-faith, miracles, does-god-exist
 ---
 Cristãos fiéis, que creem que a Bíblia é a palavra de Deus, leem os primeiros capítulos de Gênesis de maneiras diferentes.
@@ -50,4 +50,4 @@ Essas são as verdades que Gênesis mais quer ensinar, e nenhuma delas está em 
 
 ## Dois livros
 
-Os cristãos muitas vezes falaram dos "dois livros" de Deus: o livro das Escrituras e o livro da natureza. "Os céus contam sem cessar como Deus é glorioso" ([Salmo 19:1](owb:PSA.19.2)). Como os dois vêm do mesmo autor, não podem, em última análise, discordar. Quando parecem discordar, o problema está na nossa leitura de um ou de outro, e é preciso humildade dos dois lados.
+Os cristãos muitas vezes falaram dos "dois livros" de Deus: o livro das Escrituras e o livro da natureza. "Os céus contam sem cessar como Deus é glorioso" ([Salmo 19:1](owb:PSA.19.1)). Como os dois vêm do mesmo autor, não podem, em última análise, discordar. Quando parecem discordar, o problema está na nossa leitura de um ou de outro, e é preciso humildade dos dois lados.

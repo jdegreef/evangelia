@@ -3,7 +3,7 @@ title: Bukankah percaya kepada Allah sama seperti percaya kepada peri?
 summary: Peri, seandainya ada, hanyalah satu hal lagi di dalam alam semesta, dan tidak ada bukti tentangnya. Allah adalah penjelasan mengapa ada alam semesta sama sekali, dan kekristenan bertumpu pada peristiwa-peristiwa terbuka dalam sejarah.
 category: god
 order: 110
-passages: GEN.1.1, ROM.1.20, PSA.19.2, 1CO.15.6, ACT.26.26
+passages: GEN.1.1, ROM.1.20, PSA.19.1, 1CO.15.6, ACT.26.26
 related: does-god-exist, what-caused-the-universe, is-faith-blind, did-jesus-rise
 ---
 Sebagian orang skeptis berkata: "Anda tidak percaya kepada Zeus, Thor atau Monster Spageti Terbang. Saya hanya menambah satu dewa lagi ke daftar itu." Tetapi Allah bukanlah sesuatu yang sejenis itu.
@@ -26,7 +26,7 @@ Allah Alkitab bukanlah hal terbesar di alam semesta. Ia adalah alasan mengapa ad
 
 ## Alasan, bukan keinginan
 
-Kita tidak punya alasan untuk berpikir bahwa peri ada, dan punya alasan yang baik untuk berpikir bahwa peri tidak ada: tidak ada jejaknya, dan tidak dibutuhkan dalam penjelasan apa pun. Allah berbeda. Orang-orang yang berpikir telah mengajukan alasan-alasan serius untuk percaya kepada-Nya selama ribuan tahun: alam semesta memiliki permulaan dan membutuhkan penyebab ([Apa penyebab alam semesta?](/questions/what-caused-the-universe/)); konstanta-konstanta fisikanya seimbang dengan sangat tepat bagi kehidupan; nilai-nilai moral yang objektif tampaknya membutuhkan Pemberi hukum moral; dan pikiran manusia dapat memahami alam semesta yang rasional. "Langit terus-menerus mengisahkan betapa mulianya Allah" ([Mazmur 19:1](owb:PSA.19.2)). Anda mungkin merasa argumen-argumen ini lebih atau kurang meyakinkan, tetapi semuanya adalah argumen, dan banyak filsuf dan ilmuwan terbesar dalam sejarah merasa diyakinkan olehnya. Tidak pernah ada orang yang berargumen seperti itu untuk peri gigi.
+Kita tidak punya alasan untuk berpikir bahwa peri ada, dan punya alasan yang baik untuk berpikir bahwa peri tidak ada: tidak ada jejaknya, dan tidak dibutuhkan dalam penjelasan apa pun. Allah berbeda. Orang-orang yang berpikir telah mengajukan alasan-alasan serius untuk percaya kepada-Nya selama ribuan tahun: alam semesta memiliki permulaan dan membutuhkan penyebab ([Apa penyebab alam semesta?](/questions/what-caused-the-universe/)); konstanta-konstanta fisikanya seimbang dengan sangat tepat bagi kehidupan; nilai-nilai moral yang objektif tampaknya membutuhkan Pemberi hukum moral; dan pikiran manusia dapat memahami alam semesta yang rasional. "Langit terus-menerus mengisahkan betapa mulianya Allah" ([Mazmur 19:1](owb:PSA.19.1)). Anda mungkin merasa argumen-argumen ini lebih atau kurang meyakinkan, tetapi semuanya adalah argumen, dan banyak filsuf dan ilmuwan terbesar dalam sejarah merasa diyakinkan olehnya. Tidak pernah ada orang yang berargumen seperti itu untuk peri gigi.
 
 ## Iman yang terikat pada sejarah
 

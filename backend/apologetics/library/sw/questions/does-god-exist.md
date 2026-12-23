@@ -3,7 +3,7 @@ title: Je, Mungu yupo?
 summary: Ulimwengu ulikuwa na mwanzo, umepangwa kwa usahihi kwa ajili ya uhai, na una akili zinazojua jema na baya. Maelezo bora ya mambo yote matatu ni Mungu.
 category: god
 order: 10
-passages: ROM.1.20, PSA.19.2-5, ACT.17.24-28
+passages: ROM.1.20, PSA.19.1-4, ACT.17.24-28
 related: who-made-god, is-faith-blind, science-and-faith, good-without-god
 ---
 Wakristo wanaamini kwamba Mungu yupo si kama kuruka gizani, bali kwa sababu ulimwengu unaelekeza zaidi ya wenyewe.
@@ -17,7 +17,7 @@ Hakuna kati ya haya kinacholazimisha imani, lakini kwa pamoja vinamfanya Mungu k
 
 <!-- essay -->
 
-Watu wakati mwingine huzungumza kana kwamba kumwamini Mungu ni suala la ladha, kama kupenda kahawa kuliko chai. Lakini swali la Mungu ni swali kuhusu kilicho halisi, nalo linastahili kufikiriwa kwa uaminifu uleule tunaoutoa kwa jambo lingine lolote muhimu. Biblia yenyewe inasema kwamba ulimwengu haunyamazi kuhusu Muumba wake: "Mbingu zinasema tena na tena jinsi Mungu alivyo mtukufu" ([Zaburi 19:1](owb:PSA.19.2)), na "nguvu zake zisizo na mwisho na hali yake ya uungu" zimekuwa "wazi mbele ya macho, yakieleweka kupitia vitu alivyoviumba" ([Warumi 1:20](owb:ROM.1.20)).
+Watu wakati mwingine huzungumza kana kwamba kumwamini Mungu ni suala la ladha, kama kupenda kahawa kuliko chai. Lakini swali la Mungu ni swali kuhusu kilicho halisi, nalo linastahili kufikiriwa kwa uaminifu uleule tunaoutoa kwa jambo lingine lolote muhimu. Biblia yenyewe inasema kwamba ulimwengu haunyamazi kuhusu Muumba wake: "Mbingu zinasema tena na tena jinsi Mungu alivyo mtukufu" ([Zaburi 19:1](owb:PSA.19.1)), na "nguvu zake zisizo na mwisho na hali yake ya uungu" zimekuwa "wazi mbele ya macho, yakieleweka kupitia vitu alivyoviumba" ([Warumi 1:20](owb:ROM.1.20)).
 
 ## Kwa nini kuna kitu badala ya kutokuwa na kitu?
 

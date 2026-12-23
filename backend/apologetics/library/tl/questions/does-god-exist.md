@@ -3,7 +3,7 @@ title: May Diyos ba?
 summary: May simula ang sansinukob, sadyang inayos ito para sa buhay, at may mga isip dito na nakaaalam ng tama at mali. Ang pinakamahusay na paliwanag sa tatlong ito ay ang Diyos.
 category: god
 order: 10
-passages: ROM.1.20, PSA.19.2-5, ACT.17.24-28
+passages: ROM.1.20, PSA.19.1-4, ACT.17.24-28
 related: who-made-god, is-faith-blind, science-and-faith, good-without-god
 ---
 Naniniwala ang mga Kristiyano na may Diyos hindi bilang isang bulag na pagtalon sa dilim, kundi dahil may itinuturo ang mundo na lampas sa sarili nito.
@@ -17,7 +17,7 @@ Wala sa mga ito ang pumipilit sa sinuman na maniwala, pero kung pagsasamahin, gi
 
 <!-- essay -->
 
-Minsan ay nagsasalita ang mga tao na para bang ang paniniwala sa Diyos ay usapin lang ng panlasa, gaya ng pagpili ng kape kaysa tsaa. Pero ang tanong tungkol sa Diyos ay tanong tungkol sa kung ano ang totoo, at nararapat itong pag-isipan nang tapat gaya ng anumang bagay na mahalaga. Sinasabi mismo ng Bibliya na hindi tahimik ang mundo tungkol sa Lumikha nito: "Paulit-ulit na sinasabi ng kalangitan kung gaano kaluwalhati ang Diyos" ([Awit 19:1](owb:PSA.19.2)), at ang "walang hanggang kapangyarihan at pagka-Diyos" ng Diyos ay "kitang-kita at nauunawaan mula sa mga bagay na ginawa Niya" ([Mga Taga-Roma 1:20](owb:ROM.1.20)).
+Minsan ay nagsasalita ang mga tao na para bang ang paniniwala sa Diyos ay usapin lang ng panlasa, gaya ng pagpili ng kape kaysa tsaa. Pero ang tanong tungkol sa Diyos ay tanong tungkol sa kung ano ang totoo, at nararapat itong pag-isipan nang tapat gaya ng anumang bagay na mahalaga. Sinasabi mismo ng Bibliya na hindi tahimik ang mundo tungkol sa Lumikha nito: "Paulit-ulit na sinasabi ng kalangitan kung gaano kaluwalhati ang Diyos" ([Awit 19:1](owb:PSA.19.1)), at ang "walang hanggang kapangyarihan at pagka-Diyos" ng Diyos ay "kitang-kita at nauunawaan mula sa mga bagay na ginawa Niya" ([Mga Taga-Roma 1:20](owb:ROM.1.20)).
 
 ## Bakit may umiiral sa halip na wala?
 

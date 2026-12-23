@@ -3,7 +3,7 @@ title: Paano kung may buhay sa ibang planeta?
 summary: Hindi sinasabi ng Bibliya kung lumikha ang Diyos ng buhay sa ibang lugar. Kung ginawa Niya iyon, ipakikita nito ang Kaniyang pagkamalikhain, hindi nito pasisinungalingan na Siya ay totoo. Daan-daang taon nang pinag-uusapan ito ng mga Kristiyano nang walang takot.
 category: science
 order: 110
-passages: PSA.8.4-5, PSA.19.2, COL.1.16-17, COL.1.20
+passages: PSA.8.3-4, PSA.19.1, COL.1.16-17, COL.1.20
 related: fine-tuning, science-and-faith, can-science-explain-everything
 ---
 Iniisip ng ilan na malaking dagok sa Kristiyanismo kapag may natuklasang buhay mula sa ibang planeta. Totoo nga ba?
@@ -13,7 +13,7 @@ Iniisip ng ilan na malaking dagok sa Kristiyanismo kapag may natuklasang buhay m
 - **Hindi nakasalalay ang dangal ng tao sa pagiging nag-iisa.** Ang ating halaga ay nagmumula sa pagkalikha sa atin ayon sa larawan ng Diyos at sa pag-ibig Niya sa atin, hindi sa pagiging tanging nilalang sa sansinukob.
 - **Sa ngayon, walang ebidensya ng buhay mula sa ibang planeta,** at mukhang bihira ang mga kondisyong kailangan para sa buhay. Pero hindi kailangang matakot ng mga Kristiyano sa anumang maaari nating matuklasan.
 
-Gaya ng sinabi ng mang-aawit habang nakatingin sa mga bituin: "ano ang mga tao, upang isaisip Mo sila?" ([Awit 8:4](owb:PSA.8.4-5)). Ang sagot: isinasaisip sila ng Diyos.
+Gaya ng sinabi ng mang-aawit habang nakatingin sa mga bituin: "ano ang mga tao, upang isaisip Mo sila?" ([Awit 8:4](owb:PSA.8.3-4)). Ang sagot: isinasaisip sila ng Diyos.
 
 <!-- essay -->
 
@@ -29,7 +29,7 @@ Tahimik ang Bibliya rito. Nakatuon ito sa ugnayan ng Diyos at ng sangkatauhan at
 
 ## Liliit ba tayo dahil dito?
 
-Natatakot ang ilan na kung hindi tayo nag-iisa, hindi na tayo espesyal. Pero hindi kailanman ibinatay ng Bibliya ang dangal ng tao sa ating laki o sa pagiging natatangi natin sa kalawakan. Kahit sa sinaunang pananaw ng sansinukob na may di-mabilang na bituin, namangha ang mang-aawit na nagmamalasakit sa atin ang Diyos: "Kapag tumitingala ako sa Iyong kalangitan, na ginawa ng Iyong mga daliri, sa buwan at mga bituin na inilagay Mo sa kanilang kinalalagyan, ano ang mga tao, upang isaisip Mo sila, ang mga mortal lamang, upang kalingain Mo sila?" ([Awit 8:3-4](owb:PSA.8.4-5)). Ang ating halaga ay nagmumula sa pag-ibig ng Diyos, na hindi nababawasan kapag ibinabahagi sa iba.
+Natatakot ang ilan na kung hindi tayo nag-iisa, hindi na tayo espesyal. Pero hindi kailanman ibinatay ng Bibliya ang dangal ng tao sa ating laki o sa pagiging natatangi natin sa kalawakan. Kahit sa sinaunang pananaw ng sansinukob na may di-mabilang na bituin, namangha ang mang-aawit na nagmamalasakit sa atin ang Diyos: "Kapag tumitingala ako sa Iyong kalangitan, na ginawa ng Iyong mga daliri, sa buwan at mga bituin na inilagay Mo sa kanilang kinalalagyan, ano ang mga tao, upang isaisip Mo sila, ang mga mortal lamang, upang kalingain Mo sila?" ([Awit 8:3-4](owb:PSA.8.3-4)). Ang ating halaga ay nagmumula sa pag-ibig ng Diyos, na hindi nababawasan kapag ibinabahagi sa iba.
 
 ## Mahihirap na tanong
 
@@ -37,4 +37,4 @@ May mga Kristiyanong nagtatanong: magiging makasalanan din ba ang ibang mga nila
 
 ## Ang ebidensya sa ngayon
 
-Sa kasalukuyan, walang ebidensya ng buhay sa labas ng Mundo. Habang lalo nating nauunawaan ang mga kondisyong kailangan para sa masalimuot na buhay, lalo itong lumilitaw na bihira (tingnan ang [Sadya bang inayos ang sansinukob para sa buhay?](/questions/fine-tuning/)). Anuman ang dala ng hinaharap, "paulit-ulit na sinasabi ng kalangitan kung gaano kaluwalhati ang Diyos" ([Awit 19:1](owb:PSA.19.2)).
+Sa kasalukuyan, walang ebidensya ng buhay sa labas ng Mundo. Habang lalo nating nauunawaan ang mga kondisyong kailangan para sa masalimuot na buhay, lalo itong lumilitaw na bihira (tingnan ang [Sadya bang inayos ang sansinukob para sa buhay?](/questions/fine-tuning/)). Anuman ang dala ng hinaharap, "paulit-ulit na sinasabi ng kalangitan kung gaano kaluwalhati ang Diyos" ([Awit 19:1](owb:PSA.19.1)).

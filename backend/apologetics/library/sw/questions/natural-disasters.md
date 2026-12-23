@@ -3,7 +3,7 @@ title: Kwa nini Mungu anaruhusu majanga ya asili?
 summary: Matetemeko na dhoruba si adhabu zinazowalenga waathiriwa wake. Biblia inasema uumbaji wenyewe umevunjika na "unaugua", ukingoja kuwekwa huru. Nguvu zilezile ambazo wakati mwingine huharibu pia huwezesha uhai, na Mungu anaahidi kuufanya upya ulimwengu.
 category: suffering
 order: 60
-passages: ROM.8.20-22, LUK.13.4-5, PSA.46.2-4, REV.21.4
+passages: ROM.8.20-22, LUK.13.4-5, PSA.46.1-3, REV.21.4
 related: problem-of-evil, is-suffering-punishment, where-is-god-in-suffering, animal-suffering
 ---
 Uovu unaofanywa na watu unaweza kuelezwa, angalau kwa sehemu, kwa uhuru wa binadamu. Lakini vipi kuhusu tsunami, matetemeko ya ardhi na saratani?
@@ -13,7 +13,7 @@ Uovu unaofanywa na watu unaweza kuelezwa, angalau kwa sehemu, kwa uhuru wa binad
 - **Nguvu zilezile hutegemeza uhai.** Mwendo wa mabamba ya ardhi, unaosababisha matetemeko, huzungusha virutubisho na kuifanya sayari yetu ifae kuishi. Ulimwengu wenye sheria thabiti na za kawaida unaweza kuwa hatari pamoja na kuwa mwema.
 - **Mungu atafanya vitu vyote kuwa vipya.** Siku moja "Kifo hakitakuwapo tena, wala maombolezo, wala kilio, wala maumivu" ([Ufunuo 21:4](owb:REV.21.4)).
 
-Wakati huo huo, "Mungu ni kimbilio na nguvu yetu... hata dunia ikipinduka" ([Zaburi 46:1-2](owb:PSA.46.2-4)).
+Wakati huo huo, "Mungu ni kimbilio na nguvu yetu... hata dunia ikipinduka" ([Zaburi 46:1-2](owb:PSA.46.1-3)).
 
 <!-- essay -->
 
@@ -35,4 +35,4 @@ Baadhi ya wanafikra wanaonyesha kwamba ulimwengu ambamo viumbe huru wanaweza kut
 
 Biblia haitupi maelezo kamili ya kila janga. Inatupa kitu kingine. Inatuonyesha Mungu akiingia katika ulimwengu uliovunjika ndani ya Yesu, akiteseka pamoja nasi na kwa ajili yetu. Inaahidi kwamba ulimwengu utafanywa upya, bila kifo wala machozi tena ([Ufunuo 21:4](owb:REV.21.4)). Na inawaita watu wa Mungu kuyakabili majanga kwa huruma na msaada wa vitendo, kama Wakristo walivyofanya katika historia.
 
-Mpaka wakati huo, tunaweza kusema pamoja na mtunga zaburi: "Mungu ni kimbilio na nguvu yetu, msaada ulio karibu sana wakati wa shida. Kwa hiyo hatutaogopa, hata dunia ikipinduka na milima ikiporomoka kuingia vilindini mwa bahari" ([Zaburi 46:1-2](owb:PSA.46.2-4)). (Tazama pia [Ikiwa Mungu ni mwema, kwa nini kuna uovu na mateso?](/questions/problem-of-evil/).)
+Mpaka wakati huo, tunaweza kusema pamoja na mtunga zaburi: "Mungu ni kimbilio na nguvu yetu, msaada ulio karibu sana wakati wa shida. Kwa hiyo hatutaogopa, hata dunia ikipinduka na milima ikiporomoka kuingia vilindini mwa bahari" ([Zaburi 46:1-2](owb:PSA.46.1-3)). (Tazama pia [Ikiwa Mungu ni mwema, kwa nini kuna uovu na mateso?](/questions/problem-of-evil/).)

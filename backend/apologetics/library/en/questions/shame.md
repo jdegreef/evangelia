@@ -3,7 +3,7 @@ title: Can God love me after what I've done?
 summary: Shame tells us we are too dirty or broken to be loved. The gospel says God knows the worst about us and loves us still. Jesus bore our shame on the cross, and everyone who comes to him is welcomed like a lost child coming home.
 category: suffering
 order: 130
-passages: LUK.15.21-24, ISA.1.18, ROM.8.1, HEB.12.2, 1TI.1.15, PSA.34.19
+passages: LUK.15.21-24, ISA.1.18, ROM.8.1, HEB.12.2, 1TI.1.15, PSA.34.18
 related: forgiveness, assurance, what-is-sin, good-enough
 ---
 Some people carry a secret weight: something they did, or something done to them, that makes them feel worthless or unlovable. Can God really love someone like me?
@@ -12,7 +12,7 @@ Some people carry a secret weight: something they did, or something done to them
 - **Jesus carried shame for us.** "He endured a cross and counted its shame as nothing" ([Hebrews 12:2](owb:HEB.12.2)).
 - **No condemnation.** "Those who are in Christ Jesus now face no sentence of condemnation" ([Romans 8:1](owb:ROM.8.1)).
 - **You are not too far gone.** Paul, who had persecuted Christians, wrote: "Christ Jesus came into the world to save sinners, and I am the worst of them" ([1 Timothy 1:15](owb:1TI.1.15)).
-- **God is close to the broken.** "The LORD stays close to those whose hearts are broken" ([Psalm 34:18](owb:PSA.34.19)).
+- **God is close to the broken.** "The LORD stays close to those whose hearts are broken" ([Psalm 34:18](owb:PSA.34.18)).
 
 <!-- essay -->
 
@@ -30,7 +30,7 @@ Crucifixion was designed to shame. Victims were stripped and displayed in public
 
 ## When shame comes from what others did
 
-Not all shame comes from our own wrongdoing. Many people carry shame from abuse, rejection or humiliation that was done to them. If that is you, hear this clearly: what was done to you was not your fault, and God does not see you as dirty. Jesus touched lepers, welcomed outcasts and defended women whom others despised. "The LORD stays close to those whose hearts are broken, and rescues those whose spirits are crushed" ([Psalm 34:18](owb:PSA.34.19)). If you have been abused, please speak to someone you trust and, where needed, seek professional help and protection.
+Not all shame comes from our own wrongdoing. Many people carry shame from abuse, rejection or humiliation that was done to them. If that is you, hear this clearly: what was done to you was not your fault, and God does not see you as dirty. Jesus touched lepers, welcomed outcasts and defended women whom others despised. "The LORD stays close to those whose hearts are broken, and rescues those whose spirits are crushed" ([Psalm 34:18](owb:PSA.34.18)). If you have been abused, please speak to someone you trust and, where needed, seek professional help and protection.
 
 ## Nothing is beyond his reach
 

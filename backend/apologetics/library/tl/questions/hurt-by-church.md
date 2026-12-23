@@ -3,7 +3,7 @@ title: Paano kung nasaktan ako ng iglesya?
 summary: Totoo ang sugat na dulot ng iglesya, at minsan ay napakabigat. Hindi kumakampi ang Diyos sa mga umaabuso: pinakamatitinding salita ni Jesus ang para sa mga lider ng relihiyong dumudurog sa tao. Mahalaga sa Kaniya ang sakit mo. Matagal ang paghilom, at iba si Jesus sa mga nanakit sa iyo.
 category: suffering
 order: 170
-passages: MAT.23.4, EZK.34.4, MAT.18.6, 1PE.5.2-3, MAT.12.20, PSA.34.19
+passages: MAT.23.4, EZK.34.4, MAT.18.6, 1PE.5.2-3, MAT.12.20, PSA.34.18
 related: christian-hypocrites, why-church, forgiveness, shame
 ---
 May mga taong ang pinakamalalalim na sugat ay nagmula sa isang simbahan: malupit na paghuhusga, manipulasyon, pagtataksil, o pang-aabuso pa nga. Puwede pa ba silang magtiwala sa Diyos?
@@ -34,7 +34,7 @@ Kung inabuso ka, mali ang nangyari at hindi mo iyon kasalanan. Krimen ang pang-a
 
 ## Iba si Jesus sa mga nanakit sa iyo
 
-Puwedeng matagal bago mo maihiwalay si Jesus sa mga taong nag-abuso sa Kaniyang pangalan. Huwag kang magmadali. Basahin ang mga Ebanghelyo at pansinin kung paano tratuhin ni Jesus ang mga sugatan: nang magiliw, matiyaga, at may paggalang. "Hindi Niya puputulin ang tambong nabaluktot o papatayin ang mitsang aandap-andap" ([Mateo 12:20](owb:MAT.12.20)). "Nananatiling malapit ang PANGINOON sa mga taong wasak ang puso" ([Awit 34:18](owb:PSA.34.19)).
+Puwedeng matagal bago mo maihiwalay si Jesus sa mga taong nag-abuso sa Kaniyang pangalan. Huwag kang magmadali. Basahin ang mga Ebanghelyo at pansinin kung paano tratuhin ni Jesus ang mga sugatan: nang magiliw, matiyaga, at may paggalang. "Hindi Niya puputulin ang tambong nabaluktot o papatayin ang mitsang aandap-andap" ([Mateo 12:20](owb:MAT.12.20)). "Nananatiling malapit ang PANGINOON sa mga taong wasak ang puso" ([Awit 34:18](owb:PSA.34.18)).
 
 ## Paghahanap ng ligtas na iglesya
 

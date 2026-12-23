@@ -3,7 +3,7 @@ title: Isn't believing in God like believing in fairies?
 summary: Fairies would be one more thing inside the universe, and there is no evidence for them. God is the explanation for why there is a universe at all, and Christianity rests on public events in history.
 category: god
 order: 110
-passages: GEN.1.1, ROM.1.20, PSA.19.2, 1CO.15.6, ACT.26.26
+passages: GEN.1.1, ROM.1.20, PSA.19.1, 1CO.15.6, ACT.26.26
 related: does-god-exist, what-caused-the-universe, is-faith-blind, did-jesus-rise
 ---
 Some sceptics say: "You don't believe in Zeus, Thor or the Flying Spaghetti Monster. I just go one god further." But God is not that kind of thing.
@@ -26,7 +26,7 @@ The God of the Bible is not the biggest thing in the universe. He is the reason 
 
 ## Reasons, not wishes
 
-We have no reason to think fairies exist, and good reasons to think they don't: no traces, no need for them in any explanation. God is different. Thoughtful people have offered serious reasons for believing in him for thousands of years: the universe had a beginning and needs a cause ([What caused the universe?](/questions/what-caused-the-universe/)); its physical constants are finely balanced for life; objective moral values seem to require a moral lawgiver; and the human mind can understand a rational universe. "The heavens tell over and over how glorious God is" ([Psalm 19:1](owb:PSA.19.2)). You may find these arguments more or less convincing, but they are arguments, and many of the greatest philosophers and scientists in history have found them persuasive. No one has ever argued that way for the tooth fairy.
+We have no reason to think fairies exist, and good reasons to think they don't: no traces, no need for them in any explanation. God is different. Thoughtful people have offered serious reasons for believing in him for thousands of years: the universe had a beginning and needs a cause ([What caused the universe?](/questions/what-caused-the-universe/)); its physical constants are finely balanced for life; objective moral values seem to require a moral lawgiver; and the human mind can understand a rational universe. "The heavens tell over and over how glorious God is" ([Psalm 19:1](owb:PSA.19.1)). You may find these arguments more or less convincing, but they are arguments, and many of the greatest philosophers and scientists in history have found them persuasive. No one has ever argued that way for the tooth fairy.
 
 ## A faith tied to history
 

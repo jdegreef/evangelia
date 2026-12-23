@@ -47,4 +47,4 @@ Maombi si hasa mbinu ya kupata vitu. Ni kuzungumza na Mungu, kumkabidhi mahitaji
 
 ## Endelea kuomba
 
-Ikiwa umechoka kuomba, mwambie Mungu hivyo. Zaburi zimejaa malalamiko ya kweli. "BWANA hukaa karibu na wale ambao mioyo yao imevunjika" ([Zaburi 34:18](owb:PSA.34.19)). Endelea kuja kwake, hata na kukata tamaa kwako. Anasikiliza.
+Ikiwa umechoka kuomba, mwambie Mungu hivyo. Zaburi zimejaa malalamiko ya kweli. "BWANA hukaa karibu na wale ambao mioyo yao imevunjika" ([Zaburi 34:18](owb:PSA.34.18)). Endelea kuja kwake, hata na kukata tamaa kwako. Anasikiliza.

@@ -3,7 +3,7 @@ title: Como posso confiar em Deus quando estou ansioso?
 summary: Jesus entende as nossas preocupações e nos convida a levá-las a ele. Ele nos lembra que o nosso Pai sabe e cuida de nós. Confiar em Deus não é nunca sentir ansiedade; é levar cada preocupação a ele, um dia de cada vez. A ajuda prática e médica pode fazer parte de como Deus ajuda.
 category: suffering
 order: 150
-passages: MAT.6.25-27, MAT.6.34, PHP.4.6-7, 1PE.5.7, PSA.62.9, JHN.16.33
+passages: MAT.6.25-27, MAT.6.34, PHP.4.6-7, 1PE.5.7, PSA.62.8, JHN.16.33
 related: depression, why-pray, where-is-god-in-suffering, doubt
 ---
 Preocupação com dinheiro, saúde, família, o futuro: a ansiedade é uma das lutas mais comuns do nosso tempo. O que a fé tem a dizer?
@@ -26,7 +26,7 @@ Jesus não está dizendo que as nossas necessidades não importam. Está dizendo
 
 ## Leve tudo a ele
 
-Pedro escreveu: "Façam isso lançando sobre Ele todas as suas preocupações, porque vocês são importantes para Ele" ([1 Pedro 5:7](owb:1PE.5.7)). A imagem é a de lançar uma carga pesada sobre alguém mais forte. Os Salmos dizem o mesmo: "Povo, apoiem-se Nele em todas as épocas; despejem diante Dele tudo o que há no coração. Deus é o nosso abrigo" ([Salmo 62:8](owb:PSA.62.9)).
+Pedro escreveu: "Façam isso lançando sobre Ele todas as suas preocupações, porque vocês são importantes para Ele" ([1 Pedro 5:7](owb:1PE.5.7)). A imagem é a de lançar uma carga pesada sobre alguém mais forte. Os Salmos dizem o mesmo: "Povo, apoiem-se Nele em todas as épocas; despejem diante Dele tudo o que há no coração. Deus é o nosso abrigo" ([Salmo 62:8](owb:PSA.62.8)).
 
 Paulo dá um caminho prático: "Não se preocupem com nada. Em vez disso, em todas as situações, apresentem a Deus os pedidos de vocês por meio de oração e súplica, com ação de graças. E a paz de Deus, que está além de toda a nossa compreensão, montará guarda sobre os corações e as mentes de vocês em Cristo Jesus" ([Filipenses 4:6-7](owb:PHP.4.6-7)). Diga qual é a preocupação específica. Peça ajuda a Deus. Agradeça pelo que ele já fez. Depois deixe que a paz dele monte guarda.
 

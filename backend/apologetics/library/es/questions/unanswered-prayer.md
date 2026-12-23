@@ -47,4 +47,4 @@ La oración no es principalmente una técnica para conseguir cosas. Es hablar co
 
 ## Sigue orando
 
-Si estás cansado de orar, díselo a Dios. Los Salmos están llenos de quejas sinceras. «El SEÑOR se mantiene cerca de los que tienen el corazón roto» ([Salmo 34:18](owb:PSA.34.19)). Sigue acudiendo a Él, aun con tu desilusión. Él está escuchando.
+Si estás cansado de orar, díselo a Dios. Los Salmos están llenos de quejas sinceras. «El SEÑOR se mantiene cerca de los que tienen el corazón roto» ([Salmo 34:18](owb:PSA.34.18)). Sigue acudiendo a Él, aun con tu desilusión. Él está escuchando.

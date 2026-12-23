@@ -3,7 +3,7 @@ title: Je, sayansi inaweza kueleza kila kitu?
 summary: Sayansi ni chombo bora cha kuchunguza ulimwengu wa vitu, lakini haiwezi kujibu kila swali. Haiwezi kutuambia kwa nini kuna ulimwengu, lipi ni jema na lipi ni baya, au maisha ni ya nini. Dai kwamba sayansi peke yake ndiyo huleta maarifa si dai la kisayansi lenyewe.
 category: science
 order: 100
-passages: PSA.8.4-5, ROM.1.20, HEB.11.3, 1CO.13.12
+passages: PSA.8.3-4, ROM.1.20, HEB.11.3, 1CO.13.12
 related: science-and-faith, god-of-the-gaps, soul, meaning-of-life
 ---
 Sayansi imebadilisha maisha yetu, nao Wakristo wanaikaribisha. Lakini je, inaweza kujibu kila swali?
@@ -13,7 +13,7 @@ Sayansi imebadilisha maisha yetu, nao Wakristo wanaikaribisha. Lakini je, inawez
 - **"Sayansi peke yake ndiyo huleta maarifa" hujipinga lenyewe.** Dai hilo haliwezi kuthibitishwa na jaribio lolote. Ni imani ya kifalsafa.
 - **Tunajua mambo mengi bila sayansi:** kwamba ukatili ni mbaya, kwamba watu tunaowapenda ni halisi, kilichotokea jana.
 
-Akitazama nyota, mtunga zaburi aliuliza, "wanadamu ni nini, hata uwakumbuke?" ([Zaburi 8:4](owb:PSA.8.4-5)). Hilo ni swali ambalo sayansi inaweza kulitolea mwanga, lakini si kulijibu.
+Akitazama nyota, mtunga zaburi aliuliza, "wanadamu ni nini, hata uwakumbuke?" ([Zaburi 8:4](owb:PSA.8.3-4)). Hilo ni swali ambalo sayansi inaweza kulitolea mwanga, lakini si kulijibu.
 
 <!-- essay -->
 
@@ -44,4 +44,4 @@ Tunategemea kila wakati maarifa yasiyotokana na majaribio. Historia hutegemea us
 
 ## Imani inaingia wapi
 
-Imani ya Kikristo haishindani na sayansi; inajibu maswali tofauti. Sayansi inaweza kutuambia umri wa nyota. Mtunga zaburi, akizitazama, aliuliza jambo la ndani zaidi: "Ninapozitazama mbingu zako, zilizofanywa na vidole vyako, mwezi na nyota ulizozikaza mahali pake, wanadamu ni nini, hata uwakumbuke?" ([Zaburi 8:3-4](owb:PSA.8.4-5)). Jibu la Biblia ni kwamba tunajulikana na kupendwa na Muumba wetu. Sasa tunaona kwa sehemu tu, lakini siku moja "tutaona ana kwa ana" ([1 Wakorintho 13:12](owb:1CO.13.12)).
+Imani ya Kikristo haishindani na sayansi; inajibu maswali tofauti. Sayansi inaweza kutuambia umri wa nyota. Mtunga zaburi, akizitazama, aliuliza jambo la ndani zaidi: "Ninapozitazama mbingu zako, zilizofanywa na vidole vyako, mwezi na nyota ulizozikaza mahali pake, wanadamu ni nini, hata uwakumbuke?" ([Zaburi 8:3-4](owb:PSA.8.3-4)). Jibu la Biblia ni kwamba tunajulikana na kupendwa na Muumba wetu. Sasa tunaona kwa sehemu tu, lakini siku moja "tutaona ana kwa ana" ([1 Wakorintho 13:12](owb:1CO.13.12)).

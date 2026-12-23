@@ -2,7 +2,7 @@
 title: Y a-t-il un Dieu ?
 summary: L’existence de l’univers, son aptitude à accueillir la vie et notre connaissance du bien et du mal désignent toutes un Créateur.
 order: 2
-passages: ROM.1.20, PSA.19.2-5
+passages: ROM.1.20, PSA.19.1-4
 related: does-god-exist, who-made-god, science-and-faith, good-without-god
 ---
 Avant de parler de Jésus, il faut se demander s’il y a seulement un Dieu. Voici trois indices que beaucoup ont trouvés convaincants. Aucun n’est une démonstration mathématique, mais ensemble ils forment un dossier solide.

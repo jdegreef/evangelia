@@ -3,7 +3,7 @@ title: Sadya bang inayos ang sansinukob para sa buhay?
 summary: Maraming pisikal na konstante ang nasa napakakitid na saklaw na nagpapahintulot sa buhay. Mukhang lubhang malabo na nagkataon lang ito, at may sarili ring mga tanong ang "multiverse." Makatwirang paliwanag ang isang Taga-disenyo.
 category: science
 order: 40
-passages: ISA.45.18, PSA.19.2, PSA.104.24, COL.1.16-17
+passages: ISA.45.18, PSA.19.1, PSA.104.24, COL.1.16-17
 related: what-caused-the-universe, does-god-exist, science-and-faith, god-of-the-gaps
 ---
 Natuklasan ng mga pisiko na ang mga pangunahing numero ng kalikasan, gaya ng lakas ng grabidad, ng cosmological constant at ng proporsiyon ng masa ng mga partikulo, ay nakabalanse na parang nasa talim ng kutsilyo. Kung bahagya lang silang naiba, walang mga bituin, walang kimika, at walang buhay.
@@ -43,6 +43,6 @@ Pinagtatalunan ng mga siyentipiko ang eksaktong mga numero, pero malawak na tina
 
 ## Disenyo
 
-Ang pinakasimpleng paliwanag ay ginawa ang sansinukob ng isang isip na naglayon ng buhay. Iyan ang itinuturo ng Bibliya. "Paulit-ulit na sinasabi ng kalangitan kung gaano kaluwalhati ang Diyos" ([Awit 19:1](owb:PSA.19.2)). Ang Diyos ang "hinubog ito upang tirhan ng mga tao" ([Isaias 45:18](owb:ISA.45.18)). Sinabi ni Pablo tungkol kay Cristo, "sa Kaniya nilikha ang lahat ng nasa langit at nasa lupa ... at sa Kaniya ay nananatiling buo ang lahat ng bagay" ([Mga Taga-Colosas 1:16-17](owb:COL.1.16-17)).
+Ang pinakasimpleng paliwanag ay ginawa ang sansinukob ng isang isip na naglayon ng buhay. Iyan ang itinuturo ng Bibliya. "Paulit-ulit na sinasabi ng kalangitan kung gaano kaluwalhati ang Diyos" ([Awit 19:1](owb:PSA.19.1)). Ang Diyos ang "hinubog ito upang tirhan ng mga tao" ([Isaias 45:18](owb:ISA.45.18)). Sinabi ni Pablo tungkol kay Cristo, "sa Kaniya nilikha ang lahat ng nasa langit at nasa lupa ... at sa Kaniya ay nananatiling buo ang lahat ng bagay" ([Mga Taga-Colosas 1:16-17](owb:COL.1.16-17)).
 
 Hindi napapatunayan ng maingat na pagkakaayos nang mag-isa ang Diyos ng Bibliya. Pero kasama ng simula ng sansinukob at ng iba pang ebidensya, matibay itong palatandaang tumuturo sa isang Manlilikha (tingnan ang [Ano ang pinagmulan ng sansinukob?](/questions/what-caused-the-universe/)). Hindi ito isang "puwang" sa kaalaman kundi isang tuklas ng makabagong pisika (tingnan ang [Hindi ba't "Diyos ng mga puwang" lang ang Diyos?](/questions/god-of-the-gaps/)).

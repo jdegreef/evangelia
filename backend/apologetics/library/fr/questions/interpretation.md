@@ -3,7 +3,7 @@ title: La Bible n’est-elle pas ouverte à toutes les interprétations ?
 summary: Certains passages sont difficiles, et les chrétiens divergent sur des détails. Mais le message principal de la Bible est clair, et elle peut être lue de manière responsable, comme tout texte. Ses enseignements centraux sont tenus par les chrétiens de partout depuis deux mille ans.
 category: bible
 order: 150
-passages: 2PE.3.15-16, DEU.29.28, ACT.17.11, EPH.4.4-6
+passages: 2PE.3.15-16, DEU.29.29, ACT.17.11, EPH.4.4-6
 related: how-to-read-the-bible, denominations, bible-contradictions, bible-translations
 ---
 « Ça, c’est ton interprétation. » C’est une réponse fréquente quand des chrétiens citent la Bible. Est-elle juste ?
@@ -11,7 +11,7 @@ related: how-to-read-the-bible, denominations, bible-contradictions, bible-trans
 - **Tout texte doit être interprété,** d’un article de journal à un contrat. Cela ne veut pas dire que toutes les interprétations se valent. On peut se demander ce que l’auteur voulait dire, dans son contexte.
 - **La Bible reconnaît que certaines parties sont difficiles.** Pierre dit que les lettres de Paul contiennent « des passages difficiles à comprendre », que certains « déforment » ([2 Pierre 3.16](owb:2PE.3.15-16)). On ne peut déformer que ce qui a un vrai sens.
 - **Le message principal est clair.** Dieu nous a créés, nous nous sommes détournés de lui, Jésus est mort et ressuscité pour nous sauver, et nous sommes appelés à lui faire confiance et à le suivre. Les chrétiens de toutes traditions et de tous les siècles se sont accordés sur ce cœur.
-- **Certaines choses ne sont pas révélées.** « Les choses cachées appartiennent au SEIGNEUR notre Dieu, mais ce qui a été révélé nous appartient » ([Deutéronome 29.28](owb:DEU.29.28)). L’humilité sur ce qui est obscur aide à tenir fermement ce qui est clair.
+- **Certaines choses ne sont pas révélées.** « Les choses cachées appartiennent au SEIGNEUR notre Dieu, mais ce qui a été révélé nous appartient » ([Deutéronome 29.29](owb:DEU.29.29)). L’humilité sur ce qui est obscur aide à tenir fermement ce qui est clair.
 
 <!-- essay -->
 
@@ -35,7 +35,7 @@ Les chrétiens divergent sur certains points : la manière de baptiser, la direc
 
 ## Le clair et l’obscur
 
-Tous les versets ne sont pas aussi clairs, et toutes les questions ne trouvent pas de réponse. « Les choses cachées appartiennent au SEIGNEUR notre Dieu, mais ce qui a été révélé nous appartient, à nous et à nos enfants, pour toujours » ([Deutéronome 29.28](owb:DEU.29.28)). Un lecteur sage tient fermement à ce qui est clair et humblement à ce qui ne l’est pas.
+Tous les versets ne sont pas aussi clairs, et toutes les questions ne trouvent pas de réponse. « Les choses cachées appartiennent au SEIGNEUR notre Dieu, mais ce qui a été révélé nous appartient, à nous et à nos enfants, pour toujours » ([Deutéronome 29.29](owb:DEU.29.29)). Un lecteur sage tient fermement à ce qui est clair et humblement à ce qui ne l’est pas.
 
 ## La vraie question
 

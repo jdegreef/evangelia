@@ -3,7 +3,7 @@ title: L’Église ne s’est-elle pas toujours opposée à la science ?
 summary: Non. La plupart des historiens rejettent aujourd’hui le récit d’une « guerre entre science et religion ». Beaucoup de fondateurs de la science moderne étaient des chrétiens fervents, et la foi en un Créateur rationnel a aidé la science à naître. L’affaire Galilée est réelle, mais pas typique.
 category: science
 order: 80
-passages: PSA.111.2, PSA.19.2, PRO.25.2, ROM.1.20
+passages: PSA.111.2, PSA.19.1, PRO.25.2, ROM.1.20
 related: science-and-faith, god-of-the-gaps, evolution, christian-hypocrites
 ---
 Le récit populaire dit que la religion a toujours freiné la science. Les historiens des sciences racontent autre chose.
@@ -19,7 +19,7 @@ Le récit populaire dit que la religion a toujours freiné la science. Les histo
 
 ## Pourquoi la science est née là où elle est née
 
-Bien des civilisations ont fait de grands progrès en mathématiques, en astronomie et en médecine. Mais la science expérimentale moderne est apparue en Europe aux XVIe et XVIIe siècles. Beaucoup d’historiens relient cela à une vision chrétienne du monde. Si le monde a été fait par un Dieu rationnel, il est ordonné et compréhensible. S’il a été fait librement, et non par nécessité, il faut aller l’observer, et pas seulement raisonner sur ce qu’il doit être. Et si les humains sont faits à l’image de Dieu, notre esprit peut comprendre son œuvre. « Les cieux redisent sans cesse combien Dieu est glorieux » ([Psaume 19.2](owb:PSA.19.2)).
+Bien des civilisations ont fait de grands progrès en mathématiques, en astronomie et en médecine. Mais la science expérimentale moderne est apparue en Europe aux XVIe et XVIIe siècles. Beaucoup d’historiens relient cela à une vision chrétienne du monde. Si le monde a été fait par un Dieu rationnel, il est ordonné et compréhensible. S’il a été fait librement, et non par nécessité, il faut aller l’observer, et pas seulement raisonner sur ce qu’il doit être. Et si les humains sont faits à l’image de Dieu, notre esprit peut comprendre son œuvre. « Les cieux redisent sans cesse combien Dieu est glorieux » ([Psaume 19.1](owb:PSA.19.1)).
 
 Les universités où la science s’est développée ont été fondées par l’Église. Beaucoup des premiers savants étaient prêtres ou laïcs fervents, et voyaient leur travail comme une forme d’adoration.
 

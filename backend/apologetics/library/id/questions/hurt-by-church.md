@@ -3,7 +3,7 @@ title: Bagaimana jika saya pernah disakiti oleh gereja?
 summary: Luka karena gereja itu nyata, dan kadang sangat serius. Allah tidak memihak mereka yang menyalahgunakan kuasa: Yesus menyimpan kata-kata-Nya yang paling keras untuk pemimpin agama yang menindas orang. Luka Anda penting bagi-Nya, dan Yesus tidak sama dengan mereka yang menyakiti Anda.
 category: suffering
 order: 170
-passages: MAT.23.4, EZK.34.4, MAT.18.6, 1PE.5.2-3, MAT.12.20, PSA.34.19
+passages: MAT.23.4, EZK.34.4, MAT.18.6, 1PE.5.2-3, MAT.12.20, PSA.34.18
 related: christian-hypocrites, why-church, forgiveness, shame
 ---
 Sebagian orang mendapat luka terdalam mereka dari gereja: penghakiman yang kasar, manipulasi, pengkhianatan, bahkan pelecehan. Masihkah mereka dapat memercayai Allah?
@@ -34,7 +34,7 @@ Jika Anda pernah dilecehkan, apa yang terjadi itu salah dan bukan kesalahan Anda
 
 ## Yesus tidak sama dengan mereka yang menyakiti Anda
 
-Mungkin butuh waktu lama untuk memisahkan Yesus dari orang-orang yang menyalahgunakan nama-Nya. Ambillah waktu itu. Bacalah Injil dan perhatikan bagaimana Yesus memperlakukan orang-orang yang terluka: dengan lembut, sabar dan penuh hormat. "Buluh yang terkulai tidak akan dia patahkan, dan sumbu yang hampir padam tidak akan dia matikan" ([Matius 12:20](owb:MAT.12.20)). "TUHAN tetap dekat dengan orang-orang yang hatinya hancur" ([Mazmur 34:18](owb:PSA.34.19)).
+Mungkin butuh waktu lama untuk memisahkan Yesus dari orang-orang yang menyalahgunakan nama-Nya. Ambillah waktu itu. Bacalah Injil dan perhatikan bagaimana Yesus memperlakukan orang-orang yang terluka: dengan lembut, sabar dan penuh hormat. "Buluh yang terkulai tidak akan dia patahkan, dan sumbu yang hampir padam tidak akan dia matikan" ([Matius 12:20](owb:MAT.12.20)). "TUHAN tetap dekat dengan orang-orang yang hatinya hancur" ([Mazmur 34:18](owb:PSA.34.18)).
 
 ## Menemukan gereja yang aman
 

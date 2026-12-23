@@ -3,7 +3,7 @@ title: Ano ang sinasabi ng Diyos sa mga nalulungkot at nag-iisa?
 summary: Nilikha tayo ng Diyos para sa relasyon, at alam Niya ang sakit ng pag-iisa. Si Jesus mismo ay iniwan ng Kaniyang mga kaibigan. Nangangako ang Diyos na hindi Niya iiwan ang Kaniyang bayan, tinatawag Niya tayong mga kaibigan, at binibigyan Niya ng pamilya ang nag-iisa: ang iglesya.
 category: suffering
 order: 160
-passages: GEN.2.18, PSA.25.16, PSA.68.7, HEB.13.5, JHN.15.15, 2TI.4.16-17
+passages: GEN.2.18, PSA.25.16, PSA.68.6, HEB.13.5, JHN.15.15, 2TI.4.16-17
 related: why-church, depression, grief, meaning-of-life
 ---
 Laganap ang kalungkutan ng pag-iisa ngayon, kahit sa mga taong napaliligiran ng iba online. Anong pag-asa ang iniaalok ng pananampalataya?
@@ -12,7 +12,7 @@ Laganap ang kalungkutan ng pag-iisa ngayon, kahit sa mga taong napaliligiran ng 
 - **Masasabi mo ito sa Kaniya nang tapat.** "Humarap Ka sa akin at kahabagan Mo ako, sapagkat ako'y nalulungkot sa pag-iisa at nasa kahirapan" ([Awit 25:16](owb:PSA.25.16)).
 - **Hindi ka Niya iiwan kailanman.** "Hinding-hindi kita bibitawan, at hinding-hindi kita pababayaan kailanman" ([Mga Hebreo 13:5](owb:HEB.13.5)).
 - **Tinatawag kang kaibigan ni Jesus.** "Tinawag ko kayong mga kaibigan" ([Juan 15:15](owb:JHN.15.15)).
-- **Binibigyan ng Diyos ng tahanan ang nag-iisa.** "Binibigyan ng Diyos ang malulungkot ng tahanang matitirhan" ([Awit 68:6](owb:PSA.68.7)), at ang iglesya ang dapat maging pamilyang iyon.
+- **Binibigyan ng Diyos ng tahanan ang nag-iisa.** "Binibigyan ng Diyos ang malulungkot ng tahanang matitirhan" ([Awit 68:6](owb:PSA.68.6)), at ang iglesya ang dapat maging pamilyang iyon.
 
 <!-- essay -->
 
@@ -36,7 +36,7 @@ Alam ni Jesus kung ano ang pakiramdam ng iniwan. At iniaalok Niya ang pakikipagk
 
 ## Isang pamilya para sa nag-iisa
 
-Ang sagot ng Diyos sa pag-iisa ay hindi lamang ang Kaniyang sarili, kundi pati ang Kaniyang bayan. "Binibigyan ng Diyos ang malulungkot ng tahanang matitirhan" ([Awit 68:6](owb:PSA.68.7)). Ang iglesya ay dapat maging isang pamilya kung saan nakasusumpong ng pagiging kabilang ang mga balo, mga walang asawa, mga dayuhan at mga itinuturing na tagalabas (tingnan ang [Bakit kailangang magsimba?](/questions/why-church/)). Hindi laging naisasabuhay ito ng mga iglesya, pero marami ang nakagagawa nito.
+Ang sagot ng Diyos sa pag-iisa ay hindi lamang ang Kaniyang sarili, kundi pati ang Kaniyang bayan. "Binibigyan ng Diyos ang malulungkot ng tahanang matitirhan" ([Awit 68:6](owb:PSA.68.6)). Ang iglesya ay dapat maging isang pamilya kung saan nakasusumpong ng pagiging kabilang ang mga balo, mga walang asawa, mga dayuhan at mga itinuturing na tagalabas (tingnan ang [Bakit kailangang magsimba?](/questions/why-church/)). Hindi laging naisasabuhay ito ng mga iglesya, pero marami ang nakagagawa nito.
 
 ## Maliliit na hakbang
 

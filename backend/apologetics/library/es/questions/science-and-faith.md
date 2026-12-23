@@ -3,7 +3,7 @@ title: ¿No ha refutado la ciencia a Dios?
 summary: La ciencia explica cómo funciona la naturaleza; no puede decirnos por qué existe la naturaleza. Muchos fundadores de la ciencia moderna eran cristianos, y muchos científicos creen hoy.
 category: science
 order: 10
-passages: GEN.1.1, PSA.19.2-5, PSA.104.24, ROM.1.20
+passages: GEN.1.1, PSA.19.1-4, PSA.104.24, ROM.1.20
 related: does-god-exist, genesis-and-science, miracles, who-made-god
 ---
 No. La ciencia y la fe cristiana responden a distintos tipos de preguntas, y tienen una larga historia de amistad.

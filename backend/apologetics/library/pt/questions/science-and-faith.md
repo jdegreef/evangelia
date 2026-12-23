@@ -3,7 +3,7 @@ title: A ciência não refutou Deus?
 summary: A ciência explica como a natureza funciona; não pode nos dizer por que existe uma natureza. Muitos dos fundadores da ciência moderna eram cristãos, e muitos cientistas creem hoje.
 category: science
 order: 10
-passages: GEN.1.1, PSA.19.2-5, PSA.104.24, ROM.1.20
+passages: GEN.1.1, PSA.19.1-4, PSA.104.24, ROM.1.20
 related: does-god-exist, genesis-and-science, miracles, who-made-god
 ---
 Não. A ciência e a fé cristã respondem a tipos diferentes de perguntas, e têm uma longa e amigável história juntas.

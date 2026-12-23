@@ -3,7 +3,7 @@ title: Bagaimana saya bisa percaya kepada Allah saat saya cemas?
 summary: Yesus memahami kekhawatiran kita dan mengundang kita membawanya kepada-Nya. Bapa kita tahu dan peduli. Percaya kepada Allah tidak berarti tidak pernah cemas; artinya membawa setiap kekhawatiran kepada-Nya, hari demi hari. Bantuan praktis dan medis bisa menjadi bagian dari pertolongan Allah.
 category: suffering
 order: 150
-passages: MAT.6.25-27, MAT.6.34, PHP.4.6-7, 1PE.5.7, PSA.62.9, JHN.16.33
+passages: MAT.6.25-27, MAT.6.34, PHP.4.6-7, 1PE.5.7, PSA.62.8, JHN.16.33
 related: depression, why-pray, where-is-god-in-suffering, doubt
 ---
 Khawatir tentang uang, kesehatan, keluarga, masa depan: kecemasan adalah salah satu pergumulan yang paling umum pada zaman kita. Apa kata iman tentang hal ini?
@@ -26,7 +26,7 @@ Yesus tidak mengatakan bahwa kebutuhan kita tidak penting. Ia mengatakan bahwa k
 
 ## Bawalah kepada-Nya
 
-Petrus menulis: "Serahkanlah segala kekhawatiran kalian kepada-nya, sebab dia peduli akan kalian" ([1 Petrus 5:7](owb:1PE.5.7)). Gambarannya adalah melemparkan beban yang berat kepada seseorang yang lebih kuat. Mazmur mengatakan hal yang sama: "Hai umat, andalkanlah dia setiap waktu; curahkanlah isi hati kalian di hadapan-nya. Allah adalah tempat perlindungan kita" ([Mazmur 62:8](owb:PSA.62.9)).
+Petrus menulis: "Serahkanlah segala kekhawatiran kalian kepada-nya, sebab dia peduli akan kalian" ([1 Petrus 5:7](owb:1PE.5.7)). Gambarannya adalah melemparkan beban yang berat kepada seseorang yang lebih kuat. Mazmur mengatakan hal yang sama: "Hai umat, andalkanlah dia setiap waktu; curahkanlah isi hati kalian di hadapan-nya. Allah adalah tempat perlindungan kita" ([Mazmur 62:8](owb:PSA.62.8)).
 
 Paulus memberikan pola yang praktis: "Jangan cemas tentang apa pun. Sebaliknya, dalam segala hal, bawalah permohonan kalian kepada Allah dengan doa dan permintaan, disertai ucapan syukur. Dengan demikian damai sejahtera Allah, yang jauh di atas segala pengertian kita, akan berjaga-jaga atas hati dan pikiran kalian dalam Kristus Yesus" ([Filipi 4:6-7](owb:PHP.4.6-7)). Sebutkan kekhawatiran Anda secara khusus. Mintalah pertolongan Allah. Bersyukurlah atas apa yang telah Ia lakukan. Lalu biarlah damai sejahtera-Nya berjaga-jaga.
 

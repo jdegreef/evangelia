@@ -47,4 +47,4 @@ Ang panalangin ay hindi pangunahing pamamaraan para makakuha ng mga bagay. Ito a
 
 ## Patuloy na manalangin
 
-Kung pagod ka nang manalangin, sabihin mo iyon sa Diyos. Puno ang Mga Awit ng tapat na pagdaing. "Nananatiling malapit ang PANGINOON sa mga taong wasak ang puso" ([Awit 34:18](owb:PSA.34.19)). Patuloy kang lumapit sa Kaniya, kahit dala mo ang iyong pagkabigo. Nakikinig Siya.
+Kung pagod ka nang manalangin, sabihin mo iyon sa Diyos. Puno ang Mga Awit ng tapat na pagdaing. "Nananatiling malapit ang PANGINOON sa mga taong wasak ang puso" ([Awit 34:18](owb:PSA.34.18)). Patuloy kang lumapit sa Kaniya, kahit dala mo ang iyong pagkabigo. Nakikinig Siya.

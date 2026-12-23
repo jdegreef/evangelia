@@ -2,7 +2,7 @@
 title: Profecia
 summary: Séculos antes de Jesus, as Escrituras hebraicas falaram de um rei que viria e de um servo sofredor. Jesus as cumpriu de maneiras que ninguém poderia ter arranjado.
 order: 3
-passages: ISA.53.3-10, MIC.5.1, ZEC.9.9, LUK.24.27
+passages: ISA.53.3-10, MIC.5.2, ZEC.9.9, LUK.24.27
 related: did-jesus-claim-to-be-god, why-did-jesus-die, has-the-bible-changed
 ---
 Depois de ressuscitar, Jesus caminhou com dois discípulos e, "começando por Moisés e passando por todos os profetas, Ele lhes explicou o que estava escrito a respeito de Si mesmo em todas as Escrituras" ([Lucas 24:27](owb:LUK.24.27)). Os primeiros cristãos estavam convencidos de que as Escrituras hebraicas apontavam para Jesus. Aqui estão algumas das passagens que eles tinham em mente.
@@ -17,7 +17,7 @@ Os intérpretes judeus muitas vezes entenderam o servo como a nação de Israel,
 
 ## O rei de Belém
 
-Miqueias, escrevendo no século VIII a.C., diz que um governante de Israel virá de Belém, "aquele cujas origens vêm de longe, dos tempos antigos" ([Miqueias 5:2](owb:MIC.5.1)). Jesus nasceu em Belém, embora tenha crescido em Nazaré.
+Miqueias, escrevendo no século VIII a.C., diz que um governante de Israel virá de Belém, "aquele cujas origens vêm de longe, dos tempos antigos" ([Miqueias 5:2](owb:MIC.5.2)). Jesus nasceu em Belém, embora tenha crescido em Nazaré.
 
 ## O rei humilde
 
@@ -25,7 +25,7 @@ Zacarias diz que o rei de Jerusalém virá "humilde e montado num jumento" ([Zac
 
 ## O clamor da cruz
 
-O Salmo 22 começa assim: "Meu Deus, meu Deus, por que me abandonaste?", as palavras que Jesus clamou na cruz. O salmo continua descrevendo um homem zombado pelos que o observam, cujas mãos e pés são atacados e cujas vestes são sorteadas ([Salmo 22:16-18](owb:PSA.22.17-19)), tudo escrito séculos antes de a crucificação ser inventada. Ele termina em triunfo, com as nações se voltando para Deus.
+O Salmo 22 começa assim: "Meu Deus, meu Deus, por que me abandonaste?", as palavras que Jesus clamou na cruz. O salmo continua descrevendo um homem zombado pelos que o observam, cujas mãos e pés são atacados e cujas vestes são sorteadas ([Salmo 22:16-18](owb:PSA.22.16-18)), tudo escrito séculos antes de a crucificação ser inventada. Ele termina em triunfo, com as nações se voltando para Deus.
 
 ## O ungido eliminado
 

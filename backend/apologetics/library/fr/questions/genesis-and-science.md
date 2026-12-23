@@ -3,7 +3,7 @@ title: La Genèse contredit-elle la science ?
 summary: Les chrétiens ont des avis différents sur la lecture de Genèse 1 et sur l’âge de la terre. Ils s’accordent sur l’essentiel : Dieu a tout fait, il a créé l’être humain à son image, et le monde a été abîmé par le péché.
 category: science
 order: 20
-passages: GEN.1.1, GEN.1.27, PSA.19.2-5, ROM.5.12
+passages: GEN.1.1, GEN.1.27, PSA.19.1-4, ROM.5.12
 related: science-and-faith, miracles, does-god-exist
 ---
 Des chrétiens fidèles, qui croient que la Bible est la Parole de Dieu, lisent les premiers chapitres de la Genèse de différentes manières.
@@ -50,4 +50,4 @@ Ce sont les vérités que la Genèse tient le plus à enseigner, et aucune n’e
 
 ## Deux livres
 
-Les chrétiens ont souvent parlé des « deux livres » de Dieu : le livre de l’Écriture et le livre de la nature. « Les cieux redisent sans cesse combien Dieu est glorieux » ([Psaume 19.2](owb:PSA.19.2)). Comme les deux viennent du même auteur, ils ne peuvent pas finalement être en désaccord. Quand ils semblent l’être, le problème vient de notre lecture de l’un ou de l’autre, et l’humilité est nécessaire des deux côtés.
+Les chrétiens ont souvent parlé des « deux livres » de Dieu : le livre de l’Écriture et le livre de la nature. « Les cieux redisent sans cesse combien Dieu est glorieux » ([Psaume 19.1](owb:PSA.19.1)). Comme les deux viennent du même auteur, ils ne peuvent pas finalement être en désaccord. Quand ils semblent l’être, le problème vient de notre lecture de l’un ou de l’autre, et l’humilité est nécessaire des deux côtés.

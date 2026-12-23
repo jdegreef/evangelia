@@ -3,7 +3,7 @@ title: Croire en Dieu, n’est-ce pas comme croire aux fées ?
 summary: Les fées seraient une chose de plus dans l’univers, et rien n’atteste leur existence. Dieu est l’explication du fait même qu’il y ait un univers, et le christianisme repose sur des événements publics de l’histoire.
 category: god
 order: 110
-passages: GEN.1.1, ROM.1.20, PSA.19.2, 1CO.15.6, ACT.26.26
+passages: GEN.1.1, ROM.1.20, PSA.19.1, 1CO.15.6, ACT.26.26
 related: does-god-exist, what-caused-the-universe, is-faith-blind, did-jesus-rise
 ---
 Certains sceptiques disent : « Vous ne croyez pas en Zeus, en Thor ou au Monstre en spaghettis volant. Je vais juste un dieu plus loin. » Mais Dieu n’est pas ce genre de chose.
@@ -26,7 +26,7 @@ Le Dieu de la Bible n’est pas la plus grande chose de l’univers. Il est la r
 
 ## Des raisons, pas des souhaits
 
-Nous n’avons aucune raison de penser que les fées existent, et de bonnes raisons de penser le contraire : aucune trace, aucun besoin d’elles dans aucune explication. Dieu, c’est autre chose. Depuis des milliers d’années, des gens réfléchis ont proposé de sérieuses raisons de croire en lui : l’univers a eu un commencement et a besoin d’une cause ([Qu’est-ce qui a causé l’univers ?](/questions/what-caused-the-universe/)) ; ses constantes physiques sont finement équilibrées pour la vie ; des valeurs morales objectives semblent exiger un législateur moral ; et l’esprit humain peut comprendre un univers rationnel. « Les cieux redisent sans cesse combien Dieu est glorieux » ([Psaume 19.2](owb:PSA.19.2)). Vous trouverez ces arguments plus ou moins convaincants, mais ce sont des arguments, et beaucoup des plus grands philosophes et scientifiques de l’histoire les ont trouvés persuasifs. Personne n’a jamais argumenté ainsi pour la petite souris.
+Nous n’avons aucune raison de penser que les fées existent, et de bonnes raisons de penser le contraire : aucune trace, aucun besoin d’elles dans aucune explication. Dieu, c’est autre chose. Depuis des milliers d’années, des gens réfléchis ont proposé de sérieuses raisons de croire en lui : l’univers a eu un commencement et a besoin d’une cause ([Qu’est-ce qui a causé l’univers ?](/questions/what-caused-the-universe/)) ; ses constantes physiques sont finement équilibrées pour la vie ; des valeurs morales objectives semblent exiger un législateur moral ; et l’esprit humain peut comprendre un univers rationnel. « Les cieux redisent sans cesse combien Dieu est glorieux » ([Psaume 19.1](owb:PSA.19.1)). Vous trouverez ces arguments plus ou moins convaincants, mais ce sont des arguments, et beaucoup des plus grands philosophes et scientifiques de l’histoire les ont trouvés persuasifs. Personne n’a jamais argumenté ainsi pour la petite souris.
 
 ## Une foi liée à l’histoire
 

@@ -18,7 +18,7 @@ At kung walang Diyos, hindi talaga "masama" ang kasamaan, kundi mga pangyayaring
 
 <!-- essay -->
 
-Kung itinatanong mo ito dahil nagdurusa ka, mabuting sabihin muna ito: hindi ka hinihiling ng Bibliya na magkunwaring ayos ka lang. Ang buong mga aklat nito, gaya ng Job at maraming Awit, ay tapat na mga daing ng sakit. "Hanggang kailan, PANGINOON? Patuloy Mo ba akong kalilimutan magpakailanman?" ([Awit 13:1](owb:PSA.13.2)). Kaya ng Diyos ang iyong mga tanong at ang iyong galit.
+Kung itinatanong mo ito dahil nagdurusa ka, mabuting sabihin muna ito: hindi ka hinihiling ng Bibliya na magkunwaring ayos ka lang. Ang buong mga aklat nito, gaya ng Job at maraming Awit, ay tapat na mga daing ng sakit. "Hanggang kailan, PANGINOON? Patuloy Mo ba akong kalilimutan magpakailanman?" ([Awit 13:1](owb:PSA.13.1)). Kaya ng Diyos ang iyong mga tanong at ang iyong galit.
 
 Ang kasunod ay hindi isang maayos na paliwanag na nag-aalis ng sakit. Ito ay ilang dahilan kung bakit naniniwala ang mga Kristiyano na mabuti ang Diyos kahit sa isang mundong tulad ng sa atin.
 

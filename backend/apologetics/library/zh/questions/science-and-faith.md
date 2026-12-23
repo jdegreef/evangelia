@@ -3,7 +3,7 @@ title: 科学不是已经否定了神吗？
 summary: 科学解释自然界如何运作；它无法告诉我们，为什么会有自然界。现代科学的许多奠基人是基督徒，今天也有许多科学家信神。
 category: science
 order: 10
-passages: GEN.1.1, PSA.19.2-5, PSA.104.24, ROM.1.20
+passages: GEN.1.1, PSA.19.1-4, PSA.104.24, ROM.1.20
 related: does-god-exist, genesis-and-science, miracles, who-made-god
 ---
 没有。科学和基督信仰回答的是不同种类的问题，而且两者有着一段长久而友好的共同历史。

@@ -3,7 +3,7 @@ title: Je, sayansi haijathibitisha kwamba Mungu hayupo?
 summary: Sayansi inaeleza jinsi asili inavyofanya kazi; haiwezi kutuambia kwa nini asili ipo kabisa. Waanzilishi wengi wa sayansi ya kisasa walikuwa Wakristo, na wanasayansi wengi wanaamini leo.
 category: science
 order: 10
-passages: GEN.1.1, PSA.19.2-5, PSA.104.24, ROM.1.20
+passages: GEN.1.1, PSA.19.1-4, PSA.104.24, ROM.1.20
 related: does-god-exist, genesis-and-science, miracles, who-made-god
 ---
 Hapana. Sayansi na imani ya Kikristo vinajibu aina tofauti za maswali, na vina historia ndefu ya urafiki.

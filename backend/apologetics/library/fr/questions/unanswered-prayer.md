@@ -47,4 +47,4 @@ La prière n’est pas d’abord une technique pour obtenir des choses. C’est 
 
 ## Continuez à prier
 
-Si vous êtes fatigué de prier, dites-le à Dieu. Les Psaumes sont pleins de plaintes honnêtes. « Le SEIGNEUR reste près de ceux qui ont le cœur brisé » ([Psaumes 34.19](owb:PSA.34.19)). Continuez à venir à lui, même avec votre déception. Il écoute.
+Si vous êtes fatigué de prier, dites-le à Dieu. Les Psaumes sont pleins de plaintes honnêtes. « Le SEIGNEUR reste près de ceux qui ont le cœur brisé » ([Psaumes 34.18](owb:PSA.34.18)). Continuez à venir à lui, même avec votre déception. Il écoute.

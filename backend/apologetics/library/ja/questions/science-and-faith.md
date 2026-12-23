@@ -3,7 +3,7 @@ title: 科学は神の存在を否定したのではないか？
 summary: 科学は自然がどのように働くかを説明しますが、そもそもなぜ自然が存在するのかを教えることはできません。近代科学の創始者の多くはクリスチャンでしたし、今日も多くの科学者が神を信じています。
 category: science
 order: 10
-passages: GEN.1.1, PSA.19.2-5, PSA.104.24, ROM.1.20
+passages: GEN.1.1, PSA.19.1-4, PSA.104.24, ROM.1.20
 related: does-god-exist, genesis-and-science, miracles, who-made-god
 ---
 いいえ。科学とキリスト教信仰は異なる種類の問いに答えるものであり、両者には長く友好的な歴史があります。
