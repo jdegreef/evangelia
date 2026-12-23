@@ -31,7 +31,7 @@ ja = ["神", "神は存在するのか？"]
 slug = "who-is-jesus"
 order = 2
 questions = ["did-jesus-exist", "did-jesus-claim-to-be-god", "good-teacher", "copycat-myths", "virgin-birth", "god-and-man", "trinity", "jesus-in-the-old-testament", "did-jesus-get-it-wrong", "second-coming", "holy-spirit", "why-did-jesus-die"]
-articles = ["john-14-6-explained", "why-was-jesus-born"]
+articles = ["map-of-jesus-ministry", "john-14-6-explained", "why-was-jesus-born"]
 courses = ["who-is-jesus"]
 plans = ["meet-jesus", "gospel-of-john"]
 [topic.names]
@@ -78,7 +78,7 @@ ja = ["復活", "イエスは死者の中からよみがえったのか？"]
 slug = "the-bible"
 order = 4
 questions = ["are-the-gospels-reliable", "has-the-bible-changed", "bible-contradictions", "who-chose-the-books", "who-wrote-the-gospels", "four-gospels", "lost-gospels", "apocrypha", "bible-translations", "inspiration", "interpretation", "how-to-read-the-bible", "exodus", "old-testament-laws"]
-articles = ["jeremiah-29-11-in-context", "philippians-4-13-in-context", "psalm-91-explained", "romans-8-28-explained", "john-14-6-explained"]
+articles = ["bible-timeline", "map-of-jesus-ministry", "pauls-missionary-journeys", "jeremiah-29-11-in-context", "philippians-4-13-in-context", "psalm-91-explained", "romans-8-28-explained", "john-14-6-explained"]
 courses = ["can-i-trust-the-bible", "how-to-read-the-bible"]
 plans = ["bible-in-a-year", "gospel-of-john"]
 [topic.names]
@@ -231,7 +231,7 @@ ja = ["キリスト教とその批判", "キリスト教は善より害をもた
 slug = "sharing-your-faith"
 order = 11
 questions = ["is-evangelism-arrogant", "what-is-the-gospel"]
-articles = ["evangelism-apologetics-discipleship", "isnt-evangelism-pushy", "the-great-commission"]
+articles = ["evangelism-apologetics-discipleship", "isnt-evangelism-pushy", "the-great-commission", "pauls-missionary-journeys"]
 guides = ["scared-to-share", "conversation-questions", "invite-to-church", "how-to-lead-someone-to-christ", "use-evangelia-with-a-friend", "easter-invitation", "introverts", "whatsapp-and-social-media", "i-want-to-follow-jesus", "write-your-3-minute-story"]
 courses = ["sharing-your-faith"]
 plans = ["30-day-sharing-challenge", "evangelism-in-acts", "praying-for-friends"]

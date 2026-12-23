@@ -15,7 +15,8 @@ export function renderMarkdown(source: string, locale: string, localize: (href: 
 			isRef(ref) ? `[${formatRef(ref, locale)}](${owbUrl(ref, locale)})` : ref
 		)
 		.replace(/\]\(owb:([1-3]?[A-Z]{2,3}\.[\d.-]+)\)/g, (_, ref) => `](${owbUrl(ref, locale)})`)
-		.replace(/\]\((\/[^)\s]*)\)/g, (_, path) => `](${localize(path)})`);
+		// A picture's file (/maps/…svg) is the same at one address in every language.
+		.replace(/\]\((\/[^)\s]*)\)/g, (_, path) => `](${/\.\w+$/.test(path) ? path : localize(path)})`);
 	return marked.parse(linked, { async: false }) as string;
 }
 

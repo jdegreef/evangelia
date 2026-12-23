@@ -20,6 +20,8 @@ describe('renderMarkdown', () => {
 	it('leaves other codes and written links alone', () => {
 		const html = renderMarkdown('ABC.12 and [John 3:16](owb:JHN.3.16)', 'en', localize);
 		expect(html).toBe('<p>ABC.12 and <a href="https://openwordbible.org/jhn/3/#v16">John 3:16</a></p>\n');
+	it('keeps a picture at its one address', () => {
+		expect(renderMarkdown('![Map](/maps/paul-to-rome-es.svg)', 'es', localize)).toContain('src="/maps/paul-to-rome-es.svg"');
 	});
 	it('leaves outside links alone', () => {
 		expect(renderMarkdown('[x](https://example.org/)', 'en', localize)).toContain('href="https://example.org/"');

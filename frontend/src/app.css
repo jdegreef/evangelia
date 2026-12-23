@@ -1448,6 +1448,53 @@ footer.site [aria-current] {
 .reading blockquote {
 	margin: 0 0 1.1rem;
 }
+/* A map or picture within the text. */
+.reading img {
+	display: block;
+	width: 100%;
+	max-width: 37.5rem;
+	height: auto;
+	margin: 1.25rem auto;
+	border: 1px solid var(--line);
+	border-radius: 12px;
+}
+/* A timeline: a list whose entries open with a bold date, on a line down the side. */
+.reading .timeline ul {
+	list-style: none;
+	margin-inline-start: 6px;
+	padding-inline-start: 0;
+	border-inline-start: 2px solid var(--gold);
+}
+.reading .timeline li {
+	position: relative;
+	padding-inline-start: 1.4rem;
+	break-inside: avoid;
+}
+.reading .timeline li + li {
+	margin-top: 1rem;
+}
+.reading .timeline li::before {
+	content: '';
+	position: absolute;
+	inset-inline-start: -7px;
+	top: 0.5em;
+	width: 12px;
+	height: 12px;
+	border: 2px solid var(--bg);
+	border-radius: 50%;
+	background: var(--accent);
+}
+.reading .timeline strong:first-child {
+	display: block;
+	font-family: var(--font-sans);
+	font-size: 0.85rem;
+	color: var(--accent);
+}
+.reading .timeline em {
+	display: block;
+	font-size: 0.9em;
+	color: var(--muted);
+}
 .reading h2 {
 	font-size: 1.45rem;
 	line-height: 1.25;
