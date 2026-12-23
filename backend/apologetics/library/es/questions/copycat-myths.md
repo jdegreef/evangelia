@@ -8,10 +8,10 @@ related: did-jesus-exist, virgin-birth, did-jesus-rise, are-the-gospels-reliable
 ---
 A veces hay videos en internet que afirman que Jesús es solo una mezcla de dioses más antiguos: nacido de una virgen un 25 de diciembre, doce discípulos, murió y resucitó a los tres días. Si se mira de cerca, los paralelos desaparecen.
 
-- **Muchos «paralelos» son inventados o forzados.** Horus no nació de una virgen, no tuvo doce discípulos ni fue crucificado. La mayoría de estas afirmaciones vienen de libros populares, no de fuentes antiguas.
+- **Muchos «paralelos» son inventados o forzados.** Ningún texto del antiguo Egipto dice que Horus naciera de una virgen, tuviera doce discípulos o fuera crucificado. La mayoría de estas afirmaciones vienen de libros populares, no de fuentes antiguas.
 - **Los dioses que mueren y resucitan no se parecen a Jesús.** Los dioses ligados a las estaciones «mueren» y «vuelven» cada año en el mito, en ningún lugar ni tiempo concreto. Los Evangelios describen a un judío ejecutado bajo Poncio Pilato y visto vivo por testigos con nombre ([1 Corintios 15:3-8](owb:1CO.15.3-8)).
 - **Los primeros cristianos eran judíos,** que detestaban la religión pagana. No la habrían tomado prestada.
-- **Cuando un mito posterior se parece, puede haber copiado del cristianismo,** porque muchas de nuestras fuentes son posteriores a los Evangelios.
+- **Muchas de nuestras fuentes sobre estos cultos son posteriores a los Evangelios,** así que no pueden mostrar qué copiaron los cristianos.
 
 Los apóstoles insistían en que no estaban «transmitiendo cuentos ingeniosos inventados por la gente» ([2 Pedro 1:16](owb:2PE.1.16)).
 
@@ -25,7 +25,7 @@ Las listas de paralelos más comunes casi nunca citan textos antiguos. Cuando la
 
 ## ¿Morir y resucitar?
 
-Algunos mitos, como los de Osiris o Adonis, hablan de dioses que mueren y en cierto sentido vuelven. Pero son historias de la naturaleza: el ciclo de las estaciones, el morir y revivir de las cosechas. Suceden «érase una vez», en ningún lugar concreto. Osiris no resucita a una nueva vida corporal en la tierra; se convierte en el soberano del inframundo.
+Algunos mitos, como los de Osiris o Adonis, hablan de dioses que mueren y en cierto sentido vuelven. Pero muchas de estas historias están ligadas a la naturaleza: el ciclo de las estaciones, el morir y revivir de las cosechas. Suceden «érase una vez», en ningún lugar concreto. Osiris no resucita a una nueva vida corporal en la tierra; se convierte en el soberano del inframundo.
 
 Los Evangelios son de otra clase. Describen a un maestro judío de Nazaret, ejecutado por un gobernador romano con nombre, sepultado en una tumba conocida cerca de Jerusalén, y visto vivo por personas con nombre, algunas de las cuales aún vivían cuando Pablo escribió ([1 Corintios 15:3-8](owb:1CO.15.3-8)). Lucas nos dice que investigó con cuidado para que su lector pudiera estar «seguro de las cosas» que le habían enseñado ([Lucas 1:1-4](owb:LUK.1.1-4)). Esto es escribir historia, no mito.
 
@@ -35,8 +35,23 @@ Los primeros cristianos eran judíos que creían en un solo Dios y aborrecían a
 
 ## ¿Quién copió a quién?
 
-Gran parte de lo que sabemos de las religiones mistéricas viene de fuentes escritas después del Nuevo Testamento. El mitraísmo tal como se practicaba en Roma floreció después de la época de Jesús. Donde hay semejanzas reales, es al menos igual de probable que el culto pagano copiara del cristianismo que al revés.
+Gran parte de lo que sabemos de las religiones mistéricas viene de fuentes escritas después del Nuevo Testamento. El mitraísmo tal como se practicaba en Roma floreció después de la época de Jesús. Donde hay semejanzas reales, como una comida compartida, las fechas hacen difícil demostrar que fueron los cristianos quienes copiaron. A menudo ambos usaban costumbres que todos conocían en el mundo antiguo.
+
+## La objeción más fuerte
+
+Justino Mártir, un cristiano que escribió hacia el año 150, dijo a sus lectores romanos que, cuando los cristianos hablan del nacimiento virginal, la muerte y la ascensión de Jesús, no proponen nada distinto de lo que ellos creían sobre los hijos de Júpiter. ¿No es eso admitirlo?
+
+Justino pedía un trato justo: si los romanos aceptan esas historias, ¿por qué castigar a los cristianos? No dijo que los cristianos hubieran copiado la suya, y siguió argumentando que el evangelio era verdadero y que los profetas lo habían anunciado. Los antiguos sí contaban historias de dioses con hijos humanos y de héroes llevados al cielo. Pero una idea compartida no es una fuente. Para demostrar una copia haría falta una historia concreta, conocida por los primeros cristianos judíos, que coincidiera en algo más que las líneas generales.
 
 ## Ecos reales
 
 C. S. Lewis, que amaba los mitos antiguos, decía que no debería sorprendernos que las historias del mundo a veces hagan eco del evangelio. El ser humano anhela un dios que muere y resucita, la redención y la renovación. En Jesús, ese anhelo se hizo realidad en la historia: «el mito se hizo hecho». La diferencia es que esta historia ocurrió, y se puede investigar (ver [¿Existió Jesús realmente?](/questions/did-jesus-exist/)).
+
+## Fuentes
+
+Casi todas están en inglés.
+
+- [Plutarco, *Isis y Osiris*](https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Plutarch/Moralia/Isis_and_Osiris*/a.html), el relato antiguo más completo de la historia de Osiris
+- [Mithraism](https://www.iranicaonline.org/articles/mithraism), *Encyclopaedia Iranica*
+- [The Roman cult of Mithras](https://mithras.tertullian.org/display.php?page=main), una colección de la evidencia antigua
+- Justino Mártir, *Primera apología* 21

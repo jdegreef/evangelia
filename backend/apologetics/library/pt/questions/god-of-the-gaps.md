@@ -39,6 +39,6 @@ Esses argumentos ficam mais fortes, e não mais fracos, à medida que a ciência
 
 ## A ciência como presente
 
-Muitos fundadores da ciência moderna, entre eles Kepler, Boyle e Newton, viam o seu trabalho como "pensar os pensamentos de Deus depois dele". Provérbios diz: "Deus é honrado por manter as coisas ocultas, e os reis são honrados por investigar as coisas a fundo" ([Provérbios 25:2](owb:PRO.25.2)). Cada descoberta científica é um vislumbre da sabedoria do Criador. "SENHOR, como são muitas e variadas as Tuas obras! Tu fizeste todas com habilidade e sabedoria" ([Salmo 104:24](owb:PSA.104.24)).
+Muitos fundadores da ciência moderna, entre eles Kepler, Boyle e Newton, viam o seu trabalho como uma forma de descobrir como Deus tinha ordenado o mundo. Provérbios diz: "Deus é honrado por manter as coisas ocultas, e os reis são honrados por investigar as coisas a fundo" ([Provérbios 25:2](owb:PRO.25.2)). Cada descoberta científica é um vislumbre da sabedoria do Criador. "SENHOR, como são muitas e variadas as Tuas obras! Tu fizeste todas com habilidade e sabedoria" ([Salmo 104:24](owb:PSA.104.24)).
 
 Por isso o cristão não teme o progresso da ciência. Quanto mais entendemos o mundo, mais motivos temos para nos maravilhar.

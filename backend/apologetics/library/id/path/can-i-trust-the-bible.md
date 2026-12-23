@@ -17,7 +17,7 @@ Para penulis Injil adalah saksi mata atau menulis berdasarkan kesaksian saksi ma
 
 ## Diwariskan dengan setia
 
-Kita memiliki lebih dari 5.800 naskah Yunani Perjanjian Baru, sebagian dari abad kedua, jauh lebih banyak daripada kitab kuno lainnya. Dengan membandingkannya, para ahli dapat memulihkan apa yang semula ditulis dengan keyakinan yang besar. Perbedaan di antara salinan-salinan itu kebanyakan kecil, dan tidak ada keyakinan Kristen yang bergantung pada bacaan yang diragukan. (Lihat [Bukankah Alkitab sudah diubah selama berabad-abad?](/questions/has-the-bible-changed/).)
+Kita memiliki lebih dari 5.500 naskah Yunani Perjanjian Baru, sebagian dari abad kedua, jauh lebih banyak daripada kitab kuno lainnya. Dengan membandingkannya, para ahli dapat memulihkan apa yang semula ditulis dengan keyakinan yang besar. Perbedaan di antara salinan-salinan itu kebanyakan kecil, dan tidak ada keyakinan Kristen yang bergantung pada bacaan yang diragukan. (Lihat [Bukankah Alkitab sudah diubah selama berabad-abad?](/questions/has-the-bible-changed/).)
 
 ## Lebih dari buku sejarah
 

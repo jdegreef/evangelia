@@ -19,7 +19,7 @@ Most scholars who study this period, believers or not, accept a set of facts:
 
 ## The explanations
 
-People have proposed many other explanations: the body was stolen, the women went to the wrong tomb, the disciples hallucinated, or Jesus did not really die. Each explains a part of the evidence, but none explains it all. Thieves do not die for a story they know is false. Hallucinations do not happen to hundreds of people together, and they do not empty a tomb. Authorities who could have produced the body never did.
+People have proposed many other explanations: the body was stolen, the women went to the wrong tomb, the disciples hallucinated, or Jesus did not really die. Each explains a part of the evidence, but none explains it all. Thieves do not usually suffer for a story they know is false. Hallucinations are normally private, not shared by groups, and they do not empty a tomb. Authorities who could have produced the body never did.
 
 The explanation the first witnesses gave covers all the facts: God raised Jesus from the dead.
 

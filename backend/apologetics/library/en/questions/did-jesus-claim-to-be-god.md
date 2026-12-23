@@ -31,6 +31,12 @@ In John's Gospel, Jesus says, "Truly, truly, I tell you, before Abraham was, I a
 
 Some say these are John's later ideas. But the same claims appear in Mark, usually thought to be the earliest Gospel. At his trial the high priest asked Jesus if he was the Christ, the Son of the Blessed One. Jesus answered, "I am. And you will see the Son of Man seated at the right hand of the Power, and coming with the clouds of heaven" ([Mark 14:62](owb:MRK.14.62)). He was combining Psalm 110 and Daniel 7 to claim a place beside God's throne. The high priest tore his clothes, and the council condemned him for blasphemy.
 
+## The strongest objection
+
+The scholar Bart Ehrman argues that Jesus saw himself as a prophet and the coming Messiah, not as God. He notes that the clearest sayings, such as "I am" and "the Father and I are one", are only in John, the latest Gospel.
+
+It is true that John is more direct. But the case does not rest on John. In Mark Jesus forgives sins, calls himself Lord of the Sabbath and claims a seat beside God. And Ehrman himself agrees that Jesus' followers believed he was divine very soon after his death. The question is what could lead strict Jewish monotheists to that belief so quickly. What Jesus had said and done, together with the resurrection, is a good answer.
+
 ## What his followers did
 
 Jesus' first followers were Jews who believed passionately that there is only one God. Yet within a few years of his death they were worshipping him, praying to him and applying to him Old Testament passages about Yahweh. Paul, writing in the 50s, quotes what seems to be an early hymn saying that Jesus was "in the form of God" and that every knee will bow to him ([Philippians 2:6-11](owb:PHP.2.6-11)). That is very early, and it is very high.
@@ -40,3 +46,9 @@ Jesus' first followers were Jews who believed passionately that there is only on
 C. S. Lewis famously argued that Jesus does not leave us the option of calling him merely a good teacher. A man who claimed what Jesus claimed would either be deceived, deceiving, or telling the truth. His teaching is too sane and good for the first, his character too honest for the second. The resurrection is God's own answer to which it was (see [Did Jesus rise from the dead?](/questions/did-jesus-rise/)).
 
 For how Jesus can be God while praying to the Father, see [How can God be three and one?](/questions/trinity/).
+
+## Sources
+
+- [Lord and God](https://www.christiancentury.org/reviews/2014-07/lord-and-god), a review of Bart Ehrman's *How Jesus Became God* in *The Christian Century*
+- [How God Became Jesus](https://www.thegospelcoalition.org/themelios/review/how-god-became-jesus-the-real-origins-of-belief-in-jesus-divine-nature/), a review of the reply by Michael Bird and others
+- C. S. Lewis, *Mere Christianity*, book 2, chapter 3

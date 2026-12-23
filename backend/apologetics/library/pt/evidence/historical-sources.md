@@ -11,7 +11,7 @@ A maior parte do que sabemos sobre Jesus vem do Novo Testamento, que é, em si, 
 
 Flávio Josefo foi um historiador judeu que escrevia para um público romano. Em suas *Antiguidades Judaicas*, ele menciona Jesus duas vezes.
 
-- **O livro 20.200** descreve a execução de "Tiago, irmão de Jesus, chamado Cristo", em 62 d.C. Quase todos os estudiosos aceitam esta passagem como autêntica.
+- **O livro 20.200** descreve a execução de "Tiago, irmão de Jesus, chamado Cristo", em 62 d.C. A maioria dos estudiosos aceita esta passagem como autêntica, embora alguns poucos tenham defendido que as palavras sobre Cristo foram acrescentadas.
 - **O livro 18.63-64**, conhecido como *Testimonium Flavianum*, descreve Jesus como um homem sábio que realizava feitos surpreendentes, foi condenado à cruz por Pilatos e cujos seguidores não o abandonaram. Como a temos hoje, a passagem contém frases que um judeu como Josefo dificilmente teria escrito, como "Ele era o Cristo", que provavelmente são acréscimos cristãos posteriores. Mas a maioria dos estudiosos acredita que um núcleo da passagem é original.
 
 ## Tácito (por volta de 116 d.C.)
@@ -42,3 +42,16 @@ Só com estas fontes, sem o Novo Testamento, saberíamos que:
 - Seus seguidores o chamavam de Cristo, o adoravam como divino e se espalharam rapidamente da Judeia até Roma, apesar da perseguição.
 
 Esse é exatamente o esboço que os Evangelhos dão. A pergunta que esses escritores não conseguiam responder é a que os Evangelhos respondem: por que os seguidores dele criam que ele tinha ressuscitado dos mortos?
+
+## Qual é a força destas evidências?
+
+Nenhum desses escritores conheceu Jesus, e todos escreveram sessenta anos ou mais depois da sua morte. Alguns talvez tenham sabido o que contam por meio de cristãos, direta ou indiretamente. Então eles não provam o que os Evangelhos dizem. Mostram que, em poucas gerações, escritores judeus e romanos sem simpatia pelos cristãos davam como certo que Jesus tinha vivido e sido executado.
+
+## Fontes
+
+Quase todas estão em inglês.
+
+- [Tácito, *Anais* 15.44](https://www.livius.org/sources/content/tacitus/tacitus-on-the-christians/)
+- [Josephus on Christianity](https://www.worldhistory.org/article/1848/josephus-on-christianity/), World History Encyclopedia, sobre o que é original nas duas passagens de Josefo
+- [Plínio, *Cartas* 10.96-97](https://faculty.georgetown.edu/jod/texts/pliny.html)
+- [Origen, Eusebius, and the accidental interpolation in Josephus](https://muse.jhu.edu/article/492357), Richard Carrier, que duvida da passagem sobre Tiago

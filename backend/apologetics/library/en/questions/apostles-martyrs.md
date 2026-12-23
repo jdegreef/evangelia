@@ -10,7 +10,7 @@ Many people have died for their beliefs, including false ones. So why do Christi
 
 - **The apostles were not just believers; they were witnesses.** They claimed to have seen, touched and eaten with the risen Jesus. They knew whether that was true.
 - **They suffered for it.** They were threatened, beaten and imprisoned, and replied, "we cannot stay silent about the things we have seen and heard" ([Acts 4:20](owb:ACT.4.18-20)). James was executed ([Acts 12:2](owb:ACT.12.2)). Paul was flogged, stoned and shipwrecked ([2 Corinthians 11:24-25](owb:2CO.11.24-25)).
-- **No one broke.** A conspiracy of liars usually cracks under pressure. Not one of them ever said, "We made it up."
+- **No record of anyone breaking.** A conspiracy of liars tends to crack under pressure. We have no record that any of them ever said, "We made it up."
 
 That does not prove the resurrection on its own, but it shows that the apostles sincerely believed they had seen Jesus alive. Lies don't usually produce martyrs; mistakes rarely produce this many witnesses agreeing about the same events.
 
@@ -32,8 +32,20 @@ Paul lists his own sufferings: "Five times the Jewish authorities gave me the fo
 
 ## What history adds
 
-The details of how most of the apostles died come from later tradition, and some traditions are more reliable than others. Early sources such as Clement of Rome (around AD 95) and later writers report that Peter and Paul were executed in Rome under Nero. Whatever the exact details for each apostle, it is clear that they lived lives of hardship and danger, and that none of them ever recanted.
+The details of how most of the apostles died come from later tradition, and some traditions are more reliable than others. Early sources such as Clement of Rome (around AD 95) and later writers report that Peter and Paul were executed in Rome under Nero. The evidence is good for Peter, Paul, James the son of Zebedee, and James the brother of Jesus, whose death Josephus records. For most of the others it is late and uncertain, so we should not claim that all the apostles were martyred. What we can say is that they were willing to suffer, and that no early source, friendly or hostile, reports that any of them recanted.
+
+## The strongest objection
+
+"We don't know that they were given a chance to recant. Perhaps they were killed whatever they said, and perhaps any denial was forgotten."
+
+That is possible, and it is why this argument should be made modestly. But the danger was no surprise. They kept preaching in public after arrests, beatings and the death of James, when silence would have been safer. That is how people behave when they believe what they are saying. It rules out fraud much better than it rules out honest mistake, so it needs to be weighed with [the appearances](/questions/hallucinations/) and [the empty tomb](/questions/empty-tomb/).
 
 ## Why it matters
 
-Conspiracies are hard to keep. Under threat of death, people tend to confess. Yet not one of the apostles ever said the resurrection was invented. Their transformation from frightened, hiding men into bold witnesses is one of the facts any theory has to explain. The simplest explanation is that they really saw what they said they saw (see [Did Jesus rise from the dead?](/questions/did-jesus-rise/)).
+Conspiracies are hard to keep. Under threat of death, people tend to confess. Yet we have no record of an apostle saying the resurrection was invented. Their transformation from frightened, hiding men into bold witnesses is one of the facts any theory has to explain. The simplest explanation is that they really saw what they said they saw (see [Did Jesus rise from the dead?](/questions/did-jesus-rise/)).
+
+## Sources
+
+- [Did the apostles really die as martyrs for their faith?](https://www.biola.edu/blogs/biola-magazine/2013/did-the-apostles-really-die-as-martyrs-for-their-f), Sean McDowell, who studied the evidence for each apostle
+- Clement of Rome, *1 Clement* 5, on Peter and Paul
+- Josephus, *Antiquities* 20.200, on James the brother of Jesus

@@ -13,7 +13,7 @@ Whether miracles are possible depends on whether God exists.
 - **Miracles are rare by definition.** They stand out because nature is normally regular. Christians believe in science's laws as firmly as anyone.
 - **Miracles have a purpose.** In the Bible they are "signs" that point to who Jesus is ([John 20:30-31](owb:JHN.20.30-31)), not random displays of power.
 
-The question is not "Can miracles happen?" but "Did this one happen?" That is a question of evidence. The most important miracle claim, the resurrection of Jesus, has strong historical support. See [Did Jesus rise from the dead?](/questions/did-jesus-rise/).
+The question is not "Can miracles happen?" but "Did this one happen?" That is a question of evidence. The most important miracle claim, the resurrection of Jesus, has evidence that can be examined. See [Did Jesus rise from the dead?](/questions/did-jesus-rise/).
 
 <!-- essay -->
 
@@ -29,11 +29,11 @@ If I drop an apple, gravity pulls it to the floor. If I catch it, I have not bro
 
 So whether miracles are possible comes down to whether God exists. If there is no God, then nature is all there is, and miracles cannot happen. But if there is a God who created the universe from nothing, then raising a dead man or healing the sick is not beyond him. The biggest miracle is the existence of the universe; the rest is easy by comparison.
 
-This means that someone who rejects miracles in advance is not following the evidence. They are assuming that God does not exist, and reading the evidence through that assumption.
+So if someone rules out miracles before looking at the evidence, that decision comes from a view about God, not from the evidence itself.
 
-## Hume's objection
+## The strongest objection: David Hume
 
-The philosopher David Hume argued that it is always more likely that a miracle report is mistaken than that the miracle occurred, because our experience of nature's regularity is so vast. But if we applied that rule consistently, we could never believe in any unique event, however strong the evidence. And it assumes that we already know no miracle has ever happened, which is the very question at issue. Evidence should be weighed, not ruled out beforehand.
+The philosopher David Hume argued that it is always more likely that a miracle report is mistaken than that the miracle occurred, because our experience of nature's regularity is so vast. He was right that a miracle claim needs much stronger evidence than an everyday one, and most miracle stories don't have it. But his critics reply that strong enough evidence can outweigh even a very low starting probability, and that how low we start depends on whether we think God might exist. If the argument is taken to mean that no testimony could ever be enough, it has settled the question before looking. Evidence should be weighed, not ruled out beforehand.
 
 ## Miracles with meaning
 
@@ -41,4 +41,9 @@ The miracles of the Bible are not magic tricks. They cluster around key moments 
 
 ## Do miracles happen today?
 
-Many Christians around the world report answered prayer and healings, some of them carefully documented. Christians differ on how often God works in such ways today. What all agree on is that God is free to act, and that the central miracle, on which the faith rests, is the resurrection of Jesus. Paul said that if that did not happen, Christian faith is empty ([1 Corinthians 15:14](owb:1CO.15.14)). It is the miracle to investigate first.
+Many Christians around the world report answered prayer and healings, and a few have been published with medical records, though most are hard to check. Christians differ on how often God works in such ways today. What all agree on is that God is free to act, and that the central miracle, on which the faith rests, is the resurrection of Jesus. Paul said that if that did not happen, Christian faith is empty ([1 Corinthians 15:14](owb:1CO.15.14)). It is the miracle to investigate first.
+
+## Sources
+
+- [Miracles](https://plato.stanford.edu/entries/miracles/), *Stanford Encyclopedia of Philosophy*, on Hume's argument and the replies
+- [Hume on religion](https://plato.stanford.edu/entries/hume-religion/), *Stanford Encyclopedia of Philosophy*

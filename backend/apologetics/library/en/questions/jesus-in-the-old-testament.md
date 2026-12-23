@@ -26,7 +26,7 @@ The promise grows. God promises Abraham that all nations will be blessed through
 
 ## Specific prophecies
 
-Some prophecies are strikingly specific. Micah names the town: "But you, Bethlehem Ephrathah... from you one will come out for me to be ruler over Israel, one whose origins are from of old" ([Micah 5:2](owb:MIC.5.2)). Psalm 22, written centuries before crucifixion was invented, describes a man surrounded by enemies who "go for my hands and my feet", while others "share out my clothes among themselves and throw lots for what I wear" ([Psalm 22:16-18](owb:PSA.22.16-18)). Jesus quoted its first line from the cross.
+Some prophecies are strikingly specific. Micah names the town: "But you, Bethlehem Ephrathah... from you one will come out for me to be ruler over Israel, one whose origins are from of old" ([Micah 5:2](owb:MIC.5.2)). Psalm 22, written centuries before Jesus, describes a man surrounded by enemies who "go for my hands and my feet", while others "share out my clothes among themselves and throw lots for what I wear" ([Psalm 22:16-18](owb:PSA.22.16-18)). Jesus quoted its first line from the cross.
 
 Above all, Isaiah 53 describes the servant of the Lord who suffers for others: "it was for our rebellions that he was pierced through, for our guilt that he was crushed. On him fell the discipline that won our peace, and his welts have brought us healing" ([Isaiah 53:5](owb:ISA.53.5-6)). (See [Prophecy](/evidence/prophecy/) for more.)
 

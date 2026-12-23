@@ -11,7 +11,7 @@ Casi todo lo que sabemos de Jesús viene del Nuevo Testamento, que es en sí mis
 
 Flavio Josefo fue un historiador judío que escribió para un público romano. En sus *Antigüedades judías* menciona a Jesús dos veces.
 
-- **El libro 20.200** describe la ejecución de «Santiago, el hermano de Jesús llamado Cristo», en el año 62. Casi todos los expertos aceptan este pasaje como auténtico.
+- **El libro 20.200** describe la ejecución de «Santiago, el hermano de Jesús llamado Cristo», en el año 62. La mayoría de los expertos aceptan este pasaje como auténtico, aunque unos pocos han sostenido que las palabras sobre Cristo se añadieron.
 - **El libro 18.63-64**, conocido como el *Testimonium Flavianum*, describe a Jesús como un hombre sabio que hizo obras sorprendentes, fue condenado a la cruz por Pilato y cuyos seguidores no lo abandonaron. Tal como lo tenemos, el pasaje contiene frases que un judío como Josefo difícilmente habría escrito, como «Él era el Cristo», que probablemente son añadidos cristianos posteriores. Pero la mayoría de los expertos cree que un núcleo del pasaje es original.
 
 ## Tácito (hacia el año 116)
@@ -42,3 +42,16 @@ Solo con estas fuentes, sin el Nuevo Testamento, sabríamos que:
 - Sus seguidores lo llamaban Cristo, lo adoraban como divino y se extendieron rápidamente de Judea a Roma pese a la persecución.
 
 Ese es exactamente el esquema que dan los Evangelios. La pregunta que estos escritores no podían responder es la que responden los Evangelios: ¿por qué creían Sus seguidores que había resucitado de entre los muertos?
+
+## ¿Qué fuerza tiene esta evidencia?
+
+Ninguno de estos escritores conoció a Jesús, y todos escribieron sesenta años o más después de Su muerte. Puede que algunos supieran lo que cuentan por los cristianos, directa o indirectamente. Así que no demuestran lo que dicen los Evangelios. Muestran que, en unas pocas generaciones, escritores judíos y romanos sin simpatía por los cristianos daban por hecho que Jesús había vivido y había sido ejecutado.
+
+## Fuentes
+
+Casi todas están en inglés.
+
+- [Tácito, *Anales* 15.44](https://www.livius.org/sources/content/tacitus/tacitus-on-the-christians/)
+- [Josephus on Christianity](https://www.worldhistory.org/article/1848/josephus-on-christianity/), World History Encyclopedia, sobre qué es original en los dos pasajes de Josefo
+- [Plinio, *Cartas* 10.96-97](https://faculty.georgetown.edu/jod/texts/pliny.html)
+- [Origen, Eusebius, and the accidental interpolation in Josephus](https://muse.jhu.edu/article/492357), Richard Carrier, que duda del pasaje sobre Santiago

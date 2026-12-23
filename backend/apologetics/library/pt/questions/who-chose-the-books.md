@@ -12,7 +12,7 @@ Nenhum concílio votou para que a Bíblia existisse. Os livros do Novo Testament
 - **Novo Testamento.** Desde o início, as igrejas liam os escritos dos apóstolos junto com o Antigo Testamento. Pedro já conta as cartas de Paulo entre "as outras Escrituras" ([2 Pedro 3:16](owb:2PE.3.16)).
 - **Os critérios.** O livro estava ligado a um apóstolo? Concordava com a fé transmitida? Era amplamente aceito pelas igrejas?
 
-No fim do século II, os quatro Evangelhos, Atos e as cartas de Paulo eram aceitos em toda parte. Em 367 d.C., Atanásio listou exatamente os nossos 27 livros, e concílios posteriores confirmaram o que as igrejas já usavam. Os "evangelhos perdidos" posteriores, como o Evangelho de Tomé ou o de Judas, foram escritos tarde demais e ensinam ideias estranhas aos apóstolos.
+No fim do século II, os quatro Evangelhos, Atos e as cartas de Paulo eram aceitos de forma muito ampla. Em 367 d.C., Atanásio listou exatamente os nossos 27 livros, e concílios posteriores confirmaram o que as igrejas já usavam. Os "evangelhos perdidos" posteriores, como o Evangelho de Tomé ou o de Judas, foram escritos tarde demais e ensinam ideias estranhas aos apóstolos.
 
 <!-- essay -->
 
@@ -28,7 +28,7 @@ As Bíblias católicas e ortodoxas também incluem vários livros a mais, como T
 
 Os apóstolos eram as testemunhas escolhidas por Jesus, e o ensino deles era recebido como portador da autoridade dele. As suas cartas eram lidas em voz alta nas igrejas e copiadas para outras (veja [Colossenses 4:16](owb:COL.4.16)). Pedro, escrevendo no fim da vida, coloca as cartas de Paulo ao lado das "outras Escrituras" ([2 Pedro 3:15-16](owb:2PE.3.15-16)).
 
-Os primeiros escritores cristãos citam amplamente os livros do Novo Testamento. Por volta de 180 d.C., Ireneu argumentava que podia haver quatro Evangelhos e só quatro, como se isso já estivesse resolvido. A maior parte do nosso Novo Testamento, os quatro Evangelhos, Atos, as treze cartas de Paulo, 1 Pedro e 1 João, era aceita em toda parte no fim do século II. Alguns livros mais curtos, como 2 Pedro, Judas e Apocalipse, levaram mais tempo para ser aceitos em algumas regiões.
+Os primeiros escritores cristãos citam amplamente os livros do Novo Testamento. Por volta de 180 d.C., Ireneu argumentava que podia haver quatro Evangelhos e só quatro, como se isso já estivesse resolvido. A maior parte do nosso Novo Testamento, os quatro Evangelhos, Atos, as treze cartas de Paulo, 1 Pedro e 1 João, era aceita de forma muito ampla no fim do século II. Outros, como Hebreus, Tiago, 2 Pedro, Judas e Apocalipse, levaram mais tempo para ser aceitos em algumas regiões.
 
 ## Como os livros foram reconhecidos
 
@@ -42,8 +42,22 @@ Em 367 d.C., Atanásio, bispo de Alexandria, enviou uma carta de Páscoa listand
 
 ## E os outros evangelhos?
 
-Obras como o Evangelho de Tomé, o Evangelho de Pedro ou o Evangelho de Judas foram escritas mais tarde, na maioria no século II ou depois. Muitas refletem ideias gnósticas, que ensinavam que o mundo físico é mau e que a salvação vem por um conhecimento secreto. Elas não foram suprimidas por serem verdades perigosas, mas deixadas de lado porque não vinham dos apóstolos e não concordavam com o que os apóstolos ensinaram. Qualquer pessoa pode lê-las hoje e comparar.
+Obras como o Evangelho de Tomé, o Evangelho de Pedro ou o Evangelho de Judas costumam ser datadas do século II ou depois, embora alguns estudiosos achem que partes de Tomé são anteriores. Muitas refletem ideias gnósticas, que ensinavam que o mundo físico é mau e que a salvação vem por um conhecimento secreto. Elas não foram suprimidas por serem verdades perigosas, mas deixadas de lado porque não vinham dos apóstolos e não concordavam com o que os apóstolos ensinaram. Qualquer pessoa pode lê-las hoje e comparar.
+
+## A objeção mais forte
+
+"Se foram precisos mais de trezentos anos para fixar a lista, e algumas igrejas usavam outros livros, então foram pessoas que a escolheram, e poderiam ter escolhido outra."
+
+É claro que pessoas participaram, e houve debate real nas margens. Alguns cristãos antigos valorizavam livros que não estão na nossa Bíblia, como o *Pastor* de Hermas, e alguns duvidavam de outros que estão. Mas o debate era sobre poucos livros curtos. Os Evangelhos, Atos e as cartas de Paulo, que contêm quase tudo o que os cristãos creem sobre Jesus, já eram usados muito antes de qualquer concílio. Se todos os livros disputados fossem retirados, a mensagem seria a mesma.
 
 ## O cuidado de Deus
 
 Os cristãos creem que Deus guiou não só a escrita das Escrituras, mas também o seu reconhecimento. O mesmo Espírito que inspirou os autores ([2 Timóteo 3:16](owb:2TI.3.16)) levou a igreja a reconhecer a sua voz. Como Jesus disse: "As ovelhas que Me pertencem escutam a Minha voz" ([João 10:27](owb:JHN.10.27)).
+
+## Fontes
+
+Quase todas estão em inglês.
+
+- [Atanásio, *Carta festal* 39](https://www.newadvent.org/fathers/2806039.htm), de 367 d.C., com a sua lista dos 27 livros
+- [Athanasius defines the New Testament](https://christianhistoryinstitute.org/magazine/article/athanasius-defines-new-testament), Christian History Institute
+- Ireneu, *Contra as heresias* 3.11.8, sobre quatro Evangelhos e só quatro

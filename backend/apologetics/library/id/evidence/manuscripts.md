@@ -11,7 +11,7 @@ Tidak ada dokumen asli Alkitab yang masih ada; begitu pula dokumen asli kitab ku
 
 | | |
 |---|---|
-| Naskah Yunani | Lebih dari 5.800, dari potongan kecil sampai Alkitab lengkap |
+| Naskah Yunani | Lebih dari 5.500, dari potongan kecil sampai Alkitab lengkap |
 | Yang tertua | Potongan papirus dari abad kedua; papirus yang cukup lengkap dari sekitar tahun 200 M |
 | Terjemahan awal | Lebih dari 10.000 dalam bahasa Latin, ditambah bahasa Suryani, Koptik, Armenia dan lainnya |
 | Kutipan | Para penulis Kristen awal begitu sering mengutip Perjanjian Baru sehingga hampir seluruhnya bisa disusun kembali dari kutipan mereka |

@@ -11,7 +11,7 @@ Wala nang natitira sa mga orihinal na dokumento ng Bibliya; ganoon din sa mga or
 
 | | |
 |---|---|
-| Mga manuskritong Griyego | Mahigit 5,800, mula sa maliliit na piraso hanggang sa buong Bibliya |
+| Mga manuskritong Griyego | Mahigit 5,500, mula sa maliliit na piraso hanggang sa buong Bibliya |
 | Pinakamaaga | Mga piraso ng papiro mula sa ikalawang siglo; malalaking bahagi ng papiro mula sa mga taong 200 AD |
 | Maagang mga salin | Mahigit 10,000 sa Latin, at mayroon pa sa Syriac, Coptic, Armenian at iba pa |
 | Mga sipi | Napakadalas sumipi ng mga unang manunulat na Kristiyano mula sa Bagong Tipan kaya halos buong Bagong Tipan ay mabubuo muli mula sa mga ito |

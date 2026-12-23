@@ -25,7 +25,9 @@ Zechariah says Jerusalem's king will come "humble and riding on a donkey" ([Zech
 
 ## The cry from the cross
 
-Psalm 22 begins, "My God, my God, why have you abandoned me?" - the words Jesus cried on the cross. The psalm goes on to describe a man mocked by onlookers, whose hands and feet are attacked, and whose clothes are divided by lot ([Psalm 22:16-18](owb:PSA.22.16-18)), all written centuries before crucifixion was invented. It ends in triumph, with the nations turning to God.
+Psalm 22 begins, "My God, my God, why have you abandoned me?" - the words Jesus cried on the cross. The psalm goes on to describe a man mocked by onlookers, whose hands and feet are attacked, and whose clothes are divided by lot ([Psalm 22:16-18](owb:PSA.22.16-18)). It was written centuries before Jesus, and it ends in triumph, with the nations turning to God.
+
+One line needs care. Many Bibles have "they pierced my hands and my feet." Most Hebrew manuscripts read "like a lion, my hands and my feet," while the ancient Greek translation, made by Jews before Jesus, has a verb meaning "they dug." A Hebrew fragment from Nahal Hever may support a verb too, but its reading is disputed. The New Testament never quotes this line about Jesus. The psalm's portrait of him does not depend on it, so it is better not to rest the case there.
 
 ## The anointed one cut off
 
@@ -33,10 +35,15 @@ Daniel 9 speaks of a period of "seventy sevens" after which "an anointed one wil
 
 ## How strong is this evidence?
 
-Skeptics sometimes say Jesus or the Gospel writers arranged things to fit the prophecies. But Jesus could not choose where he was born, how he would die, that soldiers would gamble for his clothes, or that he would be buried in a rich man's tomb. And no amount of arranging can produce a resurrection.
+Skeptics sometimes say Jesus or the Gospel writers arranged things to fit the prophecies. Jesus could not choose where he was born, how he would die, that soldiers would gamble for his clothes, or that he would be buried in a rich man's tomb. But that answers only half the objection. The stronger form is that the Gospel writers, who knew these passages, shaped their accounts to match. For some details, such as the birth in Bethlehem, we depend on the Gospels alone. For the center of the picture we do not: that Jesus was executed, and that his followers proclaimed him alive and took his message to the nations, is known from other sources too.
 
 It is also true that some passages the New Testament quotes are not predictions in the simple sense, but patterns that Jesus completes. The Old Testament's sacrifices, kings, prophets and priests all find their fulfillment in him.
 
 ## The point of prophecy
 
 The Bible says a true prophet is one whose word comes true ([Deuteronomy 18:22](owb:DEU.18.22)). Fulfilled prophecy is a sign that the God who spoke through the prophets is in control of history, and that Jesus is the one the whole story was waiting for.
+
+## Sources
+
+- [They have pierced my hands and my feet](https://en.wikipedia.org/wiki/They_have_pierced_my_hands_and_my_feet), on the readings of Psalm 22:16 and the scholars who defend each
+- [The Great Isaiah Scroll](https://artsandculture.google.com/asset/the-great-isaiah-scroll-ms-a-1qisa-1st-century-bce-unknown/egE3f_wDueWd4A), The Israel Museum

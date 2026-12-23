@@ -6,7 +6,7 @@ order: 20
 passages: 2TI.3.16, LUK.1.1-4, JHN.20.30-31
 related: has-the-bible-changed, who-chose-the-books, old-testament-violence
 ---
-Lists of "Bible contradictions" are common online, but most fall into a few kinds that dissolve on a closer look.
+Lists of "Bible contradictions" are common online, but most fall into a few kinds that look different on a closer look.
 
 - **Different details, not opposite claims.** Matthew mentions one angel at the tomb and Luke mentions two. If there were two, there was certainly one. Leaving something out is not contradicting it.
 - **Different purposes.** The Gospel writers arranged material by theme as well as by time, as ancient biographers often did. They summarized speeches in their own words.
@@ -30,7 +30,7 @@ Two statements contradict each other when they cannot both be true at the same t
 
 **Arrangement.** Ancient biographies were often arranged by theme. Luke tells us he wrote "in order" ([Luke 1:3](owb:LUK.1.3)), but that order is not always strictly chronological. Matthew groups Jesus' teaching into five large blocks.
 
-**Different angles on one event.** Matthew says Judas hanged himself; Acts says he fell headlong and his body burst open. Both can be true of the same death, as many readers since the early church have noted.
+**Different angles on one event.** Matthew says Judas hanged himself; Acts says he fell headlong and his body burst open. Many readers since the early church have thought both can be true of the same death. Others think the two writers knew different traditions.
 
 **Copying slips.** A few numbers, especially in Kings and Chronicles, differ in ways that look like copyists' errors in the manuscripts rather than errors by the authors. Christians have long held that it is the original writings that are without error.
 
@@ -40,8 +40,13 @@ Historians and lawyers know that honest witnesses rarely tell identical stories.
 
 ## Hard cases
 
-Some passages are genuinely difficult, and good scholars sometimes disagree on how they fit. It is fine to say "I don't know yet." Many puzzles once thought impossible have been resolved by new knowledge of ancient languages, customs or archaeology. A difficulty is a reason to dig deeper, not a reason to give up on the whole book.
+Some passages are genuinely difficult, and good scholars disagree on how they fit. The strongest example is the date of Jesus' birth. Matthew and Luke place it in the reign of Herod, who died around 4 BC, but Luke also links it to a census under Quirinius, which Josephus dates to AD 6. Several solutions have been offered, and none has won everyone over (see [Are the Gospels reliable history?](/questions/are-the-gospels-reliable/)). Matthew and Luke also give different family lines for Jesus. It is fine to say "I don't know yet." Some puzzles once thought impossible have been resolved by new knowledge of ancient languages, customs or archaeology. A difficulty is a reason to dig deeper, not a reason to give up on the whole book.
 
 ## The bigger picture
 
 The Bible is a library of 66 books written over more than a thousand years by around 40 authors, in three languages and many settings. What is remarkable is not that it contains puzzles, but that it tells one coherent story: of a good creation, a human rebellion, and a God who keeps his promise to rescue his people, through Jesus. That unity is itself a reason to take its claim seriously that "all Scripture is breathed out by God" ([2 Timothy 3:16](owb:2TI.3.16)).
+
+## Sources
+
+- [Was Luke wrong about the census?](https://tyndale.cam.ac.uk/explore/articles/was-luke-wrong-about-the-census/), Tyndale House, Cambridge
+- [Apparent contradictions in the Gospels](https://www.thegospelcoalition.org/article/apparent-contradictions-gospels/), The Gospel Coalition

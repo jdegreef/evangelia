@@ -219,7 +219,7 @@ body = """
 
 ## The facts
 
-Most historians who study the period, including many who are not Christians, accept these facts:
+Most scholars who study the question, including many who are not Christians, accept most of these facts. The empty tomb is the most debated:
 
 1. Jesus died by crucifixion.
 2. His tomb was found empty by a group of women.
@@ -229,9 +229,9 @@ Most historians who study the period, including many who are not Christians, acc
 
 ## Explanations
 
-Was the body stolen? By whom, and why would the disciples then die for a lie? Did the women go to the wrong tomb? Then the authorities could simply have produced the body. Were the appearances hallucinations? Hallucinations don't happen to groups, and they don't empty tombs.
+Was the body stolen? By whom, and why would the disciples then suffer for a lie? Did the women go to the wrong tomb? Then the authorities could simply have produced the body. Were the appearances hallucinations? Hallucinations are normally private, and they don't empty tombs.
 
-The explanation the first Christians gave is that God raised Jesus from the dead. It fits all the facts. The main reason people reject it is a belief that miracles can't happen. But if God exists, he can raise the dead.
+The explanation the first Christians gave is that God raised Jesus from the dead. It fits all the facts. Many people reject it because they believe miracles can't happen. But if God exists, he can raise the dead.
 
 This lesson is a short version of a whole course: [The resurrection of Jesus](/courses/the-resurrection/).
 
@@ -252,7 +252,7 @@ explanation = "All four Gospels say women found the tomb empty."
 
 [[lessons.questions]]
 prompt = "Why is the hallucination theory weak?"
-choices = ["Groups don't share hallucinations, and hallucinations don't empty tombs", "Hallucinations are very common", "No one claimed to see Jesus"]
+choices = ["Hallucinations are normally private, and they don't empty tombs", "Hallucinations are very common", "No one claimed to see Jesus"]
 answer = 0
 explanation = "It can't explain group appearances or the empty tomb."
 

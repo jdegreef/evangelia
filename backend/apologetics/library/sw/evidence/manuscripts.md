@@ -11,7 +11,7 @@ Hakuna hata hati moja ya asili ya Biblia iliyobaki; wala hati za asili za kitabu
 
 | | |
 |---|---|
-| Nakala za Kigiriki | Zaidi ya 5,800, kuanzia vipande vidogo hadi Biblia kamili |
+| Nakala za Kigiriki | Zaidi ya 5,500, kuanzia vipande vidogo hadi Biblia kamili |
 | Za mapema zaidi | Vipande vya mafunjo vya karne ya pili; mafunjo makubwa ya karibu mwaka 200 BK |
 | Tafsiri za mapema | Zaidi ya 10,000 kwa Kilatini, pamoja na Kisiria, Kikopti, Kiarmenia na nyinginezo |
 | Manukuu | Waandishi Wakristo wa mapema wananukuu Agano Jipya mara nyingi kiasi kwamba karibu lote lingeweza kujengwa upya kutokana na manukuu yao |

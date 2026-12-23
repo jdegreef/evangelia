@@ -2,8 +2,8 @@
 	/** The season of the Christian year, under the home page's hero ($lib/seasons). */
 	import { onMount } from 'svelte';
 	import { m } from '$lib/paraglide/messages';
-	import { localizeHref } from '$lib/paraglide/runtime';
-	import { SEASON_LINKS, seasonOn, type Season } from '$lib/seasons';
+	import { getLocale, localizeHref } from '$lib/paraglide/runtime';
+	import { SEASON_LINKS, seasonOn, seasonPages, type Season } from '$lib/seasons';
 
 	let { questions }: { questions: Record<string, string> } = $props();
 	let season = $state<Season | null>(null);
@@ -21,6 +21,8 @@
 		'/share/the-big-story/': m.season_page_story,
 		'/plans/meet-jesus/': m.season_page_meet_jesus,
 		'/guides/easter-invitation/': m.season_page_easter_invite,
+		'/articles/what-is-easter/': m.season_page_what_is_easter,
+		'/articles/why-was-jesus-born/': m.season_page_why_born,
 		'/evidence/': m.hubs_page_evidence,
 		'/new/': m.new_title,
 		'/share/': m.share_title,
@@ -38,7 +40,7 @@
 			{#each links.questions.filter((s) => questions[s]) as slug (slug)}
 				<li><a class="pill" href={localizeHref(`/questions/${slug}/`)}>{questions[slug]}</a></li>
 			{/each}
-			{#each links.pages as href (href)}
+			{#each seasonPages(season, getLocale()) as href (href)}
 				<li><a class="pill" href={localizeHref(href)}>{pageNames[href]?.() ?? href}</a></li>
 			{/each}
 		</ul>

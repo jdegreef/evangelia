@@ -25,7 +25,7 @@ Las universidades donde se desarrolló la ciencia las fundó la iglesia. Muchos 
 
 ## Una lista de creyentes
 
-Johannes Kepler, que descubrió las leyes del movimiento planetario, escribió que estaba «pensando los pensamientos de Dios después de Él». Robert Boyle, uno de los fundadores de la química moderna, escribió libros en defensa del cristianismo y financió conferencias sobre el tema. Isaac Newton escribió más sobre teología que sobre física. Michael Faraday fue predicador laico. Gregor Mendel, padre de la genética, fue un monje agustino. Georges Lemaître, quien propuso por primera vez lo que llegó a ser la teoría del Big Bang, fue un sacerdote católico. Hoy, muchos científicos destacados son cristianos.
+Johannes Kepler, que descubrió las leyes del movimiento planetario, escribió que Dios nos hizo a Su imagen para que pudiéramos participar de Sus propios pensamientos. Robert Boyle, uno de los fundadores de la química moderna, escribió libros en defensa del cristianismo y financió conferencias sobre el tema. Isaac Newton escribió más sobre teología que sobre física. Michael Faraday fue predicador laico. Gregor Mendel, padre de la genética, fue un monje agustino. Georges Lemaître, quien propuso por primera vez lo que llegó a ser la teoría del Big Bang, fue un sacerdote católico. Hoy, muchos científicos destacados son cristianos.
 
 ## ¿Y Galileo?
 

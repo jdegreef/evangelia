@@ -5,16 +5,16 @@ order: 1
 passages: ISA.40.8, LUK.1.1-4
 related: has-the-bible-changed, who-chose-the-books, bible-contradictions
 ---
-Nenhum dos documentos originais da Bíblia sobreviveu; nem os originais de qualquer outro livro antigo. O que temos são cópias. A pergunta é quantas cópias temos, quão antigas são e quanto concordam entre si. Em cada um desses pontos, a Bíblia está muito à frente de qualquer outro texto antigo.
+Nenhum dos documentos originais da Bíblia sobreviveu; nem os originais de qualquer outro livro antigo. O que temos são cópias. A pergunta é quantas cópias temos, quão antigas são e quanto concordam entre si. No caso do Novo Testamento, o número de cópias é muito maior do que o de qualquer outra obra antiga em grego ou latim.
 
 ## O Novo Testamento
 
 | | |
 |---|---|
-| Manuscritos gregos | Mais de 5.800, de pequenos fragmentos a Bíblias completas |
+| Manuscritos gregos | Mais de 5.500, de pequenos fragmentos a Bíblias completas, a maioria do século IX ou posterior |
 | Os mais antigos | Fragmentos de papiro do século II; papiros extensos de por volta de 200 d.C. |
 | Traduções antigas | Mais de 10.000 em latim, além de siríaco, copta, armênio e outras |
-| Citações | Os primeiros escritores cristãos citam o Novo Testamento com tanta frequência que quase todo ele poderia ser reconstruído a partir deles |
+| Citações | Muitíssimas nos primeiros escritores cristãos, embora muitas vezes citem de forma livre |
 
 **Manuscritos-chave.** Um pequeno fragmento de João 18 (conhecido como P52), guardado em Manchester, costuma ser datado da primeira metade do século II, embora alguns estudiosos o datem mais tarde. Os papiros P66 e P75 contêm grande parte de João e de Lucas e são de por volta de 200 d.C. O Códice Sinaítico e o Códice Vaticano, do século IV, contêm quase a Bíblia inteira.
 
@@ -28,12 +28,21 @@ O resultado é que o texto do Novo Testamento é conhecido com grande segurança
 
 ## O Antigo Testamento
 
-Os escribas judeus copiavam as suas Escrituras com um cuidado extraordinário, contando letras e palavras para evitar erros. O texto hebraico padrão, o Texto Massorético, está preservado em manuscritos como o Códice de Alepo (por volta de 930 d.C.) e o Códice de Leningrado (1008 d.C.).
+Os escribas judeus copiavam as suas Escrituras com um cuidado extraordinário, e os escribas medievais contavam letras e palavras para evitar erros. O texto hebraico padrão, o Texto Massorético, está preservado em manuscritos como o Códice de Alepo (por volta de 930 d.C.) e o Códice de Leningrado (1008 d.C.).
 
-**Os Manuscritos do Mar Morto.** Entre 1947 e 1956, foram encontrados rolos em onze cavernas perto de Qumran, junto ao Mar Morto. Eles incluem mais de 200 manuscritos bíblicos, representando todos os livros do Antigo Testamento, exceto Ester, copiados entre cerca de 250 a.C. e 70 d.C. O Grande Rolo de Isaías, de por volta do século II a.C., contém Isaías inteiro. É uns mil anos mais antigo do que os manuscritos mais antigos conhecidos até então, e mostra que Isaías tinha sido copiado com notável fidelidade, com diferenças principalmente de ortografia e de pequenos detalhes.
+**Os Manuscritos do Mar Morto.** Entre 1947 e 1956, foram encontrados rolos em onze cavernas perto de Qumran, junto ao Mar Morto. Eles incluem mais de 200 manuscritos bíblicos, representando todos os livros do Antigo Testamento, exceto Ester, copiados entre cerca de 250 a.C. e 70 d.C. O Grande Rolo de Isaías, de por volta do século II a.C., contém Isaías inteiro. É uns mil anos mais antigo do que os manuscritos mais antigos conhecidos até então, e mostra que Isaías tinha sido copiado com notável fidelidade, com diferenças principalmente de ortografia e de pequenos detalhes. Outros rolos mostram mais variedade. De Jeremias, por exemplo, algumas cópias seguem uma forma mais curta do livro, como a que está por trás da tradução grega.
 
 **Outras testemunhas.** A Septuaginta, uma tradução grega feita nos séculos antes de Cristo, também ajuda os estudiosos a verificar o texto hebraico.
 
 ## O que isso mostra
 
 Os manuscritos não podem provar que a Bíblia é verdadeira. Mas mostram que podemos saber o que os seus autores escreveram. Como diz Isaías, "a palavra do nosso Deus permanece firme para sempre" ([Isaías 40:8](owb:ISA.40.8)). A pergunta não é se temos as palavras da Bíblia, mas o que faremos com elas.
+
+## Fontes
+
+Quase todas estão em inglês.
+
+- [How many Greek New Testament manuscripts are there really?](https://ntvmr.uni-muenster.de/intfblog/-/blogs/how-many-greek-new-testament-manuscripts-are-there-really-the-latest-numbers), Instituto de Pesquisa Textual do Novo Testamento, Münster
+- [The number of variants in the Greek New Testament](https://www.repository.cam.ac.uk/handle/1810/250445), Peter Gurry
+- [The use and abuse of P52](https://www.cambridge.org/core/journals/harvard-theological-review/article/use-and-abuse-of-p52-papyrological-pitfalls-in-the-dating-of-the-fourth-gospel/676A4EA909EB03046F89DB8CE1F050BE), Brent Nongbri, sobre a data do fragmento mais antigo
+- [The Dead Sea Scrolls: appreciating the diverse evidence](https://textandcanon.org/appreciating-the-diverse-evidence-from-the-dead-sea-scrolls/), Text & Canon Institute

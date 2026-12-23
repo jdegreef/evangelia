@@ -29,9 +29,15 @@ So the real question is not whether Christians are arrogant, but whether Jesus w
 
 People sometimes say, "All religions lead to God," or "No one religion has the whole truth." But those are also claims about truth, and they exclude other views, including the belief of most Christians, Muslims and Jews. There is no neutral, humble position from which to look down on everyone else. The question is which claim is true. See [Don't all religions teach basically the same thing?](/questions/all-religions-same/).
 
+## The strongest objection
+
+"Most people follow the religion they were born into. Is it fair for God to judge people by something they never had a real chance to know?"
+
+It would not be, and the Bible says that God is a just judge who does what is right. Christians have thought carefully about those who never hear, and they don't all agree on how God deals with them (see [What about people who never heard of Jesus?](/questions/never-heard/)). But where we were born does not make a belief false, or true. It applies equally to atheists and to people who think all religions are the same (see [Aren't you only a Christian because of where you were born?](/questions/born-a-christian/)). If Jesus is who he said he is, fairness to the world is a reason to tell people, not to stay quiet.
+
 ## Why the gospel is humbling
 
-Most religious paths, and most of our own instincts, say that we reach God by being good enough: praying enough, keeping enough rules, doing more good than bad. That is the way that leads to pride for those who think they are succeeding, and despair for those who know they are not.
+Many religious paths, and most of our own instincts, say that we reach God by being good enough: praying enough, keeping enough rules, doing more good than bad. That is the way that leads to pride for those who think they are succeeding, and despair for those who know they are not.
 
 The gospel says the opposite. No one is good enough. "Everyone has sinned, and all come short of God's glory" ([Romans 3:23](owb:ROM.3.23)). Salvation is a free gift, received by trusting Jesus: "it is by this grace that you have been saved, through faith... It is not the result of what anyone has done, so there is no room for anyone to boast" ([Ephesians 2:8-9](owb:EPH.2.8-9)). Christians are not saying, "We are better than you." They are saying, "We are beggars who have found bread."
 

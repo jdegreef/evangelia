@@ -8,7 +8,7 @@ related: did-jesus-rise, empty-tomb, apostles-martyrs, did-jesus-really-die
 ---
 Algunos aceptan que los discípulos creían sinceramente haber visto a Jesús, pero sugieren que alucinaban por el dolor. Esa teoría tropieza con la evidencia.
 
-- **Los grupos no comparten la misma alucinación.** Jesús se apareció a los Doce juntos, y una vez «a más de 500 hermanos en una sola ocasión» ([1 Corintios 15:6](owb:1CO.15.3-8)).
+- **Las alucinaciones normalmente son privadas.** Jesús se apareció a los Doce juntos, y una vez «a más de 500 hermanos en una sola ocasión» ([1 Corintios 15:6](owb:1CO.15.3-8)).
 - **Las apariciones fueron físicas.** Los discípulos Lo tocaron y Lo vieron comer: «Pálpenme y compruébenlo. Los espíritus no tienen carne ni huesos» ([Lucas 24:39](owb:LUK.24.39-43)).
 - **También Lo vieron escépticos.** Santiago, el hermano incrédulo de Jesús, y Pablo, que perseguía a la iglesia, no eran seguidores dolidos que anhelaban verlo ([1 Corintios 15:7-8](owb:1CO.15.3-8)).
 - **Las alucinaciones no explican la tumba vacía.** Si el cuerpo de Jesús seguía en el sepulcro, las autoridades podían haberlo mostrado.
@@ -19,11 +19,17 @@ La mayoría de los historiadores coinciden en que, después de la muerte de Jes�
 
 ## Las alucinaciones son privadas
 
-Una alucinación ocurre en la mente de una persona. Dos personas no tienen la misma alucinación al mismo tiempo, igual que no tienen el mismo sueño. Pero Pablo enumera apariciones a Pedro, a los Doce, «a más de 500 hermanos en una sola ocasión», a Santiago y a todos los apóstoles ([1 Corintios 15:3-8](owb:1CO.15.3-8)). Escribió esto hacia el año 55, añadiendo que la mayoría de los 500 aún vivían: en efecto, «vayan y pregúntenles».
+Una alucinación ocurre en la mente de una persona. Las personas de un grupo pueden influirse unas a otras, pero compartir la misma experiencia detallada, vista y oída a la vez, es otra cosa. Pablo enumera apariciones a Pedro, a los Doce, «a más de 500 hermanos en una sola ocasión», a Santiago y a todos los apóstoles ([1 Corintios 15:3-8](owb:1CO.15.3-8)). Escribió esto hacia el año 55, añadiendo que la mayoría de los 500 aún vivían: en efecto, «vayan y pregúntenles».
 
 ## Encuentros físicos
 
 Los relatos de los Evangelios no son visiones de luz ni voces en la noche. Jesús camina, habla, explica las Escrituras y comparte comidas. «Miren Mis manos y Mis pies, y vean que de verdad soy yo. Pálpenme y compruébenlo. Los espíritus no tienen carne ni huesos, y pueden ver que yo sí los tengo». Luego pidió comida, «y lo comió mientras ellos observaban» ([Lucas 24:39-43](owb:LUK.24.39-43)). Invitó a Tomás: «Pon tu dedo aquí; mira Mis manos» ([Juan 20:27](owb:JHN.20.27)). Pedro diría después: «Nosotros comimos y bebimos con Él después que resucitó de entre los muertos» ([Hechos 10:41](owb:ACT.10.41)).
+
+## La objeción más fuerte
+
+Hay estudios que muestran que es común que quienes están de duelo sientan, vean u oigan a la persona que perdieron. ¿Pudo Pedro haber tenido una experiencia así, y los demás dejarse llevar por su convicción? Además, Pablo no da detalles de lo que vieron los 500, y las descripciones físicas más completas están en Evangelios escritos décadas después.
+
+Es la mejor explicación natural que se ha ofrecido. Pero quienes sienten la presencia de un esposo o una esposa que murió no suelen concluir que ha salido de la tumba; saben que ha muerto. La teoría necesita además explicaciones aparte para Pablo, que no estaba de duelo, para Santiago y para la tumba. Se puede estirar hasta cubrir cada hecho, pero no los predice.
 
 ## Las personas equivocadas
 
@@ -36,3 +42,10 @@ Aunque los discípulos hubieran tenido visiones, lo más natural para unos judí
 ## La tumba
 
 Por último, las alucinaciones no explican en absoluto la tumba vacía. Si el cuerpo seguía allí, a los adversarios de Jesús les bastaba con mostrarlo para acabar con el movimiento. Nunca lo hicieron (ver [¿Estaba vacía la tumba porque robaron el cuerpo?](/questions/empty-tomb/)). La mejor explicación de todos los hechos es la que dieron los discípulos: Jesús resucitó.
+
+## Fuentes
+
+Casi todas están en inglés.
+
+- [Hallucinations and other experiences of the bereaved](https://pmc.ncbi.nlm.nih.gov/articles/PMC7707065), una revisión de estudios
+- [The phenomenology and impact of hallucinations concerning the deceased](https://pmc.ncbi.nlm.nih.gov/articles/PMC8388006), un estudio de lo que cuentan las personas en duelo

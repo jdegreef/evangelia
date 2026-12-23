@@ -14,7 +14,7 @@ Es la pregunta más difícil de todas, y los cristianos deben responderla con de
 - **Dios no se ha quedado lejos.** En Jesús entró en nuestro sufrimiento, lloró ante la tumba de un amigo ([Juan 11:35](owb:JHN.11.35)) y murió en una cruz.
 - **El mal no tendrá la última palabra.** «Enjugará toda lágrima de sus ojos. Ya no habrá muerte» ([Apocalipsis 21:4](owb:REV.21.4)).
 
-Y si no hay Dios, el mal no es realmente «mal», solo sucesos que no nos gustan. Nuestra indignación ante el mal es en sí misma una pista de que el mundo estaba hecho para ser bueno.
+Y nuestra indignación ante el mal es en sí misma una pista de que el mundo estaba hecho para ser bueno.
 
 <!-- essay -->
 
@@ -26,9 +26,15 @@ Lo que sigue no es una explicación ordenada que haga desaparecer el dolor. Son 
 
 El argumento dice así: si Dios fuera totalmente bueno, querría detener el mal; si fuera todopoderoso, podría detenerlo; el mal existe, luego ese Dios no existe. Parece sencillo. Pero supone que un Dios bueno no podría tener ninguna buena razón para permitir el sufrimiento, al menos por ahora. No estamos en condiciones de saberlo. Una niña pequeña en el consultorio no entiende por qué su padre amoroso deja que la aguja le duela. Nuestra distancia para entender a Dios es mucho mayor.
 
+## La objeción más fuerte
+
+La mayoría de los filósofos aceptan hoy que Dios y el mal podrían existir a la vez. La pregunta más difícil es sobre la cantidad y la clase de mal. El filósofo William Rowe nos pidió imaginar un cervatillo que muere lentamente en un incendio forestal sin que nadie lo vea. ¿Qué bien podría necesitar eso?
+
+Los cristianos debemos ser honestos: no lo sabemos. La respuesta es que no ver una razón no es lo mismo que no haberla, si Dios sabe muchísimo más que nosotros. Eso no explica el cervatillo, ni a un niño con cáncer. Solo significa que ese sufrimiento no demuestra que no hay Dios. La respuesta cristiana, al final, no es una explicación. Es que Dios mismo ha entrado en el sufrimiento y ha prometido ponerle fin.
+
 ## La libertad
 
-Dios creó a las personas para el amor, y el amor requiere libertad. Un robot no puede amar. Pero la libertad para amar es también libertad para odiar, mentir, robar y matar. Gran parte del sufrimiento del mundo, de la guerra al abuso y la injusticia, viene directamente de decisiones humanas. Dios solo podría eliminar todo ese mal eliminándonos a nosotros.
+Dios creó a las personas para el amor, y el amor requiere libertad. Un robot no puede amar. Pero la libertad para amar es también libertad para odiar, mentir, robar y matar. Gran parte del sufrimiento del mundo, de la guerra al abuso y la injusticia, viene directamente de decisiones humanas. Dios no podría eliminar todo ese mal y a la vez dejarnos libres.
 
 ## Un mundo desajustado
 
@@ -40,7 +46,7 @@ La Escritura muestra a Dios entretejiendo incluso sucesos terribles en propósit
 
 ## Dios con nosotros en el sufrimiento
 
-El cristianismo es único al decir que Dios mismo ha sufrido. Jesús lloró ante la tumba de Su amigo ([Juan 11:35](owb:JHN.11.35)), aun sabiendo que iba a resucitarlo. Fue traicionado, torturado y ejecutado. En la cruz gritó: «Dios Mío, Dios Mío, ¿por qué Me has abandonado?» ([Mateo 27:46](owb:MAT.27.46)). Sean cuales sean las razones de Dios para permitir el sufrimiento, no es que le sea indiferente. Es el Dios que tiene cicatrices.
+En el centro del cristianismo está la afirmación de que Dios mismo ha sufrido. Jesús lloró ante la tumba de Su amigo ([Juan 11:35](owb:JHN.11.35)), aun sabiendo que iba a resucitarlo. Fue traicionado, torturado y ejecutado. En la cruz gritó: «Dios Mío, Dios Mío, ¿por qué Me has abandonado?» ([Mateo 27:46](owb:MAT.27.46)). Sean cuales sean las razones de Dios para permitir el sufrimiento, no es que le sea indiferente. Es el Dios que tiene cicatrices.
 
 ## El final de la historia
 
@@ -48,4 +54,11 @@ La Biblia promete un día en que Dios hará nuevas todas las cosas. «Enjugará 
 
 ## Sin Dios
 
-Por último, vale la pena preguntar qué pasa con el problema si no hay Dios. El sufrimiento no desaparece. Lo que desaparece es toda razón para llamarlo malo, toda esperanza de que se corrija y todo sentido en soportarlo. Nuestra profunda sensación de que el mundo no es como debería ser es en sí misma una pista de que fue hecho para ser de otra manera.
+Por último, vale la pena preguntar qué pasa con el problema si no hay Dios. El sufrimiento no desaparece. A muchos ateos les importa de verdad y trabajan mucho por aliviarlo. Pero se vuelve más difícil decir por qué es realmente malo y no solo doloroso, y no hay esperanza de que un día cada víctima reciba justicia. Nuestra profunda sensación de que el mundo no es como debería ser es en sí misma una pista de que fue hecho para ser de otra manera.
+
+## Fuentes
+
+Casi todas están en inglés.
+
+- [The problem of evil](https://plato.stanford.edu/entries/evil/), *Stanford Encyclopedia of Philosophy*, de un filósofo que cree que el argumento del mal funciona
+- William Rowe, «The Problem of Evil and Some Varieties of Atheism», *American Philosophical Quarterly* 16 (1979), sobre el cervatillo

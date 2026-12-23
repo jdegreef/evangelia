@@ -17,7 +17,7 @@ Os autores dos Evangelhos foram testemunhas oculares ou escreveram a partir do t
 
 ## Transmitido com fidelidade
 
-Temos mais de 5.800 manuscritos gregos do Novo Testamento, alguns do século II, muito mais do que de qualquer outro livro antigo. Compará-los permite aos estudiosos recuperar com grande segurança o que foi escrito originalmente. As diferenças entre as cópias são em sua maioria pequenas, e nenhuma crença cristã depende de uma leitura duvidosa. (Veja [A Bíblia não foi alterada?](/questions/has-the-bible-changed/).)
+Temos mais de 5.500 manuscritos gregos do Novo Testamento, alguns do século II, muito mais do que de qualquer outro livro antigo. Compará-los permite aos estudiosos recuperar com grande segurança o que foi escrito originalmente. As diferenças entre as cópias são em sua maioria pequenas, e nenhuma crença cristã depende de uma leitura duvidosa. (Veja [A Bíblia não foi alterada?](/questions/has-the-bible-changed/).)
 
 ## Mais que um livro de história
 

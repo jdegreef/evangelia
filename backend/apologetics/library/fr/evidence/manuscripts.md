@@ -11,7 +11,7 @@ Aucun des documents originaux de la Bible n’a survécu ; pas plus que les orig
 
 | | |
 |---|---|
-| Manuscrits grecs | Plus de 5 800, de petits fragments jusqu’à des Bibles complètes |
+| Manuscrits grecs | Plus de 5 500, de petits fragments jusqu’à des Bibles complètes |
 | Les plus anciens | Des fragments de papyrus du IIe siècle ; des papyrus importants des environs de 200 apr. J.-C. |
 | Traductions anciennes | Plus de 10 000 en latin, plus le syriaque, le copte, l’arménien et d’autres |
 | Citations | Les premiers auteurs chrétiens citent si souvent le Nouveau Testament qu’on pourrait presque entièrement le reconstituer à partir d’eux |
