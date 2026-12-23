@@ -6,7 +6,7 @@ order: 130
 passages: ACT.17.27, JHN.4.23-24, JAS.1.27, HEB.10.24-25, MAT.11.28-30
 related: why-church, christian-hypocrites, same-god, what-is-god-like
 ---
-«Soy espiritual, pero no religioso». Mucha gente lo dice hoy. A menudo quieren decir que creen en algo más, pero desconfían de las iglesias y las reglas.
+Puedes, y el anhelo que hay detrás es real. Pero el cristianismo dice que Dios se ha dado a conocer en Jesús, así que la pregunta no es solo qué se siente espiritual, sino qué es verdad.
 
 - **El anhelo es real.** La Biblia dice que Dios nos hizo para buscarlo, «y, sin embargo, Él no está lejos de ninguno de nosotros» ([Hechos 17:27](owb:ACT.17.27)).
 - **Jesús también criticó la religión vacía.** Quería una adoración «en espíritu y en verdad» ([Juan 4:23-24](owb:JHN.4.23-24)), no solo rituales.

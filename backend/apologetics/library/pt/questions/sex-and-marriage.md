@@ -6,7 +6,7 @@ order: 140
 passages: GEN.2.24, MAT.19.4-6, HEB.13.4, 1CO.6.18-20, EPH.5.25, JHN.8.10-11
 related: what-is-sin, forgiveness, women, old-testament-laws
 ---
-Para muita gente hoje, o ensino cristão sobre sexo soa restritivo e ultrapassado. Que importância tem o que adultos fazem de comum acordo?
+O cristianismo tem regras sobre sexo porque leva o sexo a sério. Ensina que o sexo é um bom presente que une duas vidas, e por isso o seu lugar é dentro da promessa do casamento para a vida toda.
 
 - **Deus inventou o sexo e o chamou de bom.** A Bíblia inclui até um livro de poesia de amor, o Cântico dos Cânticos.
 - **O sexo une duas vidas.** "Os dois serão uma só carne... Então, o que Deus pôs sob o mesmo jugo nenhum ser humano deve separar" ([Mateus 19:5-6](owb:MAT.19.4-6)). Ele pertence ao compromisso vitalício do casamento.

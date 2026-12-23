@@ -6,7 +6,7 @@ order: 100
 passages: GAL.6.7, PSA.103.10-12, ROM.4.4-5, EPH.2.8-9, ROM.3.23-24, LUK.15.20
 related: reincarnation, good-enough, why-did-jesus-die, forgiveness
 ---
-O carma, a ideia de que toda ação traz o resultado que lhe cabe, pode parecer justo. Por que alguém deveria sair livre?
+O carma pode soar mais justo, porque cada um recebe o que merece. Mas nenhum de nós suportaria receber tudo o que merece. A graça nos dá o que nunca poderíamos conquistar, e na cruz Deus faz isso sem ignorar a justiça.
 
 - **A Bíblia concorda que as ações têm consequências.** "Aquilo que as pessoas semeiam é o que elas vão colher" ([Gálatas 6:7](owb:GAL.6.7)).
 - **Mas nenhum de nós consegue pagar a própria dívida.** "Todos pecaram, e todos ficam aquém da glória de Deus" ([Romanos 3:23](owb:ROM.3.23-24)). Se recebêssemos só o que merecemos, não teríamos esperança.

@@ -6,7 +6,7 @@ order: 110
 passages: JHN.14.6, JHN.5.23, 1JN.2.23, ACT.17.23
 related: all-religions-same, only-one-way, never-heard, trinity
 ---
-"We all worship the same God, just by different names." It is a kind sentiment. Is it accurate?
+Not in the full sense. Religions say very different things about who God is, and they cannot all be right. Jews, Christians and Muslims share the most, but they disagree about Jesus.
 
 - **Religions say different things about God.** Some say God is personal, others impersonal; some believe in many gods, others in none. These cannot all be true at once.
 - **Jews, Christians and Muslims share much.** All believe in one Creator God who spoke through Abraham and Moses. In that sense they refer to the same God.

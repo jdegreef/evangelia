@@ -6,7 +6,7 @@ order: 120
 passages: HEB.1.1-2, GAL.1.8, JUD.1.3, 2TI.3.16
 related: has-the-bible-changed, who-chose-the-books, are-the-gospels-reliable, same-god
 ---
-Os cristãos creem que a Bíblia é a palavra de Deus. Mas os muçulmanos dizem o mesmo do Alcorão, e os santos dos últimos dias, do Livro de Mórmon. Como escolher?
+Os cristãos aceitam a Bíblia como palavra de Deus, e não o Alcorão nem o Livro de Mórmon, porque esses livros vieram muito depois e discordam das primeiras testemunhas sobre Jesus.
 
 - **Eles não dizem as mesmas coisas.** O Alcorão, por exemplo, nega que Jesus tenha sido crucificado. Os Evangelhos e Paulo dizem que a sua morte é o centro da fé. Os dois não podem estar certos.
 - **Olhe para as evidências sobre Jesus.** O Novo Testamento foi escrito poucas décadas depois de Jesus, pelos seus seguidores e companheiros deles. O Alcorão surgiu cerca de seis séculos depois; o Livro de Mórmon, no século 19.

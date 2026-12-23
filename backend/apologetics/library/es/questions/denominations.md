@@ -6,7 +6,7 @@ order: 60
 passages: JHN.17.21, EPH.4.4-6, 1CO.1.10
 related: interpretation, apocrypha, christian-hypocrites, why-church
 ---
-Católicos, ortodoxos, bautistas, pentecostales, anglicanos, presbiterianos... Desde fuera, puede parecer confusión. ¿Qué está pasando?
+Hay muchas denominaciones porque, a lo largo de los siglos, los cristianos han discrepado sobre asuntos secundarios, como el bautismo y el gobierno de la iglesia, y a veces por simple orgullo humano. La mayoría comparte las mismas creencias centrales.
 
 - **La mayoría comparte el mismo centro.** Un solo Dios en tres personas; Jesús plenamente Dios y plenamente hombre; Su muerte por el pecado y Su resurrección corporal; la salvación por la gracia de Dios; la Biblia como palabra de Dios. Los antiguos credos se confiesan en la mayoría de las tradiciones.
 - **Las diferencias son sobre todo secundarias.** Los cristianos discrepan sobre el bautismo, cómo se dirigen las iglesias, la Cena del Señor y los estilos de culto. Importan, pero no son el evangelio mismo.

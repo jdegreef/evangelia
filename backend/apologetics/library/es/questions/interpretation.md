@@ -6,7 +6,7 @@ order: 150
 passages: 2PE.3.15-16, DEU.29.29, ACT.17.11, EPH.4.4-6
 related: how-to-read-the-bible, denominations, bible-contradictions, bible-translations
 ---
-«Esa es solo tu interpretación». Es una respuesta común cuando los cristianos citan la Biblia. ¿Es justa?
+Todos interpretamos la Biblia, pero eso no hace que todas las interpretaciones sean igual de buenas. Podemos preguntar qué quiso decir el autor, y el mensaje principal es claro.
 
 - **Todo texto hay que interpretarlo,** desde una noticia hasta un contrato. Eso no significa que todas las interpretaciones valgan lo mismo. Podemos preguntar qué quiso decir el autor, en su contexto.
 - **La Biblia reconoce que algunas partes son difíciles.** Pedro dice que en las cartas de Pablo hay «cosas... difíciles de comprender», que algunos «deforman» ([2 Pedro 3:16](owb:2PE.3.15-16)). Se puede torcer precisamente porque hay un sentido verdadero que torcer.

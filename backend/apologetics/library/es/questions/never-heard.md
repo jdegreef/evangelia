@@ -6,7 +6,7 @@ order: 30
 passages: GEN.18.25, ROM.2.14-15, ACT.17.26-27, ROM.10.14
 related: hell, only-one-way, all-religions-same
 ---
-Esta pregunta suele nacer de algo bueno: la preocupación por personas lejanas. Esto es lo que la Biblia deja claro.
+La Biblia no nos dice todo sobre quienes nunca oyeron de Jesús. Sí dice que Dios los juzgará con perfecta justicia, y que todo el que se salva, se salva por medio de Jesús.
 
 - **Dios es perfectamente justo.** «¿No hará lo justo el Juez de toda la tierra?» ([Génesis 18:25](owb:GEN.18.25)). Nadie será condenado por no saber lo que no podía haber sabido.
 - **Todos tienen algo de luz.** La creación muestra el poder de Dios, y la conciencia muestra Su ley «escrita en sus corazones» ([Romanos 2:15](owb:ROM.2.15)). Dios ha puesto a las personas en el mundo «para que buscaran a Dios» ([Hechos 17:27](owb:ACT.17.27)).

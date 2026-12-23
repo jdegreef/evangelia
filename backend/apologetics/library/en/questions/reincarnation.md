@@ -6,7 +6,7 @@ order: 90
 passages: HEB.9.27, LUK.23.43, 2CO.5.8, JHN.11.25-26
 related: life-after-death, karma-and-grace, all-religions-same, heaven
 ---
-Many people find reincarnation attractive: another chance to get it right. What does Christianity say?
+No, the Bible teaches that we live once, then face judgment. Its hope is not another life to try again but forgiveness now and resurrection to come.
 
 - **We live once.** "It is in store for human beings to die once and after that to be judged" ([Hebrews 9:27](owb:HEB.9.27)).
 - **At death, believers go to be with Christ.** Jesus told the dying thief, "this very day you will be with me in paradise" ([Luke 23:43](owb:LUK.23.43)). Paul would "much rather move out of the body and make our home with the Lord" ([2 Corinthians 5:8](owb:2CO.5.8)).

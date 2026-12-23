@@ -6,7 +6,7 @@ order: 100
 passages: ACT.2.23, PHP.2.12-13, DEU.30.19, GEN.50.20, MAT.23.37, PRO.16.9
 related: can-god-do-anything, problem-of-evil, what-is-god-like
 ---
-Si Dios ya sabe lo que elegiré mañana, ¿puedo elegir otra cosa? Los cristianos han pensado mucho en esto, y hay algunas claves.
+Sí, tomamos decisiones reales, aunque Dios las conozca de antemano. Saber lo que alguien hará no es lo mismo que obligarlo a hacerlo.
 
 - **Saber no es causar.** Si sé que mi amiga pedirá un café, mi conocimiento no hace que lo pida. El conocimiento que Dios tiene de nuestras decisiones es así, solo que perfecto.
 - **Dios está fuera del tiempo.** Muchos pensadores cristianos dicen que Dios no «prevé» el futuro como nosotros pronosticamos el clima. Ve todo el tiempo a la vez, como quien ve un camino entero desde una colina.

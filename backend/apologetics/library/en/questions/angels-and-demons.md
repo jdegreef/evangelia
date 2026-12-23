@@ -6,7 +6,7 @@ order: 150
 passages: HEB.1.14, MRK.1.23-27, COL.2.15, EPH.6.12, JAS.4.7, 1JN.4.4
 related: what-is-god-like, problem-of-evil, holy-spirit, spiritual-not-religious
 ---
-Angels and demons are not just figures from art or films. The Bible speaks of them plainly, and Jesus dealt with both.
+Yes, according to the Bible, angels and demons are real. They are not just figures from art or films: Jesus himself dealt with both.
 
 - **Angels are real, and they serve.** They are "spirits in holy service, sent out to serve for the sake of those who are going to inherit salvation" ([Hebrews 1:14](owb:HEB.1.14)). They are created beings, not God, and not the spirits of people who have died.
 - **Demons are real, and they oppose God.** Jesus met and cast out evil spirits, and they recognised him: "I know who you are: God's Holy One!" ([Mark 1:24](owb:MRK.1.23-27)).

@@ -6,7 +6,7 @@ order: 80
 passages: PSA.95.6, REV.4.11, PSA.16.11, ACT.17.24-25, MRK.10.45
 related: what-is-god-like, meaning-of-life, does-god-exist
 ---
-Si una persona exigiera alabanzas constantes, diríamos que es vanidosa. ¿Es Dios igual?
+No. Dios no necesita nuestra alabanza. Adorarlo es verlo como es y decirlo, y es bueno para nosotros.
 
 - **Adorar es decir la verdad.** Dios es el Creador, perfectamente bueno y sabio. «Tú eres digno... porque Tú creaste todas las cosas» ([Apocalipsis 4:11](owb:REV.4.11)). Alabarlo es simplemente verlo como es.
 - **Dios no necesita nuestra adoración.** No es inseguro. Él «da a todos la vida, el aliento y todas las cosas», y no necesita nada de nosotros ([Hechos 17:24-25](owb:ACT.17.24-25)).

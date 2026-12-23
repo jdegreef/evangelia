@@ -6,7 +6,7 @@ order: 110
 passages: GEN.1.1, ROM.1.20, PSA.19.1, 1CO.15.6, ACT.26.26
 related: does-god-exist, what-caused-the-universe, is-faith-blind, did-jesus-rise
 ---
-Algunos escépticos dicen: «Tú no crees en Zeus, en Thor ni en el Monstruo de Espagueti Volador. Yo solo voy un dios más allá». Pero Dios no es esa clase de cosa.
+No. Las hadas, y dioses como Zeus o Thor, serían seres añadidos dentro del mundo. El Dios de la Biblia es la razón de que haya un mundo, y hay evidencia que sopesar.
 
 - **Los dioses y las hadas están dentro del mundo.** Zeus nació, vivía en una montaña y tenía familia. Las hadas viven en los jardines. Serían seres adicionales dentro de la naturaleza. El Dios de la Biblia es el Creador de la naturaleza misma, la razón de que exista algo ([Romanos 1:20](owb:ROM.1.20)).
 - **Hay razones para creer en Dios que no hay para las hadas.** El comienzo del universo, su ajuste fino para la vida, la existencia de verdades morales y de mentes capaces de entender el mundo apuntan más allá de la naturaleza. Nada apunta a un monstruo de espagueti.

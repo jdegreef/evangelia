@@ -6,7 +6,7 @@ order: 170
 passages: MAT.23.4, EZK.34.4, MAT.18.6, 1PE.5.2-3, MAT.12.20, PSA.34.18
 related: christian-hypocrites, why-church, forgiveness, shame
 ---
-Algunas de las heridas más profundas de ciertas personas vinieron de una iglesia: juicios duros, manipulación, traición o incluso abuso. ¿Pueden seguir confiando en Dios?
+Si una iglesia te hizo daño, a Dios le importa lo que pasó, y esa no era Su manera de actuar. Todavía puedes confiar en Él, y no tienes que fingir que no dolió.
 
 - **Dios condena a los líderes abusivos.** Por medio de Ezequiel reprendió a pastores que habían gobernado a las ovejas «con violencia y crueldad» ([Ezequiel 34:4](owb:EZK.34.4)).
 - **Jesús se opuso a los abusadores religiosos.** «Atan fardos pesados y los cargan sobre los hombros de los demás» ([Mateo 23:4](owb:MAT.23.4)).

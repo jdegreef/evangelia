@@ -6,7 +6,7 @@ order: 170
 passages: MAT.23.4, EZK.34.4, MAT.18.6, 1PE.5.2-3, MAT.12.20, PSA.34.18
 related: christian-hypocrites, why-church, forgiveness, shame
 ---
-As feridas mais profundas de algumas pessoas vieram de uma igreja: julgamento duro, manipulação, traição ou até abuso. Elas ainda podem confiar em Deus?
+Se uma igreja feriu você, Deus se importa com o que aconteceu, e aquilo não era o jeito dele. Você ainda pode confiar nele, e não precisa fingir que não doeu.
 
 - **Deus condena os líderes abusivos.** Por meio de Ezequiel ele repreendeu os pastores que "as dominaram com violência e crueldade" ([Ezequiel 34:4](owb:EZK.34.4)).
 - **Jesus enfrentou os valentões religiosos.** "Eles amarram cargas pesadas e as colocam sobre os ombros dos outros" ([Mateus 23:4](owb:MAT.23.4)).

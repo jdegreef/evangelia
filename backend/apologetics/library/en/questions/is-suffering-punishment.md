@@ -6,7 +6,7 @@ order: 90
 passages: JHN.9.2-3, LUK.13.4-5, ROM.8.1, HEB.12.10-11, ISA.53.5-6, JOB.42.7
 related: problem-of-evil, natural-disasters, where-is-god-in-suffering, good-from-suffering
 ---
-When something terrible happens, many people ask, "What did I do to deserve this?" The Bible's answer is more gentle than we might expect.
+Usually not. Jesus rejected the idea that suffering shows God is punishing someone for a particular sin, and those who trust him are no longer under condemnation.
 
 - **Suffering is not a simple sign of guilt.** Jesus' disciples asked whether a man was born blind because of his sin or his parents'. Jesus answered, "It was not that this man sinned, or his parents" ([John 9:2-3](owb:JHN.9.2-3)).
 - **Job's friends were wrong.** They insisted his suffering proved his sin. At the end of the book, God rebukes them.

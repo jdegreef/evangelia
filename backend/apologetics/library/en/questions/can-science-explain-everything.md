@@ -6,7 +6,7 @@ order: 100
 passages: PSA.8.3-4, ROM.1.20, HEB.11.3, 1CO.13.12
 related: science-and-faith, god-of-the-gaps, soul, meaning-of-life
 ---
-Science has transformed our lives, and Christians welcome it. But can it answer every question?
+No. Science is very good at explaining how the physical world works, but questions about meaning, right and wrong, and why anything exists at all lie outside its methods.
 
 - **Science studies what can be measured and repeated.** That is its strength, and its limit.
 - **Some questions are outside its reach.** Why is there something rather than nothing? Why are the laws of nature as they are? What is good? What is a human life for?

@@ -6,7 +6,7 @@ order: 90
 passages: 1JN.5.11-13, JHN.10.27-29, JHN.5.24, ROM.8.38-39, PHP.1.6
 related: become-a-christian, doubt, good-enough, forgiveness
 ---
-Muitos cristãos se preocupam: Será que eu cri o suficiente? Será que pequei demais? Deus ainda vai me aceitar?
+Você pode ter certeza porque a sua aceitação depende do que Jesus fez, não de quão forte a sua fé parece nem de quão bem você viveu.
 
 - **Deus quer que você tenha certeza.** "Escrevi estas coisas a vocês para que saibam que têm a vida eterna, vocês que creem no nome do Filho de Deus" ([1 João 5:13](owb:1JN.5.11-13)).
 - **Ela depende de Jesus, não de você.** "Quem tem o Filho tem a vida" ([1 João 5:12](owb:1JN.5.11-13)).

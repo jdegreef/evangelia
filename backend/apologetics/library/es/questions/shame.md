@@ -6,7 +6,7 @@ order: 130
 passages: LUK.15.21-24, ISA.1.18, ROM.8.1, HEB.12.2, 1TI.1.15, PSA.34.18
 related: forgiveness, assurance, what-is-sin, good-enough
 ---
-Algunas personas cargan un peso secreto: algo que hicieron, o algo que les hicieron, que las hace sentirse sin valor o indignas de amor. ¿Puede Dios amar de verdad a alguien como yo?
+Sí. Dios ya sabe lo que hiciste, y lo que te hicieron, y aun así te invita a venir a Él. Nadie está demasiado lejos.
 
 - **Dios lo sabe todo, y aun así te invita.** «Aunque sus pecados sean de color escarlata, se volverán blancos como la nieve» ([Isaías 1:18](owb:ISA.1.18)).
 - **Jesús cargó con la vergüenza por nosotros.** «Soportó una cruz y no hizo caso de su vergüenza» ([Hebreos 12:2](owb:HEB.12.2)).

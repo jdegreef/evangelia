@@ -6,7 +6,7 @@ order: 110
 passages: GEN.1.1, ROM.1.20, PSA.19.1, 1CO.15.6, ACT.26.26
 related: does-god-exist, what-caused-the-universe, is-faith-blind, did-jesus-rise
 ---
-Alguns céticos dizem: "Você não crê em Zeus, em Thor nem no Monstro de Espaguete Voador. Eu só vou um deus além." Mas Deus não é esse tipo de coisa.
+Não. As fadas, e deuses como Zeus ou Thor, seriam seres a mais dentro do mundo. O Deus da Bíblia é a razão de existir um mundo, e há evidências a avaliar.
 
 - **Deuses e fadas estão dentro do mundo.** Zeus nasceu, morava numa montanha e tinha família. As fadas vivem nos jardins. Seriam seres a mais dentro da natureza. O Deus da Bíblia é o Criador da própria natureza, a razão de existir alguma coisa ([Romanos 1:20](owb:ROM.1.20)).
 - **Há motivos para crer em Deus que não existem para crer em fadas.** O começo do universo, o seu ajuste fino para a vida, a existência da verdade moral e de mentes capazes de entender o mundo apontam para além da natureza. Nada aponta para um monstro de espaguete.

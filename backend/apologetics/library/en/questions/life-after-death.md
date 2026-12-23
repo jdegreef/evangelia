@@ -6,7 +6,7 @@ order: 110
 passages: JHN.11.25-26, 1CO.15.20, PHP.1.21-23, LUK.23.43, HEB.9.27, 2CO.5.8
 related: heaven, did-jesus-rise, soul, grief
 ---
-It is the question everyone faces sooner or later. What happens when we die?
+Yes. Christians believe there is life after death because Jesus rose from the dead and promised the same to those who trust him.
 
 - **Jesus has been there and back.** "Christ has been raised from the dead: he is the firstfruits of those who have died" ([1 Corinthians 15:20](owb:1CO.15.20)). His resurrection is a preview of ours.
 - **Death is not the end.** Jesus said, "I am the resurrection and the life. Those who believe in me, even if they die, will live" ([John 11:25](owb:JHN.11.25-26)).

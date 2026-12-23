@@ -6,7 +6,7 @@ order: 120
 passages: ROM.8.20-22, PSA.145.9, MAT.10.29, JON.4.11, ISA.11.6, PRO.12.10
 related: problem-of-evil, natural-disasters, evolution
 ---
-Las personas quizá puedan aprender del sufrimiento. Pero ¿los animales? Su dolor parece no servir para nada. ¿Qué dice la fe cristiana?
+La Biblia no explica del todo por qué sufren los animales. Sí dice que Dios cuida de ellos, que la creación todavía no es como debería ser, y que Él la restaurará.
 
 - **A Dios le importan los animales.** «El SEÑOR es bueno con todos; Su compasión alcanza a todo lo que Él ha hecho» ([Salmo 145:9](owb:PSA.145.9)). Ni un gorrión cae al suelo sin el Padre ([Mateo 10:29](owb:MAT.10.29)). Dios incluso perdonó a Nínive en parte por sus «muchos animales» ([Jonás 4:11](owb:JON.4.11)).
 - **La creación todavía no es como será.** «Toda la creación, hasta el día de hoy, gime» mientras espera ser «liberada de su esclavitud a la decadencia» ([Romanos 8:21-22](owb:ROM.8.20-22)).

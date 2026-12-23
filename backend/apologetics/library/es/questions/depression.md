@@ -6,7 +6,7 @@ order: 140
 passages: PSA.42.5, PSA.88.18, 1KI.19.4-8, PSA.23.4, ISA.42.3, PSA.34.18
 related: where-is-god-in-suffering, doubt, grief, why-pray
 ---
-Muchos cristianos que luchan con la depresión también se sienten culpables, como si un verdadero creyente debiera estar siempre alegre. La Biblia dice otra cosa.
+No. La depresión no significa que tu fe sea débil. Algunas de las personas más fieles de la Biblia pasaron por una profunda desesperación, y Dios fue tierno con ellas.
 
 - **Personas fieles lo han sentido.** «¿Por qué te doblegas tanto, alma mía? ¿Por qué esta inquietud dentro de mí?» ([Salmo 42:5](owb:PSA.42.5)).
 - **Incluso los profetas se desesperaron.** Elías pidió a Dios que le quitara la vida, y Dios le envió comida, descanso y un cuidado tierno ([1 Reyes 19:4-8](owb:1KI.19.4-8)).

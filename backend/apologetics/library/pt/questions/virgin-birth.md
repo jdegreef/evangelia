@@ -6,7 +6,7 @@ order: 60
 passages: LUK.1.34-35, MAT.1.22-23, ISA.7.14, GAL.4.4
 related: miracles, god-and-man, did-jesus-claim-to-be-god
 ---
-Os cristãos creem que Jesus foi concebido pelo Espírito Santo e nasceu de Maria, uma virgem. Por quê?
+Os cristãos creem no nascimento virginal porque Mateus e Lucas o relatam, e porque combina com quem Jesus é: verdadeiramente humano e verdadeiramente Filho de Deus.
 
 - **Os Evangelhos o relatam.** Mateus e Lucas contam a história por ângulos diferentes, Mateus do lado de José e Lucas do lado de Maria, e os dois dizem que Maria concebeu sem um homem ([Lucas 1:34-35](owb:LUK.1.34-35); [Mateus 1:22-23](owb:MAT.1.22-23)).
 - **Não é algo constrangedor que a igreja antiga fosse inventar.** Expôs Maria à suspeita e Jesus a boatos de que seria filho ilegítimo.

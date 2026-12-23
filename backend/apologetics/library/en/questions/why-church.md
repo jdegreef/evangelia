@@ -6,7 +6,7 @@ order: 150
 passages: ACT.2.42, HEB.10.24-25, 1CO.12.27, EPH.2.19, 1PE.2.5
 related: christian-hypocrites, spiritual-not-religious, become-a-christian, denominations
 ---
-"I can follow Jesus without going to church." Many people feel that way. But the New Testament sees it differently.
+Christians go to church because following Jesus was never meant to be done alone. The New Testament describes believers as a family and a body, who need one another.
 
 - **The church is a family, not a building.** Believers "belong to God's household" ([Ephesians 2:19](owb:EPH.2.19)).
 - **It is Christ's body.** "You are Christ's body, and each of you individually is one of its parts" ([1 Corinthians 12:27](owb:1CO.12.27)). A hand cannot thrive cut off from the body.

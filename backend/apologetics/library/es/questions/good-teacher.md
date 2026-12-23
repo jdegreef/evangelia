@@ -6,7 +6,7 @@ order: 50
 passages: MRK.14.61-62, JHN.10.30, JHN.8.58, MRK.2.5-7
 related: did-jesus-claim-to-be-god, did-jesus-rise, only-one-way, god-and-man
 ---
-Mucha gente admira la enseñanza de Jesús sobre el amor, la humildad y el perdón, pero no llega a llamarlo Dios. El problema es lo que Jesús dijo de Sí mismo.
+Jesús fue un gran maestro moral, pero afirmó ser mucho más que eso. Si esas afirmaciones son falsas, es difícil seguir llamándolo bueno.
 
 - **Perdonó pecados** cometidos contra otras personas, algo que solo Dios puede hacer ([Marcos 2:5-7](owb:MRK.2.5-7)).
 - **Reclamó el nombre y la posición de Dios:** «antes que Abraham existiera, yo soy» ([Juan 8:58](owb:JHN.8.58)) y «El Padre y yo somos uno» ([Juan 10:30](owb:JHN.10.30)).

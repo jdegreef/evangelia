@@ -6,7 +6,7 @@ order: 90
 passages: MAT.19.26, HEB.6.18, 2TI.2.13, JAS.1.13
 related: who-made-god, what-is-god-like, problem-of-evil
 ---
-Este acertijo pretende mostrar que la idea de un Dios todopoderoso se contradice. Si no puede hacer la piedra, hay algo que no puede hacer. Si puede hacerla pero no levantarla, hay algo que no puede hacer.
+No, pero eso no es una debilidad, porque la pregunta se contradice a sí misma. El acertijo pretende mostrar que la idea de un Dios todopoderoso no tiene sentido: pueda o no hacer la piedra, parece haber algo que no puede hacer.
 
 Pero la pregunta esconde una trampa. «Una piedra demasiado pesada para que un ser todopoderoso la levante» es como «un círculo cuadrado» o «un soltero casado». No es una tarea difícil; no es una tarea en absoluto. Es una contradicción vestida con palabras.
 

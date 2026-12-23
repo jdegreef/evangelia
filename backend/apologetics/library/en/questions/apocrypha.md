@@ -6,7 +6,7 @@ order: 140
 passages: ROM.3.2, LUK.24.44, 2TI.3.16
 related: who-chose-the-books, lost-gospels, has-the-bible-changed, denominations
 ---
-If you compare a Catholic Bible with a Protestant one, you will find a few more books in the Old Testament: Tobit, Judith, 1 and 2 Maccabees, Wisdom, Sirach and Baruch, plus additions to Esther and Daniel. Why?
+Catholic Bibles include a few more Old Testament books than Protestant ones because the two churches follow different ancient lists. The extra books are Tobit, Judith, 1 and 2 Maccabees, Wisdom, Sirach and Baruch, plus additions to Esther and Daniel.
 
 - **They are Jewish writings from between the Testaments,** written mostly in the last centuries before Jesus. Many were included in Greek copies of the Old Testament used by early Christians.
 - **The Jewish Bible did not include them.** Protestants follow the books of the Hebrew Bible, since "the Jews were entrusted with the very words of God" ([Romans 3:2](owb:ROM.3.2)). Jesus spoke of "the Law of Moses, the Prophets and the Psalms" ([Luke 24:44](owb:LUK.24.44)).

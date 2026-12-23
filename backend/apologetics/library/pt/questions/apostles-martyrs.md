@@ -6,7 +6,7 @@ order: 110
 passages: ACT.4.18-20, ACT.5.40-41, ACT.12.2, 2CO.11.24-25, ACT.2.32
 related: did-jesus-rise, empty-tomb, hallucinations, christian-hypocrites
 ---
-Muitas pessoas morreram pelas suas crenças, incluindo crenças falsas. Então por que os cristãos apontam para o sofrimento dos apóstolos?
+É muito improvável. Muitas pessoas morreram por crenças falsas, mas achavam que eram verdadeiras. Os apóstolos tinham como saber se de fato tinham visto Jesus vivo.
 
 - **Os apóstolos não eram só crentes; eram testemunhas.** Eles afirmavam ter visto, tocado e comido com Jesus ressuscitado. Sabiam se isso era verdade.
 - **Eles sofreram por isso.** Foram ameaçados, açoitados e presos, e responderam: "não podemos ficar calados sobre as coisas que vimos e ouvimos" ([Atos 4:20](owb:ACT.4.18-20)). Tiago foi executado ([Atos 12:2](owb:ACT.12.2)). Paulo foi espancado, apedrejado e sofreu naufrágios ([2 Coríntios 11:24-25](owb:2CO.11.24-25)).

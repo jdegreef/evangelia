@@ -6,7 +6,7 @@ order: 150
 passages: PHP.2.6-8, HEB.2.17, HEB.4.15, 1TI.2.5, JHN.1.14
 related: did-jesus-claim-to-be-god, trinity, why-did-jesus-die, virgin-birth
 ---
-Os cristãos creem que Jesus é plenamente Deus e plenamente humano, uma só pessoa. Por que isso importa?
+Jesus tinha de ser humano para ocupar o nosso lugar, e Deus para poder nos salvar. Os cristãos creem que ele é plenamente os dois, uma só pessoa.
 
 - **Só Deus pode salvar.** Nenhum mero ser humano poderia pagar pelos pecados do mundo, vencer a morte ou perdoar pecados cometidos contra Deus.
 - **Só um ser humano poderia ficar no nosso lugar.** "Era necessário que Ele se tornasse semelhante aos Seus irmãos e irmãs em tudo... fazendo expiação pelos pecados do povo" ([Hebreus 2:17](owb:HEB.2.17)).

@@ -6,7 +6,7 @@ order: 160
 passages: GEN.2.18, PSA.25.16, PSA.68.6, HEB.13.5, JHN.15.15, 2TI.4.16-17
 related: why-church, depression, grief, meaning-of-life
 ---
-Loneliness is widespread today, even among people surrounded by others online. What hope does faith offer?
+God says to the lonely that he sees them, that he will never leave them, and that they were made for company, both his and other people's.
 
 - **God knows loneliness is painful.** From the beginning he said, "It is not good for the man to be on his own" ([Genesis 2:18](owb:GEN.2.18)).
 - **You can tell him honestly.** "Turn toward me and show me grace, for I am lonely and in misery" ([Psalm 25:16](owb:PSA.25.16)).

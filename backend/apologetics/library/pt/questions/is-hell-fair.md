@@ -6,7 +6,7 @@ order: 50
 passages: GEN.18.25, ROM.2.6, LUK.12.47-48, JHN.3.19, 2PE.3.9
 related: hell, never-heard, wrath, good-enough
 ---
-Pode parecer desproporcional: algumas décadas de erros e uma eternidade de consequências. Os cristãos respondem de várias formas.
+Os cristãos creem que o julgamento de Deus será perfeitamente justo, porque ele conhece cada pessoa e cada circunstância. Como um castigo sem fim pode corresponder a uma vida curta é uma pergunta séria, e os cristãos a respondem de várias formas.
 
 - **Os erros não se medem só pelo tempo.** Um crime que leva um segundo pode merecer anos de prisão. A gravidade do pecado depende de contra quem ele é cometido, e rejeitar o Deus infinitamente bom é o mal mais profundo que existe.
 - **Deus julga com justiça.** "Será que o Juiz de toda a terra não fará o que é justo?" ([Gênesis 18:25](owb:GEN.18.25)). Ele "dará a cada um o que as suas ações merecem" ([Romanos 2:6](owb:ROM.2.6)), e Jesus ensinou que o julgamento leva em conta o quanto as pessoas sabiam ([Lucas 12:47-48](owb:LUK.12.47-48)).

@@ -6,7 +6,7 @@ order: 170
 passages: EXO.20.2, DEU.26.8, EXO.12.40-41, 1KI.6.1
 related: are-the-gospels-reliable, bible-contradictions, miracles, old-testament-violence
 ---
-The Exodus, Israel's escape from slavery in Egypt, is the founding story of the Old Testament. Some scholars doubt it happened. What can we say?
+There is no direct proof of the Exodus outside the Bible, and some scholars doubt it. But the story fits what we know of Egypt, and there are good reasons to think a real event lies behind it.
 
 - **Absence of evidence is expected.** Nomads in the desert leave few traces, and Egyptian records rarely mention defeats or escaped slaves.
 - **The story fits Egypt.** Semitic people lived and worked in Egypt in this period; the account contains Egyptian names and details that fit its setting.

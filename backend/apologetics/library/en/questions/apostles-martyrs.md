@@ -6,7 +6,7 @@ order: 110
 passages: ACT.4.18-20, ACT.5.40-41, ACT.12.2, 2CO.11.24-25, ACT.2.32
 related: did-jesus-rise, empty-tomb, hallucinations, christian-hypocrites
 ---
-Many people have died for their beliefs, including false ones. So why do Christians point to the apostles' suffering?
+It is very unlikely. Many people have died for beliefs that were false, but they thought they were true. The apostles were in a position to know whether they had really seen Jesus alive.
 
 - **The apostles were not just believers; they were witnesses.** They claimed to have seen, touched and eaten with the risen Jesus. They knew whether that was true.
 - **They suffered for it.** They were threatened, beaten and imprisoned, and replied, "we cannot stay silent about the things we have seen and heard" ([Acts 4:20](owb:ACT.4.18-20)). James was executed ([Acts 12:2](owb:ACT.12.2)). Paul was flogged, stoned and shipwrecked ([2 Corinthians 11:24-25](owb:2CO.11.24-25)).

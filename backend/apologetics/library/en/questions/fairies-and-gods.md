@@ -6,7 +6,7 @@ order: 110
 passages: GEN.1.1, ROM.1.20, PSA.19.1, 1CO.15.6, ACT.26.26
 related: does-god-exist, what-caused-the-universe, is-faith-blind, did-jesus-rise
 ---
-Some sceptics say: "You don't believe in Zeus, Thor or the Flying Spaghetti Monster. I just go one god further." But God is not that kind of thing.
+No. Fairies, and gods such as Zeus or Thor, would be extra beings inside the world. The God of the Bible is the reason there is a world at all, and there is evidence to weigh.
 
 - **Gods and fairies are inside the world.** Zeus was born, lived on a mountain and had a family. Fairies live in gardens. They would be extra beings within nature. The God of the Bible is the Creator of nature itself, the reason anything exists at all ([Romans 1:20](owb:ROM.1.20)).
 - **There are reasons for God that there are not for fairies.** The beginning of the universe, its fine-tuning for life, the existence of moral truth and of minds that can understand the world all point beyond nature. Nothing points to a spaghetti monster.

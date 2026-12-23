@@ -6,7 +6,7 @@ order: 190
 passages: MRK.3.28-30, MAT.12.31-32, 1JN.1.9, JHN.6.37, HEB.6.4-6
 related: assurance, forgiveness, shame, doubt
 ---
-Many people, often sincere Christians, lie awake afraid they have committed a sin God will never forgive. Here is the short answer.
+The unforgivable sin is a settled, deliberate rejection of the Holy Spirit's work, calling it evil. If you are afraid you have committed it, that fear is a good sign that you haven't.
 
 - **Jesus' warning was real.** "Anyone who blasphemes against the Holy Spirit has no forgiveness, ever" ([Mark 3:29](owb:MRK.3.28-30)).
 - **But look at who he said it to.** Religious leaders had watched Jesus free people by the Spirit of God, and decided it was the work of the devil: "they were claiming, 'He has an unclean spirit'" ([Mark 3:30](owb:MRK.3.28-30)). It is a hardened, deliberate rejection of God's Spirit, not a careless word or a bad thought.

@@ -6,7 +6,7 @@ order: 160
 passages: JHN.20.30-31, JHN.21.25, LUK.1.1-4, MAT.28.1, MRK.16.1, LUK.24.10, JHN.20.1
 related: bible-contradictions, are-the-gospels-reliable, who-wrote-the-gospels
 ---
-Why didn't God give us one official biography of Jesus?
+There are four Gospels because four writers told the story of Jesus for different readers, each choosing what to include. Their differences are what we expect from separate accounts of the same person.
 
 - **Four portraits, one person.** Each Gospel writer chose and arranged material for his readers. Matthew shows Jesus as the promised King of Israel; Mark as the suffering servant in action; Luke as the Savior of outsiders; John as the eternal Word made flesh.
 - **No one could tell it all.** "If each one were written down, I suppose that even the world itself could not hold all the books" ([John 21:25](owb:JHN.21.25)).

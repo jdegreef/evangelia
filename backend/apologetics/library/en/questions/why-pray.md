@@ -6,7 +6,7 @@ order: 160
 passages: MAT.6.7-8, MAT.6.9-13, LUK.11.9-10, PHP.4.6-7, JAS.5.16
 related: unanswered-prayer, what-is-god-like, free-will, become-a-christian
 ---
-If God already knows what we need, what is the point of asking? Jesus addressed this directly.
+We pray because God wants a relationship with us, not information from us. He has also chosen to act in answer to prayer, and praying changes us.
 
 - **God knows, and still invites us.** "Your Father already knows what you need before you ask him" ([Matthew 6:8](owb:MAT.6.7-8)). Then Jesus taught them to pray.
 - **Prayer is relationship.** Children talk to parents who already know much about them, because they love them.

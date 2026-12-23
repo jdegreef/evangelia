@@ -6,7 +6,7 @@ order: 100
 passages: ACT.2.23, PHP.2.12-13, DEU.30.19, GEN.50.20, MAT.23.37, PRO.16.9
 related: can-god-do-anything, problem-of-evil, what-is-god-like
 ---
-If God already knows what I will choose tomorrow, can I choose otherwise? Christians have thought hard about this, and there are a few key points.
+Yes, we make real choices, even though God knows them beforehand. Knowing what someone will do is not the same as making them do it.
 
 - **Knowing is not causing.** If I know my friend will order coffee, my knowledge does not make her order it. God's knowledge of our choices is like that, only perfect.
 - **God is outside time.** Many Christian thinkers say God does not "foresee" the future the way we predict the weather. He sees all of time at once, the way you might see a whole road from a hilltop.

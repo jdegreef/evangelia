@@ -6,7 +6,7 @@ order: 120
 passages: ROM.8.20-22, PSA.145.9, MAT.10.29, JON.4.11, ISA.11.6, PRO.12.10
 related: problem-of-evil, natural-disasters, evolution
 ---
-People can perhaps learn from suffering. But animals? Their pain seems to serve no purpose. What does the Christian faith say?
+The Bible doesn't fully explain why animals suffer. It does say that God cares for them, that creation is not yet as it should be, and that he will put it right.
 
 - **God cares about animals.** "The LORD is good to everyone; his compassion covers all that he has made" ([Psalm 145:9](owb:PSA.145.9)). Not one sparrow "falls to the ground apart from your Father" ([Matthew 10:29](owb:MAT.10.29)). God even spared Nineveh partly for its "many animals" ([Jonah 4:11](owb:JON.4.11)).
 - **Creation is not yet as it will be.** "All creation, to this very day, groans" as it waits to be "released from its slavery to decay" ([Romans 8:21-22](owb:ROM.8.20-22)).

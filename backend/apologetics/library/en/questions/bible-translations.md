@@ -6,7 +6,7 @@ order: 80
 passages: NEH.8.8, ACT.2.6-8, REV.7.9, ISA.40.8
 related: has-the-bible-changed, how-to-read-the-bible, interpretation
 ---
-The Bible was written in Hebrew, Aramaic and Greek. Most people read it in translation, and there are many. Is that a problem?
+There are many translations because languages change and because translators aim at different things: some stay close to the original wording, others to natural speech. Good ones agree on the message.
 
 - **Translation is God's idea.** From the start, God's word has been explained so that "the people understood what was read" ([Nehemiah 8:8](owb:NEH.8.8)). At Pentecost each person heard the gospel "in their own language" ([Acts 2:6](owb:ACT.2.6-8)).
 - **Translators balance two goods.** Some translations follow the original words closely; others aim for natural, clear meaning. Both are valid; each helps differently.

@@ -6,7 +6,7 @@ order: 100
 passages: MAT.28.11-15, MRK.16.6, JHN.20.6-7, 1CO.15.3-4
 related: did-jesus-rise, hallucinations, apostles-martyrs, did-jesus-really-die
 ---
-Los Evangelios cuentan que unas mujeres encontraron vacía la tumba de Jesús al tercer día ([Marcos 16:6](owb:MRK.16.6)). ¿Cómo explicarlo?
+Probablemente no. Los discípulos no tenían un buen motivo para robar el cuerpo, y después sufrieron por decir que Jesús había resucitado. Los Evangelios cuentan que unas mujeres encontraron vacía Su tumba al tercer día ([Marcos 16:6](owb:MRK.16.6)).
 
 - **Sus adversarios parecen haber admitido que la tumba estaba vacía.** Según Mateo, su versión fue: «Sus discípulos vinieron de noche mientras dormíamos y Lo robaron» ([Mateo 28:13](owb:MAT.28.11-15)). No tenemos constancia de que nadie afirmara que el cuerpo seguía allí.
 - **Los discípulos no tenían motivo ni medios.** Estaban asustados y dispersos, la tumba estaba sellada y vigilada, y no ganaron nada más que sufrimiento al predicar una resurrección que sabían falsa.

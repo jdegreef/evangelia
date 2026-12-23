@@ -6,7 +6,7 @@ order: 80
 passages: MAT.5.44, JHN.18.36, MAT.26.52, ROM.12.17-21
 related: religion-and-war, christian-hypocrites, slavery, good-without-god
 ---
-Os críticos muitas vezes apontam para as Cruzadas e a Inquisição como prova de que o cristianismo é violento. O que os cristãos devem dizer?
+As Cruzadas e a Inquisição fizeram um mal real em nome de Jesus, e os cristãos devem dizer isso. Elas foram contra o que ele ensinou; por isso mostram como os seus seguidores falharam, não o que ele pediu.
 
 - **Admitir o erro.** Os cruzados massacraram a população de Jerusalém em 1099 e saquearam a cidade cristã de Constantinopla em 1204. As Inquisições torturaram e executaram pessoas por heresia. Foram pecados graves.
 - **Eles contradiziam Jesus.** Ele disse aos seus seguidores: "amem os inimigos de vocês" ([Mateus 5:44](owb:MAT.5.44)) e afirmou: "o Meu reino não é daqui" ([João 18:36](owb:JHN.18.36)). Impor a fé pela violência é o oposto do seu caminho.

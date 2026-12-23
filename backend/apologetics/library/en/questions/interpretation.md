@@ -6,7 +6,7 @@ order: 150
 passages: 2PE.3.15-16, DEU.29.29, ACT.17.11, EPH.4.4-6
 related: how-to-read-the-bible, denominations, bible-contradictions, bible-translations
 ---
-"That's just your interpretation." It is a common reply when Christians quote the Bible. Is it fair?
+Everyone interprets the Bible, but that doesn't make every interpretation equally good. We can ask what the writer meant, and the main message is clear.
 
 - **Every text needs interpreting,** from a news article to a contract. That does not mean every interpretation is equally good. We can ask what the author meant, in context.
 - **The Bible admits some parts are hard.** Peter says Paul's letters contain "things... hard to grasp", which some "bend... out of shape" ([2 Peter 3:16](owb:2PE.3.15-16)). Twisting is possible precisely because there is a true meaning to twist.

@@ -6,7 +6,7 @@ order: 80
 passages: NEH.8.8, ACT.2.6-8, REV.7.9, ISA.40.8
 related: has-the-bible-changed, how-to-read-the-bible, interpretation
 ---
-La Biblia se escribió en hebreo, arameo y griego. La mayoría de la gente la lee traducida, y hay muchas traducciones. ¿Es eso un problema?
+Hay muchas traducciones porque los idiomas cambian y porque los traductores buscan cosas distintas: unos se mantienen cerca de las palabras originales, otros de la forma natural de hablar. Las buenas coinciden en el mensaje.
 
 - **Traducir es idea de Dios.** Desde el principio, la palabra de Dios se ha explicado «de modo que el pueblo entendió lo que se leía» ([Nehemías 8:8](owb:NEH.8.8)). En Pentecostés, cada uno oyó el evangelio «en su propio idioma» ([Hechos 2:6](owb:ACT.2.6-8)).
 - **Los traductores equilibran dos bienes.** Algunas traducciones siguen de cerca las palabras originales; otras buscan un sentido claro y natural. Las dos son válidas; cada una ayuda de forma distinta.

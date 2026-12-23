@@ -6,7 +6,7 @@ order: 140
 passages: ROM.1.18, EXO.34.6-7, ROM.5.8-9, 1JN.4.10, EZK.33.11
 related: what-is-god-like, hell, why-did-jesus-die, what-is-sin
 ---
-Many people are uncomfortable with the idea of an angry God. But think about it this way:
+God is angry at evil because he loves what evil destroys. A God who didn't care about cruelty and injustice would not be good.
 
 - **Love gets angry at what harms the beloved.** A parent who felt nothing when their child was abused would not be loving. God's wrath is his steady, just opposition to evil, "against all the godlessness and wrongdoing" that ruins his world ([Romans 1:18](owb:ROM.1.18)).
 - **His anger is not like ours.** Human anger is often selfish and out of control. God is "slow to grow angry, rich in faithful love" ([Exodus 34:6](owb:EXO.34.6-7)). He takes no pleasure in anyone's death ([Ezekiel 33:11](owb:EZK.33.11)).

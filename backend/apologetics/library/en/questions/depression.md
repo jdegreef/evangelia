@@ -6,7 +6,7 @@ order: 140
 passages: PSA.42.5, PSA.88.18, 1KI.19.4-8, PSA.23.4, ISA.42.3, PSA.34.18
 related: where-is-god-in-suffering, doubt, grief, why-pray
 ---
-Many Christians who struggle with depression also feel guilty, as if a real believer should always be joyful. The Bible says otherwise.
+No. Depression does not mean your faith is weak. Some of the most faithful people in the Bible went through deep despair, and God was gentle with them.
 
 - **Faithful people have felt this.** "Why are you bent so low, my soul? Why this unrest inside me?" ([Psalm 42:5](owb:PSA.42.5)).
 - **Even prophets despaired.** Elijah asked God to take his life, and God sent food, rest and gentle care ([1 Kings 19:4-8](owb:1KI.19.4-8)).

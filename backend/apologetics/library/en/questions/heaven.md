@@ -6,7 +6,7 @@ order: 120
 passages: REV.21.3-4, JHN.14.2-3, 2PE.3.13, ROM.8.21, 1CO.2.9, PHP.1.21-23
 related: life-after-death, second-coming, hell, grief
 ---
-Popular images of heaven, of clouds, harps and endless church services, can make it sound dull. The Bible paints a far richer picture.
+Heaven will be life with God himself, in a renewed creation, with no more death, grief or pain. It is far richer than the clouds and harps of popular pictures.
 
 - **God will live with his people.** "See, God's dwelling is with human beings! He will make his home with them" ([Revelation 21:3](owb:REV.21.3-4)).
 - **All suffering will end.** "Every tear he will wipe from their eyes. Death will be no more, and no more mourning, no crying, no pain" ([Revelation 21:4](owb:REV.21.3-4)).

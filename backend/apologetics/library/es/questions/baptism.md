@@ -6,7 +6,7 @@ order: 170
 passages: MAT.28.19, ROM.6.3-4, ACT.2.38, ACT.8.36-38, GAL.3.27
 related: become-a-christian, why-church, denominations, what-is-the-gospel
 ---
-El bautismo es uno de los primeros pasos de un nuevo seguidor de Jesús. ¿Qué significa?
+El bautismo es un lavamiento con agua en el nombre del Padre, del Hijo y del Espíritu Santo. Muestra que una persona pertenece a Jesús y participa de Su muerte y de Su vida nueva. Importa porque Jesús lo mandó.
 
 - **Jesús lo mandó.** «Hagan discípulos de todas las naciones: bautícenlos en el nombre del Padre y del Hijo y del Espíritu Santo» ([Mateo 28:19](owb:MAT.28.19)).
 - **Representa morir y resucitar con Cristo.** «Por medio del bautismo, fuimos sepultados con Él en la muerte, a fin de que... también nosotros vivamos una vida nueva» ([Romanos 6:4](owb:ROM.6.3-4)).

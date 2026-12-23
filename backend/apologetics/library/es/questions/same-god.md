@@ -6,7 +6,7 @@ order: 110
 passages: JHN.14.6, JHN.5.23, 1JN.2.23, ACT.17.23
 related: all-religions-same, only-one-way, never-heard, trinity
 ---
-«Todos adoramos al mismo Dios, solo que con nombres distintos». Es una frase amable. ¿Es exacta?
+No en el sentido pleno. Las religiones dicen cosas muy distintas sobre quién es Dios, y no todas pueden tener razón. Judíos, cristianos y musulmanes son los que más comparten, pero no están de acuerdo sobre Jesús.
 
 - **Las religiones dicen cosas distintas sobre Dios.** Unas dicen que Dios es personal, otras que es impersonal; algunas creen en muchos dioses y otras en ninguno. No todo esto puede ser verdad a la vez.
 - **Judíos, cristianos y musulmanes comparten mucho.** Los tres creen en un solo Dios Creador que habló por medio de Abraham y Moisés. En ese sentido se refieren al mismo Dios.

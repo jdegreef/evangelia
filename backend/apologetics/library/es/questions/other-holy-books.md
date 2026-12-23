@@ -6,7 +6,7 @@ order: 120
 passages: HEB.1.1-2, GAL.1.8, JUD.1.3, 2TI.3.16
 related: has-the-bible-changed, who-chose-the-books, are-the-gospels-reliable, same-god
 ---
-Los cristianos creen que la Biblia es la palabra de Dios. Pero los musulmanes dicen lo mismo del Corán, y los Santos de los Últimos Días del Libro de Mormón. ¿Cómo elegir?
+Los cristianos aceptan la Biblia como palabra de Dios, y no el Corán ni el Libro de Mormón, porque esos libros son muy posteriores y no concuerdan con los primeros testigos acerca de Jesús.
 
 - **No dicen lo mismo.** El Corán, por ejemplo, niega que Jesús fuera crucificado. Los Evangelios y Pablo dicen que Su muerte es el centro de la fe. No pueden tener razón ambos.
 - **Mira la evidencia sobre Jesús.** El Nuevo Testamento se escribió pocas décadas después de Jesús, por Sus seguidores y sus compañeros. El Corán llegó unos seis siglos después; el Libro de Mormón, en el siglo diecinueve.

@@ -6,7 +6,7 @@ order: 100
 passages: MAT.28.11-15, MRK.16.6, JHN.20.6-7, 1CO.15.3-4
 related: did-jesus-rise, hallucinations, apostles-martyrs, did-jesus-really-die
 ---
-The Gospels report that women found Jesus' tomb empty on the third day ([Mark 16:6](owb:MRK.16.6)). How should we explain it?
+Probably not. The disciples had no good motive to steal the body, and they went on to suffer for saying that Jesus had risen. The Gospels report that women found his tomb empty on the third day ([Mark 16:6](owb:MRK.16.6)).
 
 - **His opponents seem to have admitted the tomb was empty.** Matthew says their story was that "his disciples came in the night... and stole him away" ([Matthew 28:13](owb:MAT.28.11-15)). We have no record of anyone claiming the body was still there.
 - **The disciples had no motive and no means.** They were frightened and scattered, the tomb was sealed and guarded, and they gained nothing but suffering from preaching a resurrection they knew was false.

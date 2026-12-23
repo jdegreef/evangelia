@@ -6,7 +6,7 @@ order: 60
 passages: ROM.8.20-22, LUK.13.4-5, PSA.46.1-3, REV.21.4
 related: problem-of-evil, is-suffering-punishment, where-is-god-in-suffering, animal-suffering
 ---
-Evil done by people can be explained, at least partly, by human freedom. But what about tsunamis, earthquakes and cancer?
+The Bible doesn't give a full answer. It says that natural disasters belong to a world that is not yet as God will make it, and that the people caught in them are not being singled out for punishment.
 
 - **Victims are not worse sinners.** When a tower fell and killed eighteen people, Jesus asked, "Do you suppose they were more guilty than everyone else living in Jerusalem? No" ([Luke 13:4-5](owb:LUK.13.4-5)).
 - **Creation is broken.** The Bible says creation "was made subject to futility" and "groans", waiting for release ([Romans 8:20-22](owb:ROM.8.20-22)). Natural evil is part of a world that is not yet as it will be.

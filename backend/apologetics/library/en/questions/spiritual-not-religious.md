@@ -6,7 +6,7 @@ order: 130
 passages: ACT.17.27, JHN.4.23-24, JAS.1.27, HEB.10.24-25, MAT.11.28-30
 related: why-church, christian-hypocrites, same-god, what-is-god-like
 ---
-"I'm spiritual, but not religious." Many people say this today. Often they mean they believe in something more, but distrust churches and rules.
+You can, and the longing behind it is real. But Christianity says God has made himself known in Jesus, so the question is not only what feels spiritual but what is true.
 
 - **The longing is real.** The Bible says God made us to seek him, "and yet he is not far away from any of us" ([Acts 17:27](owb:ACT.17.27)).
 - **Jesus also criticized empty religion.** He wanted worship "in spirit and truth" ([John 4:23-24](owb:JHN.4.23-24)), not just rituals.
