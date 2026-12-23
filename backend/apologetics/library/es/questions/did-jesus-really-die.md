@@ -43,6 +43,10 @@ La sorpresa es real, y es señal de un relato honesto. Pero a Jesús lo habían 
 
 Imagina que la teoría del desmayo fuera cierta. Un hombre azotado, clavado en una cruz durante horas y atravesado por una lanza, tendido sin atención médica en una tumba fría, tendría luego que mover una piedra pesada, pasar junto a los guardias y caminar kilómetros con los pies perforados. Se presentaría ante Sus discípulos pálido, sangrando y gravemente enfermo. Eso no convencería a nadie de que había vencido a la muerte y era el Señor de la vida. Les haría buscar un médico. La fe de los discípulos en que Jesús había resucitado en gloria no se explica con un hombre que apenas sobrevivió. Ver [¿Resucitó Jesús de entre los muertos?](/questions/did-jesus-rise/).
 
+## Cómo decírselo a un amigo
+
+Podrías decir: «Incluso los historiadores que no creen en la resurrección coinciden en que Jesús fue crucificado y murió. Así que la pregunta es qué pasó después». Si tu amigo es musulmán, recuerda que normalmente se entiende que el Corán dice que Jesús no fue crucificado, así que el tema le importa. Pregúntale qué le han enseñado, y escucha antes de responder.
+
 ## Fuentes
 
 Casi todas están en inglés.

@@ -44,6 +44,10 @@ Os detalhes de como a maioria dos apóstolos morreu vêm da tradição posterior
 
 Conspirações são difíceis de manter. Sob ameaça de morte, as pessoas tendem a confessar. Mesmo assim, não temos registro de um apóstolo dizendo que a ressurreição foi inventada. A transformação deles, de homens assustados e escondidos em testemunhas ousadas, é um dos fatos que qualquer teoria precisa explicar. A explicação mais simples é que eles realmente viram o que disseram ter visto (veja [Jesus ressuscitou dos mortos?](/questions/did-jesus-rise/)).
 
+## Como dizer isso a um amigo
+
+Você poderia dizer: "As pessoas morrem por coisas falsas, mas normalmente não por algo que sabem que inventaram." Cuidado para não dizer que os doze foram martirizados, porque da maioria não sabemos. Se o seu amigo mencionar mártires de outras religiões, concorde que eram sinceros. A diferença é que os apóstolos diziam ter visto com os próprios olhos.
+
 ## Fontes
 
 Quase todas estão em inglês.

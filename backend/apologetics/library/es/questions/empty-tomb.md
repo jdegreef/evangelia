@@ -47,6 +47,10 @@ Las primeras testigos de la tumba vacía fueron mujeres. En la sociedad judía d
 
 La tumba vacía por sí sola no convenció a los discípulos; lo hicieron las apariciones de Jesús resucitado. Pero juntas, la tumba vacía y las apariciones apuntan en una sola dirección. Como dijo el ángel a las mujeres: «Buscan a Jesús de Nazaret, el que fue crucificado. Ha sido resucitado; no está aquí» ([Marcos 16:6](owb:MRK.16.6)).
 
+## Cómo decírselo a un amigo
+
+Podrías decir: «Si los discípulos robaron el cuerpo, sabían que era mentira. ¿Por qué iban a sufrir por ello?». Reconoce que los historiadores debaten más la tumba vacía que la crucifixión. Luego pregunta: «Si hubieras estado en Jerusalén esa semana, ¿qué te habría convencido?».
+
 ## Fuentes
 
 Casi todas están en inglés.

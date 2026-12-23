@@ -44,6 +44,10 @@ That is possible, and it is why this argument should be made modestly. But the d
 
 Conspiracies are hard to keep. Under threat of death, people tend to confess. Yet we have no record of an apostle saying the resurrection was invented. Their transformation from frightened, hiding men into bold witnesses is one of the facts any theory has to explain. The simplest explanation is that they really saw what they said they saw (see [Did Jesus rise from the dead?](/questions/did-jesus-rise/)).
 
+## How to say this to a friend
+
+You could say: "People die for things that are false, but not usually for something they know they made up." Be careful not to say that all twelve were martyred, because we don't know that for most of them. If your friend mentions martyrs of other religions, agree that they were sincere. The difference is that the apostles said they had seen it themselves.
+
 ## Sources
 
 - [Did the apostles really die as martyrs for their faith?](https://www.biola.edu/blogs/biola-magazine/2013/did-the-apostles-really-die-as-martyrs-for-their-f), Sean McDowell, who studied the evidence for each apostle

@@ -56,6 +56,10 @@ A Bíblia promete um dia em que Deus fará novas todas as coisas. "Toda lágrima
 
 Por fim, vale a pena perguntar o que acontece com o problema se não existe Deus. O sofrimento não desaparece. Muitos ateus se importam de verdade com ele e trabalham muito para aliviá-lo. Mas fica mais difícil dizer por que ele é realmente errado, e não só doloroso, e não há esperança de que um dia cada vítima receba justiça. A nossa sensação profunda de que o mundo não é como deveria ser é, ela mesma, uma pista de que ele foi feito para ser diferente.
 
+## Como dizer isso a um amigo
+
+Primeiro descubra por que o seu amigo está perguntando. Se ele está sofrendo, não explique nada. Diga: "Sinto muito. Não sei por que isso aconteceu", e fique ao lado dele. Se ele quiser pensar no assunto, você poderia dizer: "Não tenho uma resposta completa. O que tenho é um Deus que também sofreu, e que promete que o mal não terá a última palavra."
+
 ## Fontes
 
 Quase todas estão em inglês.

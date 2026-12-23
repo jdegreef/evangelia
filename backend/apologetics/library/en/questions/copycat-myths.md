@@ -47,6 +47,10 @@ Justin was arguing for fair treatment: if Romans accept such stories, why punish
 
 C. S. Lewis, who loved ancient myths, said that if the world's stories sometimes echo the gospel, that should not surprise us. Human beings long for a dying and rising god, for redemption and renewal. In Jesus, that longing came true in history: "myth became fact". The difference is that this story happened, and it can be investigated (see [Did Jesus really exist?](/questions/did-jesus-exist/)).
 
+## How to say this to a friend
+
+You could ask, "Do you know where that comes from? Could we look for the ancient text that says it?" Say it with real interest, not to catch your friend out. Searching for the source together is usually more convincing than telling them they are wrong.
+
 ## Sources
 
 - [Plutarch, *Isis and Osiris*](https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Plutarch/Moralia/Isis_and_Osiris*/a.html), the fullest ancient telling of the Osiris story

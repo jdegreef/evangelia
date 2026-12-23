@@ -50,6 +50,10 @@ A afirmação de que Jesus foi copiado de deuses como Hórus ou Mitra não resis
 
 Como Jesus certamente existiu, a pergunta passa a ser: quem ele era? Ele afirmou perdoar pecados e ser um com o Pai ([Jesus afirmou ser Deus?](/questions/did-jesus-claim-to-be-god/)), e os seus seguidores anunciaram que ele ressuscitou dos mortos ([Jesus ressuscitou?](/questions/did-jesus-rise/)). É com essas afirmações que começa a verdadeira investigação.
 
+## Como dizer isso a um amigo
+
+Você poderia dizer: "Não é preciso ser cristão para aceitar que Jesus existiu. Quase todos os historiadores aceitam. A verdadeira pergunta é quem ele era." Se o seu amigo viu um vídeo que diz o contrário, ofereça-se para assistir com ele. Depois sugira ler um dos Evangelhos e perguntar: "Isso parece alguém inventado?"
+
 ## Fontes
 
 Quase todas estão em inglês.

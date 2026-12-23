@@ -45,6 +45,10 @@ Arguments can point toward God, but Christians believe God has done more than le
 
 Belief in God is not certainty about every hard question. It is trust based on good reasons. If you are unsure, you can do what many sincere seekers have done: read one of the Gospels, perhaps Mark or John, and honestly ask God, if he is there, to show himself to you. God promises, "You will seek me and you will find me, when you search for me with all your heart" ([Jeremiah 29:13](owb:JER.29.13)).
 
+## How to say this to a friend
+
+You could say: "I can't prove God the way you prove a sum. But when I ask why there is a universe at all, why it suits life, and why cruelty is really wrong, God makes better sense of it than chance does." Then ask, "What would count as a good reason for you?" and listen to the answer. One honest conversation is better than five arguments in a row.
+
 ## Sources
 
 These articles from the *Stanford Encyclopedia of Philosophy* set out the arguments and the objections to them:

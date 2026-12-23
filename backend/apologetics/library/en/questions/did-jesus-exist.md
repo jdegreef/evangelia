@@ -50,6 +50,10 @@ It is true that no surviving text from his lifetime names him. But that is norma
 
 Because Jesus certainly lived, the question becomes: who was he? He claimed to forgive sins and to be one with the Father ([Did Jesus claim to be God?](/questions/did-jesus-claim-to-be-god/)), and his followers proclaimed that he rose from the dead ([Did Jesus rise?](/questions/did-jesus-rise/)). Those claims are where the real investigation begins.
 
+## How to say this to a friend
+
+You could say: "You don't have to be a Christian to accept that Jesus lived. Almost every historian does. The real question is who he was." If your friend saw a video that said otherwise, offer to look at it together. Then suggest reading one of the Gospels and asking, "Does this sound like someone who was made up?"
+
 ## Sources
 
 - [Tacitus, *Annals* 15.44](https://www.livius.org/sources/content/tacitus/tacitus-on-the-christians/)

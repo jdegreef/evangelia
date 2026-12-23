@@ -50,6 +50,10 @@ The argument does not say that *everything* has a cause, only that whatever *beg
 
 An argument from cosmology cannot tell us God's name or show us his love. For that, we need him to speak. But it does clear the ground. Paul wrote that God's "everlasting power and divine nature" have been "in plain view, understood from the things he made" ([Romans 1:20](owb:ROM.1.20)). The universe itself raises the question; Jesus is God's answer to who the Creator is.
 
+## How to say this to a friend
+
+You could say: "Whatever begins to exist has a cause. If the universe began, what caused it?" Then let your friend think. If they ask, "So who made God?", you can say, "Good question. I believe God never began, so he doesn't need a cause." Don't claim that science has proved it. Scientists still discuss what came first.
+
 ## Sources
 
 - [Cosmological argument](https://plato.stanford.edu/entries/cosmological-argument/), *Stanford Encyclopedia of Philosophy*, with the main objections

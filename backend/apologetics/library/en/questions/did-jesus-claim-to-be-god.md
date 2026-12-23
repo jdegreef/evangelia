@@ -47,6 +47,10 @@ C. S. Lewis famously argued that Jesus does not leave us the option of calling h
 
 For how Jesus can be God while praying to the Father, see [How can God be three and one?](/questions/trinity/).
 
+## How to say this to a friend
+
+You could say: "Forget for a moment what the church says about him. Look at what he does in Mark chapter 2: he forgives a man's sins, and the people watching say only God can do that." Read it together; it takes two minutes. Then ask, "Who do you think he is claiming to be?"
+
 ## Sources
 
 - [Lord and God](https://www.christiancentury.org/reviews/2014-07/lord-and-god), a review of Bart Ehrman's *How Jesus Became God* in *The Christian Century*

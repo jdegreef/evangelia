@@ -49,6 +49,10 @@ Antes de 1947, los manuscritos hebreos completos más antiguos del Antiguo Testa
 
 Los cristianos creen que «toda la Escritura es soplada por Dios» ([2 Timoteo 3:16](owb:2TI.3.16)), y que «la palabra de nuestro Dios se mantiene firme para siempre» ([Isaías 40:8](owb:ISA.40.8)). La historia de los manuscritos no prueba que la Biblia sea palabra de Dios, pero sí muestra que la Biblia que leemos hoy es, en un grado notable, lo que escribieron sus autores. La pregunta no es si podemos saber lo que dijeron, sino si vamos a escuchar.
 
+## Cómo decírselo a un amigo
+
+Muchos imaginan el juego del teléfono descompuesto, donde un mensaje pasa de oído en oído y sale mal. Podrías decir: «Se parece más a tener miles de copias de la misma carta. Si una tiene un error, las otras lo muestran». Luego abre una Biblia con notas al pie y enséñale una que diga que algunos manuscritos difieren. No se esconde nada.
+
 ## Fuentes
 
 Casi todas están en inglés.

@@ -57,6 +57,10 @@ Os Evangelhos insistem que não foi uma visão nem um fantasma. Jesus convidou o
 
 Se Jesus ressuscitou, então ele é quem afirmou ser, a sua morte realmente resolveu o problema do pecado, e a própria morte não é o fim. A ressurreição é a declaração pública de Deus de que Jesus é o Senhor. E é também uma promessa: os que pertencem a ele também serão ressuscitados. Veja [Por que Jesus teve de morrer?](/questions/why-did-jesus-die/) e, para saber se algo assim é sequer possível, [Milagres são possíveis?](/questions/miracles/).
 
+## Como dizer isso a um amigo
+
+Você poderia dizer: "Alguma coisa aconteceu que transformou pessoas assustadas em testemunhas dispostas a sofrer por isso. Olhei as outras explicações e acho que a melhor é que ele ressuscitou." Não diga que todos os historiadores concordam. Pergunte: "O que você acha que aconteceu?" É uma pergunta justa, e a maioria das pessoas nunca a ouviu.
+
 ## Fontes
 
 Quase todas estão em inglês.

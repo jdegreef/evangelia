@@ -1,5 +1,5 @@
 ---
-title: Existe um Deus?
+title: Pistas que apontam para Deus
 summary: A existência do universo, sua aptidão para a vida e o nosso conhecimento do certo e do errado apontam para um Criador.
 order: 2
 passages: ROM.1.20, PSA.19.1-4

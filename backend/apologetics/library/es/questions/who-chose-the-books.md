@@ -54,6 +54,10 @@ Claro que participaron personas, y hubo un debate real en los márgenes. Algunos
 
 Los cristianos creen que Dios guió no solo la escritura de la Escritura sino también su reconocimiento. El mismo Espíritu que inspiró a los autores ([2 Timoteo 3:16](owb:2TI.3.16)) llevó a la iglesia a reconocer Su voz. Como dijo Jesús: «Las ovejas que son Mías escuchan Mi voz» ([Juan 10:27](owb:JHN.10.27)).
 
+## Cómo decírselo a un amigo
+
+Si tu amigo ha oído que Constantino o el Concilio de Nicea eligieron la Biblia, podrías decir: «Es una duda común. Pero los cuatro Evangelios y las cartas de Pablo se usaban en las iglesias mucho antes». Si le interesan los libros que quedaron fuera, propón leer una parte del Evangelio de Tomás junto a una parte de Marcos.
+
 ## Fuentes
 
 Casi todas están en inglés.

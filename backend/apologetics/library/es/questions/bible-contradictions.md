@@ -46,6 +46,10 @@ Algunos pasajes son realmente difíciles, y buenos estudiosos discrepan sobre c�
 
 La Biblia es una biblioteca de 66 libros escritos a lo largo de más de mil años por unos 40 autores, en tres idiomas y en muchos contextos. Lo notable no es que contenga enigmas, sino que cuente una sola historia coherente: la de una creación buena, una rebelión humana y un Dios que cumple Su promesa de rescatar a Su pueblo por medio de Jesús. Esa unidad es en sí misma una razón para tomar en serio su afirmación de que «toda la Escritura es soplada por Dios» ([2 Timoteo 3:16](owb:2TI.3.16)).
 
+## Cómo decírselo a un amigo
+
+Podrías preguntar: «¿Cuál te molesta más?». Muchas veces la persona ha oído que hay contradicciones, pero no piensa en ninguna concreta. Si tiene una, lean juntos los dos pasajes. Si no sabes la respuesta, di: «No lo sé. ¿Puedo investigarlo y volver a contarte?». Y hazlo.
+
 ## Fuentes
 
 Casi todas están en inglés.

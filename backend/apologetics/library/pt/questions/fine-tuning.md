@@ -53,6 +53,10 @@ A explicação mais simples é que o universo foi feito por uma mente que tinha 
 
 O ajuste fino, sozinho, não prova o Deus da Bíblia. Mas, junto com o começo do universo e outras evidências, é um forte indicador de um Criador (veja [O que causou o universo?](/questions/what-caused-the-universe/)). Não é uma "lacuna" no conhecimento, mas uma descoberta da física moderna (veja [Deus não é só um "Deus das lacunas"?](/questions/god-of-the-gaps/)).
 
+## Como dizer isso a um amigo
+
+Você poderia dizer: "Os físicos descobriram que, se alguns números básicos fossem um pouco diferentes, nada poderia viver aqui. Isso me faz pensar." Você não precisa saber os números. Reconheça que algumas pessoas preferem o multiverso como explicação, e pergunte qual delas faz mais sentido para ele, e por quê.
+
 ## Fontes
 
 Quase todas estão em inglês.

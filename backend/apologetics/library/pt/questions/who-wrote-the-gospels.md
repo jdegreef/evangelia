@@ -47,6 +47,10 @@ Os próprios livros combinam com a tradição. Lucas e Atos são dirigidos ao me
 
 Mesmo que os autores tradicionais não fossem certos, os Evangelhos ainda seriam fontes antigas vindas do círculo dos apóstolos (veja [Os Evangelhos são história confiável?](/questions/are-the-gospels-reliable/)). Mas as evidências dão bons motivos para aceitar o que a igreja antiga disse: estes são os relatos de Mateus, Marcos, Lucas e João.
 
+## Como dizer isso a um amigo
+
+Você poderia dizer: "É verdade que os nomes não estão no próprio texto. Mas todos os escritores antigos que citam os autores dão os mesmos quatro." Não faça tudo depender disso. Você pode acrescentar: "Mesmo sem os nomes, são relatos do século I sobre Jesus. Vamos ler um?"
+
 ## Fontes
 
 Quase todas estão em inglês.

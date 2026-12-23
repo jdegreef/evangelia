@@ -1,5 +1,5 @@
 ---
-title: Can I trust the Bible?
+title: Good reasons to trust the Bible
 summary: The New Testament was written within a lifetime of Jesus, by people who knew him, and has been handed down with great care.
 order: 5
 passages: LUK.1.1-4, 2TI.3.16

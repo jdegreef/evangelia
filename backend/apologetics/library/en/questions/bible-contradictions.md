@@ -46,6 +46,10 @@ Some passages are genuinely difficult, and good scholars disagree on how they fi
 
 The Bible is a library of 66 books written over more than a thousand years by around 40 authors, in three languages and many settings. What is remarkable is not that it contains puzzles, but that it tells one coherent story: of a good creation, a human rebellion, and a God who keeps his promise to rescue his people, through Jesus. That unity is itself a reason to take its claim seriously that "all Scripture is breathed out by God" ([2 Timothy 3:16](owb:2TI.3.16)).
 
+## How to say this to a friend
+
+You could ask, "Which one bothers you most?" Often a person has heard that there are contradictions but has no particular one in mind. If they do have one, read both passages together. If you don't know the answer, say, "I don't know. Can I look into it and come back to you?" Then do it.
+
 ## Sources
 
 - [Was Luke wrong about the census?](https://tyndale.cam.ac.uk/explore/articles/was-luke-wrong-about-the-census/), Tyndale House, Cambridge

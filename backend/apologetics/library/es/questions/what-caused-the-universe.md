@@ -50,6 +50,10 @@ El argumento no dice que *todo* tenga una causa, sino solo lo que *comienza* a e
 
 Un argumento cosmológico no puede decirnos el nombre de Dios ni mostrarnos Su amor. Para eso necesitamos que Él hable. Pero sí despeja el terreno. Pablo escribió que «Su poder sempiterno y Su naturaleza divina» han estado «a la vista», y se entienden «por las cosas que Él hizo» ([Romanos 1:20](owb:ROM.1.20)). El universo mismo plantea la pregunta; Jesús es la respuesta de Dios sobre quién es el Creador.
 
+## Cómo decírselo a un amigo
+
+Podrías decir: «Todo lo que empieza a existir tiene una causa. Si el universo empezó, ¿qué lo causó?». Luego deja que tu amigo piense. Si pregunta: «¿Y quién hizo a Dios?», puedes decir: «Buena pregunta. Creo que Dios nunca empezó, así que no necesita una causa». No afirmes que la ciencia lo ha probado. Los científicos todavía discuten qué hubo primero.
+
 ## Fuentes
 
 Casi todas están en inglés.

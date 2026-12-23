@@ -50,6 +50,10 @@ O argumento não diz que *tudo* tem uma causa, só que tudo o que *começa* a ex
 
 Um argumento a partir da cosmologia não pode nos dizer o nome de Deus nem nos mostrar o seu amor. Para isso, precisamos que ele fale. Mas ele limpa o terreno. Paulo escreveu que "o Seu poder sem fim e a Sua natureza divina" estão "claramente à vista", compreendidos "por meio das coisas que Ele fez" ([Romanos 1:20](owb:ROM.1.20)). O próprio universo levanta a pergunta; Jesus é a resposta de Deus sobre quem é o Criador.
 
+## Como dizer isso a um amigo
+
+Você poderia dizer: "Tudo o que começa a existir tem uma causa. Se o universo começou, o que o causou?" Depois deixe o seu amigo pensar. Se ele perguntar: "Então quem fez Deus?", você pode dizer: "Boa pergunta. Creio que Deus nunca começou, então não precisa de uma causa." Não diga que a ciência provou isso. Os cientistas ainda discutem o que veio primeiro.
+
 ## Fontes
 
 Quase todas estão em inglês.

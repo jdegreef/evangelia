@@ -47,6 +47,10 @@ Es el problema histórico más difícil de Lucas, y no tiene una respuesta acept
 
 Juan dice claramente que escribió «para que ustedes crean que Jesús es el Cristo, el Hijo de Dios» ([Juan 20:31](owb:JHN.20.30-31)). Algunos piensan que eso hace a los Evangelios parciales. Pero todo historiador escribe con un propósito. El relato de un sobreviviente del Holocausto no es poco fiable porque el sobreviviente quiera que nos importe. La pregunta es si el relato es exacto, y los Evangelios nos dan buenas razones para pensar que lo es.
 
+## Cómo decírselo a un amigo
+
+Podrías decir: «No te pido que empieces tratando los Evangelios como sagrados. Solo léelos como leerías cualquier otra fuente antigua». Si tu amigo plantea un problema que no sabes resolver, como el censo de Lucas, dilo. Reconocerlo hará más por su confianza que una respuesta rápida.
+
 ## Fuentes
 
 Casi todas están en inglés.

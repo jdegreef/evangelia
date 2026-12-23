@@ -37,7 +37,7 @@
 </script>
 
 <Seo
-	title={course.title}
+	title={`${course.title} · ${m.course_free_online()}`}
 	description={course.summary}
 	type="article"
 	jsonLd={graphLd(

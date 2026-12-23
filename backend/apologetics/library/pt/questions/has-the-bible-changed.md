@@ -49,6 +49,10 @@ Antes de 1947, os manuscritos hebraicos completos mais antigos do Antigo Testame
 
 Os cristãos creem que "toda a Escritura procede do sopro de Deus" ([2 Timóteo 3:16](owb:2TI.3.16)) e que "a palavra do nosso Deus permanece firme para sempre" ([Isaías 40:8](owb:ISA.40.8)). A história dos manuscritos não prova que a Bíblia é a palavra de Deus, mas mostra que a Bíblia que lemos hoje é, num grau notável, o que os seus autores escreveram. A pergunta não é se podemos saber o que eles disseram, mas se vamos ouvir.
 
+## Como dizer isso a um amigo
+
+Muita gente imagina a brincadeira do telefone sem fio, em que uma mensagem passa de ouvido em ouvido e sai errada. Você poderia dizer: "É mais como ter milhares de cópias da mesma carta. Se uma tem um erro, as outras mostram." Depois abra uma Bíblia com notas de rodapé e mostre uma que diga que alguns manuscritos são diferentes. Nada está escondido.
+
 ## Fontes
 
 Quase todas estão em inglês.

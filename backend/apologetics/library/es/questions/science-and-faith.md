@@ -51,6 +51,10 @@ La ciencia ha reemplazado con razón algunas malas explicaciones religiosas, y l
 
 Los cristianos no deben usar a Dios solo para tapar los huecos de nuestro conocimiento científico actual. Cuando el hueco se cierra, ese «Dios» se encoge. El Dios de la Biblia no es solo la explicación de lo que aún no podemos explicar. Es la razón de que haya algo que explicar, y quien lo sostiene todo. Ver también [¿Contradice el Génesis a la ciencia?](/questions/genesis-and-science/).
 
+## Cómo decírselo a un amigo
+
+Podrías decir: «Me encanta la ciencia. Creo que nos dice cómo funciona el mundo, y que Dios es la razón de que haya un mundo». Pregunta: «¿Hay algún descubrimiento concreto que haga que Dios te parezca innecesario?». Así pasan de un lema a una pregunta de verdad. Si tu amigo sabe más ciencia que tú, deja que te enseñe algo.
+
 ## Fuentes
 
 Casi todas están en inglés.

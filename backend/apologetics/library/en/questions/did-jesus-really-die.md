@@ -43,6 +43,10 @@ The surprise is real, and it is a sign of honest reporting. But Jesus had been f
 
 Imagine the swoon theory were true. A man who had been flogged, nailed to a cross for hours and speared in the side, lying without medical care in a cold tomb, would then have to roll away a heavy stone, slip past guards and walk miles on pierced feet. He would appear to his disciples pale, bleeding and desperately ill. That would not convince anyone that he had conquered death and was the Lord of life. It would make them seek a doctor. The disciples' faith that Jesus had risen in glory cannot be explained by a man who barely survived. See [Did Jesus rise from the dead?](/questions/did-jesus-rise/).
 
+## How to say this to a friend
+
+You could say: "Even historians who don't believe in the resurrection agree that Jesus was crucified and died. So the question is what happened next." If your friend is a Muslim, remember that the Quran is usually understood to say Jesus was not crucified, so this matters to them. Ask what they have been taught, and listen before you answer.
+
 ## Sources
 
 - [On the physical death of Jesus Christ](https://pubmed.ncbi.nlm.nih.gov/3512867/), *Journal of the American Medical Association*, 1986. Its medical reconstruction relies on the Gospel accounts.

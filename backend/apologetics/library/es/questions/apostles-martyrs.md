@@ -44,6 +44,10 @@ Es posible, y por eso este argumento debe usarse con modestia. Pero el peligro n
 
 Las conspiraciones son difíciles de mantener. Bajo amenaza de muerte, la gente suele confesar. Sin embargo, no tenemos constancia de que ningún apóstol dijera que la resurrección era un invento. Su transformación de hombres asustados y escondidos en testigos valientes es uno de los hechos que cualquier teoría tiene que explicar. La explicación más sencilla es que de verdad vieron lo que dijeron haber visto (ver [¿Resucitó Jesús de entre los muertos?](/questions/did-jesus-rise/)).
 
+## Cómo decírselo a un amigo
+
+Podrías decir: «Hay gente que muere por cosas falsas, pero normalmente no por algo que sabe que inventó». Ten cuidado de no decir que los doce murieron mártires, porque de la mayoría no lo sabemos. Si tu amigo menciona a mártires de otras religiones, reconoce que eran sinceros. La diferencia es que los apóstoles decían haberlo visto ellos mismos.
+
 ## Fuentes
 
 Casi todas están en inglés.

@@ -45,6 +45,10 @@ Os argumentos podem apontar para Deus, mas os cristãos creem que Deus fez mais 
 
 Crer em Deus não é ter certeza sobre todas as perguntas difíceis. É confiar com base em boas razões. Se você não tem certeza, pode fazer o que muitos que buscam com sinceridade fizeram: ler um dos Evangelhos, talvez Marcos ou João, e pedir honestamente a Deus, se ele estiver aí, que se mostre a você. Deus promete: "Vocês Me buscarão e Me acharão, quando Me procurarem de todo o coração" ([Jeremias 29:13](owb:JER.29.13)).
 
+## Como dizer isso a um amigo
+
+Você poderia dizer: "Não consigo provar Deus como se prova uma conta. Mas, quando pergunto por que existe um universo, por que ele é próprio para a vida e por que a crueldade é mesmo errada, Deus explica isso melhor do que o acaso." Depois pergunte: "O que seria uma boa razão para você?", e ouça a resposta. Uma conversa sincera vale mais do que cinco argumentos seguidos.
+
 ## Fontes
 
 Estes artigos da *Stanford Encyclopedia of Philosophy*, em inglês, apresentam os argumentos e as objeções:

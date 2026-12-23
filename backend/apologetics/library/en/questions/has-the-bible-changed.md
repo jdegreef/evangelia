@@ -49,6 +49,10 @@ Before 1947 the oldest complete Hebrew manuscripts of the Old Testament dated fr
 
 Christians believe that "all Scripture is breathed out by God" ([2 Timothy 3:16](owb:2TI.3.16)), and that "the word of our God holds firm for all time" ([Isaiah 40:8](owb:ISA.40.8)). The history of the manuscripts does not prove that the Bible is God's word, but it does show that the Bible we read today is, to a remarkable degree, what its authors wrote. The question is not whether we can know what they said, but whether we will listen.
 
+## How to say this to a friend
+
+Many people picture a game of telephone, where a message is whispered from person to person and comes out wrong. You could say: "It's more like having thousands of copies of the same letter. If one has a mistake, the others show it." Then open a Bible with footnotes and show your friend a note that says some manuscripts differ. Nothing is being hidden.
+
 ## Sources
 
 - [How many Greek New Testament manuscripts are there really?](https://ntvmr.uni-muenster.de/intfblog/-/blogs/how-many-greek-new-testament-manuscripts-are-there-really-the-latest-numbers), Institute for New Testament Textual Research, Münster

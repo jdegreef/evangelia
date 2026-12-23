@@ -1,5 +1,5 @@
 ---
-title: ¿Quién es Jesús?
+title: ¿Quién dijo ser Jesús?
 summary: Jesús ciertamente vivió. La pregunta es quién era. Sus afirmaciones nos dejan pocas opciones.
 order: 3
 passages: JHN.1.14, MRK.2.5-7, MAT.16.15

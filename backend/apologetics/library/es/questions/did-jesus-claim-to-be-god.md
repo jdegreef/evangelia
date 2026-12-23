@@ -47,6 +47,10 @@ C. S. Lewis argumentó que Jesús no nos deja la opción de llamarlo simplemente
 
 Sobre cómo Jesús puede ser Dios y a la vez orar al Padre, ver [¿Cómo puede Dios ser tres y uno?](/questions/trinity/).
 
+## Cómo decírselo a un amigo
+
+Podrías decir: «Olvida por un momento lo que la iglesia dice de Él. Mira lo que hace en Marcos capítulo 2: perdona los pecados de un hombre, y los que miran dicen que solo Dios puede hacer eso». Léanlo juntos; son dos minutos. Luego pregunta: «¿Quién crees que afirma ser?».
+
 ## Fuentes
 
 Casi todas están en inglés.

@@ -54,6 +54,10 @@ People were certainly involved, and there was real debate at the edges. Some ear
 
 Christians believe God guided not only the writing of Scripture but its recognition. The same Spirit who inspired the writers ([2 Timothy 3:16](owb:2TI.3.16)) led the church to know his voice. As Jesus said, "The sheep that belong to me listen to my voice" ([John 10:27](owb:JHN.10.27)).
 
+## How to say this to a friend
+
+If your friend has heard that Constantine or the Council of Nicaea chose the Bible, you could say: "I used to wonder about that too. But the four Gospels and Paul's letters were being used across the churches long before then." If they are curious about the books left out, suggest reading part of the Gospel of Thomas and part of Mark side by side.
+
 ## Sources
 
 - [Athanasius, *Festal Letter* 39](https://www.newadvent.org/fathers/2806039.htm), from AD 367, with his list of the 27 books

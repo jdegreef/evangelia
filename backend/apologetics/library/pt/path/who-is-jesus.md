@@ -1,5 +1,5 @@
 ---
-title: Quem é Jesus?
+title: Quem Jesus disse ser?
 summary: Jesus certamente existiu. A pergunta é quem ele era. As afirmações dele nos deixam apenas poucas opções.
 order: 3
 passages: JHN.1.14, MRK.2.5-7, MAT.16.15

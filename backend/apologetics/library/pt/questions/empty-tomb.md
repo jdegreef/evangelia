@@ -47,6 +47,10 @@ As primeiras testemunhas do túmulo vazio foram mulheres. Na sociedade judaica d
 
 O túmulo vazio, sozinho, não convenceu os discípulos; as aparições de Jesus ressuscitado convenceram. Mas, juntos, o túmulo vazio e as aparições apontam numa só direção. Como o anjo disse às mulheres: "Vocês vieram procurar Jesus de Nazaré, aquele que foi crucificado. Ele foi ressuscitado; Ele não está aqui" ([Marcos 16:6](owb:MRK.16.6)).
 
+## Como dizer isso a um amigo
+
+Você poderia dizer: "Se os discípulos roubaram o corpo, sabiam que era mentira. Por que sofreriam por isso?" Reconheça que os historiadores debatem o túmulo vazio mais do que a crucificação. Depois pergunte: "Se você estivesse em Jerusalém naquela semana, o que o teria convencido?"
+
 ## Fontes
 
 Quase todas estão em inglês.

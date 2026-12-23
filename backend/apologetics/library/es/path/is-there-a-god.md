@@ -1,5 +1,5 @@
 ---
-title: ¿Existe Dios?
+title: Pistas que apuntan a Dios
 summary: La existencia del universo, su aptitud para la vida y nuestro conocimiento del bien y del mal apuntan a un Creador.
 order: 2
 passages: ROM.1.20, PSA.19.1-4

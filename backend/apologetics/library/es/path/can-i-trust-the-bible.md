@@ -1,5 +1,5 @@
 ---
-title: ¿Puedo confiar en la Biblia?
+title: Buenas razones para confiar en la Biblia
 summary: El Nuevo Testamento se escribió a una generación de distancia de Jesús, por personas que lo conocieron, y se ha transmitido con gran cuidado.
 order: 5
 passages: LUK.1.1-4, 2TI.3.16
