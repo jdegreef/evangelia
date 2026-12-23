@@ -3,7 +3,7 @@ title: ¿Por qué permite Dios los desastres naturales?
 summary: Los terremotos y las tormentas no son castigos dirigidos a sus víctimas. La Biblia dice que la creación misma está rota y «gime», esperando ser liberada. Los mismos procesos que a veces destruyen también hacen posible la vida, y Dios promete renovar el mundo.
 category: suffering
 order: 60
-passages: ROM.8.20-22, LUK.13.4-5, PSA.46.2-4, REV.21.4
+passages: ROM.8.20-22, LUK.13.4-5, PSA.46.1-3, REV.21.4
 related: problem-of-evil, is-suffering-punishment, where-is-god-in-suffering, animal-suffering
 ---
 El mal que hacen las personas puede explicarse, al menos en parte, por la libertad humana. Pero ¿y los tsunamis, los terremotos y el cáncer?
@@ -13,7 +13,7 @@ El mal que hacen las personas puede explicarse, al menos en parte, por la libert
 - **Las mismas fuerzas sostienen la vida.** La tectónica de placas, que causa los terremotos, recicla nutrientes y mantiene habitable nuestro planeta. Un mundo con leyes estables y regulares puede ser peligroso además de bueno.
 - **Dios hará nuevas todas las cosas.** Un día «Ya no habrá muerte, ni llanto, ni gritos de dolor, ni sufrimiento» ([Apocalipsis 21:4](owb:REV.21.4)).
 
-Mientras tanto, «Dios es para nosotros un amparo y una fuerza... aunque la tierra se derrumbe» ([Salmo 46:1-2](owb:PSA.46.2-4)).
+Mientras tanto, «Dios es para nosotros un amparo y una fuerza... aunque la tierra se derrumbe» ([Salmo 46:1-2](owb:PSA.46.1-3)).
 
 <!-- essay -->
 
@@ -35,4 +35,4 @@ Algunos pensadores señalan que un mundo en el que criaturas libres puedan actua
 
 La Biblia no nos da una explicación completa de cada desastre. Nos da otra cosa. Nos muestra a Dios entrando en un mundo roto en Jesús, sufriendo con nosotros y por nosotros. Promete que el mundo será renovado, sin muerte ni lágrimas ([Apocalipsis 21:4](owb:REV.21.4)). Y llama al pueblo de Dios a responder a los desastres con compasión y ayuda práctica, como han hecho los cristianos a lo largo de la historia.
 
-Hasta entonces, podemos decir con el salmista: «Dios es para nosotros un amparo y una fuerza, una ayuda siempre a mano en tiempos de angustia. Por eso no tendremos miedo, aunque la tierra se derrumbe y los montes se deslicen hasta lo profundo del mar» ([Salmo 46:1-2](owb:PSA.46.2-4)). (Ver también [Si Dios es bueno, ¿por qué existen el mal y el sufrimiento?](/questions/problem-of-evil/)).
+Hasta entonces, podemos decir con el salmista: «Dios es para nosotros un amparo y una fuerza, una ayuda siempre a mano en tiempos de angustia. Por eso no tendremos miedo, aunque la tierra se derrumbe y los montes se deslicen hasta lo profundo del mar» ([Salmo 46:1-2](owb:PSA.46.1-3)). (Ver también [Si Dios es bueno, ¿por qué existen el mal y el sufrimiento?](/questions/problem-of-evil/)).

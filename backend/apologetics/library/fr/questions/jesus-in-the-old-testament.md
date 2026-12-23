@@ -3,13 +3,13 @@ title: Jésus est-il présent dans l’Ancien Testament ?
 summary: Oui. Jésus a dit que tout l’Ancien Testament parle de lui. Ses promesses, ses prophéties, ses sacrifices et ses modèles trouvent leur accomplissement dans sa naissance, sa mort et sa résurrection.
 category: jesus
 order: 120
-passages: LUK.24.25-27, LUK.24.44, ISA.53.5-6, MIC.5.1, GEN.3.15, PSA.22.17-19, JHN.5.39, JHN.1.29
+passages: LUK.24.25-27, LUK.24.44, ISA.53.5-6, MIC.5.2, GEN.3.15, PSA.22.16-18, JHN.5.39, JHN.1.29
 related: did-jesus-claim-to-be-god, why-did-jesus-die, how-to-read-the-bible
 ---
 Après sa résurrection, Jésus expliqua à deux disciples « ce qui était écrit à son sujet dans toutes les Écritures » ([Luc 24.27](owb:LUK.24.25-27)). Voici quelques-unes des manières dont l’Ancien Testament parle de lui :
 
 - **Des promesses.** Dès les premières pages, Dieu promet qu’un descendant d’Ève frappera le serpent à la tête ([Genèse 3.15](owb:GEN.3.15)), puis qu’un roi de la lignée de David régnera pour toujours.
-- **Des prophéties.** Le Messie viendra de Bethléem ([Michée 5.1](owb:MIC.5.1)). Le serviteur souffrant est « transpercé » pour nos révoltes, et « le SEIGNEUR a fait retomber sur lui toutes nos fautes » ([Ésaïe 53.5-6](owb:ISA.53.5-6)).
+- **Des prophéties.** Le Messie viendra de Bethléem ([Michée 5.2](owb:MIC.5.2)). Le serviteur souffrant est « transpercé » pour nos révoltes, et « le SEIGNEUR a fait retomber sur lui toutes nos fautes » ([Ésaïe 53.5-6](owb:ISA.53.5-6)).
 - **Des modèles.** L’agneau de la Pâque, les sacrifices du temple, le sacerdoce et l’exode préparent tous l’œuvre de salut de Jésus.
 
 Lire l’Ancien Testament en pensant à Jésus, c’est comme regarder la première moitié d’une histoire en connaissant la fin. Cela donne sens aux deux moitiés.
@@ -26,7 +26,7 @@ La promesse grandit. Dieu promet à Abraham que toutes les nations seront bénie
 
 ## Des prophéties précises
 
-Certaines prophéties sont étonnamment précises. Michée nomme la ville : « Mais toi, Bethléem Éphrata… de toi sortira pour moi celui qui sera chef en Israël, celui dont les origines remontent aux temps anciens » ([Michée 5.1](owb:MIC.5.1)). Le Psaume 22, écrit des siècles avant l’invention de la crucifixion, décrit un homme entouré d’ennemis qui « s’en prennent à mes mains et à mes pieds », tandis que d’autres « se répartissent mes habits et tirent au sort ce que je porte » ([Psaume 22.17-19](owb:PSA.22.17-19)). Jésus en a cité la première ligne sur la croix.
+Certaines prophéties sont étonnamment précises. Michée nomme la ville : « Mais toi, Bethléem Éphrata… de toi sortira pour moi celui qui sera chef en Israël, celui dont les origines remontent aux temps anciens » ([Michée 5.2](owb:MIC.5.2)). Le Psaume 22, écrit des siècles avant l’invention de la crucifixion, décrit un homme entouré d’ennemis qui « s’en prennent à mes mains et à mes pieds », tandis que d’autres « se répartissent mes habits et tirent au sort ce que je porte » ([Psaume 22.16-18](owb:PSA.22.16-18)). Jésus en a cité la première ligne sur la croix.
 
 Surtout, Ésaïe 53 décrit le serviteur du Seigneur qui souffre pour les autres : « c’est pour nos révoltes qu’il a été transpercé, pour nos fautes qu’il a été broyé. La correction qui nous vaut la paix est tombée sur lui, et ses meurtrissures nous ont apporté la guérison » ([Ésaïe 53.5](owb:ISA.53.5-6)). (Voir [Les prophéties](/evidence/prophecy/) pour aller plus loin.)
 

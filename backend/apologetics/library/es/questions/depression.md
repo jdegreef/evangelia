@@ -3,12 +3,12 @@ title: ¿Significa la depresión que mi fe es débil?
 summary: No. La depresión es una enfermedad real que afecta a creyentes y no creyentes, y la Biblia está llena de personas fieles que cayeron en la desesperación. Dios nos encuentra en la oscuridad. Buscar ayuda médica y práctica es sabio, no falta de fe, y no tienes que cargarla solo.
 category: suffering
 order: 140
-passages: PSA.42.6, PSA.88.19, 1KI.19.4-8, PSA.23.4, ISA.42.3, PSA.34.19
+passages: PSA.42.5, PSA.88.18, 1KI.19.4-8, PSA.23.4, ISA.42.3, PSA.34.18
 related: where-is-god-in-suffering, doubt, grief, why-pray
 ---
 Muchos cristianos que luchan con la depresión también se sienten culpables, como si un verdadero creyente debiera estar siempre alegre. La Biblia dice otra cosa.
 
-- **Personas fieles lo han sentido.** «¿Por qué te doblegas tanto, alma mía? ¿Por qué esta inquietud dentro de mí?» ([Salmo 42:5](owb:PSA.42.6)).
+- **Personas fieles lo han sentido.** «¿Por qué te doblegas tanto, alma mía? ¿Por qué esta inquietud dentro de mí?» ([Salmo 42:5](owb:PSA.42.5)).
 - **Incluso los profetas se desesperaron.** Elías pidió a Dios que le quitara la vida, y Dios le envió comida, descanso y un cuidado tierno ([1 Reyes 19:4-8](owb:1KI.19.4-8)).
 - **Dios es tierno con los débiles.** «No acabará de romper la caña rajada ni sofocará la mecha que apenas arde» ([Isaías 42:3](owb:ISA.42.3)).
 - **Está contigo en la oscuridad.** «Aunque mi senda baje por un valle de la más honda oscuridad... Tú estás allí conmigo» ([Salmo 23:4](owb:PSA.23.4)).
@@ -20,7 +20,7 @@ La depresión es más que tristeza. Puede traer agotamiento, insensibilidad, des
 
 ## La Biblia es honesta sobre la desesperación
 
-Algunas de las personas más fieles de la Escritura pasaron por una oscuridad profunda. El autor del Salmo 42 pregunta: «¿Por qué te doblegas tanto, alma mía? ¿Por qué esta inquietud dentro de mí?», y enseguida se aferra a la esperanza: «Espera en Dios con esperanza; otra vez Le daré gracias» ([Salmo 42:5](owb:PSA.42.6)). El Salmo 88 termina sin ninguna resolución: «mi único compañero es la oscuridad» ([Salmo 88:18](owb:PSA.88.19)). Dios incluyó esa oración en la Biblia, lo que nos dice que no teme a nuestros sentimientos más oscuros.
+Algunas de las personas más fieles de la Escritura pasaron por una oscuridad profunda. El autor del Salmo 42 pregunta: «¿Por qué te doblegas tanto, alma mía? ¿Por qué esta inquietud dentro de mí?», y enseguida se aferra a la esperanza: «Espera en Dios con esperanza; otra vez Le daré gracias» ([Salmo 42:5](owb:PSA.42.5)). El Salmo 88 termina sin ninguna resolución: «mi único compañero es la oscuridad» ([Salmo 88:18](owb:PSA.88.18)). Dios incluyó esa oración en la Biblia, lo que nos dice que no teme a nuestros sentimientos más oscuros.
 
 El profeta Elías, después de una gran victoria, huyó al desierto, se sentó bajo un árbol «y pidió morirse. “¡Ya basta!”, dijo» ([1 Reyes 19:4](owb:1KI.19.4-8)). Dios no lo regañó. Lo dejó dormir, le envió un ángel con pan y agua, y le dijo: «Levántate y come, porque el viaje es demasiado largo para ti» ([1 Reyes 19:7](owb:1KI.19.4-8)). Dios cuidó su cuerpo antes de hablarle al corazón.
 

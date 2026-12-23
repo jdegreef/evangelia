@@ -3,7 +3,7 @@ title: La science peut-elle tout expliquer ?
 summary: La science est un outil superbe pour étudier le monde physique, mais elle ne répond pas à toutes les questions. Elle ne peut pas dire pourquoi l’univers existe, ce qui est bien ou mal, ni à quoi sert la vie. Dire que seule la science donne la connaissance n’est pas une affirmation scientifique.
 category: science
 order: 100
-passages: PSA.8.4-5, ROM.1.20, HEB.11.3, 1CO.13.12
+passages: PSA.8.3-4, ROM.1.20, HEB.11.3, 1CO.13.12
 related: science-and-faith, god-of-the-gaps, soul, meaning-of-life
 ---
 La science a transformé nos vies, et les chrétiens s’en réjouissent. Mais peut-elle répondre à toutes les questions ?
@@ -13,7 +13,7 @@ La science a transformé nos vies, et les chrétiens s’en réjouissent. Mais p
 - **« Seule la science donne la connaissance » se réfute elle-même.** Aucune expérience ne peut prouver cette affirmation. C’est une croyance philosophique.
 - **Nous savons beaucoup de choses sans la science :** que la cruauté est mal, que les gens que nous aimons sont réels, ce qui s’est passé hier.
 
-En regardant les étoiles, le psalmiste demandait : « que sont les humains, pour que tu penses à eux ? » ([Psaume 8.5](owb:PSA.8.4-5)). La science peut éclairer cette question, mais pas y répondre.
+En regardant les étoiles, le psalmiste demandait : « que sont les humains, pour que tu penses à eux ? » ([Psaume 8.4](owb:PSA.8.3-4)). La science peut éclairer cette question, mais pas y répondre.
 
 <!-- essay -->
 
@@ -44,4 +44,4 @@ Nous nous appuyons sans cesse sur des connaissances qui ne viennent pas d’exp�
 
 ## La place de la foi
 
-La foi chrétienne ne fait pas concurrence à la science ; elle répond à d’autres questions. La science peut nous dire l’âge des étoiles. Le psalmiste, en les regardant, posait une question plus profonde : « Quand je regarde tes cieux, que tes doigts ont faits, la lune et les étoiles que tu as fixées à leur place, que sont les humains, pour que tu penses à eux ? » ([Psaume 8.4-5](owb:PSA.8.4-5)). La réponse de la Bible est que nous sommes connus et aimés de notre Créateur. Maintenant nous ne voyons qu’en partie, mais un jour « nous verrons face à face » ([1 Corinthiens 13.12](owb:1CO.13.12)).
+La foi chrétienne ne fait pas concurrence à la science ; elle répond à d’autres questions. La science peut nous dire l’âge des étoiles. Le psalmiste, en les regardant, posait une question plus profonde : « Quand je regarde tes cieux, que tes doigts ont faits, la lune et les étoiles que tu as fixées à leur place, que sont les humains, pour que tu penses à eux ? » ([Psaume 8.3-4](owb:PSA.8.3-4)). La réponse de la Bible est que nous sommes connus et aimés de notre Créateur. Maintenant nous ne voyons qu’en partie, mais un jour « nous verrons face à face » ([1 Corinthiens 13.12](owb:1CO.13.12)).

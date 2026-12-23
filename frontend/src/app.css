@@ -41,6 +41,10 @@
 	--color-accent-soft: var(--accent-soft);
 	--color-accent-soft-border: var(--accent-soft-border);
 	--color-gold: var(--gold);
+	--color-correct: var(--correct);
+	--color-correct-soft: var(--correct-soft);
+	--color-wrong: var(--wrong);
+	--color-wrong-soft: var(--wrong-soft);
 	--radius-card: 12px;
 	--radius-sm: 9px;
 
@@ -79,6 +83,11 @@
 	--accent-soft-border: #ecd0c9;
 	/* Gold is ornament (eyebrows, hairlines, the hero wash), darkened to AA as text. */
 	--gold: #8a6114;
+	/* A quiz answer's result: right and wrong, on every light or dark mode. */
+	--correct: light-dark(#166534, #8fd6a8);
+	--correct-soft: light-dark(#e6f4ea, #1b3324);
+	--wrong: light-dark(#991b1b, #f2a49c);
+	--wrong-soft: light-dark(#fbeaea, #3d1f1c);
 	--shadow-card: 0 6px 20px -12px rgb(90 70 40 / 0.35);
 	--shadow-pop: 0 14px 36px -8px rgb(90 70 40 / 0.25);
 }

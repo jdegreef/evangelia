@@ -3,12 +3,12 @@ title: Je, sonona inamaanisha imani yangu ni dhaifu?
 summary: Hapana. Msongo wa mawazo (sonona) ni ugonjwa halisi unaowapata waumini na wasioamini pia, na Biblia imejaa watu waaminifu waliozama katika kukata tamaa. Mungu hutukuta gizani. Kutafuta msaada wa kitabibu na wa vitendo ni hekima, si ukosefu wa imani, nawe huhitaji kuubeba peke yako.
 category: suffering
 order: 140
-passages: PSA.42.6, PSA.88.19, 1KI.19.4-8, PSA.23.4, ISA.42.3, PSA.34.19
+passages: PSA.42.5, PSA.88.18, 1KI.19.4-8, PSA.23.4, ISA.42.3, PSA.34.18
 related: where-is-god-in-suffering, doubt, grief, why-pray
 ---
 Wakristo wengi wanaohangaika na msongo wa mawazo pia hujihisi na hatia, kana kwamba muumini wa kweli anapaswa kuwa na furaha siku zote. Biblia inasema vinginevyo.
 
-- **Watu waaminifu wamehisi hivi.** "Mbona umeinama hivyo, nafsi yangu? Mbona huku kuhangaika ndani yangu?" ([Zaburi 42:5](owb:PSA.42.6)).
+- **Watu waaminifu wamehisi hivi.** "Mbona umeinama hivyo, nafsi yangu? Mbona huku kuhangaika ndani yangu?" ([Zaburi 42:5](owb:PSA.42.5)).
 - **Hata manabii walikata tamaa.** Eliya alimwomba Mungu auchukue uhai wake, naye Mungu akamtumia chakula, pumziko na utunzaji wa upole ([1 Wafalme 19:4-8](owb:1KI.19.4-8)).
 - **Mungu ni mpole kwa walio dhaifu.** "Hatalivunja tete lililopasuka, wala hatauzima utambi unaowaka kwa shida" ([Isaya 42:3](owb:ISA.42.3)).
 - **Yuko pamoja nawe gizani.** "Hata njia yangu ikishuka kupitia bonde la giza kuu kabisa... wewe uko pale pamoja nami" ([Zaburi 23:4](owb:PSA.23.4)).
@@ -20,7 +20,7 @@ Msongo wa mawazo ni zaidi ya huzuni. Unaweza kuleta uchovu, kufa ganzi kihisia, 
 
 ## Biblia ni ya kweli kuhusu kukata tamaa
 
-Baadhi ya watu waaminifu zaidi katika Maandiko walipitia giza kuu. Mwandishi wa Zaburi 42 anauliza, "Mbona umeinama hivyo, nafsi yangu? Mbona huku kuhangaika ndani yangu?" kisha, kwa pumzi ileile, anashikilia tumaini: "Mngojee Mungu kwa tumaini; nitamshukuru tena" ([Zaburi 42:5](owb:PSA.42.6)). Zaburi 88 inaishia bila suluhisho kabisa: "mwenzangu pekee ni giza" ([Zaburi 88:18](owb:PSA.88.19)). Mungu aliiweka sala hiyo ndani ya Biblia, jambo linalotuambia kwamba haogopi hisia zetu za giza zaidi.
+Baadhi ya watu waaminifu zaidi katika Maandiko walipitia giza kuu. Mwandishi wa Zaburi 42 anauliza, "Mbona umeinama hivyo, nafsi yangu? Mbona huku kuhangaika ndani yangu?" kisha, kwa pumzi ileile, anashikilia tumaini: "Mngojee Mungu kwa tumaini; nitamshukuru tena" ([Zaburi 42:5](owb:PSA.42.5)). Zaburi 88 inaishia bila suluhisho kabisa: "mwenzangu pekee ni giza" ([Zaburi 88:18](owb:PSA.88.18)). Mungu aliiweka sala hiyo ndani ya Biblia, jambo linalotuambia kwamba haogopi hisia zetu za giza zaidi.
 
 Nabii Eliya, baada ya ushindi mkubwa, alikimbilia jangwani, akaketi chini ya mti "akaomba afe. Akasema, 'Imetosha'" ([1 Wafalme 19:4](owb:1KI.19.4-8)). Mungu hakumkemea. Alimwacha alale, akamtuma malaika na mkate na maji, akasema, "Inuka ule, kwa maana safari ni ndefu mno kwako" ([1 Wafalme 19:7](owb:1KI.19.4-8)). Mungu aliutunza mwili wake kabla ya kuzungumza na moyo wake.
 

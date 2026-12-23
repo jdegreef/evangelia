@@ -3,7 +3,7 @@ title: Mengapa Allah mengizinkan bencana alam?
 summary: Gempa bumi dan badai bukanlah hukuman yang ditujukan kepada para korbannya. Alkitab berkata bahwa ciptaan itu sendiri rusak dan "mengerang", menantikan pembebasan. Proses yang kadang menghancurkan juga memungkinkan kehidupan, dan Allah berjanji akan memperbarui dunia.
 category: suffering
 order: 60
-passages: ROM.8.20-22, LUK.13.4-5, PSA.46.2-4, REV.21.4
+passages: ROM.8.20-22, LUK.13.4-5, PSA.46.1-3, REV.21.4
 related: problem-of-evil, is-suffering-punishment, where-is-god-in-suffering, animal-suffering
 ---
 Kejahatan yang dilakukan manusia dapat dijelaskan, setidaknya sebagian, oleh kebebasan manusia. Tetapi bagaimana dengan tsunami, gempa bumi dan kanker?
@@ -13,7 +13,7 @@ Kejahatan yang dilakukan manusia dapat dijelaskan, setidaknya sebagian, oleh keb
 - **Gaya-gaya yang sama menopang kehidupan.** Pergerakan lempeng bumi, yang menyebabkan gempa, juga mendaur ulang unsur hara dan menjaga planet kita tetap layak huni. Dunia dengan hukum-hukum yang tetap dan teratur dapat berbahaya sekaligus baik.
 - **Allah akan menjadikan segala sesuatu baru.** Suatu hari "maut tidak akan ada lagi, juga tidak akan ada lagi perkabungan, ratap tangis, atau dukacita" ([Wahyu 21:4](owb:REV.21.4)).
 
-Sementara itu, "Allah adalah tempat perlindungan dan kekuatan bagi kita... sekalipun bumi terbalik" ([Mazmur 46:1-2](owb:PSA.46.2-4)).
+Sementara itu, "Allah adalah tempat perlindungan dan kekuatan bagi kita... sekalipun bumi terbalik" ([Mazmur 46:1-2](owb:PSA.46.1-3)).
 
 <!-- essay -->
 
@@ -35,4 +35,4 @@ Sebagian pemikir menunjukkan bahwa dunia tempat makhluk-makhluk yang bebas dapat
 
 Alkitab tidak memberi kita penjelasan lengkap untuk setiap bencana. Alkitab memberi kita sesuatu yang lain. Alkitab menunjukkan Allah yang masuk ke dalam dunia yang rusak di dalam Yesus, menderita bersama kita dan bagi kita. Alkitab berjanji bahwa dunia akan diperbarui, tanpa maut atau air mata lagi ([Wahyu 21:4](owb:REV.21.4)). Dan Alkitab memanggil umat Allah untuk menanggapi bencana dengan belas kasihan dan bantuan nyata, seperti yang telah dilakukan orang Kristen sepanjang sejarah.
 
-Sampai saat itu, kita dapat berkata bersama pemazmur: "Allah adalah tempat perlindungan dan kekuatan bagi kita, penolong yang selalu siap pada waktu kesusahan. Karena itu kita tidak akan takut, sekalipun bumi terbalik dan gunung-gunung longsor ke dasar laut" ([Mazmur 46:1-2](owb:PSA.46.2-4)). (Lihat juga [Jika Allah baik, mengapa ada kejahatan dan penderitaan?](/questions/problem-of-evil/).)
+Sampai saat itu, kita dapat berkata bersama pemazmur: "Allah adalah tempat perlindungan dan kekuatan bagi kita, penolong yang selalu siap pada waktu kesusahan. Karena itu kita tidak akan takut, sekalipun bumi terbalik dan gunung-gunung longsor ke dasar laut" ([Mazmur 46:1-2](owb:PSA.46.1-3)). (Lihat juga [Jika Allah baik, mengapa ada kejahatan dan penderitaan?](/questions/problem-of-evil/).)

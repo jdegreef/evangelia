@@ -3,14 +3,14 @@ title: What if I have doubts?
 summary: Doubt is not the opposite of faith. Many faithful people in the Bible doubted. Bring your questions honestly to God and look for answers.
 category: life
 order: 40
-passages: MRK.9.24, JHN.20.24-29, PSA.42.6, JUD.1.22
+passages: MRK.9.24, JHN.20.24-29, PSA.42.5, JUD.1.22
 related: is-faith-blind, unanswered-prayer, did-jesus-rise
 ---
 Doubt is part of many believers' lives, and it is not a sin to ask hard questions.
 
 - **The Bible is full of doubters.** A father cried to Jesus, "I believe! Help my unbelief!" ([Mark 9:24](owb:MRK.9.24)). Jesus helped him.
 - **Jesus was patient with Thomas.** Thomas refused to believe in the resurrection without evidence. Jesus appeared and invited him to see and touch ([John 20:27](owb:JHN.20.27)).
-- **The Psalms show how to doubt well.** "Why are you bent so low, my soul?... Wait for God in hope" ([Psalm 42:5](owb:PSA.42.6)). Honest questions are brought *to* God, not away from him.
+- **The Psalms show how to doubt well.** "Why are you bent so low, my soul?... Wait for God in hope" ([Psalm 42:5](owb:PSA.42.5)). Honest questions are brought *to* God, not away from him.
 - **Christians are told to be gentle with doubters:** "Be merciful to some who are wavering" ([Jude 1:22](owb:JUD.1.22)).
 
 Name your doubt clearly. Look for good answers; this site is a start. Talk with a mature Christian you trust. Keep praying, even if it is only, "God, if you are there, show me." Faith is not certainty about everything. It is trusting the one who is trustworthy.
@@ -39,7 +39,7 @@ It helps to know what kind of doubt you have.
 
 ## Doubting well
 
-The psalmist talks to himself in his doubt: "Why are you bent so low, my soul? Why this unrest inside me? Wait for God in hope" ([Psalm 42:5](owb:PSA.42.6)). He brings his doubt to God, not away from him. Some practical steps:
+The psalmist talks to himself in his doubt: "Why are you bent so low, my soul? Why this unrest inside me? Wait for God in hope" ([Psalm 42:5](owb:PSA.42.5)). He brings his doubt to God, not away from him. Some practical steps:
 
 1. Name the doubt clearly. Vague fears are harder to face than specific questions.
 2. Look for answers, from people who take the question seriously.

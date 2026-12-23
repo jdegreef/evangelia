@@ -3,7 +3,7 @@ title: ¿Qué les dice Dios a los que están solos?
 summary: Dios nos hizo para relacionarnos, y conoce el dolor de estar solo. Jesús mismo fue abandonado por Sus amigos. Dios promete no abandonar nunca a los Suyos, nos llama Sus amigos y pone a los solitarios en familias. La iglesia está llamada a ser esa familia.
 category: suffering
 order: 160
-passages: GEN.2.18, PSA.25.16, PSA.68.7, HEB.13.5, JHN.15.15, 2TI.4.16-17
+passages: GEN.2.18, PSA.25.16, PSA.68.6, HEB.13.5, JHN.15.15, 2TI.4.16-17
 related: why-church, depression, grief, meaning-of-life
 ---
 La soledad está muy extendida hoy, incluso entre personas rodeadas de otras en las redes. ¿Qué esperanza ofrece la fe?
@@ -12,7 +12,7 @@ La soledad está muy extendida hoy, incluso entre personas rodeadas de otras en 
 - **Puedes decírselo con sinceridad.** «Vuélvete hacia mí y muéstrame Tu gracia, porque estoy solo y en la miseria» ([Salmo 25:16](owb:PSA.25.16)).
 - **Nunca te dejará.** «Jamás te soltaré, y nunca, nunca te abandonaré» ([Hebreos 13:5](owb:HEB.13.5)).
 - **Jesús te llama amigo.** «Los he llamado amigos» ([Juan 15:15](owb:JHN.15.15)).
-- **Dios da un hogar a los solitarios.** «Dios da a los solitarios un hogar donde vivir» ([Salmo 68:6](owb:PSA.68.7)), y la iglesia está llamada a ser esa familia.
+- **Dios da un hogar a los solitarios.** «Dios da a los solitarios un hogar donde vivir» ([Salmo 68:6](owb:PSA.68.6)), y la iglesia está llamada a ser esa familia.
 
 <!-- essay -->
 
@@ -36,7 +36,7 @@ Jesús sabe lo que es ser abandonado. Y ofrece amistad: «Ya no los llamo siervo
 
 ## Una familia para los solitarios
 
-La respuesta de Dios a la soledad no es solo Él mismo, sino Su pueblo. «Dios da a los solitarios un hogar donde vivir» ([Salmo 68:6](owb:PSA.68.7)). La iglesia está llamada a ser una familia donde viudas, solteros, extranjeros y marginados encuentren pertenencia (ver [¿Por qué ir a la iglesia?](/questions/why-church/)). Las iglesias no siempre están a la altura, pero muchas sí.
+La respuesta de Dios a la soledad no es solo Él mismo, sino Su pueblo. «Dios da a los solitarios un hogar donde vivir» ([Salmo 68:6](owb:PSA.68.6)). La iglesia está llamada a ser una familia donde viudas, solteros, extranjeros y marginados encuentren pertenencia (ver [¿Por qué ir a la iglesia?](/questions/why-church/)). Las iglesias no siempre están a la altura, pero muchas sí.
 
 ## Pequeños pasos
 

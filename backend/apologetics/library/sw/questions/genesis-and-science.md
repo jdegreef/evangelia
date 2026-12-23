@@ -3,7 +3,7 @@ title: Je, Mwanzo unapingana na sayansi?
 summary: Wakristo wana mitazamo tofauti kuhusu jinsi ya kusoma Mwanzo 1 na kuhusu umri wa dunia. Wanakubaliana juu ya yaliyo muhimu zaidi: Mungu aliumba kila kitu, aliwaumba watu kwa sura yake, na ulimwengu uliharibiwa na dhambi.
 category: science
 order: 20
-passages: GEN.1.1, GEN.1.27, PSA.19.2-5, ROM.5.12
+passages: GEN.1.1, GEN.1.27, PSA.19.1-4, ROM.5.12
 related: science-and-faith, miracles, does-god-exist
 ---
 Wakristo waaminifu wanaoamini kwamba Biblia ni neno la Mungu husoma sura za mwanzo za Mwanzo kwa njia tofauti.
@@ -50,4 +50,4 @@ Hizi ndizo kweli ambazo Mwanzo unajali zaidi kufundisha, na hakuna hata moja ina
 
 ## Vitabu viwili
 
-Wakristo mara nyingi wamezungumzia "vitabu viwili" vya Mungu: kitabu cha Maandiko na kitabu cha maumbile. "Mbingu zinasema tena na tena jinsi Mungu alivyo mtukufu" ([Zaburi 19:1](owb:PSA.19.2)). Kwa kuwa vyote viwili vinatoka kwa mwandishi mmoja, haviwezi mwishowe kupingana. Vinapoonekana kupingana, tatizo liko katika usomaji wetu wa kimoja au kingine, na unyenyekevu unahitajika pande zote mbili.
+Wakristo mara nyingi wamezungumzia "vitabu viwili" vya Mungu: kitabu cha Maandiko na kitabu cha maumbile. "Mbingu zinasema tena na tena jinsi Mungu alivyo mtukufu" ([Zaburi 19:1](owb:PSA.19.1)). Kwa kuwa vyote viwili vinatoka kwa mwandishi mmoja, haviwezi mwishowe kupingana. Vinapoonekana kupingana, tatizo liko katika usomaji wetu wa kimoja au kingine, na unyenyekevu unahitajika pande zote mbili.

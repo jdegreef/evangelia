@@ -2,7 +2,7 @@
 title: Nubuat
 summary: Berabad-abad sebelum Yesus, Kitab Suci Ibrani berbicara tentang seorang raja yang akan datang dan seorang hamba yang menderita. Yesus menggenapinya dengan cara yang tidak mungkin diatur oleh siapa pun.
 order: 3
-passages: ISA.53.3-10, MIC.5.1, ZEC.9.9, LUK.24.27
+passages: ISA.53.3-10, MIC.5.2, ZEC.9.9, LUK.24.27
 related: did-jesus-claim-to-be-god, why-did-jesus-die, has-the-bible-changed
 ---
 Setelah kebangkitan-Nya, Yesus berjalan bersama dua orang murid dan "menjelaskan kepada mereka apa yang tertulis tentang diri-nya dalam seluruh Kitab Suci, mulai dari kitab-kitab Musa dan semua kitab para nabi" ([Lukas 24:27](owb:LUK.24.27)). Orang Kristen pertama yakin bahwa Kitab Suci Ibrani menunjuk kepada Yesus. Inilah beberapa bagian yang mereka maksud.
@@ -17,7 +17,7 @@ Para penafsir Yahudi sering membaca hamba itu sebagai bangsa Israel, dan pembaca
 
 ## Raja dari Betlehem
 
-Mikha, yang menulis pada abad ke-8 SM, berkata bahwa seorang pemerintah atas Israel akan datang dari Betlehem, "yang asal-usulnya dari masa lampau, dari zaman purba" ([Mikha 5:2](owb:MIC.5.1)). Yesus lahir di Betlehem, meskipun Ia dibesarkan di Nazaret.
+Mikha, yang menulis pada abad ke-8 SM, berkata bahwa seorang pemerintah atas Israel akan datang dari Betlehem, "yang asal-usulnya dari masa lampau, dari zaman purba" ([Mikha 5:2](owb:MIC.5.2)). Yesus lahir di Betlehem, meskipun Ia dibesarkan di Nazaret.
 
 ## Raja yang lemah lembut
 
@@ -25,7 +25,7 @@ Zakharia berkata bahwa raja Yerusalem akan datang "lemah lembut dan mengendarai 
 
 ## Seruan dari salib
 
-Mazmur 22 dimulai dengan, "Allahku, Allahku, mengapa engkau menelantarkan aku?", kata-kata yang diserukan Yesus di kayu salib. Mazmur itu kemudian menggambarkan seseorang yang diejek oleh para penonton, yang tangan dan kakinya diserang, dan yang pakaiannya dibagi-bagi dengan membuang undi ([Mazmur 22:16-18](owb:PSA.22.17-19)), semuanya ditulis berabad-abad sebelum penyaliban ditemukan. Mazmur itu berakhir dengan kemenangan, saat bangsa-bangsa berbalik kepada Allah.
+Mazmur 22 dimulai dengan, "Allahku, Allahku, mengapa engkau menelantarkan aku?", kata-kata yang diserukan Yesus di kayu salib. Mazmur itu kemudian menggambarkan seseorang yang diejek oleh para penonton, yang tangan dan kakinya diserang, dan yang pakaiannya dibagi-bagi dengan membuang undi ([Mazmur 22:16-18](owb:PSA.22.16-18)), semuanya ditulis berabad-abad sebelum penyaliban ditemukan. Mazmur itu berakhir dengan kemenangan, saat bangsa-bangsa berbalik kepada Allah.
 
 ## Yang diurapi itu dilenyapkan
 

@@ -47,4 +47,4 @@ Doa terutama bukan teknik untuk mendapatkan sesuatu. Doa adalah berbicara dengan
 
 ## Teruslah berdoa
 
-Jika Anda lelah berdoa, katakanlah hal itu kepada Allah. Kitab Mazmur penuh dengan keluhan yang jujur. "TUHAN tetap dekat dengan orang-orang yang hatinya hancur" ([Mazmur 34:18](owb:PSA.34.19)). Teruslah datang kepada-Nya, bahkan dengan kekecewaan Anda. Ia sedang mendengarkan.
+Jika Anda lelah berdoa, katakanlah hal itu kepada Allah. Kitab Mazmur penuh dengan keluhan yang jujur. "TUHAN tetap dekat dengan orang-orang yang hatinya hancur" ([Mazmur 34:18](owb:PSA.34.18)). Teruslah datang kepada-Nya, bahkan dengan kekecewaan Anda. Ia sedang mendengarkan.

@@ -3,7 +3,7 @@ title: Bagaimana jika ada kehidupan di planet lain?
 summary: Alkitab tidak mengatakan apakah Allah menciptakan kehidupan di tempat lain. Jika Ia melakukannya, hal itu akan menunjukkan kreativitas-Nya, bukan membantah keberadaan-Nya. Orang Kristen telah membahas pertanyaan ini selama berabad-abad tanpa rasa takut.
 category: science
 order: 110
-passages: PSA.8.4-5, PSA.19.2, COL.1.16-17, COL.1.20
+passages: PSA.8.3-4, PSA.19.1, COL.1.16-17, COL.1.20
 related: fine-tuning, science-and-faith, can-science-explain-everything
 ---
 Sebagian orang berpikir bahwa penemuan kehidupan di luar bumi akan menjadi pukulan bagi kekristenan. Benarkah?
@@ -13,7 +13,7 @@ Sebagian orang berpikir bahwa penemuan kehidupan di luar bumi akan menjadi pukul
 - **Martabat manusia tidak bergantung pada kesendirian kita.** Nilai kita berasal dari diciptakan menurut gambar Allah dan dikasihi oleh-Nya, bukan dari menjadi satu-satunya makhluk di alam semesta.
 - **Sejauh ini, tidak ada bukti kehidupan di luar bumi,** dan syarat-syarat bagi kehidupan tampaknya langka. Tetapi orang Kristen tidak perlu takut terhadap apa yang mungkin kita temukan.
 
-Seperti kata pemazmur, sambil memandang bintang-bintang: "siapakah manusia sehingga engkau mengingatnya?" ([Mazmur 8:4](owb:PSA.8.4-5)). Jawabannya: Allah mengingatnya.
+Seperti kata pemazmur, sambil memandang bintang-bintang: "siapakah manusia sehingga engkau mengingatnya?" ([Mazmur 8:4](owb:PSA.8.3-4)). Jawabannya: Allah mengingatnya.
 
 <!-- essay -->
 
@@ -29,7 +29,7 @@ Alkitab diam tentang hal ini. Alkitab berfokus pada hubungan Allah dengan manusi
 
 ## Apakah itu akan merendahkan kita?
 
-Sebagian orang khawatir bahwa jika kita tidak sendirian, kita tidak istimewa. Tetapi Alkitab tidak pernah mendasarkan martabat manusia pada ukuran kita atau keunikan kita di alam semesta. Bahkan di alam semesta kuno dengan bintang-bintang yang tak terhitung, pemazmur kagum bahwa Allah memedulikan kita: "Apabila aku memandang langit-mu, yang dibuat oleh jari-jari-mu, bulan dan bintang-bintang yang kautempatkan di tempatnya, siapakah manusia sehingga engkau mengingatnya, manusia yang fana sehingga engkau memeliharanya?" ([Mazmur 8:3-4](owb:PSA.8.4-5)). Nilai kita berasal dari kasih Allah, yang tidak berkurang karena dibagikan.
+Sebagian orang khawatir bahwa jika kita tidak sendirian, kita tidak istimewa. Tetapi Alkitab tidak pernah mendasarkan martabat manusia pada ukuran kita atau keunikan kita di alam semesta. Bahkan di alam semesta kuno dengan bintang-bintang yang tak terhitung, pemazmur kagum bahwa Allah memedulikan kita: "Apabila aku memandang langit-mu, yang dibuat oleh jari-jari-mu, bulan dan bintang-bintang yang kautempatkan di tempatnya, siapakah manusia sehingga engkau mengingatnya, manusia yang fana sehingga engkau memeliharanya?" ([Mazmur 8:3-4](owb:PSA.8.3-4)). Nilai kita berasal dari kasih Allah, yang tidak berkurang karena dibagikan.
 
 ## Pertanyaan-pertanyaan sulit
 
@@ -37,4 +37,4 @@ Sebagian orang Kristen bertanya-tanya: apakah makhluk-makhluk lain itu juga jatu
 
 ## Bukti sejauh ini
 
-Saat ini tidak ada bukti kehidupan di luar Bumi. Semakin banyak yang kita pelajari tentang syarat-syarat yang dibutuhkan bagi kehidupan yang kompleks, semakin langka syarat-syarat itu tampaknya (lihat [Apakah alam semesta disetel dengan cermat untuk kehidupan?](/questions/fine-tuning/)). Apa pun yang akan terjadi di masa depan, langit akan tetap "terus-menerus mengisahkan betapa mulianya Allah" ([Mazmur 19:1](owb:PSA.19.2)).
+Saat ini tidak ada bukti kehidupan di luar Bumi. Semakin banyak yang kita pelajari tentang syarat-syarat yang dibutuhkan bagi kehidupan yang kompleks, semakin langka syarat-syarat itu tampaknya (lihat [Apakah alam semesta disetel dengan cermat untuk kehidupan?](/questions/fine-tuning/)). Apa pun yang akan terjadi di masa depan, langit akan tetap "terus-menerus mengisahkan betapa mulianya Allah" ([Mazmur 19:1](owb:PSA.19.1)).

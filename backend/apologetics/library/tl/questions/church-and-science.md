@@ -3,7 +3,7 @@ title: Hindi ba't laging tinutulan ng iglesya ang agham?
 summary: Hindi. Itinatakwil ng karamihan ng historyador ngayon ang kuwento ng "digmaan ng agham at relihiyon". Maraming nagtatag ng makabagong agham ay debotong Kristiyano, at ang paniniwala sa makatwirang Manlilikha ang tumulong sa pagsilang ng agham. Totoo ang kaso ni Galileo, pero hindi ito karaniwan.
 category: science
 order: 80
-passages: PSA.111.2, PSA.19.2, PRO.25.2, ROM.1.20
+passages: PSA.111.2, PSA.19.1, PRO.25.2, ROM.1.20
 related: science-and-faith, god-of-the-gaps, evolution, christian-hypocrites
 ---
 Sabi ng popular na kuwento, laging pinipigilan ng relihiyon ang agham. Iba ang kuwento ng mga historyador ng agham.
@@ -19,7 +19,7 @@ Noong huling bahagi ng ikalabinsiyam na siglo, dalawang aklat, nina John William
 
 ## Bakit doon nagsimula ang agham
 
-Maraming sibilisasyon ang malaki ang naging pagsulong sa matematika, astronomiya at medisina. Pero ang makabagong agham na nakabatay sa eksperimento ay sumibol sa Europa noong ikalabing-anim at ikalabimpitong siglo. Iniuugnay ito ng maraming historyador sa Kristiyanong pananaw sa mundo. Kung isang makatwirang Diyos ang lumikha ng mundo, magiging maayos at nauunawaan ito. Kung nilikha ito nang malaya, hindi dahil kailangan, kailangan mo itong puntahan at tingnan, hindi lang pag-isipan kung ano dapat ito. At kung nilikha ang tao ayon sa larawan ng Diyos, maaaring kayang unawain ng ating isip ang Kaniyang gawa. "Paulit-ulit na sinasabi ng kalangitan kung gaano kaluwalhati ang Diyos" ([Awit 19:1](owb:PSA.19.2)).
+Maraming sibilisasyon ang malaki ang naging pagsulong sa matematika, astronomiya at medisina. Pero ang makabagong agham na nakabatay sa eksperimento ay sumibol sa Europa noong ikalabing-anim at ikalabimpitong siglo. Iniuugnay ito ng maraming historyador sa Kristiyanong pananaw sa mundo. Kung isang makatwirang Diyos ang lumikha ng mundo, magiging maayos at nauunawaan ito. Kung nilikha ito nang malaya, hindi dahil kailangan, kailangan mo itong puntahan at tingnan, hindi lang pag-isipan kung ano dapat ito. At kung nilikha ang tao ayon sa larawan ng Diyos, maaaring kayang unawain ng ating isip ang Kaniyang gawa. "Paulit-ulit na sinasabi ng kalangitan kung gaano kaluwalhati ang Diyos" ([Awit 19:1](owb:PSA.19.1)).
 
 Ang mga unibersidad kung saan umunlad ang agham ay itinatag ng iglesya. Maraming sinaunang siyentipiko ang pari o debotong layko na itinuring ang kanilang gawain na isang anyo ng pagsamba.
 

@@ -3,7 +3,7 @@ title: Je, Biblia si kitu cha kufasiriwa tu kila mtu apendavyo?
 summary: Vifungu vingine ni vigumu, na Wakristo hawakubaliani katika mambo fulani madogo. Lakini ujumbe mkuu wa Biblia uko wazi, nayo inaweza kusomwa kwa uwajibikaji, kama andiko lolote. Mafundisho yake ya msingi yameshikiliwa na Wakristo kila mahali kwa miaka elfu mbili.
 category: bible
 order: 150
-passages: 2PE.3.15-16, DEU.29.28, ACT.17.11, EPH.4.4-6
+passages: 2PE.3.15-16, DEU.29.29, ACT.17.11, EPH.4.4-6
 related: how-to-read-the-bible, denominations, bible-contradictions, bible-translations
 ---
 "Hiyo ni tafsiri yako tu." Ni jibu la kawaida Wakristo wanaponukuu Biblia. Je, ni la haki?
@@ -11,7 +11,7 @@ related: how-to-read-the-bible, denominations, bible-contradictions, bible-trans
 - **Kila andiko linahitaji kufasiriwa,** kuanzia habari ya gazeti hadi mkataba. Hilo halimaanishi kwamba kila tafsiri ni nzuri sawa. Tunaweza kuuliza mwandishi alimaanisha nini, katika muktadha.
 - **Biblia inakubali kwamba sehemu nyingine ni ngumu.** Petro anasema barua za Paulo zina "mambo... magumu kueleweka," ambayo wengine "huyapindisha" ([2 Petro 3:16](owb:2PE.3.15-16)). Kupindisha kunawezekana kwa sababu kuna maana ya kweli ya kupindishwa.
 - **Ujumbe mkuu uko wazi.** Mungu alituumba, tumemwacha, Yesu alikufa na kufufuka ili kutuokoa, nasi tumeitwa kumtumaini na kumfuata. Wakristo wa kila mapokeo na kila karne wamekubaliana juu ya kiini hiki.
-- **Mambo mengine hayajafunuliwa.** "Mambo yaliyofichika ni mali ya BWANA Mungu wetu, lakini yale yaliyofunuliwa ni yetu" ([Kumbukumbu la Torati 29:29](owb:DEU.29.28)). Unyenyekevu kuhusu yasiyo wazi hutusaidia kushikilia kwa uthabiti yaliyo wazi.
+- **Mambo mengine hayajafunuliwa.** "Mambo yaliyofichika ni mali ya BWANA Mungu wetu, lakini yale yaliyofunuliwa ni yetu" ([Kumbukumbu la Torati 29:29](owb:DEU.29.29)). Unyenyekevu kuhusu yasiyo wazi hutusaidia kushikilia kwa uthabiti yaliyo wazi.
 
 <!-- essay -->
 
@@ -35,7 +35,7 @@ Wakristo kweli hawakubaliani katika mambo fulani: jinsi ya kubatiza, jinsi kanis
 
 ## Yaliyo wazi na yasiyo wazi
 
-Si kila mstari uko wazi kwa kiwango kimoja, na si kila swali limejibiwa. "Mambo yaliyofichika ni mali ya BWANA Mungu wetu, lakini yale yaliyofunuliwa ni yetu na ya watoto wetu hata milele" ([Kumbukumbu la Torati 29:29](owb:DEU.29.28)). Msomaji mwenye hekima hushikilia kwa uthabiti yaliyo wazi na kwa unyenyekevu yasiyo wazi.
+Si kila mstari uko wazi kwa kiwango kimoja, na si kila swali limejibiwa. "Mambo yaliyofichika ni mali ya BWANA Mungu wetu, lakini yale yaliyofunuliwa ni yetu na ya watoto wetu hata milele" ([Kumbukumbu la Torati 29:29](owb:DEU.29.29)). Msomaji mwenye hekima hushikilia kwa uthabiti yaliyo wazi na kwa unyenyekevu yasiyo wazi.
 
 ## Suala halisi
 

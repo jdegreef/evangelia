@@ -3,7 +3,7 @@ title: ¿No se ha opuesto siempre la iglesia a la ciencia?
 summary: No. La mayoría de los historiadores rechazan hoy el relato de una «guerra entre ciencia y religión». Muchos fundadores de la ciencia moderna fueron cristianos devotos, y la creencia en un Creador racional ayudó a hacer posible la ciencia. El caso de Galileo fue real, pero no fue típico.
 category: science
 order: 80
-passages: PSA.111.2, PSA.19.2, PRO.25.2, ROM.1.20
+passages: PSA.111.2, PSA.19.1, PRO.25.2, ROM.1.20
 related: science-and-faith, god-of-the-gaps, evolution, christian-hypocrites
 ---
 El relato popular dice que la religión siempre ha frenado a la ciencia. Los historiadores de la ciencia cuentan otra historia.
@@ -19,7 +19,7 @@ A finales del siglo XIX, dos libros, de John William Draper y Andrew Dickson Whi
 
 ## Por qué la ciencia empezó donde empezó
 
-Muchas civilizaciones lograron grandes avances en matemáticas, astronomía y medicina. Pero la ciencia experimental moderna surgió en Europa en los siglos XVI y XVII. Muchos historiadores lo relacionan con una visión cristiana del mundo. Si el mundo lo hizo un Dios racional, sería ordenado y comprensible. Si lo hizo libremente, no por necesidad, habría que ir a mirarlo, no solo razonar sobre cómo tiene que ser. Y si el ser humano está hecho a imagen de Dios, nuestra mente podría entender Su obra. «Los cielos dicen una y otra vez lo glorioso que es Dios» ([Salmo 19:1](owb:PSA.19.2)).
+Muchas civilizaciones lograron grandes avances en matemáticas, astronomía y medicina. Pero la ciencia experimental moderna surgió en Europa en los siglos XVI y XVII. Muchos historiadores lo relacionan con una visión cristiana del mundo. Si el mundo lo hizo un Dios racional, sería ordenado y comprensible. Si lo hizo libremente, no por necesidad, habría que ir a mirarlo, no solo razonar sobre cómo tiene que ser. Y si el ser humano está hecho a imagen de Dios, nuestra mente podría entender Su obra. «Los cielos dicen una y otra vez lo glorioso que es Dios» ([Salmo 19:1](owb:PSA.19.1)).
 
 Las universidades donde se desarrolló la ciencia las fundó la iglesia. Muchos de los primeros científicos fueron sacerdotes o laicos devotos que veían su trabajo como una forma de adoración.
 

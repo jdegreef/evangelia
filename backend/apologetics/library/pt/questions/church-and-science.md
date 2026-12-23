@@ -3,7 +3,7 @@ title: A igreja não se opôs sempre à ciência?
 summary: Não. A maioria dos historiadores hoje rejeita a história de uma "guerra entre ciência e religião". Muitos fundadores da ciência moderna eram cristãos devotos, e a crença num Criador racional ajudou a tornar a ciência possível. O caso de Galileu foi real, mas não foi típico.
 category: science
 order: 80
-passages: PSA.111.2, PSA.19.2, PRO.25.2, ROM.1.20
+passages: PSA.111.2, PSA.19.1, PRO.25.2, ROM.1.20
 related: science-and-faith, god-of-the-gaps, evolution, christian-hypocrites
 ---
 A história popular diz que a religião sempre atrasou a ciência. Os historiadores da ciência contam outra história.
@@ -19,7 +19,7 @@ No fim do século 19, dois livros, de John William Draper e de Andrew Dickson Wh
 
 ## Por que a ciência começou onde começou
 
-Muitas civilizações fizeram grandes avanços em matemática, astronomia e medicina. Mas a ciência experimental moderna surgiu na Europa nos séculos 16 e 17. Muitos historiadores ligam isso a uma visão cristã do mundo. Se o mundo foi feito por um Deus racional, ele seria ordenado e compreensível. Se foi feito livremente, e não por necessidade, seria preciso ir olhá-lo, e não só raciocinar sobre como ele deveria ser. E se os seres humanos são feitos à imagem de Deus, a nossa mente talvez fosse capaz de entender a obra dele. "Os céus contam sem cessar como Deus é glorioso" ([Salmo 19:1](owb:PSA.19.2)).
+Muitas civilizações fizeram grandes avanços em matemática, astronomia e medicina. Mas a ciência experimental moderna surgiu na Europa nos séculos 16 e 17. Muitos historiadores ligam isso a uma visão cristã do mundo. Se o mundo foi feito por um Deus racional, ele seria ordenado e compreensível. Se foi feito livremente, e não por necessidade, seria preciso ir olhá-lo, e não só raciocinar sobre como ele deveria ser. E se os seres humanos são feitos à imagem de Deus, a nossa mente talvez fosse capaz de entender a obra dele. "Os céus contam sem cessar como Deus é glorioso" ([Salmo 19:1](owb:PSA.19.1)).
 
 As universidades onde a ciência se desenvolveu foram fundadas pela igreja. Muitos dos primeiros cientistas eram padres ou leigos devotos que viam o seu trabalho como uma forma de adoração.
 

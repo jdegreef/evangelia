@@ -3,7 +3,7 @@ title: Apa kata Allah kepada orang yang kesepian?
 summary: Allah menciptakan kita untuk hidup dalam hubungan, dan Ia tahu pedihnya kesendirian. Yesus sendiri ditinggalkan sahabat-sahabat-Nya. Allah berjanji tidak akan meninggalkan umat-Nya, menyebut kita sahabat, dan menempatkan orang yang kesepian dalam keluarga, yaitu gereja.
 category: suffering
 order: 160
-passages: GEN.2.18, PSA.25.16, PSA.68.7, HEB.13.5, JHN.15.15, 2TI.4.16-17
+passages: GEN.2.18, PSA.25.16, PSA.68.6, HEB.13.5, JHN.15.15, 2TI.4.16-17
 related: why-church, depression, grief, meaning-of-life
 ---
 Kesepian tersebar luas hari ini, bahkan di antara orang-orang yang dikelilingi banyak orang di dunia maya. Pengharapan apa yang ditawarkan iman?
@@ -12,7 +12,7 @@ Kesepian tersebar luas hari ini, bahkan di antara orang-orang yang dikelilingi b
 - **Anda dapat mengatakannya kepada-Nya dengan jujur.** "Berpalinglah kepadaku dan kasihanilah aku, sebab aku kesepian dan sengsara" ([Mazmur 25:16](owb:PSA.25.16)).
 - **Ia tidak akan pernah meninggalkan Anda.** "Aku sekali-kali tidak akan membiarkan engkau, dan aku sekali-kali tidak akan meninggalkan engkau" ([Ibrani 13:5](owb:HEB.13.5)).
 - **Yesus menyebut Anda sahabat-Nya.** "Aku menyebut kalian sahabat" ([Yohanes 15:15](owb:JHN.15.15)).
-- **Allah memberi orang yang kesepian sebuah rumah.** "Allah memberi orang-orang yang kesepian rumah untuk didiami" ([Mazmur 68:6](owb:PSA.68.7)), dan gereja dimaksudkan menjadi keluarga itu.
+- **Allah memberi orang yang kesepian sebuah rumah.** "Allah memberi orang-orang yang kesepian rumah untuk didiami" ([Mazmur 68:6](owb:PSA.68.6)), dan gereja dimaksudkan menjadi keluarga itu.
 
 <!-- essay -->
 
@@ -36,7 +36,7 @@ Yesus tahu bagaimana rasanya ditinggalkan. Dan Ia menawarkan persahabatan: "Aku 
 
 ## Keluarga bagi orang yang kesepian
 
-Jawaban Allah atas kesepian bukan hanya diri-Nya sendiri, tetapi juga umat-Nya. "Allah memberi orang-orang yang kesepian rumah untuk didiami" ([Mazmur 68:6](owb:PSA.68.7)). Gereja dimaksudkan menjadi keluarga tempat janda, orang lajang, perantau dan orang luar menemukan tempat untuk menjadi bagian (lihat [Mengapa pergi ke gereja?](/questions/why-church/)). Gereja tidak selalu hidup sesuai dengan panggilan ini, tetapi banyak yang sungguh melakukannya.
+Jawaban Allah atas kesepian bukan hanya diri-Nya sendiri, tetapi juga umat-Nya. "Allah memberi orang-orang yang kesepian rumah untuk didiami" ([Mazmur 68:6](owb:PSA.68.6)). Gereja dimaksudkan menjadi keluarga tempat janda, orang lajang, perantau dan orang luar menemukan tempat untuk menjadi bagian (lihat [Mengapa pergi ke gereja?](/questions/why-church/)). Gereja tidak selalu hidup sesuai dengan panggilan ini, tetapi banyak yang sungguh melakukannya.
 
 ## Langkah-langkah kecil
 

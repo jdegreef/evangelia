@@ -3,7 +3,7 @@ title: Sinusuportahan ba ng Bibliya ang pang-aalipin?
 summary: Kinontrol ng Bibliya ang isang uri ng pagkaalipin na umiiral na, kinondena ang pagdukot at pangangalakal ng alipin, at nagtanim ng mga katotohanan na ginamit kalaunan ng mga Kristiyano para wakasan ang pang-aalipin. Hindi nito sinasang-ayunan ang makabagong pang-aalipin batay sa lahi.
 category: bible
 order: 120
-passages: GEN.1.27, EXO.21.16, 1TI.1.10, GAL.3.28, PHM.1.15-16, EPH.6.9, DEU.23.16-17, 1CO.7.21
+passages: GEN.1.27, EXO.21.16, 1TI.1.10, GAL.3.28, PHM.1.15-16, EPH.6.9, DEU.23.15-16, 1CO.7.21
 related: old-testament-laws, old-testament-violence, christian-hypocrites, women
 ---
 Masakit na tanong ito, dahil kung minsan ay ginamit ng mga Kristiyano ang Bibliya para ipagtanggol ang pang-aalipin. Pero iba ang ipinakikita ng maingat na pagbasa.
@@ -20,7 +20,7 @@ Walang tapat na sagot ang makapagwawalang-bahala sa katotohanang may ilang Krist
 
 ## Pagkaalipin sa sinaunang mundo
 
-Umiral ang pagkaalipin sa halos bawat sinaunang lipunan. Sa Israel, ang pinakakaraniwang anyo ay ang pagtatrabaho para bayaran ang utang: ang taong hindi makabayad ng utang ay nagtatrabaho para sa nagpautang sa loob ng takdang panahon. Kinontrol ito ng kautusan ni Moises sa mga paraang di-pangkaraniwang makatao para sa panahong iyon. Dapat palayain ang mga Hebreong lingkod sa ikapitong taon at paalisin nang may baon. Hindi dapat ibalik sa kaniyang amo ang aliping tumakas ([Deuteronomio 23:15-16](owb:DEU.23.16-17)). Ang pananakit sa isang alipin ay humahantong sa kaniyang paglaya.
+Umiral ang pagkaalipin sa halos bawat sinaunang lipunan. Sa Israel, ang pinakakaraniwang anyo ay ang pagtatrabaho para bayaran ang utang: ang taong hindi makabayad ng utang ay nagtatrabaho para sa nagpautang sa loob ng takdang panahon. Kinontrol ito ng kautusan ni Moises sa mga paraang di-pangkaraniwang makatao para sa panahong iyon. Dapat palayain ang mga Hebreong lingkod sa ikapitong taon at paalisin nang may baon. Hindi dapat ibalik sa kaniyang amo ang aliping tumakas ([Deuteronomio 23:15-16](owb:DEU.23.15-16)). Ang pananakit sa isang alipin ay humahantong sa kaniyang paglaya.
 
 Hindi lumikha ng huwaran ang mga kautusang ito; nilimitahan nila ang pinsala sa isang makasalanang mundo, gaya ng sinabi ni Jesus na ang mga kautusan tungkol sa paghihiwalay ng mag-asawa ay pagbibigay-daan dahil sa katigasan ng puso ([Mateo 19:8](owb:MAT.19.8)). Hindi sila plano para sa lahat ng panahon.
 

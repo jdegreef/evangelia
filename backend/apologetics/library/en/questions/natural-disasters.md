@@ -3,7 +3,7 @@ title: Why does God allow natural disasters?
 summary: Earthquakes and storms are not punishments aimed at their victims. The Bible says creation itself is broken and "groans", waiting to be set free. The same processes that sometimes destroy also make life possible, and God promises to renew the world.
 category: suffering
 order: 60
-passages: ROM.8.20-22, LUK.13.4-5, PSA.46.2-4, REV.21.4
+passages: ROM.8.20-22, LUK.13.4-5, PSA.46.1-3, REV.21.4
 related: problem-of-evil, is-suffering-punishment, where-is-god-in-suffering, animal-suffering
 ---
 Evil done by people can be explained, at least partly, by human freedom. But what about tsunamis, earthquakes and cancer?
@@ -13,7 +13,7 @@ Evil done by people can be explained, at least partly, by human freedom. But wha
 - **The same forces sustain life.** Plate tectonics, which cause earthquakes, recycle nutrients and keep our planet habitable. A world with stable, regular laws can be dangerous as well as good.
 - **God will make all things new.** One day "Death will be no more, and no more mourning, no crying, no pain" ([Revelation 21:4](owb:REV.21.4)).
 
-In the meantime, "God is a shelter and a strength for us... even if the earth is overturned" ([Psalm 46:1-2](owb:PSA.46.2-4)).
+In the meantime, "God is a shelter and a strength for us... even if the earth is overturned" ([Psalm 46:1-2](owb:PSA.46.1-3)).
 
 <!-- essay -->
 
@@ -35,4 +35,4 @@ Some thinkers point out that a world in which free creatures can act meaningfull
 
 The Bible does not give us a complete explanation for each disaster. It gives us something else. It shows us God entering a broken world in Jesus, suffering with us and for us. It promises that the world will be renewed, with no more death or tears ([Revelation 21:4](owb:REV.21.4)). And it calls God's people to respond to disasters with compassion and practical help, as Christians have done through history.
 
-Until then, we can say with the psalmist: "God is a shelter and a strength for us, a help always close at hand in times of distress. So we will not be afraid, even if the earth is overturned and the mountains slide down into the depths of the sea" ([Psalm 46:1-2](owb:PSA.46.2-4)). (See also [If God is good, why is there evil and suffering?](/questions/problem-of-evil/).)
+Until then, we can say with the psalmist: "God is a shelter and a strength for us, a help always close at hand in times of distress. So we will not be afraid, even if the earth is overturned and the mountains slide down into the depths of the sea" ([Psalm 46:1-2](owb:PSA.46.1-3)). (See also [If God is good, why is there evil and suffering?](/questions/problem-of-evil/).)

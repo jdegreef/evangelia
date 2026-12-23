@@ -3,7 +3,7 @@ title: Que dit Dieu à ceux qui sont seuls ?
 summary: Dieu nous a faits pour la relation, et il connaît la douleur de la solitude. Jésus lui-même a été abandonné par ses amis. Dieu promet de ne jamais abandonner les siens, nous appelle ses amis et donne une famille à ceux qui sont seuls. L’Église est appelée à être cette famille.
 category: suffering
 order: 160
-passages: GEN.2.18, PSA.25.16, PSA.68.7, HEB.13.5, JHN.15.15, 2TI.4.16-17
+passages: GEN.2.18, PSA.25.16, PSA.68.6, HEB.13.5, JHN.15.15, 2TI.4.16-17
 related: why-church, depression, grief, meaning-of-life
 ---
 La solitude est très répandue aujourd’hui, même chez des gens entourés de monde en ligne. Quelle espérance la foi offre-t-elle ?
@@ -12,7 +12,7 @@ La solitude est très répandue aujourd’hui, même chez des gens entourés de 
 - **Vous pouvez le lui dire honnêtement.** « Tourne-toi vers moi et fais-moi grâce, car je suis seul et dans la misère » ([Psaume 25.16](owb:PSA.25.16)).
 - **Il ne vous quittera jamais.** « Jamais je ne te lâcherai, et jamais, non jamais, je ne t’abandonnerai » ([Hébreux 13.5](owb:HEB.13.5)).
 - **Jésus vous appelle son ami.** « Je vous ai plutôt appelés des amis » ([Jean 15.15](owb:JHN.15.15)).
-- **Dieu donne un foyer à ceux qui sont seuls.** « Dieu donne une maison où vivre à ceux qui sont seuls » ([Psaume 68.7](owb:PSA.68.7)), et l’Église est appelée à être cette famille.
+- **Dieu donne un foyer à ceux qui sont seuls.** « Dieu donne une maison où vivre à ceux qui sont seuls » ([Psaume 68.6](owb:PSA.68.6)), et l’Église est appelée à être cette famille.
 
 <!-- essay -->
 
@@ -36,7 +36,7 @@ Jésus sait ce que c’est que d’être abandonné. Et il offre son amitié : �
 
 ## Une famille pour ceux qui sont seuls
 
-La réponse de Dieu à la solitude n’est pas seulement lui-même, mais aussi son peuple. « Dieu donne une maison où vivre à ceux qui sont seuls » ([Psaume 68.7](owb:PSA.68.7)). L’Église est appelée à être une famille où les veuves, les célibataires, les étrangers et les exclus trouvent leur place (voir [Pourquoi aller à l’église ?](/questions/why-church/)). Les Églises n’y parviennent pas toujours, mais beaucoup y parviennent.
+La réponse de Dieu à la solitude n’est pas seulement lui-même, mais aussi son peuple. « Dieu donne une maison où vivre à ceux qui sont seuls » ([Psaume 68.6](owb:PSA.68.6)). L’Église est appelée à être une famille où les veuves, les célibataires, les étrangers et les exclus trouvent leur place (voir [Pourquoi aller à l’église ?](/questions/why-church/)). Les Églises n’y parviennent pas toujours, mais beaucoup y parviennent.
 
 ## De petits pas
 

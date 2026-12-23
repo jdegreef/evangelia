@@ -3,7 +3,7 @@ title: L’univers est-il réglé avec précision pour la vie ?
 summary: Beaucoup de constantes physiques se situent dans une fourchette très étroite qui permet à la vie d’exister. Le hasard paraît désespérément improbable, et un « multivers » soulève ses propres questions. Un concepteur est une explication raisonnable.
 category: science
 order: 40
-passages: ISA.45.18, PSA.19.2, PSA.104.24, COL.1.16-17
+passages: ISA.45.18, PSA.19.1, PSA.104.24, COL.1.16-17
 related: what-caused-the-universe, does-god-exist, science-and-faith, god-of-the-gaps
 ---
 Les physiciens ont découvert que les nombres fondamentaux de la nature, comme l’intensité de la gravité, la constante cosmologique ou le rapport des masses des particules, sont en équilibre sur le fil du rasoir. S’ils étaient légèrement différents, il n’y aurait ni étoiles, ni chimie, ni vie.
@@ -43,6 +43,6 @@ Les scientifiques discutent des chiffres exacts, mais le tableau d’ensemble es
 
 ## Un dessein
 
-L’explication la plus simple est que l’univers a été fait par un esprit qui voulait la vie. C’est ce qu’enseigne la Bible. « Les cieux redisent sans cesse combien Dieu est glorieux » ([Psaume 19.2](owb:PSA.19.2)). Dieu a formé la terre « pour qu’on y habite » ([Ésaïe 45.18](owb:ISA.45.18)). Paul dit du Christ : « c’est en lui que tout a été créé, dans le ciel et sur la terre… et tout tient ensemble en lui » ([Colossiens 1.16-17](owb:COL.1.16-17)).
+L’explication la plus simple est que l’univers a été fait par un esprit qui voulait la vie. C’est ce qu’enseigne la Bible. « Les cieux redisent sans cesse combien Dieu est glorieux » ([Psaume 19.1](owb:PSA.19.1)). Dieu a formé la terre « pour qu’on y habite » ([Ésaïe 45.18](owb:ISA.45.18)). Paul dit du Christ : « c’est en lui que tout a été créé, dans le ciel et sur la terre… et tout tient ensemble en lui » ([Colossiens 1.16-17](owb:COL.1.16-17)).
 
 Le réglage fin ne prouve pas à lui seul le Dieu de la Bible. Mais avec le commencement de l’univers et d’autres indices, il pointe fortement vers un Créateur (voir [Qu’est-ce qui a causé l’univers ?](/questions/what-caused-the-universe/)). Ce n’est pas un « trou » dans nos connaissances, mais une découverte de la physique moderne (voir [Dieu n’est-il qu’un « Dieu bouche-trou » ?](/questions/god-of-the-gaps/)).

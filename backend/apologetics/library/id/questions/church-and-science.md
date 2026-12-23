@@ -3,7 +3,7 @@ title: Bukankah gereja selalu menentang sains?
 summary: Tidak. Kebanyakan sejarawan hari ini menolak kisah "perang antara sains dan agama". Banyak pendiri sains modern adalah orang Kristen yang saleh, dan keyakinan akan Pencipta yang rasional ikut memungkinkan sains. Kasus Galileo memang nyata, tetapi bukan hal yang biasa.
 category: science
 order: 80
-passages: PSA.111.2, PSA.19.2, PRO.25.2, ROM.1.20
+passages: PSA.111.2, PSA.19.1, PRO.25.2, ROM.1.20
 related: science-and-faith, god-of-the-gaps, evolution, christian-hypocrites
 ---
 Kisah populer mengatakan bahwa agama selalu menghambat sains. Para sejarawan sains menceritakan kisah yang berbeda.
@@ -19,7 +19,7 @@ Pada akhir abad kesembilan belas, dua buku, karya John William Draper dan Andrew
 
 ## Mengapa sains lahir di tempat itu
 
-Banyak peradaban membuat kemajuan besar dalam matematika, astronomi dan kedokteran. Tetapi sains eksperimental modern muncul di Eropa pada abad keenam belas dan ketujuh belas. Banyak sejarawan mengaitkan hal ini dengan pandangan dunia Kristen. Jika dunia diciptakan oleh Allah yang rasional, dunia itu akan teratur dan dapat dipahami. Jika dunia diciptakan dengan bebas, bukan karena keharusan, kita perlu pergi dan mengamatinya, bukan hanya menalar bagaimana seharusnya dunia itu. Dan jika manusia diciptakan menurut gambar Allah, pikiran kita mungkin mampu memahami karya-Nya. "Langit terus-menerus mengisahkan betapa mulianya Allah" ([Mazmur 19:1](owb:PSA.19.2)).
+Banyak peradaban membuat kemajuan besar dalam matematika, astronomi dan kedokteran. Tetapi sains eksperimental modern muncul di Eropa pada abad keenam belas dan ketujuh belas. Banyak sejarawan mengaitkan hal ini dengan pandangan dunia Kristen. Jika dunia diciptakan oleh Allah yang rasional, dunia itu akan teratur dan dapat dipahami. Jika dunia diciptakan dengan bebas, bukan karena keharusan, kita perlu pergi dan mengamatinya, bukan hanya menalar bagaimana seharusnya dunia itu. Dan jika manusia diciptakan menurut gambar Allah, pikiran kita mungkin mampu memahami karya-Nya. "Langit terus-menerus mengisahkan betapa mulianya Allah" ([Mazmur 19:1](owb:PSA.19.1)).
 
 Universitas-universitas tempat sains berkembang didirikan oleh gereja. Banyak ilmuwan awal adalah imam atau kaum awam yang saleh, yang melihat pekerjaan mereka sebagai bentuk ibadah.
 

@@ -3,12 +3,12 @@ title: Nasaan ang Diyos kapag ako'y naghihirap?
 summary: Hindi malayo ang Diyos sa sakit mo. Umiyak si Jesus, nagdusa at namatay, at nangangako Siyang sasamahan ang Kaniyang mga tao sa bawat pagsubok. Maaaring hindi Niya ipaliwanag ang bawat dahilan, pero hindi ka Niya iiwang nag-iisa.
 category: suffering
 order: 70
-passages: PSA.34.19, JHN.11.35, ISA.43.2, PSA.23.4, HEB.13.5
+passages: PSA.34.18, JHN.11.35, ISA.43.2, PSA.23.4, HEB.13.5
 related: problem-of-evil, unanswered-prayer, grief, good-from-suffering
 ---
 Kapag nasasaktan tayo, parang malamig ang mga argumento. Higit pa sa pangangatwiran ang ginagawa ng Bibliya; iniaalok nito ang isang Diyos na lumalapit.
 
-- **Malapit Siya sa mga wasak ang puso.** "Nananatiling malapit ang PANGINOON sa mga taong wasak ang puso, at sinasagip ang mga taong durog ang espiritu" ([Awit 34:18](owb:PSA.34.19)).
+- **Malapit Siya sa mga wasak ang puso.** "Nananatiling malapit ang PANGINOON sa mga taong wasak ang puso, at sinasagip ang mga taong durog ang espiritu" ([Awit 34:18](owb:PSA.34.18)).
 - **Kilala Niya ang paghihirap mula sa loob.** Sa libingan ng Kaniyang kaibigan, "Umiyak si Jesus" ([Juan 11:35](owb:JHN.11.35)). Sa krus, tiniis Niya ang sakit, pagkakanulo at pagpapabaya.
 - **Dinadaanan Niya ito kasama mo.** "Kapag tumawid ka sa mga tubig, ako ay nasa tabi mo" ([Isaias 43:2](owb:ISA.43.2)). Hindi Niya laging inaalis ang libis, pero dinaraanan Niya ito kasama natin ([Awit 23:4](owb:PSA.23.4)).
 - **Hindi Siya kailanman aalis.** "Hinding-hindi kita bibitawan, at hinding-hindi kita pababayaan kailanman" ([Mga Hebreo 13:5](owb:HEB.13.5)).
@@ -37,6 +37,6 @@ Hindi ipinangangako ng Diyos na makaiiwas ang Kaniyang mga tao sa bawat pagsubok
 
 ## Isang Diyos na wawakas dito
 
-Hindi ang paghihirap ang huling salita. Ang muling nabuhay na si Jesus ang pangako na isang araw ay papahirin ng Diyos ang bawat luha. Hanggang sa araw na iyon, "Nananatiling malapit ang PANGINOON sa mga taong wasak ang puso" ([Awit 34:18](owb:PSA.34.19)).
+Hindi ang paghihirap ang huling salita. Ang muling nabuhay na si Jesus ang pangako na isang araw ay papahirin ng Diyos ang bawat luha. Hanggang sa araw na iyon, "Nananatiling malapit ang PANGINOON sa mga taong wasak ang puso" ([Awit 34:18](owb:PSA.34.18)).
 
 Kung nasasaktan ka, pag-isipan mong kausapin ang isang pastor, isang pinagkakatiwalaang Kristiyanong kaibigan, o isang counselor. Hindi mo kailangang pasanin ito nang mag-isa. (Para sa mas malaking tanong, tingnan ang [Kung mabuti ang Diyos, bakit may kasamaan at paghihirap?](/questions/problem-of-evil/).)

@@ -3,7 +3,7 @@ title: Dapatkah sains menjelaskan segala sesuatu?
 summary: Sains adalah alat yang luar biasa untuk mempelajari dunia fisik, tetapi tidak dapat menjawab setiap pertanyaan. Sains tidak dapat memberi tahu mengapa alam semesta ada, apa yang benar dan salah, atau untuk apa hidup ini. Klaim bahwa hanya sains yang memberi pengetahuan bukanlah klaim ilmiah.
 category: science
 order: 100
-passages: PSA.8.4-5, ROM.1.20, HEB.11.3, 1CO.13.12
+passages: PSA.8.3-4, ROM.1.20, HEB.11.3, 1CO.13.12
 related: science-and-faith, god-of-the-gaps, soul, meaning-of-life
 ---
 Sains telah mengubah hidup kita, dan orang Kristen menyambutnya. Tetapi dapatkah sains menjawab setiap pertanyaan?
@@ -13,7 +13,7 @@ Sains telah mengubah hidup kita, dan orang Kristen menyambutnya. Tetapi dapatkah
 - **"Hanya sains yang memberi pengetahuan" membantah dirinya sendiri.** Klaim itu tidak dapat dibuktikan dengan percobaan apa pun. Itu keyakinan filosofis.
 - **Kita mengetahui banyak hal tanpa sains:** bahwa kekejaman itu salah, bahwa orang-orang yang kita kasihi itu nyata, apa yang terjadi kemarin.
 
-Sambil memandang bintang-bintang, pemazmur bertanya, "siapakah manusia sehingga engkau mengingatnya?" ([Mazmur 8:4](owb:PSA.8.4-5)). Itu pertanyaan yang dapat diterangi oleh sains, tetapi tidak dapat dijawabnya.
+Sambil memandang bintang-bintang, pemazmur bertanya, "siapakah manusia sehingga engkau mengingatnya?" ([Mazmur 8:4](owb:PSA.8.3-4)). Itu pertanyaan yang dapat diterangi oleh sains, tetapi tidak dapat dijawabnya.
 
 <!-- essay -->
 
@@ -44,4 +44,4 @@ Kita terus-menerus mengandalkan pengetahuan yang tidak berasal dari percobaan. S
 
 ## Di mana iman berperan
 
-Iman Kristen tidak bersaing dengan sains; iman menjawab pertanyaan yang berbeda. Sains dapat memberi tahu kita umur bintang-bintang. Pemazmur, sambil memandangnya, menanyakan sesuatu yang lebih dalam: "Apabila aku memandang langit-mu, yang dibuat oleh jari-jari-mu, bulan dan bintang-bintang yang kautempatkan di tempatnya, siapakah manusia sehingga engkau mengingatnya?" ([Mazmur 8:3-4](owb:PSA.8.4-5)). Jawaban Alkitab adalah bahwa kita dikenal dan dikasihi oleh Pencipta kita. Sekarang kita hanya melihat sebagian, tetapi suatu hari "kita akan melihat muka dengan muka" ([1 Korintus 13:12](owb:1CO.13.12)).
+Iman Kristen tidak bersaing dengan sains; iman menjawab pertanyaan yang berbeda. Sains dapat memberi tahu kita umur bintang-bintang. Pemazmur, sambil memandangnya, menanyakan sesuatu yang lebih dalam: "Apabila aku memandang langit-mu, yang dibuat oleh jari-jari-mu, bulan dan bintang-bintang yang kautempatkan di tempatnya, siapakah manusia sehingga engkau mengingatnya?" ([Mazmur 8:3-4](owb:PSA.8.3-4)). Jawaban Alkitab adalah bahwa kita dikenal dan dikasihi oleh Pencipta kita. Sekarang kita hanya melihat sebagian, tetapi suatu hari "kita akan melihat muka dengan muka" ([1 Korintus 13:12](owb:1CO.13.12)).

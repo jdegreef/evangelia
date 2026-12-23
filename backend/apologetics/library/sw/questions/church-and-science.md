@@ -3,7 +3,7 @@ title: Je, kanisa halijapinga sayansi siku zote?
 summary: Hapana. Wanahistoria wengi leo wanakataa hadithi ya "vita kati ya sayansi na dini." Waanzilishi wengi wa sayansi ya kisasa walikuwa Wakristo wacha Mungu, na imani katika Muumba mwenye akili ilisaidia sayansi kuwezekana. Kesi ya Galileo ilikuwa halisi, lakini haikuwa ya kawaida.
 category: science
 order: 80
-passages: PSA.111.2, PSA.19.2, PRO.25.2, ROM.1.20
+passages: PSA.111.2, PSA.19.1, PRO.25.2, ROM.1.20
 related: science-and-faith, god-of-the-gaps, evolution, christian-hypocrites
 ---
 Hadithi maarufu inasema kwamba dini imekuwa ikiizuia sayansi siku zote. Wanahistoria wa sayansi wanasimulia hadithi tofauti.
@@ -19,7 +19,7 @@ Mwishoni mwa karne ya kumi na tisa, vitabu viwili, vya John William Draper na An
 
 ## Kwa nini sayansi ilianzia pale ilipoanzia
 
-Ustaarabu mwingi ulipiga hatua kubwa katika hisabati, elimu ya nyota na tiba. Lakini sayansi ya kisasa ya majaribio ilizuka Ulaya katika karne ya kumi na sita na kumi na saba. Wanahistoria wengi wanahusisha hili na mtazamo wa Kikristo wa ulimwengu. Kama ulimwengu uliumbwa na Mungu mwenye akili, ungekuwa na utaratibu na kueleweka. Kama uliumbwa kwa hiari, si kwa lazima, ungehitaji kwenda kuutazama, si kufikiri tu jinsi unavyopaswa kuwa. Na kama wanadamu wameumbwa kwa mfano wa Mungu, akili zetu zinaweza kuielewa kazi yake. "Mbingu zinasema tena na tena jinsi Mungu alivyo mtukufu" ([Zaburi 19:1](owb:PSA.19.2)).
+Ustaarabu mwingi ulipiga hatua kubwa katika hisabati, elimu ya nyota na tiba. Lakini sayansi ya kisasa ya majaribio ilizuka Ulaya katika karne ya kumi na sita na kumi na saba. Wanahistoria wengi wanahusisha hili na mtazamo wa Kikristo wa ulimwengu. Kama ulimwengu uliumbwa na Mungu mwenye akili, ungekuwa na utaratibu na kueleweka. Kama uliumbwa kwa hiari, si kwa lazima, ungehitaji kwenda kuutazama, si kufikiri tu jinsi unavyopaswa kuwa. Na kama wanadamu wameumbwa kwa mfano wa Mungu, akili zetu zinaweza kuielewa kazi yake. "Mbingu zinasema tena na tena jinsi Mungu alivyo mtukufu" ([Zaburi 19:1](owb:PSA.19.1)).
 
 Vyuo vikuu ambamo sayansi ilikua vilianzishwa na kanisa. Wanasayansi wengi wa mwanzo walikuwa makasisi au waumini wacha Mungu walioiona kazi yao kama namna ya ibada.
 

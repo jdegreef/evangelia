@@ -3,14 +3,14 @@ title: Je, nikiwa na mashaka?
 summary: Mashaka si kinyume cha imani. Watu wengi waaminifu katika Biblia walikuwa na mashaka. Mletee Mungu maswali yako kwa uaminifu na utafute majibu.
 category: life
 order: 40
-passages: MRK.9.24, JHN.20.24-29, PSA.42.6, JUD.1.22
+passages: MRK.9.24, JHN.20.24-29, PSA.42.5, JUD.1.22
 related: is-faith-blind, unanswered-prayer, did-jesus-rise
 ---
 Mashaka ni sehemu ya maisha ya waumini wengi, na si dhambi kuuliza maswali magumu.
 
 - **Biblia imejaa watu wenye mashaka.** Baba mmoja alimlilia Yesu, "Ninaamini! Nisaidie pale imani yangu inapopungua!" ([Marko 9:24](owb:MRK.9.24)). Yesu alimsaidia.
 - **Yesu alikuwa mvumilivu kwa Tomaso.** Tomaso alikataa kuamini ufufuo bila ushahidi. Yesu alimtokea na kumkaribisha atazame na kugusa ([Yohana 20:27](owb:JHN.20.27)).
-- **Zaburi zinaonyesha jinsi ya kuwa na mashaka kwa njia nzuri.** "Mbona umeinama hivyo, nafsi yangu?... Mngojee Mungu kwa tumaini" ([Zaburi 42:5](owb:PSA.42.6)). Maswali ya kweli huletwa *kwa* Mungu, si mbali naye.
+- **Zaburi zinaonyesha jinsi ya kuwa na mashaka kwa njia nzuri.** "Mbona umeinama hivyo, nafsi yangu?... Mngojee Mungu kwa tumaini" ([Zaburi 42:5](owb:PSA.42.5)). Maswali ya kweli huletwa *kwa* Mungu, si mbali naye.
 - **Wakristo wanaambiwa wawe wapole kwa wenye mashaka:** "Wahurumieni wengine walio na mashaka" ([Yuda 1:22](owb:JUD.1.22)).
 
 Taja mashaka yako waziwazi. Tafuta majibu mazuri; tovuti hii ni mwanzo. Zungumza na Mkristo mkomavu unayemwamini. Endelea kuomba, hata kama ni kusema tu, "Mungu, kama upo, nionyeshe." Imani si kuwa na uhakika kuhusu kila kitu. Ni kumtumaini yule anayestahili kutumainiwa.
@@ -39,7 +39,7 @@ Inasaidia kujua una mashaka ya aina gani.
 
 ## Kuwa na mashaka kwa njia nzuri
 
-Mtunga zaburi anazungumza na nafsi yake katika mashaka yake: "Mbona umeinama hivyo, nafsi yangu? Mbona huku kuhangaika ndani yangu? Mngojee Mungu kwa tumaini" ([Zaburi 42:5](owb:PSA.42.6)). Anayaleta mashaka yake kwa Mungu, si mbali naye. Hatua kadhaa za vitendo:
+Mtunga zaburi anazungumza na nafsi yake katika mashaka yake: "Mbona umeinama hivyo, nafsi yangu? Mbona huku kuhangaika ndani yangu? Mngojee Mungu kwa tumaini" ([Zaburi 42:5](owb:PSA.42.5)). Anayaleta mashaka yake kwa Mungu, si mbali naye. Hatua kadhaa za vitendo:
 
 1. Taja mashaka yako waziwazi. Hofu zisizo wazi ni ngumu kukabili kuliko maswali mahususi.
 2. Tafuta majibu, kutoka kwa watu wanaolichukulia swali kwa uzito.

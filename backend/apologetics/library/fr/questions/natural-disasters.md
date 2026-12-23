@@ -3,7 +3,7 @@ title: Pourquoi Dieu permet-il les catastrophes naturelles ?
 summary: Les séismes et les tempêtes ne sont pas des punitions visant leurs victimes. La Bible dit que la création elle-même est abîmée et « gémit », en attendant d’être libérée. Les mêmes processus qui détruisent parfois rendent aussi la vie possible, et Dieu promet de renouveler le monde.
 category: suffering
 order: 60
-passages: ROM.8.20-22, LUK.13.4-5, PSA.46.2-4, REV.21.4
+passages: ROM.8.20-22, LUK.13.4-5, PSA.46.1-3, REV.21.4
 related: problem-of-evil, is-suffering-punishment, where-is-god-in-suffering, animal-suffering
 ---
 Le mal commis par les humains peut s’expliquer, au moins en partie, par la liberté humaine. Mais qu’en est-il des tsunamis, des séismes et du cancer ?
@@ -13,7 +13,7 @@ Le mal commis par les humains peut s’expliquer, au moins en partie, par la lib
 - **Les mêmes forces entretiennent la vie.** La tectonique des plaques, qui provoque les séismes, recycle les nutriments et maintient notre planète habitable. Un monde aux lois stables et régulières peut être dangereux autant que bon.
 - **Dieu fera toutes choses nouvelles.** Un jour, « la mort ne sera plus, et plus de deuil, plus de cris, plus de douleur » ([Apocalypse 21.4](owb:REV.21.4)).
 
-En attendant, « Dieu est pour nous un abri et une force… même si la terre est bouleversée » ([Psaume 46.2-3](owb:PSA.46.2-4)).
+En attendant, « Dieu est pour nous un abri et une force… même si la terre est bouleversée » ([Psaume 46.1-2](owb:PSA.46.1-3)).
 
 <!-- essay -->
 
@@ -35,4 +35,4 @@ Certains penseurs font remarquer qu’un monde où des créatures libres peuvent
 
 La Bible ne nous donne pas d’explication complète pour chaque catastrophe. Elle nous donne autre chose. Elle nous montre Dieu entrant dans un monde brisé en Jésus, souffrant avec nous et pour nous. Elle promet que le monde sera renouvelé, sans plus de mort ni de larmes ([Apocalypse 21.4](owb:REV.21.4)). Et elle appelle le peuple de Dieu à répondre aux catastrophes par la compassion et l’aide concrète, comme les chrétiens l’ont fait au long de l’histoire.
 
-D’ici là, nous pouvons dire avec le psalmiste : « Dieu est pour nous un abri et une force, un secours toujours tout proche dans la détresse. Aussi nous n’aurons pas peur, même si la terre est bouleversée et si les montagnes glissent au fond de la mer » ([Psaume 46.2-3](owb:PSA.46.2-4)). (Voir aussi [Si Dieu est bon, pourquoi le mal et la souffrance ?](/questions/problem-of-evil/).)
+D’ici là, nous pouvons dire avec le psalmiste : « Dieu est pour nous un abri et une force, un secours toujours tout proche dans la détresse. Aussi nous n’aurons pas peur, même si la terre est bouleversée et si les montagnes glissent au fond de la mer » ([Psaume 46.1-2](owb:PSA.46.1-3)). (Voir aussi [Si Dieu est bon, pourquoi le mal et la souffrance ?](/questions/problem-of-evil/).)

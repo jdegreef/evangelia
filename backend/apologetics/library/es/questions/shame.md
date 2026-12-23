@@ -3,7 +3,7 @@ title: ¿Puede Dios amarme después de lo que he hecho?
 summary: La vergüenza nos dice que estamos demasiado sucios o rotos para ser amados. El evangelio dice que Dios conoce lo peor de nosotros y aun así nos ama. Jesús cargó con nuestra vergüenza en la cruz, y todo el que viene a Él es recibido como un hijo perdido que vuelve a casa.
 category: suffering
 order: 130
-passages: LUK.15.21-24, ISA.1.18, ROM.8.1, HEB.12.2, 1TI.1.15, PSA.34.19
+passages: LUK.15.21-24, ISA.1.18, ROM.8.1, HEB.12.2, 1TI.1.15, PSA.34.18
 related: forgiveness, assurance, what-is-sin, good-enough
 ---
 Algunas personas cargan un peso secreto: algo que hicieron, o algo que les hicieron, que las hace sentirse sin valor o indignas de amor. ¿Puede Dios amar de verdad a alguien como yo?
@@ -12,7 +12,7 @@ Algunas personas cargan un peso secreto: algo que hicieron, o algo que les hicie
 - **Jesús cargó con la vergüenza por nosotros.** «Soportó una cruz y no hizo caso de su vergüenza» ([Hebreos 12:2](owb:HEB.12.2)).
 - **No hay condenación.** «Los que están en Cristo Jesús ya no enfrentan ninguna sentencia de condenación» ([Romanos 8:1](owb:ROM.8.1)).
 - **No estás demasiado lejos.** Pablo, que había perseguido a los cristianos, escribió: «Cristo Jesús vino al mundo para salvar a los pecadores, y yo soy el peor de ellos» ([1 Timoteo 1:15](owb:1TI.1.15)).
-- **Dios está cerca de los quebrantados.** «El SEÑOR se mantiene cerca de los que tienen el corazón roto» ([Salmo 34:18](owb:PSA.34.19)).
+- **Dios está cerca de los quebrantados.** «El SEÑOR se mantiene cerca de los que tienen el corazón roto» ([Salmo 34:18](owb:PSA.34.18)).
 
 <!-- essay -->
 
@@ -30,7 +30,7 @@ La crucifixión estaba pensada para avergonzar. A las víctimas las desnudaban y
 
 ## Cuando la vergüenza viene de lo que otros hicieron
 
-No toda vergüenza viene de nuestras propias faltas. Mucha gente carga vergüenza por abusos, rechazos o humillaciones que sufrió. Si es tu caso, escucha esto con claridad: lo que te hicieron no fue culpa tuya, y Dios no te ve como alguien sucio. Jesús tocó a leprosos, acogió a marginados y defendió a mujeres que otros despreciaban. «El SEÑOR se mantiene cerca de los que tienen el corazón roto, y rescata a los que tienen el espíritu aplastado» ([Salmo 34:18](owb:PSA.34.19)). Si has sufrido abuso, por favor habla con alguien de confianza y, cuando haga falta, busca ayuda profesional y protección.
+No toda vergüenza viene de nuestras propias faltas. Mucha gente carga vergüenza por abusos, rechazos o humillaciones que sufrió. Si es tu caso, escucha esto con claridad: lo que te hicieron no fue culpa tuya, y Dios no te ve como alguien sucio. Jesús tocó a leprosos, acogió a marginados y defendió a mujeres que otros despreciaban. «El SEÑOR se mantiene cerca de los que tienen el corazón roto, y rescata a los que tienen el espíritu aplastado» ([Salmo 34:18](owb:PSA.34.18)). Si has sufrido abuso, por favor habla con alguien de confianza y, cuando haga falta, busca ayuda profesional y protección.
 
 ## Nada está fuera de Su alcance
 

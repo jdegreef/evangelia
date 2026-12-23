@@ -18,7 +18,7 @@ Dan jika Allah tidak ada, kejahatan sebenarnya sama sekali bukan "jahat", hanya 
 
 <!-- essay -->
 
-Jika Anda menanyakan hal ini karena Anda sedang menderita, perlu dikatakan lebih dahulu: Alkitab tidak meminta Anda berpura-pura baik-baik saja. Ada kitab-kitab utuh di dalamnya, seperti Ayub dan banyak Mazmur, yang berisi seruan kesakitan yang jujur. "Berapa lama lagi, TUHAN? Apakah engkau akan terus melupakan aku untuk selamanya?" ([Mazmur 13:1](owb:PSA.13.2)). Allah sanggup menerima pertanyaan dan kemarahan Anda.
+Jika Anda menanyakan hal ini karena Anda sedang menderita, perlu dikatakan lebih dahulu: Alkitab tidak meminta Anda berpura-pura baik-baik saja. Ada kitab-kitab utuh di dalamnya, seperti Ayub dan banyak Mazmur, yang berisi seruan kesakitan yang jujur. "Berapa lama lagi, TUHAN? Apakah engkau akan terus melupakan aku untuk selamanya?" ([Mazmur 13:1](owb:PSA.13.1)). Allah sanggup menerima pertanyaan dan kemarahan Anda.
 
 Yang berikut ini bukan penjelasan rapi yang membuat rasa sakit hilang. Ini beberapa alasan mengapa orang Kristen percaya bahwa Allah baik, bahkan di dunia seperti dunia kita.
 

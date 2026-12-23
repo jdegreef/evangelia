@@ -3,7 +3,7 @@ title: Can science explain everything?
 summary: Science is a superb tool for studying the physical world, but it cannot answer every question. It cannot tell us why there is a universe, what is right and wrong, or what life is for. The claim that only science gives knowledge is not itself a scientific claim.
 category: science
 order: 100
-passages: PSA.8.4-5, ROM.1.20, HEB.11.3, 1CO.13.12
+passages: PSA.8.3-4, ROM.1.20, HEB.11.3, 1CO.13.12
 related: science-and-faith, god-of-the-gaps, soul, meaning-of-life
 ---
 Science has transformed our lives, and Christians welcome it. But can it answer every question?
@@ -13,7 +13,7 @@ Science has transformed our lives, and Christians welcome it. But can it answer 
 - **"Only science gives knowledge" refutes itself.** That claim cannot be proved by any experiment. It is a philosophical belief.
 - **We know many things without science:** that cruelty is wrong, that people we love are real, what happened yesterday.
 
-Looking at the stars, the psalmist asked, "what are human beings, that you keep them in mind?" ([Psalm 8:4](owb:PSA.8.4-5)). That is a question science can inform, but not answer.
+Looking at the stars, the psalmist asked, "what are human beings, that you keep them in mind?" ([Psalm 8:4](owb:PSA.8.3-4)). That is a question science can inform, but not answer.
 
 <!-- essay -->
 
@@ -44,4 +44,4 @@ We rely all the time on knowledge that does not come from experiments. History r
 
 ## Where faith comes in
 
-Christian faith does not compete with science; it answers different questions. Science can tell us the age of the stars. The psalmist, looking at them, asked something deeper: "When I look up at your heavens, which your fingers made, at the moon and stars you have fixed in their places, what are human beings, that you keep them in mind?" ([Psalm 8:3-4](owb:PSA.8.4-5)). The Bible's answer is that we are known and loved by our Creator. Now we see only partly, but one day "we will see face to face" ([1 Corinthians 13:12](owb:1CO.13.12)).
+Christian faith does not compete with science; it answers different questions. Science can tell us the age of the stars. The psalmist, looking at them, asked something deeper: "When I look up at your heavens, which your fingers made, at the moon and stars you have fixed in their places, what are human beings, that you keep them in mind?" ([Psalm 8:3-4](owb:PSA.8.3-4)). The Bible's answer is that we are known and loved by our Creator. Now we see only partly, but one day "we will see face to face" ([1 Corinthians 13:12](owb:1CO.13.12)).

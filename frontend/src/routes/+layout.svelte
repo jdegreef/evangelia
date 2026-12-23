@@ -24,7 +24,7 @@
 	import { CF_ANALYTICS_TOKEN, LOGIA_URL, OCHORUS_URL, OWB_SITE_URL, SITE_URL } from '$lib/config';
 	import { alternates, analyticsTag, isIndexed } from '$lib/seo';
 	import { SCRIPT_FONTS } from '$lib/fontSheets';
-	import { textDirection } from '$lib/languages';
+	import { pathInLanguage, textDirection } from '$lib/languages';
 	import { m } from '$lib/paraglide/messages';
 	import { deLocalizeHref, getLocale, localizeHref, locales } from '$lib/paraglide/runtime';
 
@@ -102,8 +102,7 @@
 	// A page that exists only in some languages (an article, a story, a topic)
 	// lists them; in any other language the switcher goes to the section's index.
 	const languages = $derived((page.data as { languages?: string[] }).languages);
-	const switchTo = (locale: string) =>
-		!languages || languages.includes(locale) ? here : here.replace(/[^/]+\/$/, '');
+	const switchTo = (locale: string) => pathInLanguage(here, languages, locale);
 	let menuOpen = $state(false);
 	let sheet = $state<HTMLDialogElement>();
 	afterNavigate(() => (menuOpen = false));

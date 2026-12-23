@@ -3,7 +3,7 @@ title: 과학이 하나님의 존재를 반증하지 않았는가?
 summary: 과학은 자연이 어떻게 작동하는지 설명하지만, 애초에 왜 자연이 존재하는지는 말해 주지 못합니다. 근대 과학의 많은 창시자가 그리스도인이었고, 오늘날에도 많은 과학자가 믿음을 가지고 있습니다.
 category: science
 order: 10
-passages: GEN.1.1, PSA.19.2-5, PSA.104.24, ROM.1.20
+passages: GEN.1.1, PSA.19.1-4, PSA.104.24, ROM.1.20
 related: does-god-exist, genesis-and-science, miracles, who-made-god
 ---
 아닙니다. 과학과 기독교 신앙은 서로 다른 종류의 질문에 답하며, 오랫동안 우호적인 역사를 함께해 왔습니다.

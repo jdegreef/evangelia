@@ -2,7 +2,7 @@
 title: Les prophéties
 summary: Des siècles avant Jésus, les Écritures hébraïques parlaient d’un roi à venir et d’un serviteur souffrant. Jésus les a accomplies d’une manière que personne n’aurait pu arranger.
 order: 3
-passages: ISA.53.3-10, MIC.5.1, ZEC.9.9, LUK.24.27
+passages: ISA.53.3-10, MIC.5.2, ZEC.9.9, LUK.24.27
 related: did-jesus-claim-to-be-god, why-did-jesus-die, has-the-bible-changed
 ---
 Après sa résurrection, Jésus a marché avec deux disciples et, « commençant par Moïse et parcourant tous les prophètes, il leur expliqua ce qui était écrit à son sujet dans toutes les Écritures » ([Luc 24.27](owb:LUK.24.27)). Les premiers chrétiens étaient convaincus que les Écritures hébraïques annonçaient Jésus. Voici quelques-uns des passages auxquels ils pensaient.
@@ -17,7 +17,7 @@ Les interprètes juifs ont souvent compris le serviteur comme désignant la nati
 
 ## Le roi venu de Bethléem
 
-Michée, qui écrit au VIIIe siècle av. J.-C., dit qu’un chef d’Israël sortira de Bethléem, « celui dont les origines remontent aux temps anciens, aux jours d’autrefois » ([Michée 5.1](owb:MIC.5.1)). Jésus est né à Bethléem, même s’il a grandi à Nazareth.
+Michée, qui écrit au VIIIe siècle av. J.-C., dit qu’un chef d’Israël sortira de Bethléem, « celui dont les origines remontent aux temps anciens, aux jours d’autrefois » ([Michée 5.2](owb:MIC.5.2)). Jésus est né à Bethléem, même s’il a grandi à Nazareth.
 
 ## Le roi humble
 
@@ -25,7 +25,7 @@ Zacharie dit que le roi de Jérusalem viendra « humble et monté sur un âne »
 
 ## Le cri de la croix
 
-Le Psaume 22 commence par « Mon Dieu, mon Dieu, pourquoi m’as-tu abandonné ? », les mots que Jésus a criés sur la croix. Le psaume décrit ensuite un homme dont se moquent les passants, dont on attaque les mains et les pieds, et dont on tire les vêtements au sort ([Psaume 22.17-19](owb:PSA.22.17-19)), le tout écrit des siècles avant l’invention de la crucifixion. Il se termine en triomphe, les nations se tournant vers Dieu.
+Le Psaume 22 commence par « Mon Dieu, mon Dieu, pourquoi m’as-tu abandonné ? », les mots que Jésus a criés sur la croix. Le psaume décrit ensuite un homme dont se moquent les passants, dont on attaque les mains et les pieds, et dont on tire les vêtements au sort ([Psaume 22.16-18](owb:PSA.22.16-18)), le tout écrit des siècles avant l’invention de la crucifixion. Il se termine en triomphe, les nations se tournant vers Dieu.
 
 ## L’oint retranché
 

@@ -3,7 +3,7 @@ title: Mungu anawaambia nini walio wapweke?
 summary: Mungu alituumba kwa ajili ya mahusiano, naye anajua maumivu ya kuwa peke yako. Yesu mwenyewe aliachwa na rafiki zake. Mungu anaahidi kamwe kutowatelekeza watu wake, anatuita rafiki zake, na huwaweka wapweke katika familia. Kanisa linapaswa kuwa familia hiyo.
 category: suffering
 order: 160
-passages: GEN.2.18, PSA.25.16, PSA.68.7, HEB.13.5, JHN.15.15, 2TI.4.16-17
+passages: GEN.2.18, PSA.25.16, PSA.68.6, HEB.13.5, JHN.15.15, 2TI.4.16-17
 related: why-church, depression, grief, meaning-of-life
 ---
 Upweke umeenea leo, hata kati ya watu waliozungukwa na wengine mtandaoni. Imani inatoa tumaini gani?
@@ -12,7 +12,7 @@ Upweke umeenea leo, hata kati ya watu waliozungukwa na wengine mtandaoni. Imani 
 - **Unaweza kumwambia kwa ukweli.** "Unielekee na unihurumie, kwa maana niko peke yangu na katika dhiki" ([Zaburi 25:16](owb:PSA.25.16)).
 - **Hatakuacha kamwe.** "Sitakuachilia kamwe hata kidogo, na kamwe, kamwe sitakutelekeza" ([Waebrania 13:5](owb:HEB.13.5)).
 - **Yesu anakuita rafiki yake.** "Nimewaita rafiki" ([Yohana 15:15](owb:JHN.15.15)).
-- **Mungu huwapa wapweke makao.** "Mungu huwapa wapweke nyumba ya kuishi" ([Zaburi 68:6](owb:PSA.68.7)), na kanisa linapaswa kuwa familia hiyo.
+- **Mungu huwapa wapweke makao.** "Mungu huwapa wapweke nyumba ya kuishi" ([Zaburi 68:6](owb:PSA.68.6)), na kanisa linapaswa kuwa familia hiyo.
 
 <!-- essay -->
 
@@ -36,7 +36,7 @@ Yesu anajua maana ya kuachwa. Naye anatoa urafiki: "Siwaiti tena watumishi... Ba
 
 ## Familia kwa ajili ya wapweke
 
-Jibu la Mungu kwa upweke si yeye mwenyewe tu, bali pia watu wake. "Mungu huwapa wapweke nyumba ya kuishi" ([Zaburi 68:6](owb:PSA.68.7)). Kanisa linapaswa kuwa familia ambamo wajane, wasioolewa, wageni na walio nje hupata mahali pa kuwa (ona [Kwa nini kwenda kanisani?](/questions/why-church/)). Makanisa hayafikii hili siku zote, lakini mengi hufikia.
+Jibu la Mungu kwa upweke si yeye mwenyewe tu, bali pia watu wake. "Mungu huwapa wapweke nyumba ya kuishi" ([Zaburi 68:6](owb:PSA.68.6)). Kanisa linapaswa kuwa familia ambamo wajane, wasioolewa, wageni na walio nje hupata mahali pa kuwa (ona [Kwa nini kwenda kanisani?](/questions/why-church/)). Makanisa hayafikii hili siku zote, lakini mengi hufikia.
 
 ## Hatua ndogo
 

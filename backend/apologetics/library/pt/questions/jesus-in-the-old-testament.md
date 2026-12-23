@@ -3,13 +3,13 @@ title: Jesus está no Antigo Testamento?
 summary: Sim. Jesus disse que todo o Antigo Testamento aponta para ele. As suas promessas, profecias, sacrifícios e padrões se cumprem no seu nascimento, morte e ressurreição.
 category: jesus
 order: 120
-passages: LUK.24.25-27, LUK.24.44, ISA.53.5-6, MIC.5.1, GEN.3.15, PSA.22.17-19, JHN.5.39, JHN.1.29
+passages: LUK.24.25-27, LUK.24.44, ISA.53.5-6, MIC.5.2, GEN.3.15, PSA.22.16-18, JHN.5.39, JHN.1.29
 related: did-jesus-claim-to-be-god, why-did-jesus-die, how-to-read-the-bible
 ---
 Depois da sua ressurreição, Jesus explicou a dois discípulos "o que estava escrito a respeito de Si mesmo em todas as Escrituras" ([Lucas 24:27](owb:LUK.24.25-27)). Estas são algumas das formas como o Antigo Testamento aponta para ele:
 
 - **Promessas.** Desde as primeiras páginas, Deus promete que um descendente de Eva vai golpear a cabeça da serpente ([Gênesis 3:15](owb:GEN.3.15)), e mais tarde que um rei da linhagem de Davi vai reinar para sempre.
-- **Profecias.** O Messias viria de Belém ([Miqueias 5:2](owb:MIC.5.1)). O servo sofredor é "perfurado" pelas nossas rebeldias, e "o SENHOR fez a culpa de todos nós desabar sobre ele" ([Isaías 53:5-6](owb:ISA.53.5-6)).
+- **Profecias.** O Messias viria de Belém ([Miqueias 5:2](owb:MIC.5.2)). O servo sofredor é "perfurado" pelas nossas rebeldias, e "o SENHOR fez a culpa de todos nós desabar sobre ele" ([Isaías 53:5-6](owb:ISA.53.5-6)).
 - **Padrões.** O cordeiro da Páscoa, os sacrifícios do templo, o sacerdócio e o êxodo preparam o caminho para a obra salvadora de Jesus.
 
 Ler o Antigo Testamento com Jesus em vista é como assistir à primeira metade de uma história já sabendo o final. Isso dá sentido às duas metades.
@@ -26,7 +26,7 @@ A promessa cresce. Deus promete a Abraão que todas as nações serão abençoad
 
 ## Profecias específicas
 
-Algumas profecias são impressionantemente específicas. Miqueias dá o nome da cidade: "Mas tu, Belém Efrata... de ti sairá para Mim aquele que governará Israel, aquele cujas origens vêm de longe, dos tempos antigos" ([Miqueias 5:2](owb:MIC.5.1)). O Salmo 22, escrito séculos antes de a crucificação ser inventada, descreve um homem cercado de inimigos que "avançam sobre as minhas mãos e os meus pés", enquanto outros "repartem entre si as minhas vestes e sobre a minha roupa lançam sortes" ([Salmo 22:16-18](owb:PSA.22.17-19)). Jesus citou a sua primeira linha na cruz.
+Algumas profecias são impressionantemente específicas. Miqueias dá o nome da cidade: "Mas tu, Belém Efrata... de ti sairá para Mim aquele que governará Israel, aquele cujas origens vêm de longe, dos tempos antigos" ([Miqueias 5:2](owb:MIC.5.2)). O Salmo 22, escrito séculos antes de a crucificação ser inventada, descreve um homem cercado de inimigos que "avançam sobre as minhas mãos e os meus pés", enquanto outros "repartem entre si as minhas vestes e sobre a minha roupa lançam sortes" ([Salmo 22:16-18](owb:PSA.22.16-18)). Jesus citou a sua primeira linha na cruz.
 
 Acima de tudo, Isaías 53 descreve o servo do Senhor que sofre pelos outros: "foi pelas nossas rebeldias que ele foi perfurado, foi pela nossa culpa que ele foi triturado. Sobre ele caiu a disciplina que nos deu a paz, e as marcas das pancadas que ele levou nos trouxeram cura" ([Isaías 53:5](owb:ISA.53.5-6)). (Veja [Profecia](/evidence/prophecy/) para saber mais.)
 

@@ -3,7 +3,7 @@ title: Salungat ba ang Genesis sa agham?
 summary: Iba-iba ang pananaw ng mga Kristiyano kung paano babasahin ang Genesis 1 at kung ilang taon na ang mundo. Nagkakasundo sila sa pinakamahalaga - ginawa ng Diyos ang lahat, nilikha Niya ang tao ayon sa Kaniyang larawan, at sinira ng kasalanan ang mundo.
 category: science
 order: 20
-passages: GEN.1.1, GEN.1.27, PSA.19.2-5, ROM.5.12
+passages: GEN.1.1, GEN.1.27, PSA.19.1-4, ROM.5.12
 related: science-and-faith, miracles, does-god-exist
 ---
 Iba-iba ang pagbasa sa mga unang kabanata ng Genesis ng mga tapat na Kristiyanong naniniwala na salita ng Diyos ang Bibliya.
@@ -50,4 +50,4 @@ Ito ang mga katotohanang pinakanais ituro ng Genesis, at wala sa mga ito ang sal
 
 ## Dalawang aklat
 
-Madalas magsalita ang mga Kristiyano tungkol sa "dalawang aklat" ng Diyos: ang aklat ng Kasulatan at ang aklat ng kalikasan. "Paulit-ulit na sinasabi ng kalangitan kung gaano kaluwalhati ang Diyos" ([Awit 19:1](owb:PSA.19.2)). Dahil iisa ang may-akda ng dalawa, hindi sila maaaring magsalungat sa huli. Kapag tila nagsasalungat sila, nasa pagbasa natin sa isa o sa isa pa ang problema, at kailangan ang kababaang-loob sa magkabilang panig.
+Madalas magsalita ang mga Kristiyano tungkol sa "dalawang aklat" ng Diyos: ang aklat ng Kasulatan at ang aklat ng kalikasan. "Paulit-ulit na sinasabi ng kalangitan kung gaano kaluwalhati ang Diyos" ([Awit 19:1](owb:PSA.19.1)). Dahil iisa ang may-akda ng dalawa, hindi sila maaaring magsalungat sa huli. Kapag tila nagsasalungat sila, nasa pagbasa natin sa isa o sa isa pa ang problema, at kailangan ang kababaang-loob sa magkabilang panig.

@@ -3,7 +3,7 @@ title: ما سبب وجود الكون؟
 summary: كل ما يبدأ في الوجود له سبب، والكون بدأ في الوجود. وأفضل تفسير هو سبب يتجاوز المكان والزمان والمادة: سبب يشبه كثيرًا إله الكتاب المقدس.
 category: god
 order: 50
-passages: GEN.1.1, HEB.11.3, PSA.19.2, ROM.1.20
+passages: GEN.1.1, HEB.11.3, PSA.19.1, ROM.1.20
 related: does-god-exist, who-made-god, fine-tuning, science-and-faith
 ---
 هناك حجة بسيطة، تُسمّى غالبًا حجة *علم الكلام* (kalam)، تسير هكذا:

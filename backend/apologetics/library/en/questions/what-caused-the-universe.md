@@ -3,7 +3,7 @@ title: What caused the universe?
 summary: Everything that begins to exist has a cause, and the universe began to exist. The best explanation is a cause beyond space, time and matter: very like the God of the Bible.
 category: god
 order: 50
-passages: GEN.1.1, HEB.11.3, PSA.19.2, ROM.1.20
+passages: GEN.1.1, HEB.11.3, PSA.19.1, ROM.1.20
 related: does-god-exist, who-made-god, fine-tuning, science-and-faith
 ---
 A simple argument, often called the *kalam* argument, runs like this:

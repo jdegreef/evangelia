@@ -3,13 +3,13 @@ title: Je, Yesu yuko katika Agano la Kale?
 summary: Ndiyo. Yesu alisema Agano la Kale lote linaelekeza kwake. Ahadi zake, unabii, dhabihu na mifano yake vinatimizwa katika kuzaliwa, kifo na ufufuo wake.
 category: jesus
 order: 120
-passages: LUK.24.25-27, LUK.24.44, ISA.53.5-6, MIC.5.1, GEN.3.15, PSA.22.17-19, JHN.5.39, JHN.1.29
+passages: LUK.24.25-27, LUK.24.44, ISA.53.5-6, MIC.5.2, GEN.3.15, PSA.22.16-18, JHN.5.39, JHN.1.29
 related: did-jesus-claim-to-be-god, why-did-jesus-die, how-to-read-the-bible
 ---
 Baada ya ufufuo wake, Yesu aliwaeleza wanafunzi wawili "yaliyoandikwa juu yake katika kila sehemu ya Maandiko" ([Luka 24:27](owb:LUK.24.25-27)). Hizi ni baadhi ya njia ambazo Agano la Kale linaelekeza kwake:
 
 - **Ahadi.** Kuanzia kurasa za kwanza, Mungu anaahidi kwamba mzao wa Eva atakiponda kichwa cha nyoka ([Mwanzo 3:15](owb:GEN.3.15)), na baadaye kwamba mfalme kutoka ukoo wa Daudi atatawala milele.
-- **Unabii.** Masihi atatoka Bethlehemu ([Mika 5:2](owb:MIC.5.1)). Mtumishi anayeteseka "alitobolewa" kwa ajili ya uasi wetu, na "BWANA ameifanya hatia yetu yote imwangukie yeye" ([Isaya 53:5-6](owb:ISA.53.5-6)).
+- **Unabii.** Masihi atatoka Bethlehemu ([Mika 5:2](owb:MIC.5.2)). Mtumishi anayeteseka "alitobolewa" kwa ajili ya uasi wetu, na "BWANA ameifanya hatia yetu yote imwangukie yeye" ([Isaya 53:5-6](owb:ISA.53.5-6)).
 - **Mifano.** Mwanakondoo wa Pasaka, dhabihu za hekaluni, ukuhani na kutoka Misri vyote vinaandaa kazi ya wokovu ya Yesu.
 
 Kusoma Agano la Kale ukimfikiria Yesu ni kama kutazama nusu ya kwanza ya hadithi ukijua mwisho wake. Kunaleta maana kwa nusu zote mbili.
@@ -26,7 +26,7 @@ Ahadi inakua. Mungu anamwahidi Abrahamu kwamba mataifa yote yatabarikiwa kupitia
 
 ## Unabii mahususi
 
-Baadhi ya unabii ni mahususi kwa namna ya kushangaza. Mika anautaja mji: "Lakini wewe, Bethlehemu Efrata... kutoka kwako atatoka kwa ajili yangu mmoja atakayekuwa mtawala juu ya Israeli, ambaye asili yake ni tangu zamani" ([Mika 5:2](owb:MIC.5.1)). Zaburi 22, iliyoandikwa karne nyingi kabla kusulubisha hakujavumbuliwa, inaeleza mtu aliyezungukwa na maadui wanaoshambulia "mikono yangu na miguu yangu," huku wengine "wanagawiana nguo zangu wao kwa wao na kutupa kura ili kujua nani atachukua ninachovaa" ([Zaburi 22:16-18](owb:PSA.22.17-19)). Yesu alinukuu mstari wake wa kwanza akiwa msalabani.
+Baadhi ya unabii ni mahususi kwa namna ya kushangaza. Mika anautaja mji: "Lakini wewe, Bethlehemu Efrata... kutoka kwako atatoka kwa ajili yangu mmoja atakayekuwa mtawala juu ya Israeli, ambaye asili yake ni tangu zamani" ([Mika 5:2](owb:MIC.5.2)). Zaburi 22, iliyoandikwa karne nyingi kabla kusulubisha hakujavumbuliwa, inaeleza mtu aliyezungukwa na maadui wanaoshambulia "mikono yangu na miguu yangu," huku wengine "wanagawiana nguo zangu wao kwa wao na kutupa kura ili kujua nani atachukua ninachovaa" ([Zaburi 22:16-18](owb:PSA.22.16-18)). Yesu alinukuu mstari wake wa kwanza akiwa msalabani.
 
 Zaidi ya yote, Isaya 53 inamweleza mtumishi wa Bwana anayeteseka kwa ajili ya wengine: "ni kwa ajili ya uasi wetu alitobolewa, kwa ajili ya hatia yetu alipondwa. Juu yake iliangukia adhabu iliyotupatia amani, na makovu yake yametuletea uponyaji" ([Isaya 53:5](owb:ISA.53.5-6)). (Ona [Unabii](/evidence/prophecy/) kwa zaidi.)
 

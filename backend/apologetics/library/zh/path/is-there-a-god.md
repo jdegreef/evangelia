@@ -2,7 +2,7 @@
 title: 有神吗？
 summary: 宇宙的存在、它适合生命的环境，以及我们对是非的认识，都指向一位创造者。
 order: 2
-passages: ROM.1.20, PSA.19.2-5
+passages: ROM.1.20, PSA.19.1-4
 related: does-god-exist, who-made-god, science-and-faith, good-without-god
 ---
 在问耶稣之前，我们需要先问：究竟有没有神？下面是许多人觉得很有说服力的三条线索。没有一条是数学证明，但合在一起，它们构成了有力的论据。

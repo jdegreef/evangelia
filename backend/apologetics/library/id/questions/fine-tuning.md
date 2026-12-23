@@ -3,7 +3,7 @@ title: Apakah alam semesta disetel dengan cermat untuk kehidupan?
 summary: Banyak konstanta fisika berada dalam rentang yang sangat sempit yang memungkinkan kehidupan ada. Kebetulan tampaknya sangat tidak mungkin, dan "multisemesta" menimbulkan pertanyaan-pertanyaannya sendiri. Perancang adalah penjelasan yang masuk akal.
 category: science
 order: 40
-passages: ISA.45.18, PSA.19.2, PSA.104.24, COL.1.16-17
+passages: ISA.45.18, PSA.19.1, PSA.104.24, COL.1.16-17
 related: what-caused-the-universe, does-god-exist, science-and-faith, god-of-the-gaps
 ---
 Para fisikawan menemukan bahwa angka-angka dasar alam, seperti kekuatan gravitasi, konstanta kosmologis dan perbandingan massa partikel-partikel, seimbang di ujung pisau. Seandainya sedikit saja berbeda, tidak akan ada bintang, tidak ada kimia, dan tidak ada kehidupan.
@@ -43,6 +43,6 @@ Para ilmuwan memperdebatkan angka-angka yang tepat, tetapi gambaran umumnya dite
 
 ## Rancangan
 
-Penjelasan yang paling sederhana adalah bahwa alam semesta dibuat oleh suatu pikiran yang menghendaki kehidupan. Itulah yang diajarkan Alkitab. "Langit terus-menerus mengisahkan betapa mulianya Allah" ([Mazmur 19:1](owb:PSA.19.2)). Allah "membentuknya untuk didiami manusia" ([Yesaya 45:18](owb:ISA.45.18)). Paulus berkata tentang Kristus, "di dalam dia segala sesuatu di surga dan di bumi diciptakan... dan segala sesuatu dipersatukan di dalam dia" ([Kolose 1:16-17](owb:COL.1.16-17)).
+Penjelasan yang paling sederhana adalah bahwa alam semesta dibuat oleh suatu pikiran yang menghendaki kehidupan. Itulah yang diajarkan Alkitab. "Langit terus-menerus mengisahkan betapa mulianya Allah" ([Mazmur 19:1](owb:PSA.19.1)). Allah "membentuknya untuk didiami manusia" ([Yesaya 45:18](owb:ISA.45.18)). Paulus berkata tentang Kristus, "di dalam dia segala sesuatu di surga dan di bumi diciptakan... dan segala sesuatu dipersatukan di dalam dia" ([Kolose 1:16-17](owb:COL.1.16-17)).
 
 Penyetelan yang cermat saja tidak membuktikan Allah Alkitab. Tetapi bersama dengan permulaan alam semesta dan bukti-bukti lain, hal ini menjadi petunjuk kuat ke arah seorang Pencipta (lihat [Apa penyebab alam semesta?](/questions/what-caused-the-universe/)). Ini bukan "celah" dalam pengetahuan, melainkan penemuan fisika modern (lihat [Bukankah Allah hanya "Allah penambal celah"?](/questions/god-of-the-gaps/)).

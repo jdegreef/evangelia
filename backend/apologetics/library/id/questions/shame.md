@@ -3,7 +3,7 @@ title: Dapatkah Allah mengasihi saya setelah apa yang saya lakukan?
 summary: Rasa malu berkata kita terlalu kotor atau rusak untuk dikasihi. Injil berkata Allah tahu hal terburuk tentang kita dan tetap mengasihi kita. Yesus menanggung kehinaan kita di kayu salib, dan setiap orang yang datang kepada-Nya disambut seperti anak hilang yang pulang ke rumah.
 category: suffering
 order: 130
-passages: LUK.15.21-24, ISA.1.18, ROM.8.1, HEB.12.2, 1TI.1.15, PSA.34.19
+passages: LUK.15.21-24, ISA.1.18, ROM.8.1, HEB.12.2, 1TI.1.15, PSA.34.18
 related: forgiveness, assurance, what-is-sin, good-enough
 ---
 Sebagian orang memikul beban rahasia: sesuatu yang mereka lakukan, atau sesuatu yang dilakukan terhadap mereka, yang membuat mereka merasa tidak berharga atau tidak layak dikasihi. Dapatkah Allah sungguh-sungguh mengasihi orang seperti saya?
@@ -12,7 +12,7 @@ Sebagian orang memikul beban rahasia: sesuatu yang mereka lakukan, atau sesuatu 
 - **Yesus menanggung kehinaan bagi kita.** Ia "telah menanggung salib dan tidak menghiraukan kehinaannya" ([Ibrani 12:2](owb:HEB.12.2)).
 - **Tidak ada hukuman.** "Sekarang tidak ada lagi hukuman yang dijatuhkan atas mereka yang ada di dalam Kristus Yesus" ([Roma 8:1](owb:ROM.8.1)).
 - **Anda tidak terlalu jauh tersesat.** Paulus, yang pernah menganiaya orang Kristen, menulis: "Kristus Yesus datang ke dunia untuk menyelamatkan orang-orang berdosa, dan akulah yang paling berdosa di antara mereka" ([1 Timotius 1:15](owb:1TI.1.15)).
-- **Allah dekat dengan orang yang hancur.** "TUHAN tetap dekat dengan orang-orang yang hatinya hancur" ([Mazmur 34:18](owb:PSA.34.19)).
+- **Allah dekat dengan orang yang hancur.** "TUHAN tetap dekat dengan orang-orang yang hatinya hancur" ([Mazmur 34:18](owb:PSA.34.18)).
 
 <!-- essay -->
 
@@ -30,7 +30,7 @@ Penyaliban dirancang untuk mempermalukan. Korbannya ditelanjangi dan dipertonton
 
 ## Ketika rasa malu datang dari perbuatan orang lain
 
-Tidak semua rasa malu berasal dari kesalahan kita sendiri. Banyak orang memikul rasa malu karena kekerasan, penolakan atau penghinaan yang dilakukan terhadap mereka. Jika itu Anda, dengarlah ini dengan jelas: apa yang dilakukan terhadap Anda bukan kesalahan Anda, dan Allah tidak memandang Anda kotor. Yesus menjamah orang kusta, menyambut orang-orang buangan, dan membela perempuan-perempuan yang dihina orang lain. "TUHAN tetap dekat dengan orang-orang yang hatinya hancur, dan menyelamatkan orang-orang yang semangatnya remuk" ([Mazmur 34:18](owb:PSA.34.19)). Jika Anda pernah mengalami kekerasan, bicaralah dengan seseorang yang Anda percayai dan, bila perlu, carilah bantuan profesional dan perlindungan.
+Tidak semua rasa malu berasal dari kesalahan kita sendiri. Banyak orang memikul rasa malu karena kekerasan, penolakan atau penghinaan yang dilakukan terhadap mereka. Jika itu Anda, dengarlah ini dengan jelas: apa yang dilakukan terhadap Anda bukan kesalahan Anda, dan Allah tidak memandang Anda kotor. Yesus menjamah orang kusta, menyambut orang-orang buangan, dan membela perempuan-perempuan yang dihina orang lain. "TUHAN tetap dekat dengan orang-orang yang hatinya hancur, dan menyelamatkan orang-orang yang semangatnya remuk" ([Mazmur 34:18](owb:PSA.34.18)). Jika Anda pernah mengalami kekerasan, bicaralah dengan seseorang yang Anda percayai dan, bila perlu, carilah bantuan profesional dan perlindungan.
 
 ## Tidak ada yang berada di luar jangkauan-Nya
 

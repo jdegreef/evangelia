@@ -3,12 +3,12 @@ title: La dépression signifie-t-elle que ma foi est faible ?
 summary: Non. La dépression est une vraie maladie qui touche croyants et non-croyants, et la Bible est pleine de fidèles qui ont sombré dans le désespoir. Dieu nous rejoint dans la nuit. Chercher une aide médicale et pratique est sage, et vous n’avez pas à porter cela seul.
 category: suffering
 order: 140
-passages: PSA.42.6, PSA.88.19, 1KI.19.4-8, PSA.23.4, ISA.42.3, PSA.34.19
+passages: PSA.42.5, PSA.88.18, 1KI.19.4-8, PSA.23.4, ISA.42.3, PSA.34.18
 related: where-is-god-in-suffering, doubt, grief, why-pray
 ---
 Beaucoup de chrétiens qui luttent contre la dépression se sentent aussi coupables, comme si un vrai croyant devait toujours être joyeux. La Bible dit autre chose.
 
-- **Des fidèles l’ont vécu.** « Pourquoi es-tu si abattue, mon âme ? Pourquoi ce trouble au-dedans de moi ? » ([Psaume 42.6](owb:PSA.42.6)).
+- **Des fidèles l’ont vécu.** « Pourquoi es-tu si abattue, mon âme ? Pourquoi ce trouble au-dedans de moi ? » ([Psaume 42.5](owb:PSA.42.5)).
 - **Même des prophètes ont désespéré.** Élie a demandé à Dieu de lui ôter la vie, et Dieu lui a envoyé de la nourriture, du repos et des soins pleins de douceur ([1 Rois 19.4-8](owb:1KI.19.4-8)).
 - **Dieu est doux avec les faibles.** « Il ne cassera pas le roseau plié et n’éteindra pas la mèche qui brûle à peine » ([Ésaïe 42.3](owb:ISA.42.3)).
 - **Il est avec vous dans la nuit.** « Même si mon chemin descend par une vallée aux ténèbres les plus épaisses… tu es là avec moi » ([Psaume 23.4](owb:PSA.23.4)).
@@ -20,7 +20,7 @@ La dépression est plus que de la tristesse. Elle peut apporter épuisement, eng
 
 ## La Bible parle honnêtement du désespoir
 
-Certains des plus fidèles de l’Écriture ont traversé de profondes ténèbres. L’auteur du Psaume 42 demande : « Pourquoi es-tu si abattue, mon âme ? Pourquoi ce trouble au-dedans de moi ? » et, dans le même souffle, s’accroche à l’espérance : « Espère en Dieu ; je lui rendrai grâce encore » ([Psaume 42.6](owb:PSA.42.6)). Le Psaume 88 se termine sans aucune résolution : « ma seule compagne, c’est l’obscurité » ([Psaume 88.19](owb:PSA.88.19)). Dieu a placé cette prière dans la Bible, ce qui nous dit qu’il n’a pas peur de nos sentiments les plus sombres.
+Certains des plus fidèles de l’Écriture ont traversé de profondes ténèbres. L’auteur du Psaume 42 demande : « Pourquoi es-tu si abattue, mon âme ? Pourquoi ce trouble au-dedans de moi ? » et, dans le même souffle, s’accroche à l’espérance : « Espère en Dieu ; je lui rendrai grâce encore » ([Psaume 42.5](owb:PSA.42.5)). Le Psaume 88 se termine sans aucune résolution : « ma seule compagne, c’est l’obscurité » ([Psaume 88.18](owb:PSA.88.18)). Dieu a placé cette prière dans la Bible, ce qui nous dit qu’il n’a pas peur de nos sentiments les plus sombres.
 
 Le prophète Élie, après une grande victoire, s’enfuit au désert, s’assit sous un arbre « et demanda la mort. "C’est assez", dit-il » ([1 Rois 19.4](owb:1KI.19.4-8)). Dieu ne l’a pas grondé. Il l’a laissé dormir, lui a envoyé un ange avec du pain et de l’eau, et lui a dit : « Lève-toi et mange, car le chemin est trop long pour toi » ([1 Rois 19.7](owb:1KI.19.4-8)). Dieu a pris soin de son corps avant de parler à son cœur.
 

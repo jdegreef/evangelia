@@ -3,7 +3,7 @@ title: 宇宙は何によって始まったのか？
 summary: 存在し始めるものにはすべて原因があります。そして宇宙は存在し始めました。最もよい説明は、空間、時間、物質を超えた原因です。それは聖書の神にとてもよく似ています。
 category: god
 order: 50
-passages: GEN.1.1, HEB.11.3, PSA.19.2, ROM.1.20
+passages: GEN.1.1, HEB.11.3, PSA.19.1, ROM.1.20
 related: does-god-exist, who-made-god, fine-tuning, science-and-faith
 ---
 しばしば「カラーム（*kalam*）論証」と呼ばれる簡単な論証は、次のようなものです。

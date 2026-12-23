@@ -3,7 +3,7 @@ title: Hindi ba't napatunayan na ng agham na walang Diyos?
 summary: Ipinapaliwanag ng agham kung paano gumagana ang kalikasan; hindi nito masasabi kung bakit may kalikasan sa simula pa lang. Mga Kristiyano ang marami sa mga nagtatag ng makabagong agham, at marami pa ring siyentipiko ang naniniwala ngayon.
 category: science
 order: 10
-passages: GEN.1.1, PSA.19.2-5, PSA.104.24, ROM.1.20
+passages: GEN.1.1, PSA.19.1-4, PSA.104.24, ROM.1.20
 related: does-god-exist, genesis-and-science, miracles, who-made-god
 ---
 Hindi. Magkaibang uri ng tanong ang sinasagot ng agham at ng pananampalatayang Kristiyano, at mahaba at magiliw ang kanilang pinagsamahan sa kasaysayan.

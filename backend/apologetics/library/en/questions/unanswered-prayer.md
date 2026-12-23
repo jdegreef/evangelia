@@ -47,4 +47,4 @@ Prayer is not mainly a technique for getting things. It is talking with God, tru
 
 ## Keep praying
 
-If you are tired of praying, tell God so. The Psalms are full of honest complaint. "The LORD stays close to those whose hearts are broken" ([Psalm 34:18](owb:PSA.34.19)). Keep coming to him, even with your disappointment. He is listening.
+If you are tired of praying, tell God so. The Psalms are full of honest complaint. "The LORD stays close to those whose hearts are broken" ([Psalm 34:18](owb:PSA.34.18)). Keep coming to him, even with your disappointment. He is listening.

@@ -113,7 +113,10 @@ def entry_detail(request, kind, slug):
     language = _language(request)
     model, list_serializer, serializer = KINDS[kind]
     row = (
-        _published(model, language).prefetch_related("topics").filter(slug=slug).first()
+        _published(model, language)
+        .prefetch_related("topics__translations")
+        .filter(slug=slug)
+        .first()
     )
     if row is None:
         raise Http404

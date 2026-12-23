@@ -3,7 +3,7 @@ title: Et si j’ai été blessé par l’Église ?
 summary: Les blessures causées par l’Église sont réelles, parfois très graves. Dieu n’est pas du côté de ceux qui abusent de leur pouvoir : Jésus réservait ses mots les plus durs aux chefs religieux qui écrasaient les gens. Votre douleur compte pour lui, et Jésus n’est pas ceux qui vous ont blessé.
 category: suffering
 order: 170
-passages: MAT.23.4, EZK.34.4, MAT.18.6, 1PE.5.2-3, MAT.12.20, PSA.34.19
+passages: MAT.23.4, EZK.34.4, MAT.18.6, 1PE.5.2-3, MAT.12.20, PSA.34.18
 related: christian-hypocrites, why-church, forgiveness, shame
 ---
 Pour certains, les blessures les plus profondes viennent d’une Église : un jugement dur, de la manipulation, une trahison, voire des abus. Peuvent-ils encore faire confiance à Dieu ?
@@ -34,7 +34,7 @@ Si vous avez subi des abus, ce qui s’est passé était mal et ce n’était pa
 
 ## Jésus n’est pas ceux qui vous ont blessé
 
-Il peut falloir longtemps pour distinguer Jésus des gens qui ont détourné son nom. Prenez ce temps. Lisez les Évangiles et remarquez comment Jésus traite les personnes blessées : avec douceur, patience et respect. « Il ne cassera pas le roseau plié, il n’éteindra pas la mèche qui brûle à peine » ([Matthieu 12.20](owb:MAT.12.20)). « Le SEIGNEUR reste près de ceux qui ont le cœur brisé » ([Psaume 34.19](owb:PSA.34.19)).
+Il peut falloir longtemps pour distinguer Jésus des gens qui ont détourné son nom. Prenez ce temps. Lisez les Évangiles et remarquez comment Jésus traite les personnes blessées : avec douceur, patience et respect. « Il ne cassera pas le roseau plié, il n’éteindra pas la mèche qui brûle à peine » ([Matthieu 12.20](owb:MAT.12.20)). « Le SEIGNEUR reste près de ceux qui ont le cœur brisé » ([Psaume 34.18](owb:PSA.34.18)).
 
 ## Trouver une Église sûre
 

@@ -3,7 +3,7 @@ title: Ano ang pinagmulan ng sansinukob?
 summary: Lahat ng nagsisimulang umiral ay may sanhi, at nagsimulang umiral ang sansinukob. Ang pinakamahusay na paliwanag ay isang sanhing lampas sa espasyo, panahon at materya: kahawig na kahawig ng Diyos ng Bibliya.
 category: god
 order: 50
-passages: GEN.1.1, HEB.11.3, PSA.19.2, ROM.1.20
+passages: GEN.1.1, HEB.11.3, PSA.19.1, ROM.1.20
 related: does-god-exist, who-made-god, fine-tuning, science-and-faith
 ---
 Isang simpleng argumento, na madalas tawaging argumentong *kalam*, ang ganito ang takbo:

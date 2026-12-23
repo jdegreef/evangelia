@@ -3,7 +3,7 @@ title: ¿Puede la ciencia explicarlo todo?
 summary: La ciencia es una herramienta magnífica para estudiar el mundo físico, pero no puede responder a todas las preguntas. No puede decirnos por qué existe un universo, qué está bien y qué está mal, ni para qué es la vida. La afirmación de que solo la ciencia da conocimiento no es en sí misma científica.
 category: science
 order: 100
-passages: PSA.8.4-5, ROM.1.20, HEB.11.3, 1CO.13.12
+passages: PSA.8.3-4, ROM.1.20, HEB.11.3, 1CO.13.12
 related: science-and-faith, god-of-the-gaps, soul, meaning-of-life
 ---
 La ciencia ha transformado nuestra vida, y los cristianos la reciben con gusto. Pero ¿puede responder a todas las preguntas?
@@ -13,7 +13,7 @@ La ciencia ha transformado nuestra vida, y los cristianos la reciben con gusto. 
 - **«Solo la ciencia da conocimiento» se refuta a sí misma.** Esa afirmación no se puede demostrar con ningún experimento. Es una creencia filosófica.
 - **Sabemos muchas cosas sin la ciencia:** que la crueldad está mal, que las personas que amamos son reales, lo que pasó ayer.
 
-Al mirar las estrellas, el salmista preguntó: «¿qué son los seres humanos para que Tú pienses en ellos?» ([Salmo 8:4](owb:PSA.8.4-5)). Es una pregunta que la ciencia puede iluminar, pero no responder.
+Al mirar las estrellas, el salmista preguntó: «¿qué son los seres humanos para que Tú pienses en ellos?» ([Salmo 8:4](owb:PSA.8.3-4)). Es una pregunta que la ciencia puede iluminar, pero no responder.
 
 <!-- essay -->
 
@@ -44,4 +44,4 @@ Dependemos todo el tiempo de conocimientos que no vienen de experimentos. La his
 
 ## Dónde entra la fe
 
-La fe cristiana no compite con la ciencia; responde a preguntas distintas. La ciencia puede decirnos la edad de las estrellas. El salmista, al mirarlas, preguntó algo más profundo: «Cuando miro Tus cielos, hechos por Tus dedos, la luna y las estrellas que Tú fijaste en su lugar, ¿qué son los seres humanos para que Tú pienses en ellos?» ([Salmo 8:3-4](owb:PSA.8.4-5)). La respuesta de la Biblia es que nuestro Creador nos conoce y nos ama. Ahora vemos solo en parte, pero un día «veremos cara a cara» ([1 Corintios 13:12](owb:1CO.13.12)).
+La fe cristiana no compite con la ciencia; responde a preguntas distintas. La ciencia puede decirnos la edad de las estrellas. El salmista, al mirarlas, preguntó algo más profundo: «Cuando miro Tus cielos, hechos por Tus dedos, la luna y las estrellas que Tú fijaste en su lugar, ¿qué son los seres humanos para que Tú pienses en ellos?» ([Salmo 8:3-4](owb:PSA.8.3-4)). La respuesta de la Biblia es que nuestro Creador nos conoce y nos ama. Ahora vemos solo en parte, pero un día «veremos cara a cara» ([1 Corintios 13:12](owb:1CO.13.12)).

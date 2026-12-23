@@ -3,7 +3,7 @@ title: Hindi ba't puwedeng bigyan ng kahit anong interpretasyon ang Bibliya?
 summary: May mahihirap na talata, at hindi nagkakasundo ang mga Kristiyano sa ilang detalye. Pero malinaw ang pangunahing mensahe ng Bibliya, at mababasa ito nang responsable, gaya ng anumang teksto. Pinanghawakan ng mga Kristiyano saanman ang mga sentral na turo nito sa loob ng dalawang libong taon.
 category: bible
 order: 150
-passages: 2PE.3.15-16, DEU.29.28, ACT.17.11, EPH.4.4-6
+passages: 2PE.3.15-16, DEU.29.29, ACT.17.11, EPH.4.4-6
 related: how-to-read-the-bible, denominations, bible-contradictions, bible-translations
 ---
 "Interpretasyon mo lang 'yan." Karaniwang sagot ito kapag sumisipi ng Bibliya ang mga Kristiyano. Makatarungan ba ito?
@@ -11,7 +11,7 @@ related: how-to-read-the-bible, denominations, bible-contradictions, bible-trans
 - **Kailangang bigyan ng interpretasyon ang bawat teksto,** mula sa isang balita hanggang sa isang kontrata. Hindi ibig sabihin noon na pare-parehong mahusay ang lahat ng interpretasyon. Maaari nating itanong kung ano ang ibig sabihin ng sumulat, ayon sa konteksto.
 - **Inaamin ng Bibliya na may mahihirap na bahagi.** Sinasabi ni Pedro na sa mga sulat ni Pablo ay may "ilang bagay... na mahirap unawain", na "binabaluktot" ng ilan ([2 Pedro 3:16](owb:2PE.3.15-16)). Posible ang pagbaluktot dahil mismong may tunay na kahulugang binabaluktot.
 - **Malinaw ang pangunahing mensahe.** Nilikha tayo ng Diyos, tumalikod tayo sa Kaniya, namatay at muling nabuhay si Jesus upang iligtas tayo, at tinatawag tayong magtiwala at sumunod sa Kaniya. Nagkakaisa sa ubod na ito ang mga Kristiyano ng bawat tradisyon at siglo.
-- **May mga bagay na hindi ipinahayag.** "Ang mga lihim na bagay ay nauukol sa PANGINOONG ating Diyos, ngunit ang mga ipinahayag ay nauukol sa atin" ([Deuteronomio 29:29](owb:DEU.29.28)). Ang kababaang-loob tungkol sa hindi malinaw ay tumutulong sa atin na mahigpit na panghawakan ang malinaw.
+- **May mga bagay na hindi ipinahayag.** "Ang mga lihim na bagay ay nauukol sa PANGINOONG ating Diyos, ngunit ang mga ipinahayag ay nauukol sa atin" ([Deuteronomio 29:29](owb:DEU.29.29)). Ang kababaang-loob tungkol sa hindi malinaw ay tumutulong sa atin na mahigpit na panghawakan ang malinaw.
 
 <!-- essay -->
 
@@ -35,7 +35,7 @@ May mga bagay na hindi pinagkakasunduan ng mga Kristiyano: kung paano magbautism
 
 ## Malinaw at hindi malinaw
 
-Hindi pare-parehong malinaw ang bawat talata, at hindi nasasagot ang bawat tanong. "Ang mga lihim na bagay ay nauukol sa PANGINOONG ating Diyos, ngunit ang mga ipinahayag ay nauukol sa atin at sa ating mga anak sa lahat ng panahon" ([Deuteronomio 29:29](owb:DEU.29.28)). Ang matalinong mambabasa ay mahigpit na humahawak sa malinaw at mapagpakumbaba sa hindi malinaw.
+Hindi pare-parehong malinaw ang bawat talata, at hindi nasasagot ang bawat tanong. "Ang mga lihim na bagay ay nauukol sa PANGINOONG ating Diyos, ngunit ang mga ipinahayag ay nauukol sa atin at sa ating mga anak sa lahat ng panahon" ([Deuteronomio 29:29](owb:DEU.29.29)). Ang matalinong mambabasa ay mahigpit na humahawak sa malinaw at mapagpakumbaba sa hindi malinaw.
 
 ## Ang tunay na usapin
 

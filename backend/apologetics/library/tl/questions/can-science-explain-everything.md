@@ -3,7 +3,7 @@ title: Kaya bang ipaliwanag ng agham ang lahat?
 summary: Napakahusay na kasangkapan ang agham sa pag-aaral ng pisikal na mundo, pero hindi nito masasagot ang bawat tanong: kung bakit may sansinukob, kung ano ang tama at mali, o kung para saan ang buhay. Ang pahayag na agham lang ang nagbibigay ng kaalaman ay hindi pahayag ng agham.
 category: science
 order: 100
-passages: PSA.8.4-5, ROM.1.20, HEB.11.3, 1CO.13.12
+passages: PSA.8.3-4, ROM.1.20, HEB.11.3, 1CO.13.12
 related: science-and-faith, god-of-the-gaps, soul, meaning-of-life
 ---
 Binago ng agham ang ating buhay, at tinatanggap ito ng mga Kristiyano. Pero kaya ba nitong sagutin ang bawat tanong?
@@ -13,7 +13,7 @@ Binago ng agham ang ating buhay, at tinatanggap ito ng mga Kristiyano. Pero kaya
 - **Sinasalungat ng "agham lang ang nagbibigay ng kaalaman" ang sarili nito.** Hindi mapapatunayan ng anumang eksperimento ang pahayag na iyan. Isa itong paniniwalang pilosopikal.
 - **Marami tayong alam nang walang agham:** na mali ang kalupitan, na totoo ang mga taong mahal natin, kung ano ang nangyari kahapon.
 
-Habang nakatingin sa mga bituin, nagtanong ang mang-aawit, "ano ang mga tao, upang isaisip Mo sila" ([Awit 8:4](owb:PSA.8.4-5)). Iyan ay tanong na matutulungan ng agham na liwanagin, pero hindi nito masasagot.
+Habang nakatingin sa mga bituin, nagtanong ang mang-aawit, "ano ang mga tao, upang isaisip Mo sila" ([Awit 8:4](owb:PSA.8.3-4)). Iyan ay tanong na matutulungan ng agham na liwanagin, pero hindi nito masasagot.
 
 <!-- essay -->
 
@@ -44,4 +44,4 @@ Palagi tayong umaasa sa kaalamang hindi nagmumula sa mga eksperimento. Nakasalal
 
 ## Kung saan pumapasok ang pananampalataya
 
-Hindi kakumpitensya ng agham ang pananampalatayang Kristiyano; iba ang mga tanong na sinasagot nito. Masasabi sa atin ng agham ang edad ng mga bituin. Ang mang-aawit, habang nakatingin sa mga ito, ay nagtanong ng mas malalim: "Kapag tumitingala ako sa Iyong kalangitan, na ginawa ng Iyong mga daliri, sa buwan at mga bituin na inilagay Mo sa kanilang kinalalagyan, ano ang mga tao, upang isaisip Mo sila" ([Awit 8:3-4](owb:PSA.8.4-5)). Ang sagot ng Bibliya ay kilala at minamahal tayo ng ating Manlilikha. Sa ngayon ay bahagi lamang ang ating nakikita, pero balang araw ay "makikita natin nang mukhaan" ([1 Mga Taga-Corinto 13:12](owb:1CO.13.12)).
+Hindi kakumpitensya ng agham ang pananampalatayang Kristiyano; iba ang mga tanong na sinasagot nito. Masasabi sa atin ng agham ang edad ng mga bituin. Ang mang-aawit, habang nakatingin sa mga ito, ay nagtanong ng mas malalim: "Kapag tumitingala ako sa Iyong kalangitan, na ginawa ng Iyong mga daliri, sa buwan at mga bituin na inilagay Mo sa kanilang kinalalagyan, ano ang mga tao, upang isaisip Mo sila" ([Awit 8:3-4](owb:PSA.8.3-4)). Ang sagot ng Bibliya ay kilala at minamahal tayo ng ating Manlilikha. Sa ngayon ay bahagi lamang ang ating nakikita, pero balang araw ay "makikita natin nang mukhaan" ([1 Mga Taga-Corinto 13:12](owb:1CO.13.12)).

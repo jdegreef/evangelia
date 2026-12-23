@@ -2,7 +2,7 @@
 title: 하나님은 계신가?
 summary: 우주의 존재, 생명에 꼭 맞는 우주의 모습, 그리고 옳고 그름에 대한 우리의 앎은 모두 창조주를 가리킵니다.
 order: 2
-passages: ROM.1.20, PSA.19.2-5
+passages: ROM.1.20, PSA.19.1-4
 related: does-god-exist, who-made-god, science-and-faith, good-without-god
 ---
 예수에 대해 묻기 전에, 먼저 하나님이 과연 계신지 물어야 합니다. 많은 사람이 설득력 있다고 여긴 세 가지 단서가 있습니다. 어느 것도 수학적 증명은 아니지만, 함께 모이면 강력한 논거가 됩니다.

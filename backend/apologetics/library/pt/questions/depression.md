@@ -3,12 +3,12 @@ title: A depressão significa que a minha fé é fraca?
 summary: Não. A depressão é uma doença real que atinge cristãos e não cristãos, e a Bíblia está cheia de pessoas fiéis que afundaram no desespero. Deus nos encontra no escuro. Buscar ajuda médica e prática é sábio, e não falta de fé, e você não precisa carregar isso sozinho.
 category: suffering
 order: 140
-passages: PSA.42.6, PSA.88.19, 1KI.19.4-8, PSA.23.4, ISA.42.3, PSA.34.19
+passages: PSA.42.5, PSA.88.18, 1KI.19.4-8, PSA.23.4, ISA.42.3, PSA.34.18
 related: where-is-god-in-suffering, doubt, grief, why-pray
 ---
 Muitos cristãos que lutam contra a depressão também se sentem culpados, como se um verdadeiro cristão devesse estar sempre alegre. A Bíblia diz o contrário.
 
-- **Pessoas fiéis já sentiram isso.** "Por que você está tão abatida, ó minha alma? Por que essa agitação dentro de mim?" ([Salmo 42:5](owb:PSA.42.6)).
+- **Pessoas fiéis já sentiram isso.** "Por que você está tão abatida, ó minha alma? Por que essa agitação dentro de mim?" ([Salmo 42:5](owb:PSA.42.5)).
 - **Até profetas se desesperaram.** Elias pediu a Deus que lhe tirasse a vida, e Deus lhe mandou comida, descanso e um cuidado gentil ([1 Reis 19:4-8](owb:1KI.19.4-8)).
 - **Deus é gentil com os fracos.** "Ele não partirá a cana rachada nem apagará o pavio que mal arde" ([Isaías 42:3](owb:ISA.42.3)).
 - **Ele está com você no escuro.** "Mesmo que o meu caminho desça por um vale da mais densa escuridão... Tu estás ali comigo" ([Salmo 23:4](owb:PSA.23.4)).
@@ -20,7 +20,7 @@ A depressão é mais do que tristeza. Ela pode trazer exaustão, entorpecimento,
 
 ## A Bíblia é sincera sobre o desespero
 
-Algumas das pessoas mais fiéis das Escrituras passaram por uma escuridão profunda. O autor do Salmo 42 pergunta: "Por que você está tão abatida, ó minha alma? Por que essa agitação dentro de mim?", e logo em seguida se agarra à esperança: "Espere em Deus; ainda darei graças a Ele" ([Salmo 42:5](owb:PSA.42.6)). O Salmo 88 termina sem nenhuma solução: "a minha única companhia é a escuridão" ([Salmo 88:18](owb:PSA.88.19)). Deus incluiu essa oração na Bíblia, o que nos diz que ele não tem medo dos nossos sentimentos mais sombrios.
+Algumas das pessoas mais fiéis das Escrituras passaram por uma escuridão profunda. O autor do Salmo 42 pergunta: "Por que você está tão abatida, ó minha alma? Por que essa agitação dentro de mim?", e logo em seguida se agarra à esperança: "Espere em Deus; ainda darei graças a Ele" ([Salmo 42:5](owb:PSA.42.5)). O Salmo 88 termina sem nenhuma solução: "a minha única companhia é a escuridão" ([Salmo 88:18](owb:PSA.88.18)). Deus incluiu essa oração na Bíblia, o que nos diz que ele não tem medo dos nossos sentimentos mais sombrios.
 
 O profeta Elias, depois de uma grande vitória, fugiu para o deserto, sentou-se debaixo de uma árvore "e pediu a morte. 'Basta', disse ele" ([1 Reis 19:4](owb:1KI.19.4-8)). Deus não o repreendeu. Deixou-o dormir, mandou um anjo com pão e água e disse: "Levanta-te e come, pois a viagem é longa demais para ti" ([1 Reis 19:7](owb:1KI.19.4-8)). Deus cuidou do corpo dele antes de falar ao seu coração.
 

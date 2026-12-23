@@ -106,10 +106,47 @@ services:
         value: SAMEORIGIN
       # The church widget (frontend/static/embed.js) frames /embed/ on other
       # sites. Where frame-ancestors is set, browsers ignore X-Frame-Options.
+      # One entry per language (src/lib/embed.test.ts checks none is missing).
       - path: /embed/*
         name: Content-Security-Policy
         value: frame-ancestors *
       - path: /es/embed/*
+        name: Content-Security-Policy
+        value: frame-ancestors *
+      - path: /pt/embed/*
+        name: Content-Security-Policy
+        value: frame-ancestors *
+      - path: /fr/embed/*
+        name: Content-Security-Policy
+        value: frame-ancestors *
+      - path: /id/embed/*
+        name: Content-Security-Policy
+        value: frame-ancestors *
+      - path: /sw/embed/*
+        name: Content-Security-Policy
+        value: frame-ancestors *
+      - path: /hi/embed/*
+        name: Content-Security-Policy
+        value: frame-ancestors *
+      - path: /zh/embed/*
+        name: Content-Security-Policy
+        value: frame-ancestors *
+      - path: /ar/embed/*
+        name: Content-Security-Policy
+        value: frame-ancestors *
+      - path: /fa/embed/*
+        name: Content-Security-Policy
+        value: frame-ancestors *
+      - path: /tl/embed/*
+        name: Content-Security-Policy
+        value: frame-ancestors *
+      - path: /ko/embed/*
+        name: Content-Security-Policy
+        value: frame-ancestors *
+      - path: /ru/embed/*
+        name: Content-Security-Policy
+        value: frame-ancestors *
+      - path: /ja/embed/*
         name: Content-Security-Policy
         value: frame-ancestors *
       - path: /_app/immutable/*

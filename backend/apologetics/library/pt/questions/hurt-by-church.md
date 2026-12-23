@@ -3,7 +3,7 @@ title: E se eu fui ferido pela igreja?
 summary: As feridas causadas pela igreja são reais, às vezes graves. Deus não está do lado de quem abusa do poder: Jesus reservou as suas palavras mais duras a líderes religiosos que esmagavam pessoas. A sua dor importa para ele. Curar leva tempo, e Jesus não é igual a quem feriu você em nome dele.
 category: suffering
 order: 170
-passages: MAT.23.4, EZK.34.4, MAT.18.6, 1PE.5.2-3, MAT.12.20, PSA.34.19
+passages: MAT.23.4, EZK.34.4, MAT.18.6, 1PE.5.2-3, MAT.12.20, PSA.34.18
 related: christian-hypocrites, why-church, forgiveness, shame
 ---
 As feridas mais profundas de algumas pessoas vieram de uma igreja: julgamento duro, manipulação, traição ou até abuso. Elas ainda podem confiar em Deus?
@@ -34,7 +34,7 @@ Se você sofreu abuso, o que aconteceu foi errado e não foi culpa sua. Abuso é
 
 ## Jesus não é igual a quem feriu você
 
-Pode levar muito tempo para separar Jesus das pessoas que usaram mal o nome dele. Dê-se esse tempo. Leia os Evangelhos e repare como Jesus trata as pessoas feridas: com delicadeza, paciência e honra. "Ele não partirá a cana dobrada nem apagará o pavio que mal arde" ([Mateus 12:20](owb:MAT.12.20)). "O SENHOR fica perto dos que têm o coração partido" ([Salmo 34:18](owb:PSA.34.19)).
+Pode levar muito tempo para separar Jesus das pessoas que usaram mal o nome dele. Dê-se esse tempo. Leia os Evangelhos e repare como Jesus trata as pessoas feridas: com delicadeza, paciência e honra. "Ele não partirá a cana dobrada nem apagará o pavio que mal arde" ([Mateus 12:20](owb:MAT.12.20)). "O SENHOR fica perto dos que têm o coração partido" ([Salmo 34:18](owb:PSA.34.18)).
 
 ## Encontrando uma igreja segura
 

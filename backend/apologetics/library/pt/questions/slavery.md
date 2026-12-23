@@ -3,7 +3,7 @@ title: A Bíblia apoia a escravidão?
 summary: A Bíblia regulou uma forma de servidão que já existia, condenou o sequestro e o tráfico de escravos e plantou verdades que os cristãos depois usaram para acabar com a escravidão: todos trazem a imagem de Deus e são um em Cristo. Ela nunca aprova a escravidão racial moderna.
 category: bible
 order: 120
-passages: GEN.1.27, EXO.21.16, 1TI.1.10, GAL.3.28, PHM.1.15-16, EPH.6.9, DEU.23.16-17, 1CO.7.21
+passages: GEN.1.27, EXO.21.16, 1TI.1.10, GAL.3.28, PHM.1.15-16, EPH.6.9, DEU.23.15-16, 1CO.7.21
 related: old-testament-laws, old-testament-violence, christian-hypocrites, women
 ---
 Essa é uma pergunta dolorosa, porque os cristãos às vezes usaram a Bíblia para defender a escravidão. Mas uma leitura cuidadosa mostra outra coisa.
@@ -20,7 +20,7 @@ Nenhuma resposta honesta pode ignorar o fato de que alguns cristãos defenderam 
 
 ## A escravidão no mundo antigo
 
-A escravidão existia em quase toda sociedade antiga. Em Israel, a forma mais comum era a servidão por dívida: uma pessoa que não conseguia pagar uma dívida trabalhava para o credor por um tempo limitado. A Lei de Moisés regulava isso de formas incomumente humanas para a época. Os servos hebreus deviam ser libertados no sétimo ano e despedidos com provisões. Um escravo fugido não devia ser devolvido ao seu senhor ([Deuteronômio 23:15-16](owb:DEU.23.16-17)). Ferir um escravo levava à sua libertação.
+A escravidão existia em quase toda sociedade antiga. Em Israel, a forma mais comum era a servidão por dívida: uma pessoa que não conseguia pagar uma dívida trabalhava para o credor por um tempo limitado. A Lei de Moisés regulava isso de formas incomumente humanas para a época. Os servos hebreus deviam ser libertados no sétimo ano e despedidos com provisões. Um escravo fugido não devia ser devolvido ao seu senhor ([Deuteronômio 23:15-16](owb:DEU.23.15-16)). Ferir um escravo levava à sua libertação.
 
 Essas leis não criavam o ideal; limitavam o dano num mundo caído, assim como Jesus disse que as leis sobre o divórcio eram uma concessão "por causa da dureza do coração" ([Mateus 19:8](owb:MAT.19.8)). Não são um projeto para todos os tempos.
 

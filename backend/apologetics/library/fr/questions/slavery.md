@@ -3,7 +3,7 @@ title: La Bible approuve-t-elle l’esclavage ?
 summary: La Bible a encadré une forme de servitude qui existait déjà, a condamné l’enlèvement et la traite, et a semé des vérités (tous portent l’image de Dieu, tous sont un en Christ) dont les chrétiens se sont servis pour abolir l’esclavage. Elle n’approuve jamais l’esclavage racial moderne.
 category: bible
 order: 120
-passages: GEN.1.27, EXO.21.16, 1TI.1.10, GAL.3.28, PHM.1.15-16, EPH.6.9, DEU.23.16-17, 1CO.7.21
+passages: GEN.1.27, EXO.21.16, 1TI.1.10, GAL.3.28, PHM.1.15-16, EPH.6.9, DEU.23.15-16, 1CO.7.21
 related: old-testament-laws, old-testament-violence, christian-hypocrites, women
 ---
 C’est une question douloureuse, car des chrétiens se sont parfois servis de la Bible pour défendre l’esclavage. Mais une lecture attentive montre autre chose.
@@ -20,7 +20,7 @@ Aucune réponse honnête ne peut ignorer que des chrétiens ont défendu l’esc
 
 ## L’esclavage dans le monde antique
 
-L’esclavage existait dans presque toutes les sociétés antiques. En Israël, sa forme la plus courante était la servitude pour dettes : une personne qui ne pouvait pas rembourser travaillait pour son créancier pendant un temps limité. La loi de Moïse l’encadrait d’une manière particulièrement humaine pour l’époque. Les serviteurs hébreux devaient être libérés la septième année et renvoyés avec des provisions. Un esclave fugitif ne devait pas être rendu à son maître ([Deutéronome 23.16-17](owb:DEU.23.16-17)). Blesser un esclave lui valait sa liberté.
+L’esclavage existait dans presque toutes les sociétés antiques. En Israël, sa forme la plus courante était la servitude pour dettes : une personne qui ne pouvait pas rembourser travaillait pour son créancier pendant un temps limité. La loi de Moïse l’encadrait d’une manière particulièrement humaine pour l’époque. Les serviteurs hébreux devaient être libérés la septième année et renvoyés avec des provisions. Un esclave fugitif ne devait pas être rendu à son maître ([Deutéronome 23.15-16](owb:DEU.23.15-16)). Blesser un esclave lui valait sa liberté.
 
 Ces lois ne créaient pas l’idéal ; elles limitaient le mal dans un monde déchu, de même que Jésus a dit que les lois sur le divorce étaient une concession à la dureté des cœurs ([Matthieu 19.8](owb:MAT.19.8)). Elles ne sont pas un modèle pour tous les temps.
 

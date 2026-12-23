@@ -3,7 +3,7 @@ title: Et s’il y avait de la vie sur d’autres planètes ?
 summary: La Bible ne dit pas si Dieu a créé la vie ailleurs. S’il l’a fait, cela montrerait sa créativité, et ne le réfuterait pas. Les chrétiens débattent de la question depuis des siècles, sans crainte.
 category: science
 order: 110
-passages: PSA.8.4-5, PSA.19.2, COL.1.16-17, COL.1.20
+passages: PSA.8.3-4, PSA.19.1, COL.1.16-17, COL.1.20
 related: fine-tuning, science-and-faith, can-science-explain-everything
 ---
 Certains pensent que la découverte d’une vie extraterrestre porterait un coup au christianisme. Est-ce le cas ?
@@ -13,7 +13,7 @@ Certains pensent que la découverte d’une vie extraterrestre porterait un coup
 - **La dignité humaine ne dépend pas du fait d’être seuls.** Notre valeur vient de ce que nous sommes faits à l’image de Dieu et aimés de lui, pas de ce que nous serions les seules créatures de l’univers.
 - **Pour l’instant, il n’y a aucune preuve de vie extraterrestre,** et les conditions nécessaires à la vie semblent rares. Mais les chrétiens n’ont pas à craindre ce que nous pourrions trouver.
 
-Comme le disait le psalmiste en contemplant les étoiles : « que sont les humains, pour que tu penses à eux ? » ([Psaume 8.5](owb:PSA.8.4-5)). La réponse, c’est que Dieu pense à eux.
+Comme le disait le psalmiste en contemplant les étoiles : « que sont les humains, pour que tu penses à eux ? » ([Psaume 8.4](owb:PSA.8.3-4)). La réponse, c’est que Dieu pense à eux.
 
 <!-- essay -->
 
@@ -29,7 +29,7 @@ La Bible garde le silence. Elle se concentre sur la relation de Dieu avec l’hu
 
 ## Cela nous diminuerait-il ?
 
-Certains craignent que si nous ne sommes pas seuls, nous ne soyons plus spéciaux. Mais la Bible n’a jamais fondé la dignité humaine sur notre taille ou sur notre singularité dans le cosmos. Même dans un univers ancien aux étoiles innombrables, le psalmiste s’émerveillait que Dieu prenne soin de nous : « Quand je regarde tes cieux, que tes doigts ont faits, la lune et les étoiles que tu as fixées à leur place, que sont les humains, pour que tu penses à eux, de simples mortels, pour que tu prennes soin d’eux ? » ([Psaume 8.4-5](owb:PSA.8.4-5)). Notre valeur vient de l’amour de Dieu, qui ne se divise pas quand il est partagé.
+Certains craignent que si nous ne sommes pas seuls, nous ne soyons plus spéciaux. Mais la Bible n’a jamais fondé la dignité humaine sur notre taille ou sur notre singularité dans le cosmos. Même dans un univers ancien aux étoiles innombrables, le psalmiste s’émerveillait que Dieu prenne soin de nous : « Quand je regarde tes cieux, que tes doigts ont faits, la lune et les étoiles que tu as fixées à leur place, que sont les humains, pour que tu penses à eux, de simples mortels, pour que tu prennes soin d’eux ? » ([Psaume 8.3-4](owb:PSA.8.3-4)). Notre valeur vient de l’amour de Dieu, qui ne se divise pas quand il est partagé.
 
 ## Des questions difficiles
 
@@ -37,4 +37,4 @@ Certains chrétiens se demandent : d’autres créatures seraient-elles déchues
 
 ## Les données actuelles
 
-Pour l’instant, il n’y a aucune preuve de vie au-delà de la Terre. Plus nous découvrons les conditions nécessaires à une vie complexe, plus elles paraissent rares (voir [L’univers est-il réglé avec précision pour la vie ?](/questions/fine-tuning/)). Quoi que l’avenir nous réserve, les cieux continueront de redire « combien Dieu est glorieux » ([Psaume 19.2](owb:PSA.19.2)).
+Pour l’instant, il n’y a aucune preuve de vie au-delà de la Terre. Plus nous découvrons les conditions nécessaires à une vie complexe, plus elles paraissent rares (voir [L’univers est-il réglé avec précision pour la vie ?](/questions/fine-tuning/)). Quoi que l’avenir nous réserve, les cieux continueront de redire « combien Dieu est glorieux » ([Psaume 19.1](owb:PSA.19.1)).

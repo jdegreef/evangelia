@@ -3,7 +3,7 @@ title: Comment faire confiance à Dieu quand je suis anxieux ?
 summary: Jésus comprend nos inquiétudes et nous invite à les lui confier. Notre Père sait ce dont nous avons besoin. Faire confiance à Dieu, ce n’est pas ne jamais être anxieux, mais lui apporter chaque souci, un jour à la fois. L’aide pratique et médicale peut en faire partie.
 category: suffering
 order: 150
-passages: MAT.6.25-27, MAT.6.34, PHP.4.6-7, 1PE.5.7, PSA.62.9, JHN.16.33
+passages: MAT.6.25-27, MAT.6.34, PHP.4.6-7, 1PE.5.7, PSA.62.8, JHN.16.33
 related: depression, why-pray, where-is-god-in-suffering, doubt
 ---
 L’argent, la santé, la famille, l’avenir : l’anxiété est l’une des difficultés les plus répandues de notre époque. Qu’en dit la foi ?
@@ -26,7 +26,7 @@ Jésus ne dit pas que nos besoins n’ont pas d’importance. Il dit que nous av
 
 ## Apportez-le-lui
 
-Pierre a écrit : « Jetez sur lui tous vos soucis, car vous comptez pour lui » ([1 Pierre 5.7](owb:1PE.5.7)). L’image est celle d’un lourd fardeau qu’on jette sur quelqu’un de plus fort. Les Psaumes disent la même chose : « Peuple, compte sur lui en toute saison ; videz votre cœur devant lui. Dieu est notre abri » ([Psaume 62.9](owb:PSA.62.9)).
+Pierre a écrit : « Jetez sur lui tous vos soucis, car vous comptez pour lui » ([1 Pierre 5.7](owb:1PE.5.7)). L’image est celle d’un lourd fardeau qu’on jette sur quelqu’un de plus fort. Les Psaumes disent la même chose : « Peuple, compte sur lui en toute saison ; videz votre cœur devant lui. Dieu est notre abri » ([Psaume 62.8](owb:PSA.62.8)).
 
 Paul donne une démarche pratique : « Ne vous faites de souci pour rien. Au contraire, en toute circonstance, présentez vos demandes à Dieu par la prière et la supplication, avec reconnaissance. Et la paix de Dieu, qui dépasse tout ce que nous pouvons comprendre, montera la garde autour de vos cœurs et de vos pensées en Christ Jésus » ([Philippiens 4.6-7](owb:PHP.4.6-7)). Nommez le souci précis. Demandez à Dieu son aide. Remerciez-le pour ce qu’il a déjà fait. Puis laissez sa paix monter la garde.
 

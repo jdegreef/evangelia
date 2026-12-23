@@ -3,7 +3,7 @@ title: ¿No está la Biblia abierta a cualquier interpretación?
 summary: Algunos pasajes son difíciles, y los cristianos difieren en algunos detalles. Pero el mensaje principal de la Biblia es claro, y se puede leer de forma responsable, como cualquier texto. Sus enseñanzas centrales las han sostenido cristianos de todo lugar durante dos mil años.
 category: bible
 order: 150
-passages: 2PE.3.15-16, DEU.29.28, ACT.17.11, EPH.4.4-6
+passages: 2PE.3.15-16, DEU.29.29, ACT.17.11, EPH.4.4-6
 related: how-to-read-the-bible, denominations, bible-contradictions, bible-translations
 ---
 «Esa es solo tu interpretación». Es una respuesta común cuando los cristianos citan la Biblia. ¿Es justa?
@@ -11,7 +11,7 @@ related: how-to-read-the-bible, denominations, bible-contradictions, bible-trans
 - **Todo texto hay que interpretarlo,** desde una noticia hasta un contrato. Eso no significa que todas las interpretaciones valgan lo mismo. Podemos preguntar qué quiso decir el autor, en su contexto.
 - **La Biblia reconoce que algunas partes son difíciles.** Pedro dice que en las cartas de Pablo hay «cosas... difíciles de comprender», que algunos «deforman» ([2 Pedro 3:16](owb:2PE.3.15-16)). Se puede torcer precisamente porque hay un sentido verdadero que torcer.
 - **El mensaje principal es claro.** Dios nos hizo, nos hemos apartado de Él, Jesús murió y resucitó para salvarnos, y se nos llama a confiar en Él y seguirle. Cristianos de toda tradición y de todos los siglos han coincidido en este centro.
-- **Algunas cosas no se han revelado.** «Lo oculto pertenece al SEÑOR nuestro Dios, pero lo revelado nos pertenece a nosotros» ([Deuteronomio 29:29](owb:DEU.29.28)). La humildad ante lo que no está claro nos ayuda a aferrarnos a lo que sí lo está.
+- **Algunas cosas no se han revelado.** «Lo oculto pertenece al SEÑOR nuestro Dios, pero lo revelado nos pertenece a nosotros» ([Deuteronomio 29:29](owb:DEU.29.29)). La humildad ante lo que no está claro nos ayuda a aferrarnos a lo que sí lo está.
 
 <!-- essay -->
 
@@ -35,7 +35,7 @@ Los cristianos sí difieren en algunas cosas: cómo bautizar, cómo debe goberna
 
 ## Lo claro y lo oscuro
 
-No todos los versículos son igual de claros, ni todas las preguntas tienen respuesta. «Lo oculto pertenece al SEÑOR nuestro Dios, pero lo revelado nos pertenece a nosotros y a nuestros hijos para siempre» ([Deuteronomio 29:29](owb:DEU.29.28)). Un lector sabio se aferra con firmeza a lo claro y con humildad a lo que no lo es.
+No todos los versículos son igual de claros, ni todas las preguntas tienen respuesta. «Lo oculto pertenece al SEÑOR nuestro Dios, pero lo revelado nos pertenece a nosotros y a nuestros hijos para siempre» ([Deuteronomio 29:29](owb:DEU.29.29)). Un lector sabio se aferra con firmeza a lo claro y con humildad a lo que no lo es.
 
 ## El verdadero problema
 

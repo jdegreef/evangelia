@@ -3,12 +3,12 @@ title: Mungu yuko wapi ninapoteseka?
 summary: Mungu hayuko mbali na maumivu yako. Yesu alilia, aliteseka na akafa, na anaahidi kuwa pamoja na watu wake katika kila jaribu. Huenda asieleze kila sababu, lakini hakuachi peke yako.
 category: suffering
 order: 70
-passages: PSA.34.19, JHN.11.35, ISA.43.2, PSA.23.4, HEB.13.5
+passages: PSA.34.18, JHN.11.35, ISA.43.2, PSA.23.4, HEB.13.5
 related: problem-of-evil, unanswered-prayer, grief, good-from-suffering
 ---
 Tunapoumia, hoja zinaweza kuonekana baridi. Biblia inafanya zaidi ya kutoa hoja; inamtoa Mungu anayekuja karibu.
 
-- **Yuko karibu na waliovunjika moyo.** "BWANA hukaa karibu na wale ambao mioyo yao imevunjika, na huwaokoa wale ambao roho zao zimepondeka" ([Zaburi 34:18](owb:PSA.34.19)).
+- **Yuko karibu na waliovunjika moyo.** "BWANA hukaa karibu na wale ambao mioyo yao imevunjika, na huwaokoa wale ambao roho zao zimepondeka" ([Zaburi 34:18](owb:PSA.34.18)).
 - **Anayajua mateso kutoka ndani.** Kwenye kaburi la rafiki yake, "Yesu alilia" ([Yohana 11:35](owb:JHN.11.35)). Msalabani alivumilia maumivu, usaliti na kuachwa.
 - **Anapita ndani yake pamoja nawe.** "Unapopita katika maji, nitakuwa kando yako" ([Isaya 43:2](owb:ISA.43.2)). Hakiondoi bonde kila mara, lakini anatembea ndani yake pamoja nasi ([Zaburi 23:4](owb:PSA.23.4)).
 - **Hataondoka kamwe.** "Sitakuachilia kamwe hata kidogo, na kamwe, kamwe sitakutelekeza" ([Waebrania 13:5](owb:HEB.13.5)).
@@ -37,6 +37,6 @@ Mungu haahidi kwamba watu wake watakwepa kila jaribu. Anaahidi kuwa pamoja nao n
 
 ## Mungu atakayeyakomesha
 
-Mateso si neno la mwisho. Yesu aliyefufuka ni ahadi kwamba siku moja Mungu atafuta kila chozi. Mpaka wakati huo, "BWANA hukaa karibu na wale ambao mioyo yao imevunjika" ([Zaburi 34:18](owb:PSA.34.19)).
+Mateso si neno la mwisho. Yesu aliyefufuka ni ahadi kwamba siku moja Mungu atafuta kila chozi. Mpaka wakati huo, "BWANA hukaa karibu na wale ambao mioyo yao imevunjika" ([Zaburi 34:18](owb:PSA.34.18)).
 
 Ikiwa uko katika maumivu, fikiria kuzungumza na mchungaji, rafiki Mkristo unayemwamini, au mshauri. Huhitaji kuubeba peke yako. (Kwa swali kubwa zaidi, tazama [Ikiwa Mungu ni mwema, kwa nini kuna uovu na mateso?](/questions/problem-of-evil/).)

@@ -3,7 +3,7 @@ title: Does the Bible support slavery?
 summary: The Bible regulated a form of servitude that already existed, condemned kidnapping and slave trading, and planted truths, that all people bear God's image and are one in Christ, that Christians later used to end slavery. It never endorses the race-based chattel slavery of modern times.
 category: bible
 order: 120
-passages: GEN.1.27, EXO.21.16, 1TI.1.10, GAL.3.28, PHM.1.15-16, EPH.6.9, DEU.23.16-17, 1CO.7.21
+passages: GEN.1.27, EXO.21.16, 1TI.1.10, GAL.3.28, PHM.1.15-16, EPH.6.9, DEU.23.15-16, 1CO.7.21
 related: old-testament-laws, old-testament-violence, christian-hypocrites, women
 ---
 This is a painful question, because Christians have sometimes used the Bible to defend slavery. But a careful reading shows something different.
@@ -20,7 +20,7 @@ No honest answer can ignore the fact that some Christians defended slavery from 
 
 ## Slavery in the ancient world
 
-Slavery existed in nearly every ancient society. In Israel, the most common form was debt servitude: a person who could not pay a debt worked for a creditor for a limited time. The law of Moses regulated this in ways that were unusually humane for the time. Hebrew servants were to be released in the seventh year and sent away with provisions. A runaway slave was not to be handed back to his master ([Deuteronomy 23:15-16](owb:DEU.23.16-17)). Injuring a slave led to their freedom.
+Slavery existed in nearly every ancient society. In Israel, the most common form was debt servitude: a person who could not pay a debt worked for a creditor for a limited time. The law of Moses regulated this in ways that were unusually humane for the time. Hebrew servants were to be released in the seventh year and sent away with provisions. A runaway slave was not to be handed back to his master ([Deuteronomy 23:15-16](owb:DEU.23.15-16)). Injuring a slave led to their freedom.
 
 These laws did not create the ideal; they limited harm in a fallen world, much as Jesus said the divorce laws were a concession to hard hearts ([Matthew 19:8](owb:MAT.19.8)). They are not a blueprint for all time.
 

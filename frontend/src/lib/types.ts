@@ -15,6 +15,8 @@ export interface Entry extends EntrySummary {
   passages: string[];
   ochorus_links: string[];
   topics: string[];
+  /** The topics by name in the piece's language (articles and guides only). */
+  topic_links?: { slug: string; name: string }[];
   languages: string[];
   /** The person who checked it, shown to readers once someone has (articles and guides). */
   reviewed_by?: string;

@@ -3,7 +3,7 @@ title: Je, Biblia inaunga mkono utumwa?
 summary: Biblia iliweka kanuni kwa aina ya utumishi uliokuwepo tayari, ililaani utekaji nyara na biashara ya watumwa, na ilipanda kweli (kila mtu ana sura ya Mungu, na wote ni mmoja katika Kristo) ambazo Wakristo walizitumia baadaye kukomesha utumwa. Haiungi mkono utumwa wa kisasa wa kumiliki watu kwa rangi.
 category: bible
 order: 120
-passages: GEN.1.27, EXO.21.16, 1TI.1.10, GAL.3.28, PHM.1.15-16, EPH.6.9, DEU.23.16-17, 1CO.7.21
+passages: GEN.1.27, EXO.21.16, 1TI.1.10, GAL.3.28, PHM.1.15-16, EPH.6.9, DEU.23.15-16, 1CO.7.21
 related: old-testament-laws, old-testament-violence, christian-hypocrites, women
 ---
 Hili ni swali lenye uchungu, kwa sababu Wakristo wakati mwingine wametumia Biblia kutetea utumwa. Lakini usomaji makini unaonyesha jambo tofauti.
@@ -20,7 +20,7 @@ Hakuna jibu la kweli linaloweza kupuuza ukweli kwamba baadhi ya Wakristo walitet
 
 ## Utumwa katika ulimwengu wa kale
 
-Utumwa ulikuwepo karibu katika kila jamii ya kale. Katika Israeli, aina iliyozoeleka zaidi ilikuwa utumishi wa deni: mtu asiyeweza kulipa deni alimfanyia kazi mdai wake kwa muda maalum. Sheria ya Musa iliweka kanuni kwa jambo hili kwa njia zilizokuwa na utu usio wa kawaida kwa wakati huo. Watumishi Waebrania walipaswa kuachiliwa katika mwaka wa saba na kupewa mahitaji walipoondoka. Mtumwa aliyetoroka hakupaswa kurudishwa kwa bwana wake ([Kumbukumbu la Torati 23:15-16](owb:DEU.23.16-17)). Kumjeruhi mtumwa kulimpatia uhuru.
+Utumwa ulikuwepo karibu katika kila jamii ya kale. Katika Israeli, aina iliyozoeleka zaidi ilikuwa utumishi wa deni: mtu asiyeweza kulipa deni alimfanyia kazi mdai wake kwa muda maalum. Sheria ya Musa iliweka kanuni kwa jambo hili kwa njia zilizokuwa na utu usio wa kawaida kwa wakati huo. Watumishi Waebrania walipaswa kuachiliwa katika mwaka wa saba na kupewa mahitaji walipoondoka. Mtumwa aliyetoroka hakupaswa kurudishwa kwa bwana wake ([Kumbukumbu la Torati 23:15-16](owb:DEU.23.15-16)). Kumjeruhi mtumwa kulimpatia uhuru.
 
 Sheria hizi hazikuunda hali bora; zilipunguza madhara katika ulimwengu ulioanguka, kama vile Yesu alivyosema kwamba sheria za talaka zilikuwa ruhusa kwa sababu ya mioyo migumu ([Mathayo 19:8](owb:MAT.19.8)). Si ramani ya nyakati zote.
 

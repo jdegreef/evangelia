@@ -3,7 +3,7 @@ title: Hindi ba't ang paniniwala sa Diyos ay parang paniniwala sa mga diwata?
 summary: Ang mga diwata ay magiging isa pang bagay sa loob ng sansinukob, at walang ebidensya para sa kanila. Ang Diyos ang paliwanag kung bakit may sansinukob sa simula pa lang, at nakasalalay ang Kristiyanismo sa mga pampublikong pangyayari sa kasaysayan.
 category: god
 order: 110
-passages: GEN.1.1, ROM.1.20, PSA.19.2, 1CO.15.6, ACT.26.26
+passages: GEN.1.1, ROM.1.20, PSA.19.1, 1CO.15.6, ACT.26.26
 related: does-god-exist, what-caused-the-universe, is-faith-blind, did-jesus-rise
 ---
 Sinasabi ng ilang nag-aalinlangan: "Hindi ka naniniwala kay Zeus, kay Thor o sa Flying Spaghetti Monster. Nilampasan ko lang ng isa pang diyos." Pero ang Diyos ay hindi ganoong uri ng bagay.
@@ -26,7 +26,7 @@ Ang Diyos ng Bibliya ay hindi ang pinakamalaking bagay sa sansinukob. Siya ang d
 
 ## Mga dahilan, hindi mga hiling
 
-Wala tayong dahilan para isiping may mga diwata, at may mabubuting dahilan para isiping wala: walang bakas, at hindi sila kailangan sa anumang paliwanag. Iba ang Diyos. Libu-libong taon nang naghahain ang mga taong mapag-isip ng seryosong mga dahilan para maniwala sa Kaniya: may pasimula ang sansinukob at kailangan nito ng sanhi ([Ano ang pinagmulan ng sansinukob?](/questions/what-caused-the-universe/)); maselang balanse ang mga pisikal na constant nito para sa buhay; tila nangangailangan ng isang moral na tagapagbigay-batas ang mga obhetibong pagpapahalagang moral; at kayang unawain ng isip ng tao ang isang makatwirang sansinukob. "Paulit-ulit na sinasabi ng kalangitan kung gaano kaluwalhati ang Diyos" ([Awit 19:1](owb:PSA.19.2)). Maaaring higit o kulang ang pagkakumbinsi mo sa mga argumentong ito, pero mga argumento ang mga ito, at nakumbinsi ng mga ito ang marami sa pinakadakilang pilosopo at siyentipiko sa kasaysayan. Wala pang nangatwiran nang ganoon para sa tooth fairy.
+Wala tayong dahilan para isiping may mga diwata, at may mabubuting dahilan para isiping wala: walang bakas, at hindi sila kailangan sa anumang paliwanag. Iba ang Diyos. Libu-libong taon nang naghahain ang mga taong mapag-isip ng seryosong mga dahilan para maniwala sa Kaniya: may pasimula ang sansinukob at kailangan nito ng sanhi ([Ano ang pinagmulan ng sansinukob?](/questions/what-caused-the-universe/)); maselang balanse ang mga pisikal na constant nito para sa buhay; tila nangangailangan ng isang moral na tagapagbigay-batas ang mga obhetibong pagpapahalagang moral; at kayang unawain ng isip ng tao ang isang makatwirang sansinukob. "Paulit-ulit na sinasabi ng kalangitan kung gaano kaluwalhati ang Diyos" ([Awit 19:1](owb:PSA.19.1)). Maaaring higit o kulang ang pagkakumbinsi mo sa mga argumentong ito, pero mga argumento ang mga ito, at nakumbinsi ng mga ito ang marami sa pinakadakilang pilosopo at siyentipiko sa kasaysayan. Wala pang nangatwiran nang ganoon para sa tooth fairy.
 
 ## Isang pananampalatayang nakatali sa kasaysayan
 

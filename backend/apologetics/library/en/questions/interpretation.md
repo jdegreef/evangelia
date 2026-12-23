@@ -3,7 +3,7 @@ title: Isn't the Bible just open to interpretation?
 summary: Some passages are hard, and Christians disagree on some details. But the Bible's main message is clear, and it can be read responsibly, as any text can. Its central teachings have been held by Christians everywhere for two thousand years.
 category: bible
 order: 150
-passages: 2PE.3.15-16, DEU.29.28, ACT.17.11, EPH.4.4-6
+passages: 2PE.3.15-16, DEU.29.29, ACT.17.11, EPH.4.4-6
 related: how-to-read-the-bible, denominations, bible-contradictions, bible-translations
 ---
 "That's just your interpretation." It is a common reply when Christians quote the Bible. Is it fair?
@@ -11,7 +11,7 @@ related: how-to-read-the-bible, denominations, bible-contradictions, bible-trans
 - **Every text needs interpreting,** from a news article to a contract. That does not mean every interpretation is equally good. We can ask what the author meant, in context.
 - **The Bible admits some parts are hard.** Peter says Paul's letters contain "things... hard to grasp", which some "bend... out of shape" ([2 Peter 3:16](owb:2PE.3.15-16)). Twisting is possible precisely because there is a true meaning to twist.
 - **The main message is clear.** God made us, we have turned from him, Jesus died and rose to save us, and we are called to trust and follow him. Christians of every tradition and century have agreed on this core.
-- **Some things are not revealed.** "The hidden things belong to the LORD our God, but what has been revealed belongs to us" ([Deuteronomy 29:29](owb:DEU.29.28)). Humility about the unclear helps us hold firmly to the clear.
+- **Some things are not revealed.** "The hidden things belong to the LORD our God, but what has been revealed belongs to us" ([Deuteronomy 29:29](owb:DEU.29.29)). Humility about the unclear helps us hold firmly to the clear.
 
 <!-- essay -->
 
@@ -35,7 +35,7 @@ Christians do disagree about some things: how to baptize, how the church should 
 
 ## Clear and unclear
 
-Not every verse is equally clear, and not every question is answered. "The hidden things belong to the LORD our God, but what has been revealed belongs to us and to our children for all time" ([Deuteronomy 29:29](owb:DEU.29.28)). A wise reader holds firmly to what is clear and humbly to what is not.
+Not every verse is equally clear, and not every question is answered. "The hidden things belong to the LORD our God, but what has been revealed belongs to us and to our children for all time" ([Deuteronomy 29:29](owb:DEU.29.29)). A wise reader holds firmly to what is clear and humbly to what is not.
 
 ## The real issue
 

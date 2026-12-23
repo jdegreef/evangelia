@@ -3,14 +3,14 @@ title: Paano kung may mga pag-aalinlangan ako?
 summary: Ang pagdududa ay hindi kabaligtaran ng pananampalataya. Maraming tapat na tao sa Bibliya ang nagduda. Dalhin mo nang tapat sa Diyos ang iyong mga tanong at hanapin ang mga sagot.
 category: life
 order: 40
-passages: MRK.9.24, JHN.20.24-29, PSA.42.6, JUD.1.22
+passages: MRK.9.24, JHN.20.24-29, PSA.42.5, JUD.1.22
 related: is-faith-blind, unanswered-prayer, did-jesus-rise
 ---
 Bahagi ng buhay ng maraming mananampalataya ang pagdududa, at hindi kasalanan ang magtanong ng mahihirap na tanong.
 
 - **Puno ng mga nagduda ang Bibliya.** Sumigaw kay Jesus ang isang ama, "Sumasampalataya po ako! Tulungan Mo ako sa aking kawalan ng pananampalataya!" ([Marcos 9:24](owb:MRK.9.24)). Tinulungan siya ni Jesus.
 - **Mapagpasensiya si Jesus kay Tomas.** Ayaw maniwala ni Tomas sa muling pagkabuhay nang walang ebidensiya. Nagpakita si Jesus at inanyayahan siyang tumingin at humawak ([Juan 20:27](owb:JHN.20.27)).
-- **Ipinakikita ng Mga Awit kung paano magduda nang tama.** "Bakit ka nakayuko nang ganiyan kababa, kaluluwa ko?... Umasa ka sa Diyos" ([Awit 42:5](owb:PSA.42.6)). Ang tapat na mga tanong ay dinadala *sa* Diyos, hindi palayo sa Kaniya.
+- **Ipinakikita ng Mga Awit kung paano magduda nang tama.** "Bakit ka nakayuko nang ganiyan kababa, kaluluwa ko?... Umasa ka sa Diyos" ([Awit 42:5](owb:PSA.42.5)). Ang tapat na mga tanong ay dinadala *sa* Diyos, hindi palayo sa Kaniya.
 - **Sinasabihan ang mga Kristiyano na maging mahinahon sa mga nagdududa:** "Kaawaan ninyo ang ilan na nag-aalinlangan" ([Judas 1:22](owb:JUD.1.22)).
 
 Pangalanan mo nang malinaw ang iyong pagdududa. Maghanap ng mabubuting sagot; panimula ang site na ito. Makipag-usap sa isang mature na Kristiyanong pinagkakatiwalaan mo. Patuloy kang manalangin, kahit ang panalangin mo lang ay, "Diyos ko, kung naroon Ka, ipakita Mo sa akin." Ang pananampalataya ay hindi katiyakan tungkol sa lahat ng bagay. Ito ay pagtitiwala sa Kaniya na mapagkakatiwalaan.
@@ -39,7 +39,7 @@ Makatutulong na malaman kung anong uri ng pagdududa ang mayroon ka.
 
 ## Pagdududa nang tama
 
-Kinakausap ng mang-aawit ang kaniyang sarili sa gitna ng pagdududa: "Bakit ka nakayuko nang ganiyan kababa, kaluluwa ko? Bakit ganito ang ligalig sa loob ko? Umasa ka sa Diyos" ([Awit 42:5](owb:PSA.42.6)). Dinadala niya ang kaniyang pagdududa sa Diyos, hindi palayo sa Kaniya. Ilang praktikal na hakbang:
+Kinakausap ng mang-aawit ang kaniyang sarili sa gitna ng pagdududa: "Bakit ka nakayuko nang ganiyan kababa, kaluluwa ko? Bakit ganito ang ligalig sa loob ko? Umasa ka sa Diyos" ([Awit 42:5](owb:PSA.42.5)). Dinadala niya ang kaniyang pagdududa sa Diyos, hindi palayo sa Kaniya. Ilang praktikal na hakbang:
 
 1. Pangalanan nang malinaw ang pagdududa. Mas mahirap harapin ang malalabong takot kaysa sa tiyak na mga tanong.
 2. Maghanap ng mga sagot, mula sa mga taong sineseryoso ang tanong.

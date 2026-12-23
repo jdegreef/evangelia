@@ -3,7 +3,7 @@ title: Por que Deus permite desastres naturais?
 summary: Terremotos e tempestades não são castigos dirigidos às vítimas. A Bíblia diz que a própria criação está quebrada e "geme", esperando ser libertada. Os mesmos processos que às vezes destroem também tornam a vida possível, e Deus promete renovar o mundo.
 category: suffering
 order: 60
-passages: ROM.8.20-22, LUK.13.4-5, PSA.46.2-4, REV.21.4
+passages: ROM.8.20-22, LUK.13.4-5, PSA.46.1-3, REV.21.4
 related: problem-of-evil, is-suffering-punishment, where-is-god-in-suffering, animal-suffering
 ---
 O mal praticado pelas pessoas pode ser explicado, pelo menos em parte, pela liberdade humana. Mas e os tsunamis, os terremotos e o câncer?
@@ -13,7 +13,7 @@ O mal praticado pelas pessoas pode ser explicado, pelo menos em parte, pela libe
 - **As mesmas forças sustentam a vida.** As placas tectônicas, que causam terremotos, reciclam nutrientes e mantêm o nosso planeta habitável. Um mundo com leis estáveis e regulares pode ser perigoso, além de bom.
 - **Deus vai fazer novas todas as coisas.** Um dia "não haverá mais morte, nem luto, nem choro, nem dor" ([Apocalipse 21:4](owb:REV.21.4)).
 
-Enquanto isso, "Deus é abrigo e força para nós... mesmo que a terra seja revirada" ([Salmo 46:1-2](owb:PSA.46.2-4)).
+Enquanto isso, "Deus é abrigo e força para nós... mesmo que a terra seja revirada" ([Salmo 46:1-2](owb:PSA.46.1-3)).
 
 <!-- essay -->
 
@@ -35,4 +35,4 @@ Alguns pensadores observam que um mundo em que criaturas livres podem agir de fo
 
 A Bíblia não nos dá uma explicação completa para cada desastre. Ela nos dá outra coisa. Mostra Deus entrando num mundo quebrado em Jesus, sofrendo conosco e por nós. Promete que o mundo será renovado, sem mais morte nem lágrimas ([Apocalipse 21:4](owb:REV.21.4)). E chama o povo de Deus a responder aos desastres com compaixão e ajuda prática, como os cristãos têm feito ao longo da história.
 
-Até lá, podemos dizer com o salmista: "Deus é abrigo e força para nós, uma ajuda sempre à mão nos tempos de aflição. Assim, não vamos ter medo, mesmo que a terra seja revirada e as montanhas deslizem para o fundo do mar" ([Salmo 46:1-2](owb:PSA.46.2-4)). (Veja também [Se Deus é bom, por que existem o mal e o sofrimento?](/questions/problem-of-evil/))
+Até lá, podemos dizer com o salmista: "Deus é abrigo e força para nós, uma ajuda sempre à mão nos tempos de aflição. Assim, não vamos ter medo, mesmo que a terra seja revirada e as montanhas deslizem para o fundo do mar" ([Salmo 46:1-2](owb:PSA.46.1-3)). (Veja também [Se Deus é bom, por que existem o mal e o sofrimento?](/questions/problem-of-evil/))

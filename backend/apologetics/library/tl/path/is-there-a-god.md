@@ -2,7 +2,7 @@
 title: May Diyos ba?
 summary: Ang pag-iral ng sansinukob, ang pagiging angkop nito para sa buhay at ang kaalaman natin sa tama at mali ay pawang nagtuturo sa isang Lumikha.
 order: 2
-passages: ROM.1.20, PSA.19.2-5
+passages: ROM.1.20, PSA.19.1-4
 related: does-god-exist, who-made-god, science-and-faith, good-without-god
 ---
 Bago tayo magtanong tungkol kay Jesus, kailangan muna nating itanong kung may Diyos nga ba. Narito ang tatlong palatandaan na nakakukumbinsi para sa maraming tao. Wala sa mga ito ang patunay na pang-matematika, pero kung pagsasamahin, malakas ang ipinapakita nila.

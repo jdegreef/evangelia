@@ -2,7 +2,7 @@
 title: Unabii
 summary: Karne nyingi kabla ya Yesu, Maandiko ya Kiebrania yalizungumza juu ya mfalme ajaye na mtumishi atakayeteseka. Yesu aliyatimiza kwa njia ambazo hakuna mtu angeweza kuzipanga.
 order: 3
-passages: ISA.53.3-10, MIC.5.1, ZEC.9.9, LUK.24.27
+passages: ISA.53.3-10, MIC.5.2, ZEC.9.9, LUK.24.27
 related: did-jesus-claim-to-be-god, why-did-jesus-die, has-the-bible-changed
 ---
 Baada ya ufufuo wake, Yesu alitembea na wanafunzi wawili na, "akianza na Musa na kuendelea na manabii wote, aliwaeleza yaliyoandikwa juu yake katika kila sehemu ya Maandiko" ([Luka 24:27](owb:LUK.24.27)). Wakristo wa kwanza walisadiki kwamba Maandiko ya Kiebrania yalielekeza kwa Yesu. Hapa kuna baadhi ya vifungu walivyokuwa wakivifikiria.
@@ -17,7 +17,7 @@ Wafasiri Wayahudi mara nyingi wamemwelewa mtumishi kuwa taifa la Israeli, na ufa
 
 ## Mfalme kutoka Bethlehemu
 
-Mika, aliyeandika katika karne ya 8 KK, anasema mtawala wa Israeli atatoka Bethlehemu, "ambaye asili yake ni tangu zamani, tangu siku za kale" ([Mika 5:2](owb:MIC.5.1)). Yesu alizaliwa Bethlehemu, ingawa alikulia Nazareti.
+Mika, aliyeandika katika karne ya 8 KK, anasema mtawala wa Israeli atatoka Bethlehemu, "ambaye asili yake ni tangu zamani, tangu siku za kale" ([Mika 5:2](owb:MIC.5.2)). Yesu alizaliwa Bethlehemu, ingawa alikulia Nazareti.
 
 ## Mfalme mnyenyekevu
 
@@ -25,7 +25,7 @@ Zekaria anasema mfalme wa Yerusalemu atakuja akiwa "mnyenyekevu, naye amepanda p
 
 ## Kilio kutoka msalabani
 
-Zaburi 22 inaanza, "Mungu wangu, Mungu wangu, kwa nini umenitupa?" - maneno ambayo Yesu alilia msalabani. Zaburi inaendelea kueleza mtu anayedhihakiwa na watazamaji, ambaye mikono na miguu yake inashambuliwa, na ambaye nguo zake zinagawanywa kwa kura ([Zaburi 22:16-18](owb:PSA.22.17-19)), yote yakiwa yameandikwa karne nyingi kabla ya kusulubisha kuvumbuliwa. Inaishia kwa ushindi, mataifa yakimgeukia Mungu.
+Zaburi 22 inaanza, "Mungu wangu, Mungu wangu, kwa nini umenitupa?" - maneno ambayo Yesu alilia msalabani. Zaburi inaendelea kueleza mtu anayedhihakiwa na watazamaji, ambaye mikono na miguu yake inashambuliwa, na ambaye nguo zake zinagawanywa kwa kura ([Zaburi 22:16-18](owb:PSA.22.16-18)), yote yakiwa yameandikwa karne nyingi kabla ya kusulubisha kuvumbuliwa. Inaishia kwa ushindi, mataifa yakimgeukia Mungu.
 
 ## Aliyepakwa mafuta atakatiliwa mbali
 

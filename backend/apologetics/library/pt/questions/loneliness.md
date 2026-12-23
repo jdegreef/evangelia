@@ -3,7 +3,7 @@ title: O que Deus diz aos solitários?
 summary: Deus nos fez para os relacionamentos, e ele conhece a dor de estar só. O próprio Jesus foi abandonado pelos amigos. Deus promete nunca abandonar o seu povo, nos chama de amigos e coloca os solitários em famílias. A igreja deve ser essa família.
 category: suffering
 order: 160
-passages: GEN.2.18, PSA.25.16, PSA.68.7, HEB.13.5, JHN.15.15, 2TI.4.16-17
+passages: GEN.2.18, PSA.25.16, PSA.68.6, HEB.13.5, JHN.15.15, 2TI.4.16-17
 related: why-church, depression, grief, meaning-of-life
 ---
 A solidão está por toda parte hoje, até entre pessoas rodeadas de outras na internet. Que esperança a fé oferece?
@@ -12,7 +12,7 @@ A solidão está por toda parte hoje, até entre pessoas rodeadas de outras na i
 - **Você pode dizer isso a ele com sinceridade.** "Vira-Te para mim e mostra-me a Tua graça, pois estou sozinho e na miséria" ([Salmo 25:16](owb:PSA.25.16)).
 - **Ele nunca vai deixar você.** "De modo algum te soltarei, e nunca, jamais te abandonarei" ([Hebreus 13:5](owb:HEB.13.5)).
 - **Jesus chama você de amigo.** "Eu os chamei de amigos" ([João 15:15](owb:JHN.15.15)).
-- **Deus dá um lar aos solitários.** "Deus dá aos solitários um lar onde morar" ([Salmo 68:6](owb:PSA.68.7)), e a igreja deve ser essa família.
+- **Deus dá um lar aos solitários.** "Deus dá aos solitários um lar onde morar" ([Salmo 68:6](owb:PSA.68.6)), e a igreja deve ser essa família.
 
 <!-- essay -->
 
@@ -36,7 +36,7 @@ Jesus sabe o que é ser abandonado. E ele oferece amizade: "Já não chamo você
 
 ## Uma família para os solitários
 
-A resposta de Deus à solidão não é só ele mesmo, mas também o seu povo. "Deus dá aos solitários um lar onde morar" ([Salmo 68:6](owb:PSA.68.7)). A igreja deve ser uma família onde viúvas, solteiros, estrangeiros e excluídos encontram lugar (veja [Por que ir à igreja?](/questions/why-church/)). As igrejas nem sempre correspondem a isso, mas muitas correspondem.
+A resposta de Deus à solidão não é só ele mesmo, mas também o seu povo. "Deus dá aos solitários um lar onde morar" ([Salmo 68:6](owb:PSA.68.6)). A igreja deve ser uma família onde viúvas, solteiros, estrangeiros e excluídos encontram lugar (veja [Por que ir à igreja?](/questions/why-church/)). As igrejas nem sempre correspondem a isso, mas muitas correspondem.
 
 ## Pequenos passos
 

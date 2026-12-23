@@ -3,7 +3,7 @@ title: What if I've been hurt by the church?
 summary: Church hurt is real, and sometimes very serious. God is not on the side of those who abuse their power: Jesus reserved his strongest words for religious leaders who crushed people. Your pain matters to him. Healing takes time, and Jesus is not the same as those who hurt you in his name.
 category: suffering
 order: 170
-passages: MAT.23.4, EZK.34.4, MAT.18.6, 1PE.5.2-3, MAT.12.20, PSA.34.19
+passages: MAT.23.4, EZK.34.4, MAT.18.6, 1PE.5.2-3, MAT.12.20, PSA.34.18
 related: christian-hypocrites, why-church, forgiveness, shame
 ---
 Some people's deepest wounds came from a church: harsh judgment, manipulation, betrayal, or even abuse. Can they still trust God?
@@ -34,7 +34,7 @@ If you were abused, what happened was wrong and not your fault. Abuse is a crime
 
 ## Jesus is not the same as those who hurt you
 
-It can take a long time to separate Jesus from the people who misused his name. Take that time. Read the Gospels and notice how Jesus treats wounded people: gently, patiently, with honor. "He will not snap off a bent reed or snuff out a wick that is barely burning" ([Matthew 12:20](owb:MAT.12.20)). "The LORD stays close to those whose hearts are broken" ([Psalm 34:18](owb:PSA.34.19)).
+It can take a long time to separate Jesus from the people who misused his name. Take that time. Read the Gospels and notice how Jesus treats wounded people: gently, patiently, with honor. "He will not snap off a bent reed or snuff out a wick that is barely burning" ([Matthew 12:20](owb:MAT.12.20)). "The LORD stays close to those whose hearts are broken" ([Psalm 34:18](owb:PSA.34.18)).
 
 ## Finding a safe church
 

@@ -2,7 +2,7 @@
 title: Prophecy
 summary: Centuries before Jesus, the Hebrew Scriptures spoke of a coming king and a suffering servant. Jesus fulfilled them in ways no one could have arranged.
 order: 3
-passages: ISA.53.3-10, MIC.5.1, ZEC.9.9, LUK.24.27
+passages: ISA.53.3-10, MIC.5.2, ZEC.9.9, LUK.24.27
 related: did-jesus-claim-to-be-god, why-did-jesus-die, has-the-bible-changed
 ---
 After his resurrection, Jesus walked with two disciples and, "starting with Moses and going on through all the prophets, he explained to them what was written about himself in every part of the Scriptures" ([Luke 24:27](owb:LUK.24.27)). The first Christians were convinced that the Hebrew Scriptures pointed to Jesus. Here are some of the passages they had in mind.
@@ -17,7 +17,7 @@ Jewish interpreters have often read the servant as the nation of Israel, and tha
 
 ## The king from Bethlehem
 
-Micah, writing in the 8th century BC, says a ruler of Israel will come from Bethlehem, "one whose origins are from of old, from ancient days" ([Micah 5:2](owb:MIC.5.1)). Jesus was born in Bethlehem, though he grew up in Nazareth.
+Micah, writing in the 8th century BC, says a ruler of Israel will come from Bethlehem, "one whose origins are from of old, from ancient days" ([Micah 5:2](owb:MIC.5.2)). Jesus was born in Bethlehem, though he grew up in Nazareth.
 
 ## The humble king
 
@@ -25,7 +25,7 @@ Zechariah says Jerusalem's king will come "humble and riding on a donkey" ([Zech
 
 ## The cry from the cross
 
-Psalm 22 begins, "My God, my God, why have you abandoned me?" - the words Jesus cried on the cross. The psalm goes on to describe a man mocked by onlookers, whose hands and feet are attacked, and whose clothes are divided by lot ([Psalm 22:16-18](owb:PSA.22.17-19)), all written centuries before crucifixion was invented. It ends in triumph, with the nations turning to God.
+Psalm 22 begins, "My God, my God, why have you abandoned me?" - the words Jesus cried on the cross. The psalm goes on to describe a man mocked by onlookers, whose hands and feet are attacked, and whose clothes are divided by lot ([Psalm 22:16-18](owb:PSA.22.16-18)), all written centuries before crucifixion was invented. It ends in triumph, with the nations turning to God.
 
 ## The anointed one cut off
 

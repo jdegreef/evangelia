@@ -71,6 +71,13 @@ class ContentApiTests(TestCase):
         self.assertEqual(data["body"], "Text")
         self.assertEqual(data["languages"], ["en", "es"])
 
+    def test_detail_names_its_topics_in_its_own_language(self):
+        self.es.topics.add(self.topic, Topic.objects.create(slug="unnamed"))
+        data = self.client.get("/api/content/articles/empty-tomb/?language=es").json()
+        self.assertEqual(
+            data["topic_links"], [{"slug": "resurrection", "name": "Resurrección"}]
+        )
+
     def test_topic_page_gathers_every_kind(self):
         story = publish(
             Story,
