@@ -12,6 +12,15 @@ describe('renderMarkdown', () => {
 		const html = renderMarkdown('[Evil](/questions/problem-of-evil/)', 'es', localize);
 		expect(html).toContain('href="/es/questions/problem-of-evil/"');
 	});
+	it('writes out and links a bare reference', () => {
+		expect(renderMarkdown('He sends us (MAT.28.18-20, PSA.91).', 'es', localize)).toBe(
+			'<p>He sends us (<a href="https://openwordbible.org/es/mat/28/#v18">Mateo 28:18–20</a>, <a href="https://openwordbible.org/es/psa/91/">Salmo 91</a>).</p>\n'
+		);
+	});
+	it('leaves other codes and written links alone', () => {
+		const html = renderMarkdown('ABC.12 and [John 3:16](owb:JHN.3.16)', 'en', localize);
+		expect(html).toBe('<p>ABC.12 and <a href="https://openwordbible.org/jhn/3/#v16">John 3:16</a></p>\n');
+	});
 	it('leaves outside links alone', () => {
 		expect(renderMarkdown('[x](https://example.org/)', 'en', localize)).toContain('href="https://example.org/"');
 	});
