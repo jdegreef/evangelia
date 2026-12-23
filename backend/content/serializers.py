@@ -27,12 +27,19 @@ class ArticleListSerializer(serializers.ModelSerializer):
 
 class ArticleSerializer(serializers.ModelSerializer):
     topics = TopicRefField(many=True, read_only=True)
+    # The same topics by name, for the page's links: only those named in the
+    # piece's own language, as the others have no page in it.
+    topic_links = serializers.SerializerMethodField()
 
     class Meta:
         model = Article
         # Who reviewed it is shown to readers on articles and guides; on a
         # testimony `reviewed_by` is an editorial record and never sent.
-        fields = [*ENTRY_DETAIL, "reviewed_by", "reviewed_at"]
+        fields = [*ENTRY_DETAIL, "topic_links", "reviewed_by", "reviewed_at"]
+
+    def get_topic_links(self, entry):
+        found = [topic_json(t, entry.language) for t in entry.topics.all()]
+        return [{"slug": t["slug"], "name": t["name"]} for t in found if t]
 
 
 class GuideListSerializer(ArticleListSerializer):

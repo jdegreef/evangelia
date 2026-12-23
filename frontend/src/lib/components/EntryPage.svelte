@@ -120,10 +120,10 @@
 		</section>
 	{/if}
 
-	{#if entry.topics.length}
+	{#if entry.topic_links?.length}
 		<ul class="mt-8 flex flex-wrap gap-2">
-			{#each entry.topics as topic (topic)}
-				<li><a class="pill" href={localizeHref(`/topics/${topic}/`)}>{topic}</a></li>
+			{#each entry.topic_links as topic (topic.slug)}
+				<li><a class="pill" href={localizeHref(`/topics/${topic.slug}/`)}>{topic.name}</a></li>
 			{/each}
 		</ul>
 	{/if}

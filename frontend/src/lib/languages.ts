@@ -19,6 +19,17 @@ export const LANGUAGE_NAMES: Record<string, string> = {
 /** Languages written right to left: the page gets dir="rtl". */
 export const RTL_LANGUAGES: ReadonlySet<string> = new Set(['ar', 'fa']);
 
+/**
+ * Where the language menu goes from a page (a de-localized path) that exists
+ * only in `languages`: the page itself, or, in a language without it, its
+ * section's index. Never the page's parent, which may be missing too (a
+ * lesson's course is written in no language the lesson isn't).
+ */
+export function pathInLanguage(path: string, languages: readonly string[] | undefined, locale: string): string {
+	if (!languages || languages.includes(locale)) return path;
+	return path.replace(/^(\/[^/]+\/).*$/, '$1');
+}
+
 export function textDirection(locale: string): 'rtl' | 'ltr' {
 	return RTL_LANGUAGES.has(locale) ? 'rtl' : 'ltr';
 }
