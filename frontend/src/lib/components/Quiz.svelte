@@ -65,8 +65,8 @@
 							{@const verdict = result?.results[i]}
 							<label
 								class="mb-1 flex cursor-pointer items-start gap-2 rounded px-2 py-1"
-								class:bg-green-50={verdict && verdict.answer === j}
-								class:bg-red-50={verdict && !verdict.correct && answers[i] === j}
+								class:bg-correct-soft={verdict && verdict.answer === j}
+								class:bg-wrong-soft={verdict && !verdict.correct && answers[i] === j}
 							>
 								<input
 									type="radio"
@@ -82,7 +82,7 @@
 						{/each}
 						{#if result?.results[i]}
 							{@const verdict = result.results[i]}
-							<p class="mt-1 text-small" class:text-green-800={verdict.correct} class:text-red-800={!verdict.correct}>
+							<p class="mt-1 text-small" class:text-correct={verdict.correct} class:text-wrong={!verdict.correct}>
 								<strong>{verdict.correct ? m.lesson_correct() : m.lesson_incorrect()}.</strong>
 								{verdict.explanation}
 							</p>
@@ -96,7 +96,7 @@
 	<div class="mt-6">
 		{#if result}
 			{#if result.passed}
-				<p class="font-semibold text-green-800">
+				<p class="font-semibold text-correct">
 					{result.score === null ? m.lesson_finished_marked() : m.lesson_passed({ score: result.score })}
 				</p>
 				{#if !auth.token}
@@ -104,7 +104,7 @@
 					<a class="mt-2 inline-block font-semibold" href={signInUrl(page.url.pathname)}>{m.nav_sign_in()} <span class="flip">→</span></a>
 				{/if}
 			{:else}
-				<p class="font-semibold text-red-800">{m.lesson_failed({ score: result.score ?? 0, mark: result.pass_mark })}</p>
+				<p class="font-semibold text-wrong">{m.lesson_failed({ score: result.score ?? 0, mark: result.pass_mark })}</p>
 				<button class="mt-3 button ghost" onclick={retry}
 					>{m.lesson_try_again()}</button
 				>
@@ -116,12 +116,12 @@
 				onclick={submit}>{m.lesson_check()}</button
 			>
 		{:else if done}
-			<p class="font-semibold text-green-800">{m.lesson_finished_marked()}</p>
+			<p class="font-semibold text-correct">{m.lesson_finished_marked()}</p>
 		{:else}
 			<button class="button disabled:opacity-50" disabled={busy} onclick={submit}
 				>{m.lesson_mark_done()}</button
 			>
 		{/if}
-		{#if failed}<p class="mt-2 text-red-800">{m.lesson_error()}</p>{/if}
+		{#if failed}<p class="mt-2 text-wrong">{m.lesson_error()}</p>{/if}
 	</div>
 </section>
