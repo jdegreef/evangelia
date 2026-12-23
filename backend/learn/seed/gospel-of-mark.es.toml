@@ -1,0 +1,139 @@
+kind = "plan"
+slug = "gospel-of-mark"
+language = "es"
+title = "El Evangelio de Marcos en 21 días"
+summary = "Lee el Evangelio más corto en tres semanas, con una nota breve y una pregunta cada día. Un buen primer libro de la Biblia, unos diez minutos al día."
+audience = "seekers"
+body = """
+Marcos es el más corto de los cuatro Evangelios, y el más rápido. Todo pasa enseguida, y Jesús siempre está en movimiento. Los escritores cristianos antiguos dicen que Marcos escribió lo que oyó de Pedro, uno de los amigos más cercanos de Jesús. Es muy buen libro para empezar a leer la Biblia.
+
+Este plan te lleva por todo el Evangelio en tres semanas. La mayoría de los días es medio capítulo, unos diez minutos con la nota y la pregunta. No necesitas creer nada para empezar. Si te saltas un día, sigue donde lo dejaste.
+
+Marcos tiene dos mitades. En la primera la pregunta es: ¿quién es este hombre? En la segunda, desde el día 12, es: ¿por qué tiene que morir? Para ver dónde pasó todo, ten abierto el [mapa del ministerio de Jesús](/es/articles/map-of-jesus-ministry/). Cuando termines, [El Evangelio de Juan en 21 días](/es/plans/gospel-of-john/) es un buen siguiente paso.
+"""
+
+[[days]]
+day = 1
+title = "Sígueme"
+passages = ["MRK.1.1-20"]
+note = "En su primera línea Marcos nos dice quién es Jesús, y luego nos lo muestra. Jesús es bautizado, puesto a prueba en el desierto y empieza a llamar a la gente. Cuatro pescadores dejan sus redes enseguida. ¿Qué te haría dejar algo para seguir a una persona?"
+
+[[days]]
+day = 2
+title = "Un día en Cafarnaúm"
+passages = ["MRK.1.21-45"]
+note = "Jesús enseña, libera a un hombre atormentado, sana enfermos hasta tarde y se levanta antes del amanecer para orar. Luego toca a un hombre con una enfermedad de la piel a quien nadie tocaba. ¿Qué te dice de Él ese gesto?"
+
+[[days]]
+day = 3
+title = "¿Quién puede perdonar pecados?"
+passages = ["MRK.2"]
+note = "Cuatro amigos abren un techo para llevar a un paralítico hasta Jesús. Él primero le perdona los pecados, y algunos se escandalizan: eso solo lo puede hacer Dios. ¿Qué crees que está afirmando Jesús?"
+
+[[days]]
+day = 4
+title = "Una nueva familia"
+passages = ["MRK.3"]
+note = "Los líderes religiosos empiezan a conspirar contra Jesús, y hasta Su familia piensa que ha ido demasiado lejos. Él elige a doce compañeros y dice que quien hace la voluntad de Dios es Su familia. ¿Cómo te sentirías si te llamara hermano o hermana?"
+
+[[days]]
+day = 5
+title = "Semillas"
+passages = ["MRK.4.1-34"]
+note = "Jesús enseña con historias. La misma semilla cae en cuatro clases de tierra, y solo una da cosecha. ¿A qué tierra te pareces más en este momento?"
+
+[[days]]
+day = 6
+title = "Hasta el viento le obedece"
+passages = ["MRK.4.35-41", "MRK.5.1-20"]
+note = "Jesús calma una tormenta, y luego a un hombre a quien nadie podía calmar. Las dos veces, los que miran tienen más miedo después que antes. ¿Por qué podría asustarlos Su poder?"
+
+[[days]]
+day = 7
+title = "Dos hijas"
+passages = ["MRK.5.21-43"]
+note = "Un padre suplica por su niña, que se muere. En el camino, una mujer enferma desde hace doce años toca la ropa de Jesús, y Él se detiene por ella. ¿Alguna vez has sentido que eras una interrupción para Dios?"
+
+[[days]]
+day = 8
+title = "Mal recibido en casa"
+passages = ["MRK.6.1-29"]
+note = "La gente de Nazaret conoce a la familia de Jesús y no puede creer en Él. Luego matan a Juan el Bautista por decirle la verdad a un rey. ¿Qué le cuesta a la gente escuchar a Jesús, y hablar por Él?"
+
+[[days]]
+day = 9
+title = "Pan para miles"
+passages = ["MRK.6.30-56"]
+note = "Jesús ve a una multitud como ovejas sin pastor, y les da de comer a partir de una comida pequeña. Esa noche camina sobre el agua hacia Sus amigos. ¿Qué cosa pequeña tienes que podrías poner en Sus manos?"
+
+[[days]]
+day = 10
+title = "Lo que sale del corazón"
+passages = ["MRK.7"]
+note = "Jesús dice que lo que nos hace impuros sale de dentro, no de lo que comemos. Luego ayuda a una mujer extranjera y a un hombre sordo. ¿Qué reglas usa hoy la gente para decidir quién es puro y quién no?"
+
+[[days]]
+day = 11
+title = "Ver poco a poco"
+passages = ["MRK.8.1-26"]
+note = "Los discípulos han visto a Jesús alimentar a dos multitudes y todavía no entienden. Luego Él sana a un ciego en dos pasos: primero ve borroso, después con claridad. ¿Qué ves más claro que el día 1?"
+
+[[days]]
+day = 12
+title = "¿Quién dicen que soy?"
+passages = ["MRK.8.27-38", "MRK.9.1-13"]
+note = "Este es el punto de giro. Pedro dice que Jesús es el Mesías, y enseguida Jesús empieza a hablar de Su muerte. Luego tres amigos ven Su gloria en un monte. ¿Cómo responderías hoy a Su pregunta?"
+
+[[days]]
+day = 13
+title = "Ayúdame en mi falta de fe"
+passages = ["MRK.9.14-50"]
+note = "Un padre desesperado hace una de las oraciones más sinceras de la Biblia: cree, y pide ayuda con su falta de fe. Jesús ayuda a su hijo. ¿Puedes hacer esa oración?"
+
+[[days]]
+day = 14
+title = "Lo más difícil de soltar"
+passages = ["MRK.10.1-31"]
+note = "Jesús recibe a los niños, que no tienen nada. Luego un hombre rico se va triste. Marcos dice que Jesús lo miró y lo amó. ¿Qué te costaría más soltar?"
+
+[[days]]
+day = 15
+title = "Vino a servir"
+passages = ["MRK.10.32-52"]
+note = "Dos discípulos piden los mejores lugares. Jesús dice que vino a servir y a dar Su vida como rescate por muchos (10:45). Es la clave de todo el Evangelio. Con esa medida, ¿quién es la persona más grande que conoces?"
+
+[[days]]
+day = 16
+title = "El rey en un burrito"
+passages = ["MRK.11"]
+note = "Jesús entra en Jerusalén montado, y la multitud grita de alegría. Al día siguiente echa a los comerciantes del templo. ¿Qué clase de rey es? ¿Qué querría sacar de tu vida?"
+
+[[days]]
+day = 17
+title = "El mandamiento más grande"
+passages = ["MRK.12"]
+note = "Los líderes intentan atrapar a Jesús con preguntas astutas. Uno hace una pregunta sincera, y Jesús responde: ama a Dios con todo lo que eres, y ama a tu prójimo. Luego se fija en las dos monedas de una viuda pobre. ¿En qué se fija en tu vida?"
+
+[[days]]
+day = 18
+title = "Manténganse despiertos"
+passages = ["MRK.13"]
+note = "Jesús advierte que el templo caerá, lo que ocurrió unos cuarenta años después, y que Él volverá. Es un capítulo difícil, y los cristianos leen algunas partes de forma distinta. Su idea principal es clara: estén preparados. ¿Qué cambiaría eso esta semana?"
+
+[[days]]
+day = 19
+title = "La última cena"
+passages = ["MRK.14.1-52"]
+note = "Una mujer derrama un perfume costoso sobre Jesús, y un amigo lo vende. Él comparte pan y vino, y luego ora angustiado en un huerto. Sus amigos se duermen, y después huyen. ¿Cuándo le has fallado a alguien, o te han fallado a ti?"
+
+[[days]]
+day = 20
+title = "La cruz"
+passages = ["MRK.14.53-72", "MRK.15"]
+note = "Juzgan a Jesús, Pedro lo niega, se burlan de Él y lo crucifican. El primero que lo llama Hijo de Dios después de Su muerte es un oficial romano que lo vio todo. Hoy lee despacio. ¿Qué ves cuando Lo miras?"
+
+[[days]]
+day = 21
+title = "No está aquí"
+passages = ["MRK.16"]
+note = "Las mujeres encuentran la tumba vacía y oyen que ha resucitado. Las copias más antiguas de Marcos terminan en el versículo 8, con las mujeres huyendo asustadas; los versículos 9-20 probablemente se añadieron después. Es como si Marcos nos dejara a nosotros el siguiente paso. ¿Cuál será el tuyo?"
