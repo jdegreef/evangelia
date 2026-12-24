@@ -6,7 +6,7 @@ order: 110
 passages: PSA.8.3-4, PSA.19.1, COL.1.16-17, COL.1.20
 related: fine-tuning, science-and-faith, can-science-explain-everything
 ---
-Some people think the discovery of alien life would be a blow to Christianity. Would it?
+No. The Bible doesn't say whether there is life on other planets, and finding some would not disprove anything Christians believe.
 
 - **The Bible does not address it.** Scripture tells us what we need to know about God and our salvation, not every detail of the universe.
 - **God is free to create as he pleases.** "Everything has been created through him and for him", in heaven and on earth, "the seen and the unseen" ([Colossians 1:16](owb:COL.1.16-17)). Life elsewhere would add to the wonder.

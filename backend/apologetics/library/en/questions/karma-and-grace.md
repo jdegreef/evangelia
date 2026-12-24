@@ -6,7 +6,7 @@ order: 100
 passages: GAL.6.7, PSA.103.10-12, ROM.4.4-5, EPH.2.8-9, ROM.3.23-24, LUK.15.20
 related: reincarnation, good-enough, why-did-jesus-die, forgiveness
 ---
-Karma, the idea that every action brings its due result, can seem fair. Why should anyone get off free?
+Karma can sound fairer, because everyone gets what they deserve. But none of us could bear to get all we deserve. Grace gives us what we could never earn, and at the cross God does it without ignoring justice.
 
 - **The Bible agrees that actions have consequences.** "Whatever people sow, that is what they will reap" ([Galatians 6:7](owb:GAL.6.7)).
 - **But none of us can pay our debt.** "Everyone has sinned, and all come short of God's glory" ([Romans 3:23](owb:ROM.3.23-24)). If we only got what we deserve, we would have no hope.

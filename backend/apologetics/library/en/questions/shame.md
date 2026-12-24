@@ -6,7 +6,7 @@ order: 130
 passages: LUK.15.21-24, ISA.1.18, ROM.8.1, HEB.12.2, 1TI.1.15, PSA.34.18
 related: forgiveness, assurance, what-is-sin, good-enough
 ---
-Some people carry a secret weight: something they did, or something done to them, that makes them feel worthless or unlovable. Can God really love someone like me?
+Yes. God already knows what you have done, and what was done to you, and he still invites you to come to him. No one is too far gone.
 
 - **God knows everything, and still invites you.** "Your sins may be scarlet, yet they will turn white as snow" ([Isaiah 1:18](owb:ISA.1.18)).
 - **Jesus carried shame for us.** "He endured a cross and counted its shame as nothing" ([Hebrews 12:2](owb:HEB.12.2)).

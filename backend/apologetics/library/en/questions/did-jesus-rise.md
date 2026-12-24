@@ -57,6 +57,10 @@ The Gospels insist this was not a vision or a ghost. Jesus invited his friends t
 
 If Jesus rose, then he is who he claimed to be, his death really dealt with sin, and death itself is not the end. The resurrection is God's public declaration that Jesus is Lord. It is also a promise: those who belong to him will be raised too. See [Why did Jesus have to die?](/questions/why-did-jesus-die/) and, for whether such a thing is even possible, [Are miracles possible?](/questions/miracles/).
 
+## How to say this to a friend
+
+You could say: "Something happened that turned frightened people into witnesses who would suffer for it. I've looked at the other explanations, and I think the best one is that he rose." Don't claim that every historian agrees. Ask, "What do you think happened?" It is a fair question, and most people have never been asked it.
+
 ## Sources
 
 - [Tacitus, *Annals* 15.44](https://www.livius.org/sources/content/tacitus/tacitus-on-the-christians/)

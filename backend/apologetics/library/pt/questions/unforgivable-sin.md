@@ -6,7 +6,7 @@ order: 190
 passages: MRK.3.28-30, MAT.12.31-32, 1JN.1.9, JHN.6.37, HEB.6.4-6
 related: assurance, forgiveness, shame, doubt
 ---
-Muitas pessoas, muitas vezes cristãos sinceros, perdem o sono com medo de ter cometido um pecado que Deus nunca vai perdoar. Esta é a resposta curta.
+O pecado imperdoável é a rejeição firme e deliberada da obra do Espírito Santo, chamando-a de má. Se você tem medo de tê-lo cometido, esse medo é um bom sinal de que não cometeu.
 
 - **A advertência de Jesus foi real.** "Quem blasfemar contra o Espírito Santo nunca terá perdão" ([Marcos 3:29](owb:MRK.3.28-30)).
 - **Mas veja para quem ele disse isso.** Líderes religiosos tinham visto Jesus libertar pessoas pelo Espírito de Deus e decidiram que era obra do diabo: "eles afirmavam: 'Ele tem um espírito impuro'" ([Marcos 3:30](owb:MRK.3.28-30)). É uma rejeição endurecida e deliberada do Espírito de Deus, não uma palavra descuidada nem um pensamento ruim.

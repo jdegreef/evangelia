@@ -6,7 +6,7 @@ order: 190
 passages: MRK.3.28-30, MAT.12.31-32, 1JN.1.9, JHN.6.37, HEB.6.4-6
 related: assurance, forgiveness, shame, doubt
 ---
-Muchas personas, a menudo cristianos sinceros, pasan noches en vela con miedo de haber cometido un pecado que Dios nunca perdonará. Esta es la respuesta breve.
+El pecado imperdonable es rechazar de forma firme y deliberada la obra del Espíritu Santo, llamándola mala. Si tienes miedo de haberlo cometido, ese miedo es una buena señal de que no lo has hecho.
 
 - **La advertencia de Jesús fue real.** «El que blasfeme contra el Espíritu Santo no tendrá perdón jamás» ([Marcos 3:29](owb:MRK.3.28-30)).
 - **Pero fíjate a quién se lo dijo.** Unos líderes religiosos habían visto a Jesús liberar a personas por el Espíritu de Dios, y decidieron que era obra del diablo: «ellos afirmaban: "Tiene un espíritu impuro"» ([Marcos 3:30](owb:MRK.3.28-30)). Es un rechazo endurecido y deliberado del Espíritu de Dios, no una palabra descuidada ni un mal pensamiento.

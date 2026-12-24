@@ -54,6 +54,10 @@ Obras como o Evangelho de Tomé, o Evangelho de Pedro ou o Evangelho de Judas co
 
 Os cristãos creem que Deus guiou não só a escrita das Escrituras, mas também o seu reconhecimento. O mesmo Espírito que inspirou os autores ([2 Timóteo 3:16](owb:2TI.3.16)) levou a igreja a reconhecer a sua voz. Como Jesus disse: "As ovelhas que Me pertencem escutam a Minha voz" ([João 10:27](owb:JHN.10.27)).
 
+## Como dizer isso a um amigo
+
+Se o seu amigo ouviu dizer que Constantino ou o Concílio de Niceia escolheu a Bíblia, você poderia dizer: "É uma dúvida comum. Mas os quatro Evangelhos e as cartas de Paulo já eram usados nas igrejas muito antes." Se ele tiver curiosidade sobre os livros que ficaram de fora, sugira ler um trecho do Evangelho de Tomé ao lado de um trecho de Marcos.
+
 ## Fontes
 
 Quase todas estão em inglês.

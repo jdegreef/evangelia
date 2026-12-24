@@ -50,6 +50,10 @@ Es verdad que ningún texto conservado de Su época Lo nombra. Pero eso es norma
 
 Puesto que Jesús ciertamente vivió, la pregunta es: ¿quién era? Afirmó perdonar pecados y ser uno con el Padre ([¿Afirmó Jesús ser Dios?](/questions/did-jesus-claim-to-be-god/)), y Sus seguidores proclamaron que resucitó ([¿Resucitó Jesús?](/questions/did-jesus-rise/)). Ahí es donde comienza la verdadera investigación.
 
+## Cómo decírselo a un amigo
+
+Podrías decir: «No hace falta ser cristiano para aceptar que Jesús existió. Casi todos los historiadores lo aceptan. La verdadera pregunta es quién era». Si tu amigo vio un video que dice lo contrario, ofrécete a verlo juntos. Después propón leer uno de los Evangelios y preguntarse: «¿Suena como alguien inventado?».
+
 ## Fuentes
 
 Casi todas están en inglés.

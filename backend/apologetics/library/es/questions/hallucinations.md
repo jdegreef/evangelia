@@ -43,6 +43,10 @@ Aunque los discípulos hubieran tenido visiones, lo más natural para unos judí
 
 Por último, las alucinaciones no explican en absoluto la tumba vacía. Si el cuerpo seguía allí, a los adversarios de Jesús les bastaba con mostrarlo para acabar con el movimiento. Nunca lo hicieron (ver [¿Estaba vacía la tumba porque robaron el cuerpo?](/questions/empty-tomb/)). La mejor explicación de todos los hechos es la que dieron los discípulos: Jesús resucitó.
 
+## Cómo decírselo a un amigo
+
+Podrías decir: «Creo que de verdad vieron algo. La pregunta es si el duelo puede explicarlo todo: los grupos, las comidas y un enemigo como Pablo». Sé delicado, porque quizá tu amigo haya sentido la presencia de alguien que perdió. No lo descartes. Pregúntale y escucha.
+
 ## Fuentes
 
 Casi todas están en inglés.

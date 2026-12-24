@@ -6,7 +6,7 @@ order: 180
 passages: 1PE.3.15-16, COL.4.5-6, 2CO.5.20, ACT.4.20, 2CO.4.5
 related: only-one-way, same-god, what-is-the-gospel, christian-hypocrites
 ---
-Mucha gente siente que la religión es privada y que intentar persuadir a otros es de mala educación. ¿Deberían los cristianos callarse?
+No es una falta de respeto compartir tu fe si lo haces con amabilidad y dejas a la otra persona libre de decir que no. La presión y los trucos sí lo son, y la Biblia los descarta.
 
 - **Compartimos lo que amamos.** La gente recomienda buenos médicos, libros y restaurantes. Si el evangelio es verdad, compartirlo es un acto de amor. Los apóstoles dijeron: «no podemos callar lo que hemos visto y oído» ([Hechos 4:20](owb:ACT.4.20)).
 - **Pero importa cómo compartimos.** «Respondan con mansedumbre y con reverencia a Dios» ([1 Pedro 3:16](owb:1PE.3.15-16)).

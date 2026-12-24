@@ -6,7 +6,7 @@ order: 140
 passages: GEN.2.24, MAT.19.4-6, HEB.13.4, 1CO.6.18-20, EPH.5.25, JHN.8.10-11
 related: what-is-sin, forgiveness, women, old-testament-laws
 ---
-To many people today, Christian teaching on sex sounds restrictive and outdated. Why does it matter what consenting adults do?
+Christianity has rules about sex because it takes sex seriously. It teaches that sex is a good gift that joins two lives, so it belongs inside the lifelong promise of marriage.
 
 - **God invented sex, and called it good.** The Bible even includes a book of love poetry, the Song of Songs.
 - **Sex unites two lives.** "The two will be one flesh... What God has yoked together, then, no human being may pull apart" ([Matthew 19:5-6](owb:MAT.19.4-6)). It belongs in the lifelong commitment of marriage.

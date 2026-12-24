@@ -102,6 +102,15 @@
 
 	<aside class="reading-aside"><Passages passages={data.passages} heading={m.lesson_read_first()} /></aside>
 
+	{#if lesson.discussion?.length}
+		<section class="panel mt-10" aria-labelledby="talk">
+			<h2 id="talk" class="panel-label">{m.guide_talk()}</h2>
+			<ul class="grid list-disc gap-2 ps-5">
+				{#each lesson.discussion as question (question)}<li>{question}</li>{/each}
+			</ul>
+		</section>
+	{/if}
+
 	{#if lesson.question}
 		<section class="no-print mt-10" aria-labelledby="full-answer">
 			<h2 id="full-answer" class="panel-label">{m.lesson_full_answer()}</h2>

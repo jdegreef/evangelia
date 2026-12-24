@@ -6,7 +6,7 @@ order: 110
 passages: JHN.11.25-26, 1CO.15.20, PHP.1.21-23, LUK.23.43, HEB.9.27, 2CO.5.8
 related: heaven, did-jesus-rise, soul, grief
 ---
-É a pergunta que todos enfrentam mais cedo ou mais tarde. O que acontece quando morremos?
+Sim. Os cristãos creem que há vida depois da morte porque Jesus ressuscitou e prometeu o mesmo a quem confia nele.
 
 - **Jesus foi até lá e voltou.** "Cristo foi ressuscitado dentre os mortos: Ele é as primícias dos que morreram" ([1 Coríntios 15:20](owb:1CO.15.20)). A ressurreição dele é uma antecipação da nossa.
 - **A morte não é o fim.** Jesus disse: "Eu sou a ressurreição e a vida. Os que creem em Mim, mesmo que morram, viverão" ([João 11:25](owb:JHN.11.25-26)).

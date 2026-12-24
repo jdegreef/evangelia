@@ -47,6 +47,10 @@ The books themselves fit the tradition. Luke and Acts are addressed to the same 
 
 Even if the traditional authors were not certain, the Gospels would still be early sources from within the apostolic circle (see [Are the Gospels reliable history?](/questions/are-the-gospels-reliable/)). But the evidence gives good reason to accept what the early church said: these are the accounts of Matthew, Mark, Luke and John.
 
+## How to say this to a friend
+
+You could say: "The names aren't in the text itself, that's true. But every early writer who names the authors gives the same four." Don't make everything depend on it. You can add, "Even without the names, these are first-century accounts of Jesus. Shall we read one?"
+
 ## Sources
 
 - [Fragments of Papias](https://www.newadvent.org/fathers/0125.htm), with what he wrote about Mark and Matthew, preserved by Eusebius (*Church History* 3.39)

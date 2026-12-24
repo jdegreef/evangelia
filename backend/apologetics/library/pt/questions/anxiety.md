@@ -6,7 +6,7 @@ order: 150
 passages: MAT.6.25-27, MAT.6.34, PHP.4.6-7, 1PE.5.7, PSA.62.8, JHN.16.33
 related: depression, why-pray, where-is-god-in-suffering, doubt
 ---
-Preocupação com dinheiro, saúde, família, o futuro: a ansiedade é uma das lutas mais comuns do nosso tempo. O que a fé tem a dizer?
+Você pode confiar em Deus na ansiedade contando a ele o que o preocupa e deixando com ele os problemas de hoje, um dia de cada vez. Ele não repreende você por isso. Você é importante para ele.
 
 - **Jesus sabe que nos preocupamos.** Ele falou disso com delicadeza: "Qual de vocês consegue, por se preocupar, acrescentar uma única hora à própria vida?" ([Mateus 6:27](owb:MAT.6.25-27)).
 - **Você é importante para Deus.** "Lançando sobre Ele todas as suas preocupações, porque vocês são importantes para Ele" ([1 Pedro 5:7](owb:1PE.5.7)).

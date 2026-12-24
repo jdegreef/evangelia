@@ -6,7 +6,7 @@ order: 50
 passages: ACT.17.26-27, JER.29.13, ACT.17.11, JHN.7.17
 related: all-religions-same, western-religion, is-faith-blind, wishful-thinking
 ---
-It is true that someone born in Saudi Arabia is more likely to be Muslim, and someone born in Brazil more likely to be Christian. What follows from that?
+Where you were born does influence what you believe. But that is true of everyone, atheists included, and it doesn't tell us whether a belief is true.
 
 - **It cuts every way.** Someone raised in a secular home in Sweden is more likely to be an atheist. Upbringing influences everyone's beliefs, including the critic's.
 - **It doesn't settle what is true.** Explaining how someone came to a belief doesn't show the belief is false. A child raised by mathematicians may believe that 2 + 2 = 4 because of their parents. It is still true.

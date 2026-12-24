@@ -147,6 +147,7 @@ def lesson_detail(request, slug, lesson):
             "video_url": found.video_url,
             "minutes": found.minutes,
             "passages": found.passages,
+            "discussion": found.discussion,
             # The right answers are not sent: the API grades the quiz.
             "questions": [
                 {"prompt": q.prompt, "choices": q.choices}

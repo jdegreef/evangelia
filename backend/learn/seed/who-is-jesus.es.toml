@@ -21,6 +21,10 @@ title = "¿Existió Jesús de verdad?"
 summary = "En qué coinciden los historiadores de todas las creencias."
 minutes = 11
 passages = ["LUK.3.1-2", "LUK.1.1-4"]
+discussion = [
+    "¿Qué sabías de Jesús cuando eras niño? ¿De dónde venía?",
+    "¿Por qué importa que Jesús viviera en un lugar y un tiempo reales, y no sea solo un símbolo?",
+]
 body = """
 ## No es una duda seria entre los historiadores
 
@@ -67,6 +71,10 @@ title = "Lo que Jesús afirmó"
 summary = "Perdonar pecados, el «yo soy» y Su respuesta en el juicio."
 minutes = 13
 passages = ["MRK.2.1-12", "JHN.8.56-59", "MRK.14.60-64"]
+discussion = [
+    "Si un amigo tuyo perdonara a alguien por haberte hecho daño a ti, ¿cómo reaccionarías? ¿Qué muestra eso de Jesús?",
+    "¿Qué afirmación de Jesús te cuesta más aceptar?",
+]
 body = """
 ## Más que un buen maestro
 
@@ -115,6 +123,10 @@ title = "Prometido mucho antes"
 summary = "Cómo el Antiguo Testamento apunta a Jesús."
 minutes = 12
 passages = ["LUK.24.25-27", "ISA.53.3-6", "MIC.5.2"]
+discussion = [
+    "Lee Isaías 53:3-6 en voz alta. ¿Qué palabras te hacen pensar en Jesús?",
+    "¿Qué te dice de Dios que haya mantenido una promesa durante tantos siglos?",
+]
 body = """
 ## Toda la historia habla de Él
 
@@ -162,6 +174,10 @@ title = "Por qué murió"
 summary = "La cruz: no una tragedia, sino un rescate."
 minutes = 13
 passages = ["MRK.10.45", "ROM.5.6-8", "1PE.3.18"]
+discussion = [
+    "¿Cómo le explicarías a un niño por qué murió Jesús?",
+    "¿Te cuesta menos creer que necesitas perdón, o que ya lo tienes?",
+]
 body = """
 ## El centro de la historia
 
@@ -212,6 +228,10 @@ title = "Ha resucitado"
 summary = "Por qué la resurrección es la mejor explicación de los hechos."
 minutes = 12
 passages = ["1CO.15.3-8", "LUK.24.1-12"]
+discussion = [
+    "¿Cuál es la mejor razón que has oído para no creer en la resurrección? ¿Qué tan fuerte es?",
+    "Si es verdad, ¿qué cambia en tu manera de ver tu propio futuro?",
+]
 body = """
 ## Todo depende de ello
 
@@ -262,6 +282,10 @@ title = "Lo que Jesús te pide"
 summary = "¿Quién dices tú que es?"
 minutes = 11
 passages = ["MRK.8.27-38", "JHN.20.24-31"]
+discussion = [
+    "¿Quién dices tú que es Jesús? ¿Ha cambiado tu respuesta durante este curso?",
+    "¿Qué te costaría seguirlo? ¿Qué ganarías?",
+]
 body = """
 ## Su pregunta para ti
 

@@ -6,7 +6,7 @@ order: 90
 passages: JHN.9.2-3, LUK.13.4-5, ROM.8.1, HEB.12.10-11, ISA.53.5-6, JOB.42.7
 related: problem-of-evil, natural-disasters, where-is-god-in-suffering, good-from-suffering
 ---
-Cuando sucede algo terrible, mucha gente pregunta: «¿Qué hice para merecer esto?». La respuesta de la Biblia es más tierna de lo que podríamos esperar.
+Normalmente no. Jesús rechazó la idea de que el sufrimiento demuestre que Dios está castigando a alguien por un pecado concreto, y quienes confían en Él ya no están bajo condenación.
 
 - **El sufrimiento no es una simple señal de culpa.** Los discípulos de Jesús preguntaron si un hombre nació ciego por su pecado o el de sus padres. Jesús respondió: «No fue que este hombre pecara, ni sus padres» ([Juan 9:2-3](owb:JHN.9.2-3)).
 - **Los amigos de Job se equivocaban.** Insistían en que su sufrimiento demostraba su pecado. Al final del libro, Dios los reprende.

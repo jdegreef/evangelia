@@ -48,3 +48,7 @@ El camino es estrecho en un sentido: pasa solo por Jesús. Pero es ancho en otro
 ## Respeto, no superioridad
 
 Creer que Jesús es el único camino no significa pensar que las demás religiones no contienen verdad ni bondad, ni que sus seguidores son malas personas. Muchas otras religiones enseñan verdadera sabiduría sobre la compasión, la honestidad y la humildad. Los cristianos deben tratar a las personas de toda creencia con respeto, escucharlas con atención y aprender de ellas. Pero el amor también implica compartir lo que creemos que es la noticia más importante del mundo.
+
+## Cómo decírselo a un amigo
+
+Podrías decir: «No creo ser mejor que tú. Necesitaba que me rescataran, y Jesús lo hizo. Te lo cuento porque también es para ti». Pregúntale a tu amigo qué cree, y busca algo en ello que puedas respetar de verdad. La gente suele recordar cómo le hablaste más que lo que dijiste.

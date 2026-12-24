@@ -1,5 +1,5 @@
 ---
-title: Is there a God?
+title: Clues that point to God
 summary: The existence of the universe, its fitness for life and our knowledge of right and wrong all point to a Creator.
 order: 2
 passages: ROM.1.20, PSA.19.1-4

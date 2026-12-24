@@ -43,6 +43,10 @@ Mesmo que os discípulos tivessem tido visões, judeus do primeiro século teria
 
 Por fim, as alucinações não explicam nada sobre o túmulo vazio. Se o corpo ainda estivesse lá, os adversários de Jesus só precisariam apresentá-lo para acabar com o movimento. Nunca fizeram isso (veja [O túmulo estava vazio porque o corpo foi roubado?](/questions/empty-tomb/)). A melhor explicação de todos os fatos é a que os discípulos deram: Jesus ressuscitou.
 
+## Como dizer isso a um amigo
+
+Você poderia dizer: "Acho que eles realmente viram alguma coisa. A pergunta é se o luto explica tudo: os grupos, as refeições e um inimigo como Paulo." Seja delicado, porque talvez o seu amigo já tenha sentido a presença de alguém que perdeu. Não despreze isso. Pergunte a respeito, e ouça.
+
 ## Fontes
 
 Quase todas estão em inglês.

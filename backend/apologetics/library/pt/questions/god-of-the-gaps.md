@@ -6,7 +6,7 @@ order: 50
 passages: PSA.104.24, COL.1.16-17, PRO.25.2, JER.33.25-26
 related: science-and-faith, fine-tuning, church-and-science, can-science-explain-everything
 ---
-Os críticos dizem que antigamente as pessoas explicavam o trovão e as doenças por meio de Deus, e que, à medida que a ciência avança, Deus encolhe. Deus é só um tapa-buraco para a ignorância?
+Não. Os cristãos não creem em Deus por causa do que a ciência ainda não consegue explicar. Creem que ele fez o mundo inteiro, inclusive as partes que a ciência explica bem.
 
 - **Os cristãos concordam: não use Deus para tapar lacunas.** Se Deus só está onde a ciência ainda não chegou, ele vai continuar recuando. O pensador cristão Dietrich Bonhoeffer advertiu exatamente contra isso.
 - **Deus é o autor do livro inteiro, e não uma nota de rodapé.** A Bíblia vê Deus por trás das leis regulares da natureza, e não só dos milagres: ele estabeleceu "as leis fixas dos céus e da terra" ([Jeremias 33:25](owb:JER.33.25-26)). Explicar *como* algo funciona não elimina aquele que o fez funcionar.

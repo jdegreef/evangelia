@@ -53,6 +53,10 @@ The simplest explanation is that the universe was made by a mind that intended l
 
 Fine-tuning does not prove the God of the Bible on its own. But together with the beginning of the universe and other evidence, it is a strong pointer toward a Creator (see [What caused the universe?](/questions/what-caused-the-universe/)). It is not a "gap" in knowledge but a discovery of modern physics (see [Isn't God just a "God of the gaps"?](/questions/god-of-the-gaps/)).
 
+## How to say this to a friend
+
+You could say: "Physicists have found that if a few basic numbers were a little different, nothing could live here. That makes me wonder." You don't need to know the numbers. Be honest that some people prefer the multiverse as an explanation, and ask which one makes more sense to them, and why.
+
 ## Sources
 
 - [Fine-tuning](https://plato.stanford.edu/entries/fine-tuning/), *Stanford Encyclopedia of Philosophy*, on the physics, the multiverse and the objections

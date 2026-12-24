@@ -6,7 +6,7 @@ order: 150
 passages: ACT.2.42, HEB.10.24-25, 1CO.12.27, EPH.2.19, 1PE.2.5
 related: christian-hypocrites, spiritual-not-religious, become-a-christian, denominations
 ---
-«Puedo seguir a Jesús sin ir a la iglesia». Mucha gente lo siente así. Pero el Nuevo Testamento lo ve de otra manera.
+Los cristianos van a la iglesia porque seguir a Jesús nunca fue algo para hacer a solas. El Nuevo Testamento describe a los creyentes como una familia y un cuerpo, que se necesitan unos a otros.
 
 - **La iglesia es una familia, no un edificio.** Los creyentes «pertenecen a la familia de Dios» ([Efesios 2:19](owb:EPH.2.19)).
 - **Es el cuerpo de Cristo.** «Ustedes son el cuerpo de Cristo, y cada uno de ustedes es una de sus partes» ([1 Corintios 12:27](owb:1CO.12.27)). Una mano no puede prosperar separada del cuerpo.

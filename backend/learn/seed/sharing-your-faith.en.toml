@@ -21,6 +21,10 @@ title = "Why share at all?"
 summary = "Jesus sends his people, and love for others moves us to speak."
 minutes = 12
 passages = ["MAT.28.18-20", "2CO.5.14-20", "ROM.10.13-15"]
+discussion = [
+    "Who told you about Jesus, and how did they do it?",
+    "What usually keeps you from speaking about him?",
+]
 body = """
 ## Jesus sends us
 
@@ -71,6 +75,10 @@ title = "The message in four words"
 summary = "God, sin, Jesus, response: the gospel you can explain on a napkin."
 minutes = 15
 passages = ["1CO.15.1-8", "ROM.3.21-26", "ROM.6.23", "EPH.2.8-10"]
+discussion = [
+    "Which of the four words is hardest for you to explain? Try it now with the group.",
+    "How would you say \"sin\" to someone who has never been to church?",
+]
 body = """
 Before you can share the gospel, you need to be able to say what it is. Paul summed it up as "the first and chief thing": Christ died for our sins according to the Scriptures, he was buried, he was raised on the third day, and he appeared to many witnesses (1 Corinthians 15:3–8).
 
@@ -125,6 +133,10 @@ title = "Telling your own story"
 summary = "How to tell what Jesus has done for you in three minutes."
 minutes = 15
 passages = ["ACT.26.1-29", "MRK.5.18-20", "1PE.3.15-16"]
+discussion = [
+    "Tell your story to one other person in three minutes. What did they hear most clearly?",
+    "Does your story feel too ordinary to share? Why might an ordinary story help someone?",
+]
 body = """
 When Jesus healed the man from the region of the Gerasenes, the man begged to go with him. Jesus said no: "Go home to your own people, and let them know all that the Lord has done for you" (Mark 5:19). He didn't need a theology degree. He had a story.
 
@@ -179,6 +191,10 @@ title = "Prayer and the Holy Spirit"
 summary = "Pray for people by name, and rely on the Spirit who goes ahead of you."
 minutes = 12
 passages = ["COL.4.2-6", "JHN.16.7-11", "ACT.1.8", "1TI.2.1-6"]
+discussion = [
+    "Whose names are on your list? What do you long to see God do for them?",
+    "How does it change things to know that the Spirit is already at work before you speak?",
+]
 body = """
 ## Talk to God about people before you talk to people about God
 
@@ -232,6 +248,10 @@ title = "Starting conversations"
 summary = "Learn from how Jesus spoke with the woman at the well: notice, ask, listen."
 minutes = 15
 passages = ["JHN.4.1-42", "COL.4.5-6"]
+discussion = [
+    "What do you notice about the way Jesus treats the woman at the well?",
+    "What good question could you ask someone this week, just to get to know them better?",
+]
 body = """
 Many Christians freeze not at what to say about Jesus, but at how to get there. Jesus' conversation with a Samaritan woman in John 4 is a model.
 
@@ -295,6 +315,10 @@ title = "Answering hard questions"
 summary = "Gentleness, respect, honesty, and pointing back to Jesus."
 minutes = 15
 passages = ["1PE.3.15-16", "2TI.2.24-26", "ACT.17.16-34", "JUD.1.22"]
+discussion = [
+    "What question do you most hope no one will ask you? Talk it through together.",
+    "How do you feel when someone says \"I don't know\" to you? Does it lower or raise your trust?",
+]
 body = """
 Sooner or later, someone will ask a hard question. What about suffering? What about other religions? Isn't the Bible full of errors? How do you know Jesus rose from the dead?
 
@@ -349,6 +373,10 @@ title = "Different people, different conversations"
 summary = "Family, coworkers and friends of other faiths: the same gospel, a different starting point."
 minutes = 15
 passages = ["1CO.9.19-23", "ACT.17.22-31"]
+discussion = [
+    "Which person in your life is hardest to talk to about faith? What matters most to them?",
+    "Paul began in Athens with something his hearers knew. Where could you begin?",
+]
 body = """
 Paul wrote, "To all people I have become all things, so that one way or another I may save some" (1 Corinthians 9:22). He never changed the message. He changed where he started, so that people could hear it.
 
@@ -399,6 +427,10 @@ title = "Inviting a response"
 summary = "How to ask someone if they want to follow Jesus, and what comes next."
 minutes = 15
 passages = ["ROM.10.9-13", "ACT.2.36-42", "MAT.28.19-20", "LUK.15.1-10"]
+discussion = [
+    "How could you ask someone if they want to follow Jesus without putting pressure on them?",
+    "If someone said yes today, what would you do with them in the next week?",
+]
 body = """
 ## Don't be afraid to ask
 

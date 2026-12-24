@@ -51,6 +51,10 @@ Science has rightly replaced some bad religious explanations, and Christians sho
 
 Christians should not use God only to fill gaps in our current scientific knowledge. When the gap closes, such a "God" shrinks. The God of the Bible is not just the explanation for what we cannot yet explain. He is the reason there is anything to explain, and the one who holds it all together. See also [Does Genesis conflict with science?](/questions/genesis-and-science/).
 
+## How to say this to a friend
+
+You could say: "I love science. I think it tells us how the world works, and I believe God is why there is a world." Ask, "Is there a particular discovery that makes God seem unnecessary to you?" That moves you from a slogan to a real question. If your friend knows more science than you do, let them teach you something.
+
 ## Sources
 
 - [Scientists and belief](https://www.pewresearch.org/religion/2009/11/05/scientists-and-belief/), Pew Research Center, 2009

@@ -6,7 +6,7 @@ order: 140
 passages: ROM.1.18, EXO.34.6-7, ROM.5.8-9, 1JN.4.10, EZK.33.11
 related: what-is-god-like, hell, why-did-jesus-die, what-is-sin
 ---
-A mucha gente le incomoda la idea de un Dios enojado. Pero piénsalo así:
+Dios se enoja contra el mal porque ama lo que el mal destruye. Un Dios al que no le importaran la crueldad y la injusticia no sería bueno.
 
 - **El amor se enoja con lo que daña a quien ama.** Un padre que no sintiera nada si su hijo fuera maltratado no sería amoroso. La ira de Dios es Su oposición firme y justa al mal, «contra toda la impiedad y la injusticia» que arruina Su mundo ([Romanos 1:18](owb:ROM.1.18)).
 - **Su enojo no es como el nuestro.** El enojo humano suele ser egoísta y descontrolado. Dios es «lento para enojarse, rico en amor fiel» ([Éxodo 34:6](owb:EXO.34.6-7)). La muerte de nadie Le da placer ([Ezequiel 33:11](owb:EZK.33.11)).

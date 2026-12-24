@@ -6,7 +6,7 @@ order: 160
 passages: GEN.2.18, PSA.25.16, PSA.68.6, HEB.13.5, JHN.15.15, 2TI.4.16-17
 related: why-church, depression, grief, meaning-of-life
 ---
-A solidão está por toda parte hoje, até entre pessoas rodeadas de outras na internet. Que esperança a fé oferece?
+Deus diz a quem se sente só que ele o vê, que nunca vai deixá-lo, e que fomos feitos para a companhia, a dele e a de outras pessoas.
 
 - **Deus sabe que a solidão dói.** Desde o princípio ele disse: "Não é bom que o homem fique só" ([Gênesis 2:18](owb:GEN.2.18)).
 - **Você pode dizer isso a ele com sinceridade.** "Vira-Te para mim e mostra-me a Tua graça, pois estou sozinho e na miséria" ([Salmo 25:16](owb:PSA.25.16)).

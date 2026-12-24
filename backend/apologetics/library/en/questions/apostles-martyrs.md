@@ -6,7 +6,7 @@ order: 110
 passages: ACT.4.18-20, ACT.5.40-41, ACT.12.2, 2CO.11.24-25, ACT.2.32
 related: did-jesus-rise, empty-tomb, hallucinations, christian-hypocrites
 ---
-Many people have died for their beliefs, including false ones. So why do Christians point to the apostles' suffering?
+It is very unlikely. Many people have died for beliefs that were false, but they thought they were true. The apostles were in a position to know whether they had really seen Jesus alive.
 
 - **The apostles were not just believers; they were witnesses.** They claimed to have seen, touched and eaten with the risen Jesus. They knew whether that was true.
 - **They suffered for it.** They were threatened, beaten and imprisoned, and replied, "we cannot stay silent about the things we have seen and heard" ([Acts 4:20](owb:ACT.4.18-20)). James was executed ([Acts 12:2](owb:ACT.12.2)). Paul was flogged, stoned and shipwrecked ([2 Corinthians 11:24-25](owb:2CO.11.24-25)).
@@ -43,6 +43,10 @@ That is possible, and it is why this argument should be made modestly. But the d
 ## Why it matters
 
 Conspiracies are hard to keep. Under threat of death, people tend to confess. Yet we have no record of an apostle saying the resurrection was invented. Their transformation from frightened, hiding men into bold witnesses is one of the facts any theory has to explain. The simplest explanation is that they really saw what they said they saw (see [Did Jesus rise from the dead?](/questions/did-jesus-rise/)).
+
+## How to say this to a friend
+
+You could say: "People die for things that are false, but not usually for something they know they made up." Be careful not to say that all twelve were martyred, because we don't know that for most of them. If your friend mentions martyrs of other religions, agree that they were sincere. The difference is that the apostles said they had seen it themselves.
 
 ## Sources
 

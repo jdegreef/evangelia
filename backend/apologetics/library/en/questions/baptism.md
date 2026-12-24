@@ -6,7 +6,7 @@ order: 170
 passages: MAT.28.19, ROM.6.3-4, ACT.2.38, ACT.8.36-38, GAL.3.27
 related: become-a-christian, why-church, denominations, what-is-the-gospel
 ---
-Baptism is one of the first steps for a new follower of Jesus. What does it mean?
+Baptism is a washing with water in the name of the Father, the Son and the Holy Spirit. It shows that a person belongs to Jesus and shares in his death and new life. It matters because Jesus commanded it.
 
 - **Jesus commanded it.** "Make disciples of all the nations: baptize them into the name of the Father and of the Son and of the Holy Spirit" ([Matthew 28:19](owb:MAT.28.19)).
 - **It pictures dying and rising with Christ.** "Through baptism we were buried with him into death, in order that... we too might live a life that is new" ([Romans 6:4](owb:ROM.6.3-4)).

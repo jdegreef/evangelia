@@ -43,6 +43,10 @@ The miracles of the Bible are not magic tricks. They cluster around key moments 
 
 Many Christians around the world report answered prayer and healings, and a few have been published with medical records, though most are hard to check. Christians differ on how often God works in such ways today. What all agree on is that God is free to act, and that the central miracle, on which the faith rests, is the resurrection of Jesus. Paul said that if that did not happen, Christian faith is empty ([1 Corinthians 15:14](owb:1CO.15.14)). It is the miracle to investigate first.
 
+## How to say this to a friend
+
+You could ask, "Do you think miracles can't happen, or just that they haven't?" Those are different questions. Agree that many miracle stories are not true; you can doubt them too. Then say, "I believe in one because of the evidence for it," and talk about the resurrection.
+
 ## Sources
 
 - [Miracles](https://plato.stanford.edu/entries/miracles/), *Stanford Encyclopedia of Philosophy*, on Hume's argument and the replies

@@ -45,6 +45,10 @@ Los argumentos pueden señalar hacia Dios, pero los cristianos creen que Dios ha
 
 Creer en Dios no es tener certeza sobre cada pregunta difícil. Es confiar con base en buenas razones. Si no estás seguro, puedes hacer lo que muchos buscadores sinceros han hecho: leer uno de los Evangelios, por ejemplo Marcos o Juan, y pedir honestamente a Dios, si está ahí, que se te muestre. Dios promete: «Ustedes Me buscarán y Me encontrarán, cuando Me busquen de todo corazón» ([Jeremías 29:13](owb:JER.29.13)).
 
+## Cómo decírselo a un amigo
+
+Podrías decir: «No puedo probar a Dios como se prueba una suma. Pero cuando pregunto por qué hay un universo, por qué es apto para la vida y por qué la crueldad está realmente mal, Dios lo explica mejor que el azar». Luego pregunta: «¿Qué sería para ti una buena razón?», y escucha la respuesta. Una conversación sincera vale más que cinco argumentos seguidos.
+
 ## Fuentes
 
 Estos artículos de la *Stanford Encyclopedia of Philosophy*, en inglés, exponen los argumentos y las objeciones:

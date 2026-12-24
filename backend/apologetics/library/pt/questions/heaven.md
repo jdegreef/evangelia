@@ -6,7 +6,7 @@ order: 120
 passages: REV.21.3-4, JHN.14.2-3, 2PE.3.13, ROM.8.21, 1CO.2.9, PHP.1.21-23
 related: life-after-death, second-coming, hell, grief
 ---
-As imagens populares do céu, com nuvens, harpas e cultos sem fim, podem fazê-lo parecer chato. A Bíblia pinta um quadro muito mais rico.
+O céu será a vida com o próprio Deus, numa criação renovada, sem mais morte, tristeza ou dor. É muito mais rico do que as nuvens e as harpas das imagens populares.
 
 - **Deus vai habitar com o seu povo.** "Vejam: a morada de Deus está com os seres humanos! Ele vai habitar com eles" ([Apocalipse 21:3](owb:REV.21.3-4)).
 - **Todo sofrimento vai acabar.** "Toda lágrima dos olhos deles Ele enxugará. Não haverá mais morte, nem luto, nem choro, nem dor" ([Apocalipse 21:4](owb:REV.21.3-4)).

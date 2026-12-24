@@ -6,7 +6,7 @@ order: 90
 passages: 1JN.5.11-13, JHN.10.27-29, JHN.5.24, ROM.8.38-39, PHP.1.6
 related: become-a-christian, doubt, good-enough, forgiveness
 ---
-Muchos cristianos se preocupan: ¿He creído lo suficiente? ¿He pecado demasiado? ¿Me seguirá aceptando Dios?
+Puedes estar seguro porque tu aceptación depende de lo que Jesús hizo, no de lo fuerte que sientas tu fe ni de lo bien que hayas vivido.
 
 - **Dios quiere que estés seguro.** «Les he escrito estas cosas para que sepan que tienen vida eterna, ustedes que creen en el nombre del Hijo de Dios» ([1 Juan 5:13](owb:1JN.5.11-13)).
 - **Depende de Jesús, no de ti.** «Todo el que tiene al Hijo tiene la vida» ([1 Juan 5:12](owb:1JN.5.11-13)).

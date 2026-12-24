@@ -15,8 +15,20 @@ export function renderMarkdown(source: string, locale: string, localize: (href: 
 			isRef(ref) ? `[${formatRef(ref, locale)}](${owbUrl(ref, locale)})` : ref
 		)
 		.replace(/\]\(owb:([1-3]?[A-Z]{2,3}\.[\d.-]+)\)/g, (_, ref) => `](${owbUrl(ref, locale)})`)
-		.replace(/\]\((\/[^)\s]*)\)/g, (_, path) => `](${localize(path)})`);
+		// A picture's file (/maps/…svg) is the same at one address in every language.
+		.replace(/\]\((\/[^)\s]*)\)/g, (_, path) => `](${/\.\w+$/.test(path) ? path : localize(path)})`);
 	return marked.parse(linked, { async: false }) as string;
+}
+
+/** The heading of an answer's last section, in the languages that have one. */
+const FRIEND = /^## (How to say this to a friend|Cómo decírselo a un amigo|Como dizer isso a um amigo)\s*$/m;
+
+/** An answer's "How to say this to a friend" section, for its one-page print. */
+export function friendSection(body: string): { title: string; text: string } | null {
+	const found = FRIEND.exec(body);
+	if (!found) return null;
+	const rest = body.slice(found.index + found[0].length);
+	return { title: found[1], text: rest.split(/^## /m)[0].trim() };
 }
 
 /** A heading's anchor: its words, lower case, joined by hyphens. */

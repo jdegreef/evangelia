@@ -6,7 +6,7 @@ order: 100
 passages: PSA.8.3-4, ROM.1.20, HEB.11.3, 1CO.13.12
 related: science-and-faith, god-of-the-gaps, soul, meaning-of-life
 ---
-A ciência transformou a nossa vida, e os cristãos a recebem de braços abertos. Mas será que ela pode responder a todas as perguntas?
+Não. A ciência explica muito bem como o mundo físico funciona, mas as perguntas sobre o sentido, o certo e o errado, e por que alguma coisa existe ficam fora dos seus métodos.
 
 - **A ciência estuda o que pode ser medido e repetido.** Essa é a sua força, e o seu limite.
 - **Algumas perguntas estão fora do seu alcance.** Por que existe algo em vez de nada? Por que as leis da natureza são como são? O que é o bem? Para que serve uma vida humana?

@@ -6,7 +6,7 @@ order: 140
 passages: ROM.1.18, EXO.34.6-7, ROM.5.8-9, 1JN.4.10, EZK.33.11
 related: what-is-god-like, hell, why-did-jesus-die, what-is-sin
 ---
-Muitas pessoas se sentem incomodadas com a ideia de um Deus irado. Mas pense da seguinte forma:
+Deus se ira contra o mal porque ama o que o mal destrói. Um Deus que não se importasse com a crueldade e a injustiça não seria bom.
 
 - **O amor se ira com o que fere quem é amado.** Um pai ou uma mãe que não sentisse nada ao ver o filho sendo abusado não seria amoroso. A ira de Deus é a sua oposição firme e justa ao mal, "contra toda a impiedade e a maldade" que arruína o seu mundo ([Romanos 1:18](owb:ROM.1.18)).
 - **A ira dele não é como a nossa.** A ira humana muitas vezes é egoísta e descontrolada. Deus é "lento para se irar e cheio de amor leal" ([Êxodo 34:6](owb:EXO.34.6-7)). Ele não tem prazer na morte de ninguém ([Ezequiel 33:11](owb:EZK.33.11)).

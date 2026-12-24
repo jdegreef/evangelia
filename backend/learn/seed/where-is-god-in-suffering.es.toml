@@ -23,6 +23,10 @@ title = "«¿Hasta cuándo, Señor?»"
 summary = "La Biblia pone palabras a nuestro dolor y nos deja llevarlo a Dios."
 minutes = 10
 passages = ["PSA.13.1-2", "JOB.1.21", "PSA.34.18"]
+discussion = [
+    "¿Alguna vez te dijeron que no te quejaras ante Dios? ¿Qué dicen los salmos sobre eso?",
+    "Si hoy escribieras una línea de un lamento, ¿qué diría? Compártela solo si quieres.",
+]
 body = """
 ## La Biblia es sincera sobre el dolor
 
@@ -71,6 +75,10 @@ title = "De dónde viene el mal"
 summary = "Un mundo bueno, una elección real y una creación que gime."
 minutes = 12
 passages = ["GEN.1.31", "GEN.3.17-19", "ROM.8.20-22"]
+discussion = [
+    "¿Querrías un mundo donde nadie pudiera elegir el mal? ¿Qué se perdería?",
+    "¿Alguien te ha dicho alguna vez que tu dolor era un castigo? ¿Cómo responderías ahora?",
+]
 body = """
 ## Un mundo bueno
 
@@ -121,6 +129,10 @@ title = "El Dios que sufre con nosotros"
 summary = "En Jesús, Dios no se quedó lejos de nuestro dolor."
 minutes = 12
 passages = ["JHN.11.32-36", "ISA.53.3-5", "HEB.4.15"]
+discussion = [
+    "Jesús lloró, aunque estaba a punto de resucitar a Lázaro. ¿Qué te dice eso de Él?",
+    "¿Quién te ha consolado mejor en un momento difícil? ¿Qué hizo?",
+]
 body = """
 ## Jesús lloró
 
@@ -171,6 +183,10 @@ title = "Bien a partir de lo que se planeó para mal"
 summary = "Cómo Dios obra a través del sufrimiento sin llamar bueno al mal."
 minutes = 12
 passages = ["GEN.50.15-21", "ROM.8.28", "2CO.4.16-18"]
+discussion = [
+    "José solo pudo decir que Dios lo encaminó para bien muchos años después. ¿Por qué importa el momento cuando hablamos con alguien que sufre?",
+    "¿Qué palabras te han hecho daño cuando sufrías? ¿Qué palabras, o qué silencio, te ayudaron?",
+]
 body = """
 ## La historia de José
 
@@ -221,6 +237,10 @@ title = "Enjugará toda lágrima"
 summary = "La esperanza cristiana de que el sufrimiento terminará."
 minutes = 10
 passages = ["ROM.8.18", "REV.21.1-5", "JHN.16.33"]
+discussion = [
+    "¿Qué es lo que más anhelas que Dios arregle?",
+    "¿Cómo puede la esperanza del futuro ayudarnos a ocuparnos del sufrimiento de ahora, en vez de ignorarlo?",
+]
 body = """
 ## No es el final de la historia
 

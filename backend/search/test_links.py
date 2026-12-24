@@ -19,6 +19,7 @@ from search.registry import searchables
 
 BASE = Path(settings.BASE_DIR)
 ROUTES = BASE.parent / "frontend" / "src" / "routes"
+STATIC = BASE.parent / "frontend" / "static"
 SEEDS = [
     "apologetics/library",
     "content/seed",
@@ -61,6 +62,9 @@ class InternalLinkTests(TestCase):
                     # A link may carry a language prefix (/es/questions/x/).
                     bare = re.sub(r"^/[a-z]{2}(?=/)", "", target)
                     bare = bare if bare.endswith("/") else bare + "/"
+                    # A picture (/maps/…svg) is a file of the site's own.
+                    if (STATIC / target.lstrip("/")).is_file():
+                        continue
                     if bare not in pages:
                         broken.append(f"{path.relative_to(BASE)}: {target}")
         self.assertEqual(broken, [], "Links to pages that do not exist")

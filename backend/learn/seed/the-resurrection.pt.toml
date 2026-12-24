@@ -21,6 +21,10 @@ title = "Por que isso importa tanto"
 summary = "Paulo apostou toda a fé cristã num único acontecimento."
 minutes = 12
 passages = ["1CO.15.12-20"]
+discussion = [
+    "A sua vida seria diferente se Jesus não tivesse ressuscitado? Em quê?",
+    "Paulo aposta tudo num único acontecimento. Isso parece corajoso ou arriscado para você?",
+]
 body = """
 ## Tudo se apoia nela
 
@@ -71,6 +75,10 @@ title = "Ele morreu de verdade"
 summary = "A crucificação romana, a lança e o sepultamento."
 minutes = 14
 passages = ["JHN.19.28-42", "MRK.15.42-47"]
+discussion = [
+    "Que detalhe do relato de João mais fica com você?",
+    "José de Arimateia se apresentou quando era perigoso. Quando é difícil para você ser conhecido como seguidor de Jesus?",
+]
 body = """
 ## Uma execução pública
 
@@ -117,6 +125,10 @@ title = "O túmulo vazio"
 summary = "Por que o túmulo foi encontrado vazio, e por que até os adversários de Jesus admitiram isso."
 minutes = 15
 passages = ["MRK.16.1-8", "MAT.28.11-15"]
+discussion = [
+    "Que explicação para o túmulo vazio um amigo seu daria? Como você responderia com gentileza?",
+    "Por que você acha que a notícia foi confiada primeiro às mulheres?",
+]
 body = """
 ## Mulheres ao amanhecer
 
@@ -161,6 +173,10 @@ title = "Ele apareceu a muitos"
 summary = "Uma lista muito antiga de testemunhas, e aparições a grupos, céticos e inimigos."
 minutes = 15
 passages = ["1CO.15.1-11", "LUK.24.36-49", "JHN.20.24-29"]
+discussion = [
+    "Tomé queria ver por si mesmo. O que você teria querido?",
+    "Qual das testemunhas você acha mais convincente, e por quê?",
+]
 body = """
 ## Um credo muito antigo
 
@@ -209,6 +225,10 @@ title = "Pessoas com medo que se tornaram ousadas"
 summary = "O que transformou discípulos assustados em testemunhas sem medo, e deu início à igreja."
 minutes = 13
 passages = ["ACT.2.22-36", "ACT.4.1-22"]
+discussion = [
+    "O que seria preciso para você deixar de se esconder e falar em público?",
+    "Você já viu uma vida transformada por Jesus? O que notou?",
+]
 body = """
 ## De esconder-se a pregar
 
@@ -261,6 +281,10 @@ title = "O que isso significa para você"
 summary = "Um novo nascimento, uma esperança viva e um convite a crer."
 minutes = 12
 passages = ["JHN.11.17-27", "1PE.1.3-9", "JHN.20.24-31"]
+discussion = [
+    "\"Você crê nisso?\", Jesus perguntou a Marta. Como você responderia a ele hoje?",
+    "Quem você conhece que precisa de esperança diante da morte? Como você poderia estar ao lado dessa pessoa?",
+]
 body = """
 ## Uma esperança viva
 

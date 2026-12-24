@@ -47,6 +47,10 @@ Justino pedia um tratamento justo: se os romanos aceitam essas histórias, por q
 
 C. S. Lewis, que amava os mitos antigos, dizia que não deveria nos surpreender que as histórias do mundo às vezes ecoem o evangelho. Os seres humanos anseiam por um deus que morre e ressurge, por redenção e renovação. Em Jesus, esse anseio se tornou realidade na história: "o mito se tornou fato". A diferença é que esta história aconteceu, e pode ser investigada (veja [Jesus realmente existiu?](/questions/did-jesus-exist/)).
 
+## Como dizer isso a um amigo
+
+Você poderia perguntar: "Você sabe de onde vem isso? Vamos procurar o texto antigo que diz isso?" Diga com interesse de verdade, não para pegar o seu amigo no erro. Procurar a fonte juntos costuma convencer mais do que dizer que ele está errado.
+
 ## Fontes
 
 Quase todas estão em inglês.

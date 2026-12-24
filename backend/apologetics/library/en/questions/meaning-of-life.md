@@ -6,7 +6,7 @@ order: 130
 passages: COL.1.16, ECC.1.2, ECC.3.11, ECC.12.13, MAT.22.37-39, JHN.10.10, MAT.16.26
 related: good-without-god, wishful-thinking, crutch, what-is-the-gospel
 ---
-"Why am I here?" Every thinking person asks it at some point.
+According to the Bible, the meaning of life is to know and love God, who made us, and to love other people.
 
 - **Without God, meaning is invented.** If we are an accident in an indifferent universe, we can make up purposes, but none is truly real.
 - **The Bible feels the question too.** Ecclesiastes cries: "Everything is a breath" ([Ecclesiastes 1:2](owb:ECC.1.2)). Life "under the sun" alone does not satisfy.

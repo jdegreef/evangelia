@@ -6,7 +6,7 @@ order: 50
 passages: MRK.14.61-62, JHN.10.30, JHN.8.58, MRK.2.5-7
 related: did-jesus-claim-to-be-god, did-jesus-rise, only-one-way, god-and-man
 ---
-Many people admire Jesus' teaching on love, humility and forgiveness, but stop short of calling him God. The trouble is what Jesus said about himself.
+Jesus was a great moral teacher, but he claimed to be much more than that. If those claims are false, it is hard to go on calling him good.
 
 - **He forgave sins** committed against other people, something only God can do ([Mark 2:5-7](owb:MRK.2.5-7)).
 - **He claimed God's own name and status:** "before Abraham was, I am" ([John 8:58](owb:JHN.8.58)) and "The Father and I are one" ([John 10:30](owb:JHN.10.30)).

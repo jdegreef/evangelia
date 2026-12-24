@@ -47,6 +47,10 @@ C. S. Lewis argumentou, numa frase famosa, que Jesus não nos deixa a opção de
 
 Para entender como Jesus pode ser Deus e ao mesmo tempo orar ao Pai, veja [Como Deus pode ser três e um?](/questions/trinity/).
 
+## Como dizer isso a um amigo
+
+Você poderia dizer: "Esqueça por um momento o que a igreja diz sobre ele. Veja o que ele faz em Marcos, capítulo 2: perdoa os pecados de um homem, e quem está olhando diz que só Deus pode fazer isso." Leiam juntos; leva dois minutos. Depois pergunte: "Quem você acha que ele afirma ser?"
+
 ## Fontes
 
 Quase todas estão em inglês.

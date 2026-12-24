@@ -6,7 +6,7 @@ order: 30
 passages: GEN.18.25, ROM.2.14-15, ACT.17.26-27, ROM.10.14
 related: hell, only-one-way, all-religions-same
 ---
-This question often comes from a good place: concern for people far away. Here is what the Bible makes clear.
+The Bible doesn't tell us everything about people who never heard of Jesus. It does say that God will judge them with perfect fairness, and that anyone who is saved is saved through Jesus.
 
 - **God is perfectly fair.** "Will not the Judge of all the earth do what is right?" ([Genesis 18:25](owb:GEN.18.25)). No one will be condemned for not knowing what they could not have known.
 - **Everyone has some light.** Creation shows God's power, and conscience shows his law "written in their hearts" ([Romans 2:15](owb:ROM.2.15)). God has placed people "so that they would seek God" ([Acts 17:27](owb:ACT.17.27)).

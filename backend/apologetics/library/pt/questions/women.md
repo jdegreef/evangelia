@@ -6,7 +6,7 @@ order: 130
 passages: GEN.1.27, LUK.8.1-3, JHN.4.27, GAL.3.28, ROM.16.1, EPH.5.25
 related: slavery, sex-and-marriage, old-testament-laws, christian-hypocrites
 ---
-Algumas pessoas veem a Bíblia como um livro patriarcal que mantém as mulheres por baixo. Olhe com mais atenção:
+Não. A Bíblia diz que homens e mulheres foram feitos à imagem de Deus, e Jesus tratou as mulheres com um respeito que surpreendia as pessoas ao redor. Ela foi escrita num mundo governado por homens, e algumas passagens são difíceis, mas a direção é clara:
 
 - **Iguais na criação.** "Deus criou os seres humanos à Sua imagem... Ele os criou homem e mulher" ([Gênesis 1:27](owb:GEN.1.27)). Os dois compartilham a mesma dignidade.
 - **Jesus honrou as mulheres.** Ele as ensinou como discípulas, conversou em público com uma mulher samaritana (os seus discípulos "ficaram espantados de que Ele estivesse falando com uma mulher", [João 4:27](owb:JHN.4.27)) e foi sustentado por mulheres que viajavam com ele ([Lucas 8:1-3](owb:LUK.8.1-3)).

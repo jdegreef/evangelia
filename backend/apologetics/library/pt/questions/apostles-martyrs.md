@@ -6,7 +6,7 @@ order: 110
 passages: ACT.4.18-20, ACT.5.40-41, ACT.12.2, 2CO.11.24-25, ACT.2.32
 related: did-jesus-rise, empty-tomb, hallucinations, christian-hypocrites
 ---
-Muitas pessoas morreram pelas suas crenças, incluindo crenças falsas. Então por que os cristãos apontam para o sofrimento dos apóstolos?
+É muito improvável. Muitas pessoas morreram por crenças falsas, mas achavam que eram verdadeiras. Os apóstolos tinham como saber se de fato tinham visto Jesus vivo.
 
 - **Os apóstolos não eram só crentes; eram testemunhas.** Eles afirmavam ter visto, tocado e comido com Jesus ressuscitado. Sabiam se isso era verdade.
 - **Eles sofreram por isso.** Foram ameaçados, açoitados e presos, e responderam: "não podemos ficar calados sobre as coisas que vimos e ouvimos" ([Atos 4:20](owb:ACT.4.18-20)). Tiago foi executado ([Atos 12:2](owb:ACT.12.2)). Paulo foi espancado, apedrejado e sofreu naufrágios ([2 Coríntios 11:24-25](owb:2CO.11.24-25)).
@@ -43,6 +43,10 @@ Os detalhes de como a maioria dos apóstolos morreu vêm da tradição posterior
 ## Por que isso importa
 
 Conspirações são difíceis de manter. Sob ameaça de morte, as pessoas tendem a confessar. Mesmo assim, não temos registro de um apóstolo dizendo que a ressurreição foi inventada. A transformação deles, de homens assustados e escondidos em testemunhas ousadas, é um dos fatos que qualquer teoria precisa explicar. A explicação mais simples é que eles realmente viram o que disseram ter visto (veja [Jesus ressuscitou dos mortos?](/questions/did-jesus-rise/)).
+
+## Como dizer isso a um amigo
+
+Você poderia dizer: "As pessoas morrem por coisas falsas, mas normalmente não por algo que sabem que inventaram." Cuidado para não dizer que os doze foram martirizados, porque da maioria não sabemos. Se o seu amigo mencionar mártires de outras religiões, concorde que eram sinceros. A diferença é que os apóstolos diziam ter visto com os próprios olhos.
 
 ## Fontes
 

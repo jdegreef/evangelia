@@ -1,5 +1,5 @@
 ---
-title: Posso confiar na Bíblia?
+title: Boas razões para confiar na Bíblia
 summary: O Novo Testamento foi escrito ainda no tempo de vida de quem conheceu Jesus, por pessoas que o conheceram, e foi transmitido com grande cuidado.
 order: 5
 passages: LUK.1.1-4, 2TI.3.16

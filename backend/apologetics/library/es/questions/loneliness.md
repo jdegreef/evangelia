@@ -6,7 +6,7 @@ order: 160
 passages: GEN.2.18, PSA.25.16, PSA.68.6, HEB.13.5, JHN.15.15, 2TI.4.16-17
 related: why-church, depression, grief, meaning-of-life
 ---
-La soledad está muy extendida hoy, incluso entre personas rodeadas de otras en las redes. ¿Qué esperanza ofrece la fe?
+Dios les dice a quienes se sienten solos que los ve, que nunca los dejará, y que fueron hechos para la compañía, la Suya y la de otras personas.
 
 - **Dios sabe que la soledad duele.** Desde el principio dijo: «No es bueno que el hombre esté a solas» ([Génesis 2:18](owb:GEN.2.18)).
 - **Puedes decírselo con sinceridad.** «Vuélvete hacia mí y muéstrame Tu gracia, porque estoy solo y en la miseria» ([Salmo 25:16](owb:PSA.25.16)).

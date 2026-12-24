@@ -6,7 +6,7 @@ order: 80
 passages: MAT.5.44, JHN.18.36, MAT.26.52, ROM.12.17-21
 related: religion-and-war, christian-hypocrites, slavery, good-without-god
 ---
-Critics often point to the Crusades and the Inquisition as proof that Christianity is violent. What should Christians say?
+The Crusades and the Inquisition did real evil in Jesus' name, and Christians should say so. They went against what he taught, so they show how his followers failed, not what he asked of them.
 
 - **Admit the wrong.** Crusaders massacred the people of Jerusalem in 1099 and sacked Christian Constantinople in 1204. Inquisitions tortured and executed people for heresy. These were grave sins.
 - **They contradicted Jesus.** He told his followers to "love your enemies" ([Matthew 5:44](owb:MAT.5.44)) and said, "my kingdom is not from here" ([John 18:36](owb:JHN.18.36)). Forcing faith by violence is the opposite of his way.

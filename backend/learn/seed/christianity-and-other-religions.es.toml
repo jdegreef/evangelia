@@ -21,6 +21,10 @@ title = "¿Son iguales todas las religiones?"
 summary = "Por qué las religiones no pueden ser todas verdad de la misma manera, y por qué importa."
 minutes = 12
 passages = ["JHN.14.6", "ACT.4.12", "MAT.16.15-16"]
+discussion = [
+    "¿Por qué crees que parece amable decir que todas las religiones son iguales? ¿Lo es?",
+    "¿Qué has aprendido a respetar en alguien cuya fe es distinta de la tuya?",
+]
 body = """
 ## Una idea amable
 
@@ -76,6 +80,10 @@ title = "Gracia, no esfuerzo"
 summary = "La diferencia entre «haz» y «hecho»."
 minutes = 12
 passages = ["EPH.2.8-9", "TIT.3.4-7", "ROM.6.23"]
+discussion = [
+    "¿En qué parte de tu vida sientes todavía que tienes que ganarte la aprobación de Dios?",
+    "Si el perdón es gratis, ¿por qué alguien intentaría vivir bien?",
+]
 body = """
 ## Haz o hecho
 
@@ -126,6 +134,10 @@ title = "Jesús en el islam y en el cristianismo"
 summary = "Respeto por los amigos musulmanes, y las dos preguntas que más importan."
 minutes = 12
 passages = ["JHN.1.1-14", "1CO.15.3-4", "1CO.15.14"]
+discussion = [
+    "¿Qué te gustaría que un amigo musulmán entendiera de tu fe? ¿Qué te gustaría entender de la suya?",
+    "¿Por qué importa tanto si Jesús murió de verdad en la cruz?",
+]
 body = """
 ## Terreno común
 
@@ -176,6 +188,10 @@ title = "Jesús y las Escrituras judías"
 summary = "Las raíces judías del cristianismo, y el Mesías que anunciaron los profetas."
 minutes = 12
 passages = ["ISA.53.3-6", "MIC.5.2", "ROM.1.16"]
+discussion = [
+    "¿Cómo cambia tu imagen de Jesús recordar que era judío?",
+    "Muchas veces los cristianos han tratado mal a los judíos. ¿Cómo debería influir eso en nuestra forma de hablar hoy?",
+]
 body = """
 ## Raíces judías
 
@@ -224,6 +240,10 @@ title = "Karma, renacimiento y gracia"
 summary = "Cómo se compara el evangelio con las ideas hindúes y budistas."
 minutes = 12
 passages = ["HEB.9.27", "MAT.11.28", "ROM.6.23"]
+discussion = [
+    "¿Preferirías recibir lo que mereces, o gracia? ¿Qué hace que la gracia sea difícil de aceptar?",
+    "Jesús ofrece descanso. ¿Qué estás cansado de cargar?",
+]
 body = """
 ## El karma
 
@@ -272,6 +292,10 @@ title = "¿Y los que nunca oyen?"
 summary = "La justicia de Dios, Su misericordia y nuestra parte en Su misión."
 minutes = 12
 passages = ["GEN.18.25", "ROM.1.20", "ROM.10.13-15"]
+discussion = [
+    "¿Te basta con saber que Dios juzgará con justicia, aunque no sepas cómo? ¿Por qué?",
+    "¿Quién te habló de Jesús por primera vez? ¿Quién podría oír de Él por ti?",
+]
 body = """
 ## Una pregunta justa
 

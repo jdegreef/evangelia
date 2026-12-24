@@ -6,7 +6,7 @@ order: 120
 passages: HEB.1.1-2, GAL.1.8, JUD.1.3, 2TI.3.16
 related: has-the-bible-changed, who-chose-the-books, are-the-gospels-reliable, same-god
 ---
-Christians believe the Bible is God's word. But Muslims say the same of the Quran, and Latter-day Saints of the Book of Mormon. How do we choose?
+Christians accept the Bible as God's word, and not the Quran or the Book of Mormon, because those books came much later and disagree with the earliest witnesses about Jesus.
 
 - **They do not say the same things.** The Quran, for example, denies that Jesus was crucified. The Gospels and Paul say his death is the center of the faith. Both cannot be right.
 - **Look at the evidence about Jesus.** The New Testament was written within a few decades of Jesus, by his followers and their companions. The Quran came about six centuries later; the Book of Mormon in the nineteenth century.

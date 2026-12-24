@@ -6,7 +6,7 @@ order: 90
 passages: MAT.19.26, HEB.6.18, 2TI.2.13, JAS.1.13
 related: who-made-god, what-is-god-like, problem-of-evil
 ---
-This riddle is meant to show that the idea of an all-powerful God contradicts itself. If he cannot make the rock, there is something he cannot do. If he can make it but cannot lift it, there is something he cannot do.
+No, but that is not a weakness, because the question contradicts itself. The riddle is meant to show that the idea of an all-powerful God makes no sense: whether he can make the rock or not, there seems to be something he cannot do.
 
 But the question hides a trick. "A rock too heavy for an all-powerful being to lift" is like "a square circle" or "a married bachelor". It is not a difficult task; it is not a task at all. It is a contradiction dressed up in words.
 

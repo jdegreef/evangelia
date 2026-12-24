@@ -21,6 +21,10 @@ title = "Has the Bible changed over time?"
 summary = "Manuscripts, copying, and why we can know what was written."
 minutes = 13
 passages = ["ISA.40.8"]
+discussion = [
+    "Before this lesson, how did you think the Bible had come down to us? What changed, if anything?",
+    "Does it help or worry you that Bibles have footnotes about uncertain wording? Why?",
+]
 body = """
 ## The telephone game?
 
@@ -71,6 +75,10 @@ title = "Who wrote the Gospels?"
 summary = "Matthew, Mark, Luke and John, and how close they were to Jesus."
 minutes = 13
 passages = ["LUK.1.1-4", "JHN.21.24"]
+discussion = [
+    "Luke says he investigated everything carefully. How does that affect the way you read him?",
+    "Which of the four Gospels do you know best, and what do you think you miss by not knowing the others as well?",
+]
 body = """
 ## Four accounts
 
@@ -117,6 +125,10 @@ title = "Eyewitnesses and outside sources"
 summary = "What the apostles claimed, and what non-Christian writers confirm."
 minutes = 12
 passages = ["2PE.1.16", "1JN.1.1-3", "1CO.15.6"]
+discussion = [
+    "What makes you trust or doubt someone who says, \"I was there\"?",
+    "Would you believe the same facts about Jesus more readily from a Roman writer than from a Christian one? Why?",
+]
 body = """
 ## "We saw it"
 
@@ -165,6 +177,10 @@ title = "What about contradictions?"
 summary = "How to think about passages that seem to disagree."
 minutes = 12
 passages = ["MRK.16.1-8", "MAT.28.1-8"]
+discussion = [
+    "Think of a family event that two relatives tell differently. What does that teach you about reading the Gospels?",
+    "Which Bible passage puzzles you most? What would help you live with a question you can't yet answer?",
+]
 body = """
 ## A common objection
 
@@ -217,6 +233,10 @@ title = "Who chose the books?"
 summary = "How the Old and New Testaments were recognised."
 minutes = 12
 passages = ["2TI.3.16", "2PE.3.15-16"]
+discussion = [
+    "What is the difference between a church choosing its books and a church recognizing them?",
+    "If a new \"gospel\" were discovered tomorrow, what would you want to know about it?",
+]
 body = """
 ## Not a council's invention
 
@@ -263,6 +283,10 @@ title = "Archaeology, and trusting the Bible"
 summary = "What the ground has shown, and why it matters for faith."
 minutes = 12
 passages = ["2TI.3.14-17", "JHN.20.30-31"]
+discussion = [
+    "What can archaeology show about the Bible, and what can it never show?",
+    "What keeps people from reading the Bible for themselves? What has kept you?",
+]
 body = """
 ## Digging up the past
 

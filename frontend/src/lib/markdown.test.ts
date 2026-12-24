@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { nestHeadings, renderMarkdown, sectionsOf } from './markdown';
+import { friendSection, nestHeadings, renderMarkdown, sectionsOf } from './markdown';
 
 const localize = (href: string) => `/es${href}`;
 
@@ -21,8 +21,21 @@ describe('renderMarkdown', () => {
 		const html = renderMarkdown('ABC.12 and [John 3:16](owb:JHN.3.16)', 'en', localize);
 		expect(html).toBe('<p>ABC.12 and <a href="https://openwordbible.org/jhn/3/#v16">John 3:16</a></p>\n');
 	});
+	it('keeps a picture at its one address', () => {
+		expect(renderMarkdown('![Map](/maps/paul-to-rome-es.svg)', 'es', localize)).toContain('src="/maps/paul-to-rome-es.svg"');
+	});
 	it('leaves outside links alone', () => {
 		expect(renderMarkdown('[x](https://example.org/)', 'en', localize)).toContain('href="https://example.org/"');
+	});
+});
+
+describe('friendSection', () => {
+	it('takes that section alone', () => {
+		const body = 'Intro\n\n## Cómo decírselo a un amigo\n\n«Hola.»\n\n## Fuentes\n\n- Una';
+		expect(friendSection(body)).toEqual({ title: 'Cómo decírselo a un amigo', text: '«Hola.»' });
+	});
+	it('is null where an answer has none', () => {
+		expect(friendSection("## Job's friends\n\nText")).toBeNull();
 	});
 });
 

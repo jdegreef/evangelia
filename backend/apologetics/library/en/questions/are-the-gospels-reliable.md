@@ -47,6 +47,10 @@ This is the hardest historical problem in Luke, and it has no agreed answer. Som
 
 John says plainly that he wrote "so that you may believe Jesus is the Christ, the Son of God" ([John 20:31](owb:JHN.20.30-31)). Some think that makes the Gospels biased. But every historian writes with a purpose. A Holocaust survivor's account is not unreliable because the survivor wants us to care. The question is whether the account is accurate, and the Gospels give us good reasons to think they are.
 
+## How to say this to a friend
+
+You could say: "I don't ask you to treat the Gospels as holy to begin with. Just read them the way you would read any other ancient source." If your friend raises a problem you can't answer, such as the census in Luke, say so. Admitting it will do more for their trust than a quick answer.
+
 ## Sources
 
 - [Was Luke wrong about the census?](https://tyndale.cam.ac.uk/explore/articles/was-luke-wrong-about-the-census/), Tyndale House, Cambridge

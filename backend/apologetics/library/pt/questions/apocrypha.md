@@ -6,7 +6,7 @@ order: 140
 passages: ROM.3.2, LUK.24.44, 2TI.3.16
 related: who-chose-the-books, lost-gospels, has-the-bible-changed, denominations
 ---
-Se você comparar uma Bíblia católica com uma protestante, vai encontrar alguns livros a mais no Antigo Testamento: Tobias, Judite, 1 e 2 Macabeus, Sabedoria, Eclesiástico e Baruque, além de acréscimos a Ester e a Daniel. Por quê?
+As Bíblias católicas têm alguns livros do Antigo Testamento a mais do que as protestantes porque seguem listas antigas diferentes. Os livros a mais são Tobias, Judite, 1 e 2 Macabeus, Sabedoria, Eclesiástico e Baruque, além de acréscimos a Ester e a Daniel.
 
 - **São escritos judaicos do período entre os Testamentos,** escritos em sua maioria nos últimos séculos antes de Jesus. Muitos estavam incluídos em cópias gregas do Antigo Testamento usadas pelos primeiros cristãos.
 - **A Bíblia judaica não os incluía.** Os protestantes seguem os livros da Bíblia hebraica, já que "aos judeus foram confiadas as próprias palavras de Deus" ([Romanos 3:2](owb:ROM.3.2)). Jesus falou da "Lei de Moisés, dos Profetas e dos Salmos" ([Lucas 24:44](owb:LUK.24.44)).

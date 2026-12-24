@@ -6,7 +6,7 @@ order: 150
 passages: MAT.6.25-27, MAT.6.34, PHP.4.6-7, 1PE.5.7, PSA.62.8, JHN.16.33
 related: depression, why-pray, where-is-god-in-suffering, doubt
 ---
-Worry about money, health, family, the future: anxiety is one of the most common struggles of our time. What does faith have to say?
+You can trust God when you are anxious by telling him what worries you and leaving today's trouble with him, one day at a time. He doesn't scold you for it. He cares about you.
 
 - **Jesus knows we worry.** He spoke gently about it: "Can any of you add a single hour to your life by worrying?" ([Matthew 6:27](owb:MAT.6.25-27)).
 - **You matter to God.** "Throwing every worry you have onto him, because you matter to him" ([1 Peter 5:7](owb:1PE.5.7)).

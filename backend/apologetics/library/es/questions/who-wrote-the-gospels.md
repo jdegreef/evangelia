@@ -47,6 +47,10 @@ Los propios libros encajan con la tradición. Lucas y Hechos están dirigidos al
 
 Aunque los autores tradicionales no fueran seguros, los Evangelios seguirían siendo fuentes tempranas del círculo de los apóstoles (ver [¿Son los Evangelios historia fiable?](/questions/are-the-gospels-reliable/)). Pero la evidencia da buenas razones para aceptar lo que dijo la iglesia primitiva: estos son los relatos de Mateo, Marcos, Lucas y Juan.
 
+## Cómo decírselo a un amigo
+
+Podrías decir: «Es cierto que los nombres no están en el texto mismo. Pero todos los escritores antiguos que nombran a los autores dan los mismos cuatro». No hagas que todo dependa de eso. Puedes añadir: «Aun sin los nombres, son relatos del siglo I sobre Jesús. ¿Leemos uno?».
+
 ## Fuentes
 
 Casi todas están en inglés.

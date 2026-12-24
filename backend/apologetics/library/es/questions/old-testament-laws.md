@@ -6,7 +6,7 @@ order: 110
 passages: MAT.5.17, MRK.7.18-19, ACT.10.13-15, MAT.22.37-40, GAL.3.24-25, LEV.19.18, HEB.8.13, ACT.15.28-29, ROM.13.8-10
 related: old-testament-violence, bible-contradictions, how-to-read-the-bible, slavery
 ---
-Los críticos a veces preguntan: «Si los cristianos se oponen a algunas cosas de Levítico, ¿por qué comen mariscos y visten telas mezcladas?». Es una pregunta justa, con una respuesta clara.
+No todas. Las leyes sobre alimentos, fiestas y sacrificios eran para el antiguo Israel y apuntaban a Jesús. Los mandatos morales, resumidos en amar a Dios y al prójimo, siguen guiando a los cristianos. Por eso pueden comer mariscos y seguir rechazando el robo.
 
 - **Jesús cumplió la ley.** «No he venido a deshacerme de ellos, sino a llevarlos a su cumplimiento» ([Mateo 5:17](owb:MAT.5.17)). La ley apuntaba hacia Él.
 - **Algunas leyes eran para Israel como nación.** Las leyes de alimentos, las fiestas, los sacrificios y el código civil del antiguo Israel distinguían al pueblo de Dios hasta que vino Cristo. «Jesús declaró limpios todos los alimentos» ([Marcos 7:19](owb:MRK.7.18-19)), y Dios le dijo a Pedro: «Lo que Dios ha hecho limpio, tú no lo llames profano» ([Hechos 10:15](owb:ACT.10.13-15)).

@@ -6,7 +6,7 @@ order: 170
 passages: EXO.20.2, DEU.26.8, EXO.12.40-41, 1KI.6.1
 related: are-the-gospels-reliable, bible-contradictions, miracles, old-testament-violence
 ---
-O Êxodo, a fuga de Israel da escravidão no Egito, é a história fundadora do Antigo Testamento. Alguns estudiosos duvidam de que tenha acontecido. O que podemos dizer?
+Não há prova direta do Êxodo fora da Bíblia, e alguns estudiosos duvidam dele. Mas o relato combina com o que sabemos do Egito, e há boas razões para pensar que por trás dele há um fato real.
 
 - **A falta de evidência é esperada.** Nômades no deserto deixam poucos vestígios, e os registros egípcios raramente mencionam derrotas ou escravos fugidos.
 - **A história combina com o Egito.** Povos semitas viviam e trabalhavam no Egito nesse período; o relato contém nomes e detalhes egípcios que combinam com o seu contexto.

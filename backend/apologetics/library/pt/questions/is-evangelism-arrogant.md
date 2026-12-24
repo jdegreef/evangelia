@@ -6,7 +6,7 @@ order: 180
 passages: 1PE.3.15-16, COL.4.5-6, 2CO.5.20, ACT.4.20, 2CO.4.5
 related: only-one-way, same-god, what-is-the-gospel, christian-hypocrites
 ---
-Muita gente acha que a religião é assunto particular e que tentar convencer os outros é falta de educação. Os cristãos deveriam ficar calados?
+Não é falta de respeito compartilhar a sua fé se você faz isso com gentileza e deixa a outra pessoa livre para dizer não. Pressão e truques são, e a Bíblia os rejeita.
 
 - **Compartilhamos o que amamos.** As pessoas recomendam bons médicos, livros e restaurantes. Se o evangelho é verdade, compartilhá-lo é um ato de amor. Os apóstolos disseram: "não podemos ficar calados sobre as coisas que vimos e ouvimos" ([Atos 4:20](owb:ACT.4.20)).
 - **Mas a forma de compartilhar importa.** "Respondam com mansidão e com reverência a Deus" ([1 Pedro 3:16](owb:1PE.3.15-16)).

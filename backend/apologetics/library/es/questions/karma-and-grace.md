@@ -6,7 +6,7 @@ order: 100
 passages: GAL.6.7, PSA.103.10-12, ROM.4.4-5, EPH.2.8-9, ROM.3.23-24, LUK.15.20
 related: reincarnation, good-enough, why-did-jesus-die, forgiveness
 ---
-El karma, la idea de que toda acción trae su resultado debido, puede parecer justo. ¿Por qué alguien debería salir libre?
+El karma puede sonar más justo, porque cada uno recibe lo que merece. Pero ninguno de nosotros soportaría recibir todo lo que merece. La gracia nos da lo que nunca podríamos ganar, y en la cruz Dios lo hace sin pasar por alto la justicia.
 
 - **La Biblia coincide en que los actos tienen consecuencias.** «Lo que la gente siembre, eso cosechará» ([Gálatas 6:7](owb:GAL.6.7)).
 - **Pero ninguno de nosotros puede pagar su deuda.** «Todos han pecado, y a todos les falta la gloria de Dios» ([Romanos 3:23](owb:ROM.3.23-24)). Si solo recibiéramos lo que merecemos, no tendríamos esperanza.

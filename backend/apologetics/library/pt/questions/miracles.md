@@ -43,6 +43,10 @@ Os milagres da Bíblia não são truques de mágica. Eles se concentram em momen
 
 Muitos cristãos no mundo inteiro relatam orações respondidas e curas, e umas poucas foram publicadas com registros médicos, embora a maioria seja difícil de verificar. Os cristãos divergem sobre com que frequência Deus age assim hoje. Todos concordam que Deus é livre para agir, e que o milagre central, sobre o qual a fé se apoia, é a ressurreição de Jesus. Paulo disse que, se ela não aconteceu, a fé cristã é vazia ([1 Coríntios 15:14](owb:1CO.15.14)). É o milagre a investigar primeiro.
 
+## Como dizer isso a um amigo
+
+Você poderia perguntar: "Você acha que milagres não podem acontecer, ou só que não aconteceram?" São perguntas diferentes. Concorde que muitas histórias de milagres não são verdadeiras; você também pode duvidar delas. Depois diga: "Creio em um por causa das evidências", e fale da ressurreição.
+
 ## Fontes
 
 Quase todas estão em inglês.

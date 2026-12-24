@@ -31,9 +31,9 @@ ja = ["神", "神は存在するのか？"]
 slug = "who-is-jesus"
 order = 2
 questions = ["did-jesus-exist", "did-jesus-claim-to-be-god", "good-teacher", "copycat-myths", "virgin-birth", "god-and-man", "trinity", "jesus-in-the-old-testament", "did-jesus-get-it-wrong", "second-coming", "holy-spirit", "why-did-jesus-die"]
-articles = ["john-14-6-explained", "why-was-jesus-born"]
+articles = ["map-of-jesus-ministry", "john-14-6-explained", "why-was-jesus-born"]
 courses = ["who-is-jesus"]
-plans = ["meet-jesus", "gospel-of-john"]
+plans = ["meet-jesus", "gospel-of-mark", "gospel-of-john"]
 [topic.names]
 en = ["Jesus", "Who is Jesus?", "Did Jesus exist, who did he say he was, and why does it matter? The evidence for the man from Nazareth and his claim to be God."]
 es = ["Jesús", "¿Quién es Jesús?", "¿Existió Jesús, quién dijo ser y por qué importa? La evidencia sobre el hombre de Nazaret y su afirmación de ser Dios."]
@@ -78,9 +78,9 @@ ja = ["復活", "イエスは死者の中からよみがえったのか？"]
 slug = "the-bible"
 order = 4
 questions = ["are-the-gospels-reliable", "has-the-bible-changed", "bible-contradictions", "who-chose-the-books", "who-wrote-the-gospels", "four-gospels", "lost-gospels", "apocrypha", "bible-translations", "inspiration", "interpretation", "how-to-read-the-bible", "exodus", "old-testament-laws"]
-articles = ["jeremiah-29-11-in-context", "philippians-4-13-in-context", "psalm-91-explained", "romans-8-28-explained", "john-14-6-explained"]
+articles = ["bible-timeline", "map-of-jesus-ministry", "pauls-missionary-journeys", "jeremiah-29-11-in-context", "philippians-4-13-in-context", "psalm-91-explained", "romans-8-28-explained", "john-14-6-explained", "psalm-23-explained"]
 courses = ["can-i-trust-the-bible", "how-to-read-the-bible"]
-plans = ["bible-in-a-year", "gospel-of-john"]
+plans = ["bible-in-a-year", "gospel-of-mark", "gospel-of-john"]
 [topic.names]
 en = ["The Bible", "Can I trust the Bible?", "Who wrote it, whether it has changed, how the books were chosen, and how to read it well, with famous verses explained in context."]
 es = ["La Biblia", "¿Puedo confiar en la Biblia?", "Quién la escribió, si ha cambiado, cómo se eligieron los libros y cómo leerla bien, con versículos conocidos explicados en su contexto."]
@@ -100,8 +100,8 @@ ja = ["聖書", "聖書は信頼できるのか？"]
 [[topic]]
 slug = "suffering"
 order = 5
-questions = ["problem-of-evil", "where-is-god-in-suffering", "good-from-suffering", "is-suffering-punishment", "natural-disasters", "animal-suffering", "grief", "anxiety", "depression", "loneliness", "unanswered-prayer", "doubt"]
-articles = ["romans-8-28-explained", "psalm-91-explained", "jeremiah-29-11-in-context"]
+questions = ["problem-of-evil", "where-is-god-in-suffering", "good-from-suffering", "is-suffering-punishment", "natural-disasters", "animal-suffering", "grief", "anxiety", "depression", "loneliness", "unanswered-prayer", "doubt", "addiction", "divorce"]
+articles = ["romans-8-28-explained", "psalm-23-explained", "psalm-91-explained", "jeremiah-29-11-in-context"]
 courses = ["where-is-god-in-suffering"]
 plans = ["peace-for-anxious-hearts", "psalms-for-hard-days"]
 [topic.names]
@@ -231,7 +231,7 @@ ja = ["キリスト教とその批判", "キリスト教は善より害をもた
 slug = "sharing-your-faith"
 order = 11
 questions = ["is-evangelism-arrogant", "what-is-the-gospel"]
-articles = ["evangelism-apologetics-discipleship", "isnt-evangelism-pushy", "the-great-commission"]
+articles = ["evangelism-apologetics-discipleship", "isnt-evangelism-pushy", "the-great-commission", "pauls-missionary-journeys"]
 guides = ["scared-to-share", "conversation-questions", "invite-to-church", "how-to-lead-someone-to-christ", "use-evangelia-with-a-friend", "easter-invitation", "introverts", "whatsapp-and-social-media", "i-want-to-follow-jesus", "write-your-3-minute-story"]
 courses = ["sharing-your-faith"]
 plans = ["30-day-sharing-challenge", "evangelism-in-acts", "praying-for-friends"]
@@ -256,6 +256,8 @@ ja = ["信仰を分かち合う", "どうやって信仰を分かち合えばよ
 slug = "prayer"
 order = 12
 questions = ["why-pray", "unanswered-prayer"]
+articles = ["lords-prayer-explained"]
+guides = ["how-to-fast"]
 courses = ["how-to-pray"]
 plans = ["praying-for-friends", "psalms-for-hard-days", "peace-for-anxious-hearts"]
 [topic.names]
@@ -277,7 +279,7 @@ ja = ["祈り", "どう祈ればよいか？"]
 [[topic]]
 slug = "following-jesus"
 order = 13
-questions = ["baptism", "why-church", "assurance", "how-to-read-the-bible", "holy-spirit", "doubt", "why-worship", "denominations", "forgiveness", "become-a-christian"]
+questions = ["baptism", "why-church", "assurance", "how-to-read-the-bible", "holy-spirit", "doubt", "why-worship", "denominations", "forgiveness", "become-a-christian", "divorce", "addiction"]
 guides = ["first-30-days", "i-want-to-follow-jesus"]
 courses = ["following-jesus", "how-to-pray", "how-to-read-the-bible"]
 plans = ["first-steps", "bible-in-a-year"]

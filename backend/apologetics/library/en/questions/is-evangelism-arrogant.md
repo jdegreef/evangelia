@@ -6,7 +6,7 @@ order: 180
 passages: 1PE.3.15-16, COL.4.5-6, 2CO.5.20, ACT.4.20, 2CO.4.5
 related: only-one-way, same-god, what-is-the-gospel, christian-hypocrites
 ---
-Many people feel that religion is private, and that trying to persuade others is rude. Should Christians keep quiet?
+It isn't disrespectful to share your faith if you do it gently and leave the other person free to say no. Pressure and tricks are disrespectful, and the Bible rules them out.
 
 - **We share what we love.** People recommend good doctors, books and restaurants. If the gospel is true, sharing it is an act of love. The apostles said, "we cannot stay silent about the things we have seen and heard" ([Acts 4:20](owb:ACT.4.20)).
 - **But how we share matters.** "Answer with gentleness and with reverence for God" ([1 Peter 3:16](owb:1PE.3.15-16)).

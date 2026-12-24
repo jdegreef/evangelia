@@ -47,6 +47,10 @@ Justino pedía un trato justo: si los romanos aceptan esas historias, ¿por qué
 
 C. S. Lewis, que amaba los mitos antiguos, decía que no debería sorprendernos que las historias del mundo a veces hagan eco del evangelio. El ser humano anhela un dios que muere y resucita, la redención y la renovación. En Jesús, ese anhelo se hizo realidad en la historia: «el mito se hizo hecho». La diferencia es que esta historia ocurrió, y se puede investigar (ver [¿Existió Jesús realmente?](/questions/did-jesus-exist/)).
 
+## Cómo decírselo a un amigo
+
+Podrías preguntar: «¿Sabes de dónde sale eso? ¿Buscamos el texto antiguo que lo dice?». Dilo con verdadero interés, no para dejar en evidencia a tu amigo. Buscar juntos la fuente suele convencer más que decirle que se equivoca.
+
 ## Fuentes
 
 Casi todas están en inglés.

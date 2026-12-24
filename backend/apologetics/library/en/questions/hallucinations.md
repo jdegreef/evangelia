@@ -43,6 +43,10 @@ Even if the disciples had seen visions, first-century Jews would most naturally 
 
 Finally, hallucinations do nothing to explain the empty tomb. If the body was still there, Jesus' opponents had only to produce it to end the movement. They never did (see [Was the tomb empty because the body was stolen?](/questions/empty-tomb/)). The best explanation of all the facts is the one the disciples gave: Jesus rose.
 
+## How to say this to a friend
+
+You could say: "I think they really did see something. The question is whether grief can explain all of it: the groups, the meals, and an enemy like Paul." Be gentle, because your friend may have sensed someone they lost. Don't dismiss that. Ask about it, and listen.
+
 ## Sources
 
 - [Sensory and quasi-sensory experiences of the deceased in bereavement](https://pmc.ncbi.nlm.nih.gov/articles/PMC7707065), a research review

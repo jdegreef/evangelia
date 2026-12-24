@@ -6,7 +6,7 @@ order: 90
 passages: GEN.2.7, MAT.10.28, ECC.12.7, 2CO.5.8, PHP.1.23
 related: life-after-death, can-science-explain-everything, evolution, meaning-of-life
 ---
-Neuroscience shows that the brain and mind are deeply connected. Damage the brain and the mind is affected. Does that mean we are nothing but neurons?
+Christians say no: we are bodies, but more than bodies. Brain science shows that the mind depends closely on the brain. It doesn't show that the mind is nothing else.
 
 - **Consciousness is a puzzle.** Science can map which brain areas are active when you see red, but explaining *why* there is an inner experience of redness at all is what philosophers call "the hard problem".
 - **Reason needs more than chemistry.** If every thought is just the result of physical causes, why trust any thought, including the thought that we are only brains?

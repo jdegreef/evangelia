@@ -6,7 +6,7 @@ order: 130
 passages: GEN.1.27, LUK.8.1-3, JHN.4.27, GAL.3.28, ROM.16.1, EPH.5.25
 related: slavery, sex-and-marriage, old-testament-laws, christian-hypocrites
 ---
-Some see the Bible as a patriarchal book that keeps women down. Look more closely:
+No. The Bible says that men and women are both made in God's image, and Jesus treated women with a respect that surprised people around him. It was written in a world run by men, and some passages are hard, but its direction is clear:
 
 - **Equal in creation.** "God created human beings in his image... male and female he created them" ([Genesis 1:27](owb:GEN.1.27)). Both share the same dignity.
 - **Jesus honored women.** He taught them as disciples, spoke with a Samaritan woman in public (his disciples "were astonished that he was speaking with a woman", [John 4:27](owb:JHN.4.27)), and was supported by women who traveled with him ([Luke 8:1-3](owb:LUK.8.1-3)).

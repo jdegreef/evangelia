@@ -56,6 +56,10 @@ La Biblia promete un día en que Dios hará nuevas todas las cosas. «Enjugará 
 
 Por último, vale la pena preguntar qué pasa con el problema si no hay Dios. El sufrimiento no desaparece. A muchos ateos les importa de verdad y trabajan mucho por aliviarlo. Pero se vuelve más difícil decir por qué es realmente malo y no solo doloroso, y no hay esperanza de que un día cada víctima reciba justicia. Nuestra profunda sensación de que el mundo no es como debería ser es en sí misma una pista de que fue hecho para ser de otra manera.
 
+## Cómo decírselo a un amigo
+
+Primero averigua por qué pregunta tu amigo. Si está sufriendo, no expliques nada. Di: «Lo siento mucho. No sé por qué pasó esto», y quédate a su lado. Si quiere pensarlo a fondo, podrías decir: «No tengo una respuesta completa. Lo que tengo es un Dios que también sufrió, y que promete que el mal no tendrá la última palabra».
+
 ## Fuentes
 
 Casi todas están en inglés.

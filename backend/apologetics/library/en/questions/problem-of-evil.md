@@ -56,6 +56,10 @@ The Bible promises a day when God will make all things new. "Every tear he will 
 
 Finally, it is worth asking what happens to the problem if there is no God. Suffering does not disappear. Many atheists care deeply about it and work hard to relieve it. But it becomes harder to say why it is truly wrong and not only painful, and there is no hope that every victim will one day see it put right. Our deep sense that the world is not the way it should be is itself a clue that it was made to be otherwise.
 
+## How to say this to a friend
+
+First find out why your friend is asking. If they are hurting, don't explain anything. Say, "I'm so sorry. I don't know why this happened," and stay with them. If they want to think it through, you could say: "I don't have a full answer. What I do have is a God who suffered too, and who promises that evil won't have the last word."
+
 ## Sources
 
 - [The problem of evil](https://plato.stanford.edu/entries/evil/), *Stanford Encyclopedia of Philosophy*, which argues that the usual replies fall short

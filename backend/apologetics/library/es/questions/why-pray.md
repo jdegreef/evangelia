@@ -6,7 +6,7 @@ order: 160
 passages: MAT.6.7-8, MAT.6.9-13, LUK.11.9-10, PHP.4.6-7, JAS.5.16
 related: unanswered-prayer, what-is-god-like, free-will, become-a-christian
 ---
-Si Dios ya sabe lo que necesitamos, ¿qué sentido tiene pedir? Jesús habló de esto directamente.
+Oramos porque Dios quiere una relación con nosotros, no información. También ha decidido actuar en respuesta a la oración, y orar nos cambia.
 
 - **Dios sabe, y aun así nos invita.** «Su Padre ya sabe lo que necesitan antes de que Le pidan nada» ([Mateo 6:8](owb:MAT.6.7-8)). Y luego Jesús les enseñó a orar.
 - **La oración es relación.** Los hijos hablan con sus padres aunque ellos ya sepan mucho de ellos, porque los aman.

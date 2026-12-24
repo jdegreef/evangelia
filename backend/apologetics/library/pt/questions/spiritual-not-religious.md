@@ -6,7 +6,7 @@ order: 130
 passages: ACT.17.27, JHN.4.23-24, JAS.1.27, HEB.10.24-25, MAT.11.28-30
 related: why-church, christian-hypocrites, same-god, what-is-god-like
 ---
-"Sou espiritualizado, mas não religioso." Muita gente diz isso hoje. Muitas vezes querem dizer que creem em algo mais, mas desconfiam das igrejas e das regras.
+Pode, e o anseio por trás disso é real. Mas o cristianismo diz que Deus se fez conhecer em Jesus; então a pergunta não é só o que parece espiritual, mas o que é verdade.
 
 - **O anseio é real.** A Bíblia diz que Deus nos fez para buscá-lo, "e, no entanto, Ele não está longe de nenhum de nós" ([Atos 17:27](owb:ACT.17.27)).
 - **Jesus também criticou a religião vazia.** Ele queria uma adoração "em espírito e verdade" ([João 4:23-24](owb:JHN.4.23-24)), e não só rituais.

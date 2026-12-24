@@ -6,7 +6,7 @@ order: 80
 passages: PSA.95.6, REV.4.11, PSA.16.11, ACT.17.24-25, MRK.10.45
 related: what-is-god-like, meaning-of-life, does-god-exist
 ---
-If a person demanded constant praise, we would call them vain. Is God the same?
+No. God doesn't need our praise. Worship is seeing him as he is and saying so, and it is good for us.
 
 - **Worship is telling the truth.** God is the Creator, perfectly good and wise. "You are worthy... because you created all things" ([Revelation 4:11](owb:REV.4.11)). Praising him is simply seeing him as he is.
 - **God does not need our worship.** He is not insecure. He "gives life and breath and all things to everyone" and does not need anything from us ([Acts 17:24-25](owb:ACT.17.24-25)).

@@ -55,7 +55,9 @@ publishes them (James approved them on 2026-12-15). Every deploy then runs
 `load_learning_seed --publish` (from `release`): a new TOML file added to
 `learn/seed/` is created **published** on the next deploy, and a piece that
 already exists (same slug and language) is never changed, so edits made in the
-admin stay. To start a piece as a draft instead, add it in the admin.
+admin stay. (One exception: a lesson with no `discussion` questions gets the
+file's. Any other change to a loaded course needs a data migration, as
+`learn.0008`.) To start a piece as a draft instead, add it in the admin.
 
 ## Editorial workflow
 

@@ -6,7 +6,7 @@ order: 150
 passages: HEB.1.14, MRK.1.23-27, COL.2.15, EPH.6.12, JAS.4.7, 1JN.4.4
 related: what-is-god-like, problem-of-evil, holy-spirit, spiritual-not-religious
 ---
-Anjos e demônios não são só figuras da arte ou do cinema. A Bíblia fala deles com clareza, e Jesus lidou com ambos.
+Sim, segundo a Bíblia, anjos e demônios são reais. Não são só figuras da arte ou do cinema: o próprio Jesus lidou com ambos.
 
 - **Os anjos existem, e servem.** São "espíritos em serviço sagrado, enviados para servir em favor dos que vão herdar a salvação" ([Hebreus 1:14](owb:HEB.1.14)). São seres criados, não Deus, nem os espíritos de pessoas que morreram.
 - **Os demônios existem, e se opõem a Deus.** Jesus encontrou espíritos malignos e os expulsou, e eles o reconheciam: "Eu sei quem Tu és: o Santo de Deus!" ([Marcos 1:24](owb:MRK.1.23-27)).

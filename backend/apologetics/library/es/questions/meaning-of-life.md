@@ -6,7 +6,7 @@ order: 130
 passages: COL.1.16, ECC.1.2, ECC.3.11, ECC.12.13, MAT.22.37-39, JHN.10.10, MAT.16.26
 related: good-without-god, wishful-thinking, crutch, what-is-the-gospel
 ---
-«¿Por qué estoy aquí?». Toda persona que piensa se lo pregunta en algún momento.
+Según la Biblia, el sentido de la vida es conocer y amar a Dios, que nos hizo, y amar a los demás.
 
 - **Sin Dios, el sentido se inventa.** Si somos un accidente en un universo indiferente, podemos inventarnos propósitos, pero ninguno es real de verdad.
 - **La Biblia también siente la pregunta.** Eclesiastés exclama: «Todo es un soplo» ([Eclesiastés 1:2](owb:ECC.1.2)). La vida solo «bajo el sol» no satisface.

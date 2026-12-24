@@ -6,7 +6,7 @@ order: 90
 passages: HEB.9.27, LUK.23.43, 2CO.5.8, JHN.11.25-26
 related: life-after-death, karma-and-grace, all-religions-same, heaven
 ---
-Muita gente acha a reencarnação atraente: mais uma chance de acertar. O que o cristianismo diz?
+Não, a Bíblia ensina que vivemos uma vez só, e depois vem o julgamento. A esperança dela não é outra vida para tentar de novo, mas o perdão agora e a ressurreição no futuro.
 
 - **Vivemos uma só vez.** "Está reservado aos seres humanos morrer uma só vez e depois disso ser julgados" ([Hebreus 9:27](owb:HEB.9.27)).
 - **Na morte, os crentes vão estar com Cristo.** Jesus disse ao ladrão que estava morrendo: "hoje mesmo você estará Comigo no paraíso" ([Lucas 23:43](owb:LUK.23.43)). Paulo preferiria "muito mais deixar o corpo e ir morar com o Senhor" ([2 Coríntios 5:8](owb:2CO.5.8)).

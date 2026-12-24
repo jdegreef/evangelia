@@ -6,7 +6,7 @@ order: 110
 passages: JHN.11.25-26, 1CO.15.20, PHP.1.21-23, LUK.23.43, HEB.9.27, 2CO.5.8
 related: heaven, did-jesus-rise, soul, grief
 ---
-Es la pregunta que todos enfrentamos tarde o temprano. ¿Qué pasa cuando morimos?
+Sí. Los cristianos creen que hay vida después de la muerte porque Jesús resucitó y prometió lo mismo a quienes confían en Él.
 
 - **Jesús ha ido y ha vuelto.** «Cristo ha sido resucitado de entre los muertos: Él es las primicias de los que han muerto» ([1 Corintios 15:20](owb:1CO.15.20)). Su resurrección es un anticipo de la nuestra.
 - **La muerte no es el final.** Jesús dijo: «Yo soy la resurrección y la vida. Los que creen en Mí, aunque mueran, vivirán» ([Juan 11:25](owb:JHN.11.25-26)).

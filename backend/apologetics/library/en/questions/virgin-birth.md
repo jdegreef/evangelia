@@ -6,7 +6,7 @@ order: 60
 passages: LUK.1.34-35, MAT.1.22-23, ISA.7.14, GAL.4.4
 related: miracles, god-and-man, did-jesus-claim-to-be-god
 ---
-Christians believe Jesus was conceived by the Holy Spirit and born of Mary, a virgin. Why?
+Christians believe in the virgin birth because Matthew and Luke both report it, and because it fits who Jesus is: truly human, and truly the Son of God.
 
 - **The Gospels report it.** Matthew and Luke tell the story from different angles, Matthew from Joseph's side and Luke from Mary's, and both say Mary conceived without a man ([Luke 1:34-35](owb:LUK.1.34-35); [Matthew 1:22-23](owb:MAT.1.22-23)).
 - **It is not an embarrassment the early church would invent.** It exposed Mary to suspicion and Jesus to rumors of illegitimacy.

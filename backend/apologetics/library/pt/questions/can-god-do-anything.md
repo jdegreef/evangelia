@@ -6,7 +6,7 @@ order: 90
 passages: MAT.19.26, HEB.6.18, 2TI.2.13, JAS.1.13
 related: who-made-god, what-is-god-like, problem-of-evil
 ---
-Esse enigma pretende mostrar que a ideia de um Deus todo-poderoso contradiz a si mesma. Se ele não consegue fazer a pedra, há algo que ele não consegue fazer. Se consegue fazê-la, mas não consegue levantá-la, há algo que ele não consegue fazer.
+Não, mas isso não é uma fraqueza, porque a pergunta contradiz a si mesma. O enigma pretende mostrar que a ideia de um Deus todo-poderoso não faz sentido: quer ele consiga fazer a pedra, quer não, parece haver algo que ele não consegue fazer.
 
 Mas a pergunta esconde um truque. "Uma pedra pesada demais para um ser todo-poderoso levantar" é como "um círculo quadrado" ou "um solteiro casado". Não é uma tarefa difícil; não é tarefa nenhuma. É uma contradição vestida de palavras.
 

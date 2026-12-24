@@ -6,7 +6,7 @@ order: 110
 passages: PSA.8.3-4, PSA.19.1, COL.1.16-17, COL.1.20
 related: fine-tuning, science-and-faith, can-science-explain-everything
 ---
-Algunos piensan que descubrir vida extraterrestre sería un golpe para el cristianismo. ¿Lo sería?
+No. La Biblia no dice si hay vida en otros planetas, y encontrarla no refutaría nada de lo que creen los cristianos.
 
 - **La Biblia no lo trata.** La Escritura nos dice lo que necesitamos saber sobre Dios y nuestra salvación, no cada detalle del universo.
 - **Dios es libre de crear como quiera.** «Todo ha sido creado por medio de Él y para Él», en el cielo y en la tierra, «lo visible y lo invisible» ([Colosenses 1:16](owb:COL.1.16-17)). La vida en otros lugares añadiría asombro.

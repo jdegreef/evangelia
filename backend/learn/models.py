@@ -61,6 +61,12 @@ class Lesson(models.Model):
     passages = models.JSONField(
         default=list, blank=True, help_text='Passages to read, e.g. ["MAT.28.18-20"].'
     )
+    discussion = models.JSONField(
+        default=list,
+        blank=True,
+        help_text="Open questions to think or talk about, shown under the lesson"
+        ' and in the leader\'s guide, e.g. ["What stood out to you?"].',
+    )
 
     class Meta:
         ordering = ["order", "id"]

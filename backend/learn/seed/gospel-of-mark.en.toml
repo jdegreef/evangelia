@@ -1,0 +1,139 @@
+kind = "plan"
+slug = "gospel-of-mark"
+language = "en"
+title = "The Gospel of Mark in 21 days"
+summary = "Read the shortest Gospel in three weeks, with a short note and a question each day. A good first book of the Bible, about ten minutes a day."
+audience = "seekers"
+body = """
+Mark is the shortest of the four Gospels, and the fastest. Things happen "at once", and Jesus is always on the move. Early Christian writers say that Mark wrote down what he heard from Peter, one of Jesus' closest friends. It is a very good first book of the Bible to read.
+
+This plan takes you through the whole Gospel in three weeks. Most days are half a chapter, about ten minutes with the note and the question. You don't need to believe anything to start. If you miss a day, just carry on from where you stopped.
+
+Mark has two halves. In the first the question is: who is this man? In the second, from day 12, it is: why does he have to die? To see where it all happened, keep the [map of Jesus' ministry](/articles/map-of-jesus-ministry/) open. When you finish, [The Gospel of John in 21 days](/plans/gospel-of-john/) is a good next step.
+"""
+
+[[days]]
+day = 1
+title = "Follow me"
+passages = ["MRK.1.1-20"]
+note = "Mark tells us in his first line who Jesus is, then shows us. Jesus is baptized, tested in the desert and begins to call people. Four fishermen leave their nets at once. What would make you leave something to follow a person?"
+
+[[days]]
+day = 2
+title = "A day in Capernaum"
+passages = ["MRK.1.21-45"]
+note = "Jesus teaches, frees a tormented man, heals the sick until late, and gets up before dawn to pray. Then he touches a man with a skin disease whom no one would touch. What does that touch tell you about him?"
+
+[[days]]
+day = 3
+title = "Who can forgive sins?"
+passages = ["MRK.2"]
+note = "Four friends dig through a roof to bring a paralyzed man to Jesus. He forgives the man's sins first, and some are shocked: only God can do that. What do you think Jesus is claiming?"
+
+[[days]]
+day = 4
+title = "A new family"
+passages = ["MRK.3"]
+note = "Religious leaders begin to plot against Jesus, and even his family think that he has gone too far. He chooses twelve companions, and says that whoever does God's will is his family. How would it feel to be called his brother or sister?"
+
+[[days]]
+day = 5
+title = "Seeds"
+passages = ["MRK.4.1-34"]
+note = "Jesus teaches in stories. The same seed falls on four kinds of soil, and only one gives a harvest. Which soil is most like you at the moment?"
+
+[[days]]
+day = 6
+title = "Even the wind obeys him"
+passages = ["MRK.4.35-41", "MRK.5.1-20"]
+note = "Jesus calms a storm, and then a man whom no one could calm. Both times the people watching are more afraid afterward than before. Why might his power frighten them?"
+
+[[days]]
+day = 7
+title = "Two daughters"
+passages = ["MRK.5.21-43"]
+note = "A father begs for his dying girl. On the way a woman who has been ill for twelve years touches Jesus' clothes, and he stops for her. Have you ever felt that you were an interruption to God?"
+
+[[days]]
+day = 8
+title = "Not welcome at home"
+passages = ["MRK.6.1-29"]
+note = "The people of Nazareth know Jesus' family and can't believe in him. Then John the Baptist is killed for telling a king the truth. What does it cost people to listen to Jesus, and to speak for him?"
+
+[[days]]
+day = 9
+title = "Bread for thousands"
+passages = ["MRK.6.30-56"]
+note = "Jesus sees a crowd like sheep without a shepherd, and feeds them from one small meal. That night he walks to his friends across the water. What small thing do you have that you could put in his hands?"
+
+[[days]]
+day = 10
+title = "What comes from the heart"
+passages = ["MRK.7"]
+note = "Jesus says that what makes us unclean comes from inside, not from what we eat. Then he helps a foreign woman and a deaf man. What rules do people use today to decide who is clean and who isn't?"
+
+[[days]]
+day = 11
+title = "Seeing slowly"
+passages = ["MRK.8.1-26"]
+note = "The disciples have watched Jesus feed two crowds, and they still don't understand. Then he heals a blind man in two stages: first he sees dimly, then clearly. What has become clearer to you since day 1?"
+
+[[days]]
+day = 12
+title = "Who do you say I am?"
+passages = ["MRK.8.27-38", "MRK.9.1-13"]
+note = "This is the turning point. Peter says that Jesus is the Messiah, and at once Jesus begins to speak about his death. Then three friends see his glory on a mountain. How would you answer his question today?"
+
+[[days]]
+day = 13
+title = "Help my unbelief"
+passages = ["MRK.9.14-50"]
+note = "A desperate father says one of the most honest prayers in the Bible: he believes, and he asks for help with his unbelief. Jesus helps his son. Can you pray that prayer?"
+
+[[days]]
+day = 14
+title = "The hardest thing to let go"
+passages = ["MRK.10.1-31"]
+note = "Jesus welcomes children, who own nothing. Then a rich man goes away sad. Mark says that Jesus looked at him and loved him. What would be hardest for you to let go?"
+
+[[days]]
+day = 15
+title = "He came to serve"
+passages = ["MRK.10.32-52"]
+note = "Two disciples ask for the best seats. Jesus says that he came to serve and to give his life as a ransom for many (10:45). It is the key to the whole Gospel. Who is the greatest person you know, by that measure?"
+
+[[days]]
+day = 16
+title = "The king on a colt"
+passages = ["MRK.11"]
+note = "Jesus rides into Jerusalem, and the crowd shouts for joy. The next day he drives the traders out of the temple. What sort of king is he? What might he want to clear out of your life?"
+
+[[days]]
+day = 17
+title = "The greatest commandment"
+passages = ["MRK.12"]
+note = "Leaders try to trap Jesus with clever questions. One asks a sincere one, and Jesus answers: love God with all you are, and love your neighbor. Then he notices a poor widow's two coins. What does he notice in your life?"
+
+[[days]]
+day = 18
+title = "Stay awake"
+passages = ["MRK.13"]
+note = "Jesus warns that the temple will fall, which happened about forty years later, and that he will come again. This chapter is hard, and Christians read parts of it differently. His main point is plain: be ready. What would that change this week?"
+
+[[days]]
+day = 19
+title = "The last supper"
+passages = ["MRK.14.1-52"]
+note = "A woman pours out costly perfume for Jesus, and a friend sells him. He shares bread and wine, and then prays in anguish in a garden. His friends fall asleep, then run. When have you let someone down, or been let down?"
+
+[[days]]
+day = 20
+title = "The cross"
+passages = ["MRK.14.53-72", "MRK.15"]
+note = "Jesus is tried, denied by Peter, mocked and crucified. The first person to call him God's Son after he dies is a Roman officer who watched it happen. Read slowly today. What do you see when you look at him?"
+
+[[days]]
+day = 21
+title = "He is not here"
+passages = ["MRK.16"]
+note = "The women find the tomb empty and hear that he has been raised. The oldest copies of Mark stop at verse 8, with the women running away afraid; verses 9-20 were probably added later. It is as if Mark leaves the next step to us. What will yours be?"

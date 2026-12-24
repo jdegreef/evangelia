@@ -6,7 +6,7 @@ order: 170
 passages: MAT.23.4, EZK.34.4, MAT.18.6, 1PE.5.2-3, MAT.12.20, PSA.34.18
 related: christian-hypocrites, why-church, forgiveness, shame
 ---
-Some people's deepest wounds came from a church: harsh judgment, manipulation, betrayal, or even abuse. Can they still trust God?
+If you were hurt by a church, what happened matters to God, and it was not his way. You can still trust him, and you don't have to pretend it didn't hurt.
 
 - **God condemns abusive leaders.** Through Ezekiel he rebuked shepherds who "have ruled them with force and cruelty" ([Ezekiel 34:4](owb:EZK.34.4)).
 - **Jesus opposed religious bullies.** "They bundle up heavy loads and pile them on the shoulders of others" ([Matthew 23:4](owb:MAT.23.4)).

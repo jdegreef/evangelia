@@ -6,7 +6,7 @@ order: 110
 passages: MAT.5.17, MRK.7.18-19, ACT.10.13-15, MAT.22.37-40, GAL.3.24-25, LEV.19.18, HEB.8.13, ACT.15.28-29, ROM.13.8-10
 related: old-testament-violence, bible-contradictions, how-to-read-the-bible, slavery
 ---
-Os críticos às vezes perguntam: "Se os cristãos se opõem a algumas coisas de Levítico, por que comem frutos do mar e usam tecidos misturados?" É uma pergunta justa, com uma resposta clara.
+Nem todas. As leis sobre alimentos, festas e sacrifícios eram para o antigo Israel e apontavam para Jesus. Os mandamentos morais, resumidos em amar a Deus e ao próximo, continuam a guiar os cristãos. Por isso eles podem comer frutos do mar e ainda rejeitar o roubo.
 
 - **Jesus cumpriu a Lei.** "Não vim acabar com eles, mas cumpri-los" ([Mateus 5:17](owb:MAT.5.17)). A Lei apontava adiante para ele.
 - **Algumas leis eram para Israel como nação.** As leis sobre alimentos, as festas, os sacrifícios e o código civil do antigo Israel distinguiam o povo de Deus até a vinda de Cristo. Jesus "declarou puros todos os alimentos" ([Marcos 7:19](owb:MRK.7.18-19)), e Deus disse a Pedro: "O que Deus tornou puro, tu não deves chamar de profano" ([Atos 10:15](owb:ACT.10.13-15)).

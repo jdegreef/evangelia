@@ -52,6 +52,8 @@ export interface Lesson {
 	video_url: string;
 	minutes: number;
 	passages: string[];
+	/** Open questions to think or talk about; none in some languages. */
+	discussion?: string[];
 	questions: { prompt: string; choices: string[] }[];
 	course: { slug: string; title: string };
 	/** The question page on the same thing, for the full answer. */

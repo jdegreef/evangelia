@@ -6,7 +6,7 @@ order: 50
 passages: GEN.18.25, ROM.2.6, LUK.12.47-48, JHN.3.19, 2PE.3.9
 related: hell, never-heard, wrath, good-enough
 ---
-It can seem out of proportion: a few decades of wrongdoing, and an eternity of consequences. Christians answer in several ways.
+Christians believe God's judgment will be perfectly fair, because he knows every person and every circumstance. How an endless punishment can fit a short life is a serious question, and Christians answer it in several ways.
 
 - **Wrongs are measured by more than time.** A crime that takes a second can deserve years of prison. The seriousness of sin depends on whom it is against, and rejecting the infinitely good God is the deepest wrong there is.
 - **God judges fairly.** "Will not the Judge of all the earth do what is right?" ([Genesis 18:25](owb:GEN.18.25)). He will "give each person what their deeds deserve" ([Romans 2:6](owb:ROM.2.6)), and Jesus taught that judgment takes into account how much people knew ([Luke 12:47-48](owb:LUK.12.47-48)).

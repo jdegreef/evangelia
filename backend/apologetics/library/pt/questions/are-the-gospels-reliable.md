@@ -47,6 +47,10 @@ Este é o problema histórico mais difícil de Lucas, e não tem uma resposta ac
 
 João diz claramente que escreveu "para que vocês creiam que Jesus é o Cristo, o Filho de Deus" ([João 20:31](owb:JHN.20.30-31)). Alguns acham que isso torna os Evangelhos tendenciosos. Mas todo historiador escreve com um propósito. O relato de um sobrevivente do Holocausto não é pouco confiável porque o sobrevivente quer que nos importemos. A pergunta é se o relato é preciso, e os Evangelhos nos dão bons motivos para pensar que são.
 
+## Como dizer isso a um amigo
+
+Você poderia dizer: "Não peço que você comece tratando os Evangelhos como sagrados. Só leia como leria qualquer outra fonte antiga." Se o seu amigo levantar um problema que você não sabe resolver, como o censo em Lucas, diga isso. Reconhecer fará mais pela confiança dele do que uma resposta rápida.
+
 ## Fontes
 
 Quase todas estão em inglês.

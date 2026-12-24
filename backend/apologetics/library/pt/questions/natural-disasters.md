@@ -6,7 +6,7 @@ order: 60
 passages: ROM.8.20-22, LUK.13.4-5, PSA.46.1-3, REV.21.4
 related: problem-of-evil, is-suffering-punishment, where-is-god-in-suffering, animal-suffering
 ---
-O mal praticado pelas pessoas pode ser explicado, pelo menos em parte, pela liberdade humana. Mas e os tsunamis, os terremotos e o câncer?
+A Bíblia não dá uma resposta completa. Ela diz que os desastres naturais fazem parte de um mundo que ainda não é como Deus vai fazê-lo, e que quem os sofre não foi escolhido para ser castigado.
 
 - **As vítimas não são pecadoras piores.** Quando uma torre caiu e matou dezoito pessoas, Jesus perguntou: "Vocês acham que eles eram mais culpados do que todos os outros moradores de Jerusalém? Não" ([Lucas 13:4-5](owb:LUK.13.4-5)).
 - **A criação está quebrada.** A Bíblia diz que "a criação foi submetida à inutilidade" e "geme", esperando a libertação ([Romanos 8:20-22](owb:ROM.8.20-22)). O mal natural faz parte de um mundo que ainda não é como vai ser.

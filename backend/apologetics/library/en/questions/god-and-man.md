@@ -6,7 +6,7 @@ order: 150
 passages: PHP.2.6-8, HEB.2.17, HEB.4.15, 1TI.2.5, JHN.1.14
 related: did-jesus-claim-to-be-god, trinity, why-did-jesus-die, virgin-birth
 ---
-Christians believe Jesus is fully God and fully human, one person. Why does that matter?
+Jesus had to be human to stand in our place, and God to be able to save us. Christians believe he is fully both, one person.
 
 - **Only God can save.** No mere human could pay for the sins of the world, defeat death, or forgive sins against God.
 - **Only a human could take our place.** "It was necessary for him to become like his brothers and sisters in every way... making atonement for the sins of the people" ([Hebrews 2:17](owb:HEB.2.17)).

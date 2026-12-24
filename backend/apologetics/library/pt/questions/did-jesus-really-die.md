@@ -43,6 +43,10 @@ A surpresa é real, e é sinal de um relato honesto. Mas Jesus tinha sido açoit
 
 Imagine que a teoria do desmaio fosse verdadeira. Um homem que foi açoitado, pregado numa cruz por horas e ferido com uma lança no lado, deitado sem cuidados médicos num túmulo frio, teria então de rolar uma pedra pesada, passar despercebido pelos guardas e andar quilômetros com os pés perfurados. Ele apareceria aos discípulos pálido, sangrando e gravemente doente. Isso não convenceria ninguém de que ele tinha vencido a morte e era o Senhor da vida. Faria com que fossem procurar um médico. A fé dos discípulos em que Jesus tinha ressuscitado em glória não pode ser explicada por um homem que mal sobreviveu. Veja [Jesus ressuscitou dos mortos?](/questions/did-jesus-rise/).
 
+## Como dizer isso a um amigo
+
+Você poderia dizer: "Até historiadores que não creem na ressurreição concordam que Jesus foi crucificado e morreu. Então a pergunta é o que aconteceu depois." Se o seu amigo é muçulmano, lembre-se de que normalmente se entende que o Alcorão diz que Jesus não foi crucificado, então o assunto é importante para ele. Pergunte o que lhe ensinaram, e ouça antes de responder.
+
 ## Fontes
 
 Quase todas estão em inglês.

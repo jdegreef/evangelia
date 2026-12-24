@@ -21,6 +21,10 @@ title = "Por qué importa la pregunta"
 summary = "Lo que depende de que Dios exista, y cómo podemos pensar en ello."
 minutes = 10
 passages = ["ACT.17.24-28", "JER.29.13"]
+discussion = [
+    "Si supieras con certeza que Dios existe, ¿qué harías distinto mañana?",
+    "¿Quieres que Dios exista? ¿Cómo podría influir tu respuesta en la manera de sopesar la evidencia?",
+]
 body = """
 ## La pregunta más grande
 
@@ -69,6 +73,10 @@ title = "El universo tuvo un comienzo"
 summary = "Por qué el inicio del universo señala más allá de él."
 minutes = 12
 passages = ["GEN.1.1", "PSA.19.1", "HEB.11.3"]
+discussion = [
+    "¿Qué parte del argumento te parece más fuerte? ¿Cuál te parece más débil?",
+    "¿Cuándo has mirado la naturaleza y te has preguntado de dónde viene todo?",
+]
 body = """
 ## En el principio
 
@@ -121,6 +129,10 @@ title = "Un universo apto para la vida"
 summary = "Las leyes finamente equilibradas que hacen posible la vida."
 minutes = 12
 passages = ["ISA.40.26", "ISA.45.18"]
+discussion = [
+    "Azar, necesidad o diseño: ¿cuál elegirías, y qué te haría cambiar de opinión?",
+    "¿Qué no nos puede decir el ajuste fino acerca de Dios?",
+]
 body = """
 ## Una ventana muy estrecha
 
@@ -169,6 +181,10 @@ title = "El bien y el mal"
 summary = "Por qué una moral real apunta a un Legislador moral."
 minutes = 12
 passages = ["ROM.2.14-15", "MIC.6.8"]
+discussion = [
+    "Nombra algo que estés seguro de que está mal en todas partes y para todos. ¿Cómo lo sabes?",
+    "¿Puede una persona ser buena sin creer en Dios? ¿De qué trata en realidad el argumento?",
+]
 body = """
 ## Todos sabemos que algunas cosas están mal
 
@@ -221,6 +237,10 @@ title = "¿No es Dios solo un hueco en nuestro conocimiento?"
 summary = "Por qué creer en Dios no depende de lo que la ciencia aún no ha explicado."
 minutes = 11
 passages = ["PSA.104.24", "COL.1.16-17"]
+discussion = [
+    "¿Alguna vez usaste a Dios para explicar algo que la ciencia explicó después? ¿Qué aprendiste?",
+    "¿Saber cómo se forma un arcoíris lo hace menos maravilloso para ti? ¿Por qué?",
+]
 body = """
 ## La objeción
 
@@ -273,6 +293,10 @@ title = "¿Qué clase de Dios?"
 summary = "De un Creador al Dios que se dio a conocer en Jesús."
 minutes = 12
 passages = ["JHN.1.1-18", "HEB.1.1-3"]
+discussion = [
+    "¿Cómo te imaginabas a Dios antes de este curso? ¿Cómo te lo imaginas ahora?",
+    "Si Dios es como Jesús, ¿qué te gustaría decirle?",
+]
 body = """
 ## Juntando las piezas
 

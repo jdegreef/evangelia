@@ -48,3 +48,7 @@ The way is narrow in one sense: it is through Jesus alone. But it is wide in ano
 ## Respect, not superiority
 
 Believing Jesus is the only way does not mean Christians think other religions contain no truth or goodness, or that their followers are bad people. Many other faiths teach real wisdom about compassion, honesty and humility. Christians should treat people of every belief with respect, listen to them carefully, and learn from them. But love also means sharing what we believe is the most important news in the world.
+
+## How to say this to a friend
+
+You could say: "I don't think I'm better than you. I needed rescuing, and Jesus did it. I'm telling you because it's for you too." Ask what your friend believes, and find something in it you can honestly respect. People often remember how you spoke to them longer than what you said.

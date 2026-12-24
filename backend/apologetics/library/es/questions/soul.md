@@ -6,7 +6,7 @@ order: 90
 passages: GEN.2.7, MAT.10.28, ECC.12.7, 2CO.5.8, PHP.1.23
 related: life-after-death, can-science-explain-everything, evolution, meaning-of-life
 ---
-La neurociencia muestra que el cerebro y la mente están profundamente conectados. Si se daña el cerebro, la mente se ve afectada. ¿Significa eso que no somos más que neuronas?
+Los cristianos dicen que no: somos cuerpo, pero más que cuerpo. La neurociencia muestra que la mente depende mucho del cerebro. No muestra que la mente no sea nada más.
 
 - **La conciencia es un enigma.** La ciencia puede señalar qué zonas del cerebro se activan cuando ves el rojo, pero explicar *por qué* existe una experiencia interior del rojo es lo que los filósofos llaman «el problema difícil».
 - **La razón necesita algo más que química.** Si todo pensamiento es solo resultado de causas físicas, ¿por qué fiarse de ningún pensamiento, incluido el de que solo somos cerebros?

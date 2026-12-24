@@ -6,7 +6,7 @@ order: 50
 passages: PSA.104.24, COL.1.16-17, PRO.25.2, JER.33.25-26
 related: science-and-faith, fine-tuning, church-and-science, can-science-explain-everything
 ---
-Critics say that people used to explain thunder and disease by God, and as science advances, God shrinks. Is God just a placeholder for ignorance?
+No. Christians don't believe in God because of what science can't explain yet. They believe he made the whole world, including the parts science explains well.
 
 - **Christians agree: don't use God to fill gaps.** If God is only where science hasn't reached, he will keep retreating. The Christian thinker Dietrich Bonhoeffer warned against exactly that.
 - **God is the author of the whole book, not a footnote.** The Bible sees God behind the regular laws of nature as well as miracles: he set "the fixed laws of heaven and earth" ([Jeremiah 33:25](owb:JER.33.25-26)). Explaining *how* something works does not remove the one who made it work.

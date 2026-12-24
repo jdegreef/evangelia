@@ -6,7 +6,7 @@ order: 90
 passages: 1JN.5.11-13, JHN.10.27-29, JHN.5.24, ROM.8.38-39, PHP.1.6
 related: become-a-christian, doubt, good-enough, forgiveness
 ---
-Many Christians worry: Have I believed enough? Have I sinned too much? Will God still accept me?
+You can be sure because your acceptance rests on what Jesus has done, not on how strong your faith feels or how well you have lived.
 
 - **God wants you to be sure.** "I have written this to you who believe in the name of the Son of God, so that you may be sure you have eternal life" ([1 John 5:13](owb:1JN.5.11-13)).
 - **It rests on Jesus, not on you.** "Anyone who has the Son has the life" ([1 John 5:12](owb:1JN.5.11-13)).

@@ -6,7 +6,7 @@ order: 110
 passages: MAT.5.17, MRK.7.18-19, ACT.10.13-15, MAT.22.37-40, GAL.3.24-25, LEV.19.18, HEB.8.13, ACT.15.28-29, ROM.13.8-10
 related: old-testament-violence, bible-contradictions, how-to-read-the-bible, slavery
 ---
-Critics sometimes ask: "If Christians oppose some things in Leviticus, why do they eat shellfish and wear mixed fabrics?" A fair question, with a clear answer.
+Not all of them. Laws about food, festivals and sacrifices were for ancient Israel and pointed forward to Jesus. The moral commands, summed up in loving God and our neighbor, still guide Christians. That is why they can eat shellfish and still reject theft.
 
 - **Jesus fulfilled the law.** "I have not come to do away with them but to fulfill them" ([Matthew 5:17](owb:MAT.5.17)). The law pointed forward to him.
 - **Some laws were for Israel as a nation.** Food laws, festivals, sacrifices and the civil code of ancient Israel marked out God's people until Christ came. Jesus "made all foods clean" ([Mark 7:19](owb:MRK.7.18-19)), and God told Peter, "What God has made clean, you must not call unholy" ([Acts 10:15](owb:ACT.10.13-15)).

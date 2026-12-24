@@ -6,7 +6,7 @@ order: 160
 passages: JHN.20.30-31, JHN.21.25, LUK.1.1-4, MAT.28.1, MRK.16.1, LUK.24.10, JHN.20.1
 related: bible-contradictions, are-the-gospels-reliable, who-wrote-the-gospels
 ---
-Por que Deus não nos deu uma única biografia oficial de Jesus?
+Há quatro Evangelhos porque quatro autores contaram a história de Jesus para leitores diferentes, cada um escolhendo o que incluir. As diferenças são o que se espera de relatos distintos sobre a mesma pessoa.
 
 - **Quatro retratos, uma pessoa.** Cada autor de Evangelho escolheu e organizou o material para os seus leitores. Mateus mostra Jesus como o Rei prometido de Israel; Marcos, como o servo sofredor em ação; Lucas, como o Salvador dos excluídos; João, como o Verbo eterno feito carne.
 - **Ninguém conseguiria contar tudo.** "Se cada uma delas fosse escrita, suponho que nem o mundo inteiro teria lugar para todos os livros" ([João 21:25](owb:JHN.21.25)).

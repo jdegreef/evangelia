@@ -21,6 +21,10 @@ title = "What prayer is"
 summary = "Talking with God as your Father, honestly and with confidence."
 minutes = 10
 passages = ["MAT.6.5-8", "ROM.8.15", "HEB.4.16"]
+discussion = [
+    "What did you learn about prayer when you were growing up? Has it helped you or held you back?",
+    "Is there something you find hard to say to God honestly?",
+]
 body = """
 ## A conversation, not a performance
 
@@ -69,6 +73,10 @@ title = "The Lord's Prayer"
 summary = "The pattern Jesus gave his disciples, line by line."
 minutes = 12
 passages = ["MAT.6.9-13", "LUK.11.1-4"]
+discussion = [
+    "Which line of the Lord's Prayer do you most need this week? Why?",
+    "The prayer begins with God before it comes to us. How is that different from the way you usually pray?",
+]
 body = """
 ## Jesus' pattern
 
@@ -118,6 +126,10 @@ title = "Praying with the Psalms"
 summary = "God's own prayer book gives words for every season."
 minutes = 10
 passages = ["PSA.103.1-5", "PSA.51.1-4", "PSA.142.1-2"]
+discussion = [
+    "Which psalm, or which mood in the psalms, is closest to how you feel today?",
+    "Some psalms are angry or in despair. What does it tell you that they are in the Bible?",
+]
 body = """
 ## A prayer book in the Bible
 
@@ -167,6 +179,10 @@ title = "When God seems silent"
 summary = "Unanswered prayer, God's wisdom, and grace that is enough."
 minutes = 12
 passages = ["2CO.12.7-10", "MAT.26.36-39", "1JN.5.14-15"]
+discussion = [
+    "What prayer are you still waiting on? Share it only if you want to.",
+    "Jesus prayed in Gethsemane and the cross still came. How does that help you, or trouble you?",
+]
 body = """
 ## An honest struggle
 
@@ -219,6 +235,10 @@ title = "A life of prayer"
 summary = "Persistence, praying for others, and a rhythm that lasts."
 minutes = 10
 passages = ["LUK.18.1-8", "1TH.5.16-18", "1TI.2.1-4"]
+discussion = [
+    "What is one small habit of prayer you could really keep?",
+    "Who is praying for you? Who has God put on your heart to pray for?",
+]
 body = """
 ## Don't lose heart
 

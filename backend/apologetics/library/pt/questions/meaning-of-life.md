@@ -6,7 +6,7 @@ order: 130
 passages: COL.1.16, ECC.1.2, ECC.3.11, ECC.12.13, MAT.22.37-39, JHN.10.10, MAT.16.26
 related: good-without-god, wishful-thinking, crutch, what-is-the-gospel
 ---
-"Por que eu estou aqui?" Toda pessoa que pensa faz essa pergunta em algum momento.
+Segundo a Bíblia, o sentido da vida é conhecer e amar a Deus, que nos fez, e amar as outras pessoas.
 
 - **Sem Deus, o sentido é inventado.** Se somos um acidente num universo indiferente, podemos inventar propósitos, mas nenhum deles é verdadeiramente real.
 - **A Bíblia também sente a pergunta.** Eclesiastes clama: "Tudo é um sopro" ([Eclesiastes 1:2](owb:ECC.1.2)). A vida apenas "debaixo do sol" não satisfaz.

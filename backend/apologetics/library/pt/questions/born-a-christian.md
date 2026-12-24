@@ -6,7 +6,7 @@ order: 50
 passages: ACT.17.26-27, JER.29.13, ACT.17.11, JHN.7.17
 related: all-religions-same, western-religion, is-faith-blind, wishful-thinking
 ---
-É verdade que alguém nascido na Arábia Saudita tem mais probabilidade de ser muçulmano, e alguém nascido no Brasil, de ser cristão. O que isso significa?
+O lugar onde você nasceu influencia, sim, o que você crê. Mas isso vale para todo mundo, inclusive para os ateus, e não nos diz se uma crença é verdadeira.
 
 - **Vale para todos os lados.** Alguém criado num lar secular na Suécia tem mais probabilidade de ser ateu. A criação influencia as crenças de todos, inclusive as de quem critica.
 - **Isso não resolve o que é verdade.** Explicar como alguém chegou a uma crença não mostra que a crença é falsa. Uma criança criada por matemáticos pode crer que 2 + 2 = 4 por causa dos pais. Continua sendo verdade.

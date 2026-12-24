@@ -1,5 +1,5 @@
 ---
-title: Who is Jesus?
+title: Who did Jesus say he was?
 summary: Jesus certainly lived. The question is who he was. His claims leave us only a few options.
 order: 3
 passages: JHN.1.14, MRK.2.5-7, MAT.16.15

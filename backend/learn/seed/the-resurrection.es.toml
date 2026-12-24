@@ -21,6 +21,10 @@ title = "Por qué importa tanto"
 summary = "Pablo apostó toda la fe cristiana a un solo hecho."
 minutes = 12
 passages = ["1CO.15.12-20"]
+discussion = [
+    "¿Sería distinta tu vida si Jesús no hubiera resucitado? ¿En qué?",
+    "Pablo lo apuesta todo a un solo acontecimiento. ¿Te parece valiente o arriesgado?",
+]
 body = """
 ## Todo depende de ello
 
@@ -71,6 +75,10 @@ title = "Murió de verdad"
 summary = "La crucifixión romana, la lanza y la sepultura."
 minutes = 14
 passages = ["JHN.19.28-42", "MRK.15.42-47"]
+discussion = [
+    "¿Qué detalle del relato de Juan se te queda más grabado?",
+    "José de Arimatea dio la cara cuando era peligroso. ¿Cuándo te cuesta que se sepa que sigues a Jesús?",
+]
 body = """
 ## Una ejecución pública
 
@@ -117,6 +125,10 @@ title = "La tumba vacía"
 summary = "Por qué la tumba se encontró vacía, y por qué hasta los opositores de Jesús lo admitieron."
 minutes = 15
 passages = ["MRK.16.1-8", "MAT.28.11-15"]
+discussion = [
+    "¿Qué explicación de la tumba vacía daría un amigo tuyo? ¿Cómo le responderías con amabilidad?",
+    "¿Por qué crees que la noticia se les confió primero a las mujeres?",
+]
 body = """
 ## Mujeres al amanecer
 
@@ -161,6 +173,10 @@ title = "Se apareció a muchos"
 summary = "Una lista muy temprana de testigos, y apariciones a grupos, escépticos y enemigos."
 minutes = 15
 passages = ["1CO.15.1-11", "LUK.24.36-49", "JHN.20.24-29"]
+discussion = [
+    "Tomás quería verlo por sí mismo. ¿Qué habrías querido tú?",
+    "¿Cuál de los testigos te parece más convincente, y por qué?",
+]
 body = """
 ## Un credo muy temprano
 
@@ -209,6 +225,10 @@ title = "Gente asustada que se volvió valiente"
 summary = "Qué convirtió a discípulos temerosos en testigos intrépidos y dio origen a la iglesia."
 minutes = 13
 passages = ["ACT.2.22-36", "ACT.4.1-22"]
+discussion = [
+    "¿Qué haría falta para que pasaras de esconderte a hablar en público?",
+    "¿Has visto una vida cambiada por Jesús? ¿Qué notaste?",
+]
 body = """
 ## De esconderse a predicar
 
@@ -261,6 +281,10 @@ title = "Lo que significa para ti"
 summary = "Un nuevo nacimiento, una esperanza viva y una invitación a creer."
 minutes = 12
 passages = ["JHN.11.17-27", "1PE.1.3-9", "JHN.20.24-31"]
+discussion = [
+    "«¿Crees esto?», le preguntó Jesús a Marta. ¿Cómo le responderías hoy?",
+    "¿A quién conoces que necesite esperanza ante la muerte? ¿Cómo podrías acompañarlo?",
+]
 body = """
 ## Una esperanza viva
 

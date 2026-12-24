@@ -1,7 +1,7 @@
 <script lang="ts">
 	import PageHead from '$lib/components/PageHead.svelte';
 	import Seo from '$lib/components/Seo.svelte';
-	import { keyPoints, sessionMinutes } from '$lib/leaderGuide';
+	import { keyPoints, sessionMinutes, talkQuestions } from '$lib/leaderGuide';
 	import { m } from '$lib/paraglide/messages';
 	import { getLocale, localizeHref } from '$lib/paraglide/runtime';
 	import { formatRef, owbUrl } from '$lib/scripture';
@@ -31,6 +31,7 @@
 
 	{#each data.lessons as lesson, i (lesson.slug)}
 		{@const points = keyPoints(lesson.body)}
+		{@const talk = talkQuestions(lesson)}
 		<section class="session">
 			<p class="eyebrow">{m.guide_week({ number: i + 1 })} · {m.guide_minutes({ minutes: sessionMinutes(lesson.minutes) })}</p>
 			<h2>{lesson.title}</h2>
@@ -67,7 +68,7 @@
 			<h3>{m.guide_talk()}</h3>
 			<ol>
 				<li>{m.guide_talk_open()}</li>
-				{#each lesson.questions as q (q.prompt)}<li>{q.prompt}</li>{/each}
+				{#each talk as question (question)}<li>{question}</li>{/each}
 				<li>{m.guide_talk_apply()}</li>
 			</ol>
 

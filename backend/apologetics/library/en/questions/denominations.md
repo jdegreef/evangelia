@@ -6,7 +6,7 @@ order: 60
 passages: JHN.17.21, EPH.4.4-6, 1CO.1.10
 related: interpretation, apocrypha, christian-hypocrites, why-church
 ---
-Catholic, Orthodox, Baptist, Pentecostal, Anglican, Presbyterian... To an outsider, this can look like confusion. What's going on?
+There are many denominations because Christians have disagreed over the centuries about secondary matters, such as baptism and how churches are led, and sometimes because of plain human pride. Most still share the same core beliefs.
 
 - **Most share the same core.** One God in three persons; Jesus fully God and fully human; his death for sin and bodily resurrection; salvation by God's grace; the Bible as God's word. The ancient creeds are confessed across most traditions.
 - **Differences are mostly secondary.** Christians disagree about baptism, how churches are led, the Lord's Supper, and styles of worship. These matter, but they are not the gospel itself.

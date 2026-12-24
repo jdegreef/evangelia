@@ -21,6 +21,10 @@ title = "What kind of book is the Bible?"
 summary = "A library of 66 books, written over centuries, with one divine author."
 minutes = 10
 passages = ["2TI.3.14-17", "HEB.1.1-2", "PSA.19.7"]
+discussion = [
+    "Which part of the Bible's library have you hardly ever opened? What has kept you away from it?",
+    "How is reading a poem different from reading a letter? Why does that matter for the Bible?",
+]
 body = """
 ## A library
 
@@ -67,6 +71,10 @@ title = "One big story"
 summary = "Creation, fall, rescue and new creation, with Jesus at the centre."
 minutes = 12
 passages = ["LUK.24.25-27", "LUK.24.44", "JHN.5.39"]
+discussion = [
+    "Where in the Bible's story do we live now? What difference does that make on an ordinary day?",
+    "How would you tell the whole story of the Bible in one minute?",
+]
 body = """
 ## The road to Emmaus
 
@@ -118,6 +126,10 @@ title = "Reading in context"
 summary = "What the text meant then, so you can see what it means now."
 minutes = 12
 passages = ["NEH.8.8", "2TI.2.15", "LUK.10.25-37"]
+discussion = [
+    "Can you think of a verse people often quote without its context? What does the whole passage say?",
+    "Who are you in the story of the good Samaritan? Who is your neighbor?",
+]
 body = """
 ## Giving the sense
 
@@ -168,6 +180,10 @@ title = "When the Bible is hard"
 summary = "What to do with passages that confuse or trouble you."
 minutes = 12
 passages = ["2PE.3.15-16", "PSA.119.18", "ACT.17.11"]
+discussion = [
+    "What do you usually do when you reach a passage you don't like?",
+    "Whom could you ask about a hard passage? What makes that person helpful?",
+]
 body = """
 ## You are not alone
 
@@ -220,6 +236,10 @@ title = "Reading to know God"
 summary = "From information to transformation: meditating, praying and obeying."
 minutes = 10
 passages = ["PSA.1.1-3", "JAS.1.22-25", "MAT.7.24-27"]
+discussion = [
+    "When did you last do something differently because of what you read in the Bible?",
+    "What is the difference between knowing about God and knowing God?",
+]
 body = """
 ## More than information
 

@@ -6,7 +6,7 @@ order: 80
 passages: PSA.95.6, REV.4.11, PSA.16.11, ACT.17.24-25, MRK.10.45
 related: what-is-god-like, meaning-of-life, does-god-exist
 ---
-Se uma pessoa exigisse louvor o tempo todo, nós a chamaríamos de vaidosa. Deus é assim?
+Não. Deus não precisa do nosso louvor. Adorá-lo é vê-lo como ele é e dizer isso, e faz bem a nós.
 
 - **Adorar é dizer a verdade.** Deus é o Criador, perfeitamente bom e sábio. "Tu és digno... porque Tu criaste todas as coisas" ([Apocalipse 4:11](owb:REV.4.11)). Louvá-lo é simplesmente vê-lo como ele é.
 - **Deus não precisa da nossa adoração.** Ele não é inseguro. Ele "dá a todos a vida, o fôlego e todas as coisas" e não precisa de nada de nós ([Atos 17:24-25](owb:ACT.17.24-25)).
