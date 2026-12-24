@@ -285,3 +285,14 @@ tl learn/seed/how-to-pray.tl.toml
 ko learn/seed/how-to-pray.ko.toml
 ru learn/seed/how-to-pray.ru.toml
 ja learn/seed/how-to-pray.ja.toml
+fr content/seed/articles/fr/what-is-easter.md
+id content/seed/articles/id/what-is-easter.md
+sw content/seed/articles/sw/what-is-easter.md
+hi content/seed/articles/hi/what-is-easter.md
+zh content/seed/articles/zh/what-is-easter.md
+ar content/seed/articles/ar/what-is-easter.md
+fa content/seed/articles/fa/what-is-easter.md
+tl content/seed/articles/tl/what-is-easter.md
+ko content/seed/articles/ko/what-is-easter.md
+ru content/seed/articles/ru/what-is-easter.md
+ja content/seed/articles/ja/what-is-easter.md

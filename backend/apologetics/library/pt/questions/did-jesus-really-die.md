@@ -10,7 +10,7 @@ Alguns sugeriram que Jesus apenas desmaiou na cruz e depois se recuperou no túm
 
 - **A crucificação romana era brutal e definitiva.** Jesus foi açoitado antes, um castigo que por si só podia matar. Os soldados realizavam execuções rotineiramente e não eram descuidados.
 - **A sua morte foi confirmada.** Os soldados viram que "Ele já tinha morrido", e um deles "enfiou uma lança no Seu lado, e no mesmo instante saiu sangue e água" ([João 19:33-34](owb:JHN.19.33-34)). Pilatos confirmou com o centurião antes de liberar o corpo ([Marcos 15:44-45](owb:MRK.15.44-45)).
-- **As fontes antigas concordam.** O historiador romano Tácito e o historiador judeu Josefo mencionam a execução de Jesus sob Pilatos.
+- **As fontes antigas concordam.** O historiador romano Tácito registra a execução de Jesus sob Pilatos. O historiador judeu Josefo também, numa passagem que a maioria dos estudiosos considera original em parte.
 - **Um homem meio morto não inspiraria fé numa ressurreição.** Um Jesus ferido saindo do túmulo mancando pareceria alguém precisando de um médico, e não o vencedor da morte.
 
 <!-- essay -->
@@ -25,14 +25,29 @@ Os soldados que faziam isso eram profissionais. A tarefa deles era garantir que 
 
 ## A evidência da morte
 
-João, que diz ter estado presente junto à cruz, registra que os soldados quebraram as pernas dos dois homens crucificados ao lado de Jesus para apressar a morte. "Mas, quando chegaram a Jesus, viram que Ele já tinha morrido. Por isso não Lhe quebraram as pernas. Um dos soldados, porém, enfiou uma lança no Seu lado, e no mesmo instante saiu sangue e água" ([João 19:33-34](owb:JHN.19.33-34)). Muitos autores da área médica sugeriram que o fluxo de "sangue e água" corresponde ao líquido acumulado em volta do coração ou dos pulmões depois de um trauma assim. Seja qual for a causa exata, um golpe de lança no peito teria sido fatal.
+João, que diz ter estado presente junto à cruz, registra que os soldados quebraram as pernas dos dois homens crucificados ao lado de Jesus para apressar a morte. "Mas, quando chegaram a Jesus, viram que Ele já tinha morrido. Por isso não Lhe quebraram as pernas. Um dos soldados, porém, enfiou uma lança no Seu lado, e no mesmo instante saiu sangue e água" ([João 19:33-34](owb:JHN.19.33-34)). Alguns autores da área médica sugeriram que o fluxo de "sangue e água" corresponde ao líquido acumulado em volta do coração ou dos pulmões depois de um trauma assim. Seja qual for a causa exata, um golpe de lança no peito teria sido fatal.
 
 Marcos acrescenta que Pilatos "ficou surpreso de que Ele já estivesse morto", e por isso pediu ao centurião que o confirmasse antes de dar o corpo a José de Arimateia ([Marcos 15:44-45](owb:MRK.15.44-45)).
 
 ## Os historiadores concordam
 
-A morte de Jesus por crucificação é um dos fatos mais certos da história antiga. O historiador romano Tácito escreve que "Cristo... sofreu a pena extrema durante o reinado de Tibério, pelas mãos de... Pôncio Pilatos". O historiador judeu Josefo registra o mesmo. Até estudiosos céticos que negam a ressurreição tratam a crucificação como certa.
+A morte de Jesus por crucificação é um dos fatos mais certos da história antiga. O historiador romano Tácito escreve que "Cristo... sofreu a pena extrema durante o reinado de Tibério, pelas mãos de... Pôncio Pilatos". O historiador judeu Josefo parece ter registrado o mesmo, embora copistas cristãos posteriores tenham acrescentado coisas a essa passagem. Até estudiosos céticos que negam a ressurreição tratam a crucificação como certa.
+
+## A objeção mais forte
+
+Marcos diz que Pilatos se surpreendeu por Jesus ter morrido tão depressa. Um crucificado podia viver dias; será que Jesus estava mesmo morto depois de umas seis horas? E Josefo conta de um amigo que foi tirado da cruz e sobreviveu.
+
+A surpresa é real, e é sinal de um relato honesto. Mas Jesus tinha sido açoitado com tanta violência que não conseguiu carregar a sua cruz, o que encurtaria o tempo. O homem de quem Josefo fala foi tirado da cruz por ordem de um comandante e recebeu o melhor cuidado médico, e mesmo assim morreram outros dois que foram tratados com ele. Jesus não teve esse cuidado. Ele tinha um ferimento de lança, e os soldados que o executaram se convenceram de que estava morto.
 
 ## Um desmaio não explicaria a fé
 
 Imagine que a teoria do desmaio fosse verdadeira. Um homem que foi açoitado, pregado numa cruz por horas e ferido com uma lança no lado, deitado sem cuidados médicos num túmulo frio, teria então de rolar uma pedra pesada, passar despercebido pelos guardas e andar quilômetros com os pés perfurados. Ele apareceria aos discípulos pálido, sangrando e gravemente doente. Isso não convenceria ninguém de que ele tinha vencido a morte e era o Senhor da vida. Faria com que fossem procurar um médico. A fé dos discípulos em que Jesus tinha ressuscitado em glória não pode ser explicada por um homem que mal sobreviveu. Veja [Jesus ressuscitou dos mortos?](/questions/did-jesus-rise/).
+
+## Fontes
+
+Quase todas estão em inglês.
+
+- [On the physical death of Jesus Christ](https://pubmed.ncbi.nlm.nih.gov/3512867/), *Journal of the American Medical Association*, 1986. A reconstrução médica se baseia nos relatos dos Evangelhos.
+- [Tácito, *Anais* 15.44](https://www.livius.org/sources/content/tacitus/tacitus-on-the-christians/)
+- [Josephus on Christianity](https://www.worldhistory.org/article/1848/josephus-on-christianity/), World History Encyclopedia, sobre o que é original nas duas passagens de Josefo
+- Josefo, *Vida* 420-421, sobre o amigo que sobreviveu à crucificação

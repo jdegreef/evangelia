@@ -11,7 +11,7 @@ Después de Su resurrección, Jesús caminó con dos discípulos y, «comenzando
 
 Isaías 52:13-53:12 describe a un siervo de Dios que fue «despreciado y rehuido por todos», que carga con los pecados de otros, a quien «atravesaron» por las rebeliones de ellos, que muere, que «en la muerte estuvo con un rico», y que sin embargo «verá hijos y vivirá muchos días» ([Isaías 53:3-10](owb:ISA.53.3-10)). Los cristianos siempre han visto aquí un retrato notable de la muerte y resurrección de Jesús.
 
-¿Se escribió o editó el pasaje después de Jesús? No. El Gran Rollo de Isaías del Mar Muerto, copiado hacia el siglo II a. C., lo contiene completo.
+¿Se escribió o editó el pasaje después de Jesús? No. El Gran Rollo de Isaías del Mar Muerto, copiado hacia el año 100 a. C. o un poco antes, lo contiene completo.
 
 Los intérpretes judíos a menudo han leído al siervo como la nación de Israel, y esa lectura merece respeto: Israel es llamado siervo de Dios en otras partes de Isaías. Pero en este pasaje el siervo sufre *por* el pueblo, que «se desvió por su propio sendero» ([Isaías 53:6](owb:ISA.53.6)), y es inocente. Muchos, incluidos algunos intérpretes judíos antiguos, lo han leído como referido a una persona, el Mesías.
 
@@ -25,7 +25,9 @@ Zacarías dice que el rey de Jerusalén vendrá «humilde y montado sobre un asn
 
 ## El grito desde la cruz
 
-El Salmo 22 comienza: «Dios mío, Dios mío, ¿por qué me has abandonado?», las palabras que Jesús gritó en la cruz. El salmo sigue describiendo a un hombre burlado por los que miran, cuyas manos y pies son atacados y cuya ropa se reparte a suertes ([Salmo 22:16-18](owb:PSA.22.16-18)), todo escrito siglos antes de que se inventara la crucifixión. Termina en triunfo, con las naciones volviéndose a Dios.
+El Salmo 22 comienza: «Dios mío, Dios mío, ¿por qué me has abandonado?», las palabras que Jesús gritó en la cruz. El salmo sigue describiendo a un hombre burlado por los que miran, cuyas manos y pies son atacados y cuya ropa se reparte a suertes ([Salmo 22:16-18](owb:PSA.22.16-18)). Se escribió siglos antes de Jesús y termina en triunfo, con las naciones volviéndose a Dios.
+
+Una línea requiere cuidado. Muchas Biblias dicen «horadaron mis manos y mis pies». La mayoría de los manuscritos hebreos dicen «como un león, mis manos y mis pies», mientras que la antigua traducción griega, hecha por judíos antes de Jesús, tiene un verbo que significa «cavaron». Un fragmento hebreo de Nahal Hever quizá apoye también un verbo, pero su lectura es discutida. El Nuevo Testamento nunca cita esta línea acerca de Jesús. El retrato que hace el salmo no depende de ella, así que es mejor no apoyar el argumento ahí.
 
 ## El ungido quitado de en medio
 
@@ -33,10 +35,17 @@ Daniel 9 habla de un período de «setenta sietes» tras el cual «un ungido ser
 
 ## ¿Qué tan fuerte es esta evidencia?
 
-Los escépticos a veces dicen que Jesús o los evangelistas arreglaron las cosas para que encajaran con las profecías. Pero Jesús no podía elegir dónde nacería, cómo moriría, que los soldados se jugarían Su ropa o que lo sepultarían en la tumba de un rico. Y ningún arreglo puede producir una resurrección.
+Los escépticos a veces dicen que Jesús o los evangelistas arreglaron las cosas para que encajaran con las profecías. Jesús no podía elegir dónde nacería, cómo moriría, que los soldados se jugarían Su ropa o que lo sepultarían en la tumba de un rico. Pero eso responde solo a la mitad de la objeción. Su forma más fuerte es que los evangelistas, que conocían estos pasajes, dieron forma a sus relatos para que coincidieran. En algunos detalles, como el nacimiento en Belén, dependemos solo de los Evangelios. En el centro del cuadro no: que Jesús fue ejecutado, y que Sus seguidores Lo proclamaron vivo y llevaron Su mensaje a las naciones, se sabe también por otras fuentes.
 
 También es cierto que algunos pasajes que cita el Nuevo Testamento no son predicciones en sentido simple, sino patrones que Jesús completa. Los sacrificios, reyes, profetas y sacerdotes del Antiguo Testamento encuentran su cumplimiento en Él.
 
 ## El sentido de la profecía
 
 La Biblia dice que un profeta verdadero es aquel cuya palabra se cumple ([Deuteronomio 18:22](owb:DEU.18.22)). La profecía cumplida es una señal de que el Dios que habló por los profetas gobierna la historia, y de que Jesús es aquel a quien toda la historia esperaba.
+
+## Fuentes
+
+Casi todas están en inglés.
+
+- [They have pierced my hands and my feet](https://en.wikipedia.org/wiki/They_have_pierced_my_hands_and_my_feet), sobre las lecturas del Salmo 22:16 y los expertos que defienden cada una
+- [The Great Isaiah Scroll](https://artsandculture.google.com/asset/the-great-isaiah-scroll-ms-a-1qisa-1st-century-bce-unknown/egE3f_wDueWd4A), Museo de Israel

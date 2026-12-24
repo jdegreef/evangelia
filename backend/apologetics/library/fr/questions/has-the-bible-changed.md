@@ -8,7 +8,7 @@ related: bible-contradictions, who-chose-the-books, did-jesus-exist
 ---
 La Bible a été **traduite** de nombreuses fois, mais les traducteurs d’aujourd’hui travaillent à partir des langues originales, pas d’une chaîne de traductions. Et nous pouvons vérifier le texte hébreu et grec grâce à un nombre énorme de copies anciennes.
 
-- **Nouveau Testament :** plus de 5 800 manuscrits grecs, dont certains des IIe et IIIe siècles, plus des milliers dans d’anciennes traductions et d’innombrables citations chez les premiers auteurs chrétiens. Aucun autre livre antique n’en approche.
+- **Nouveau Testament :** plus de 5 500 manuscrits grecs, dont certains des IIe et IIIe siècles, plus des milliers dans d’anciennes traductions et d’innombrables citations chez les premiers auteurs chrétiens. Aucun autre livre antique n’en approche.
 - **Ancien Testament :** les manuscrits de la mer Morte, découverts en 1947, contiennent des copies de livres de l’Ancien Testament environ 1 000 ans plus anciennes que les plus anciens manuscrits hébreux connus auparavant. Le texte d’Ésaïe n’avait presque pas changé.
 
 Les copistes ont bien fait de petites erreurs, surtout d’orthographe et d’ordre des mots. Comme nous avons tant de copies, les spécialistes peuvent les repérer et retrouver la formulation originale avec une grande confiance. Là où une vraie incertitude demeure, les bonnes Bibles le signalent en note, et aucune croyance centrale ne dépend de ces passages.
@@ -25,7 +25,7 @@ Et les traductions modernes ne traduisent pas la traduction d’une traduction. 
 
 ## Le Nouveau Testament
 
-Nous avons plus de 5 800 copies manuscrites du Nouveau Testament en grec, complètes ou partielles. Certaines sont très anciennes : les papyrus Chester Beatty et Bodmer datent d’environ 200 à 250, et un petit fragment de Jean (appelé P52) est souvent daté de la première moitié du IIe siècle, même si certains spécialistes le datent plus tard. Il existe aussi plus de 10 000 manuscrits latins anciens et beaucoup en syriaque, en copte et dans d’autres langues, et tant de citations chez les premiers auteurs chrétiens qu’on pourrait reconstituer presque tout le Nouveau Testament à partir d’elles seules.
+Nous avons plus de 5 500 copies manuscrites du Nouveau Testament en grec, complètes ou partielles. Certaines sont très anciennes : les papyrus Chester Beatty et Bodmer datent d’environ 200 à 250, et un petit fragment de Jean (appelé P52) est souvent daté de la première moitié du IIe siècle, même si certains spécialistes le datent plus tard. Il existe aussi plus de 10 000 manuscrits latins anciens et beaucoup en syriaque, en copte et dans d’autres langues, et tant de citations chez les premiers auteurs chrétiens qu’on pourrait reconstituer presque tout le Nouveau Testament à partir d’elles seules.
 
 Comparez avec d’autres œuvres antiques. Pour la plupart des auteurs classiques, nous n’avons qu’une poignée de manuscrits, souvent copiés des siècles après leur rédaction, et pourtant les historiens s’y fient sans hésiter.
 

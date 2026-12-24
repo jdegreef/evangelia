@@ -17,7 +17,7 @@ Waandishi wa Injili walikuwa mashahidi waliojionea wenyewe au waliandika kutokan
 
 ## Limerithishwa kwa uaminifu
 
-Tuna zaidi ya nakala 5,800 za Kigiriki za Agano Jipya, baadhi kutoka karne ya pili, nyingi zaidi kuliko kitabu kingine chochote cha kale. Kuzilinganisha huwawezesha wasomi kurejesha kwa uhakika mkubwa kile kilichoandikwa mwanzoni. Tofauti kati ya nakala kwa sehemu kubwa ni ndogo, na hakuna imani yoyote ya Kikristo inayotegemea usomaji wenye shaka. (Tazama [Je, Biblia haijabadilishwa kwa karne nyingi?](/questions/has-the-bible-changed/).)
+Tuna zaidi ya nakala 5,500 za Kigiriki za Agano Jipya, baadhi kutoka karne ya pili, nyingi zaidi kuliko kitabu kingine chochote cha kale. Kuzilinganisha huwawezesha wasomi kurejesha kwa uhakika mkubwa kile kilichoandikwa mwanzoni. Tofauti kati ya nakala kwa sehemu kubwa ni ndogo, na hakuna imani yoyote ya Kikristo inayotegemea usomaji wenye shaka. (Tazama [Je, Biblia haijabadilishwa kwa karne nyingi?](/questions/has-the-bible-changed/).)
 
 ## Zaidi ya kitabu cha historia
 

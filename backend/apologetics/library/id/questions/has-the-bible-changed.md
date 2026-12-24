@@ -8,7 +8,7 @@ related: bible-contradictions, who-chose-the-books, did-jesus-exist
 ---
 Alkitab telah **diterjemahkan** berkali-kali, tetapi para penerjemah hari ini bekerja dari bahasa-bahasa aslinya, bukan dari rantai terjemahan. Dan kita dapat memeriksa teks Ibrani dan Yunani terhadap salinan-salinan kuno yang sangat banyak jumlahnya.
 
-- **Perjanjian Baru:** lebih dari 5.800 naskah Yunani, sebagian dari abad kedua dan ketiga, ditambah ribuan naskah terjemahan awal dan kutipan yang tak terhitung dalam tulisan para penulis Kristen mula-mula. Tidak ada buku kuno lain yang mendekatinya.
+- **Perjanjian Baru:** lebih dari 5.500 naskah Yunani, sebagian dari abad kedua dan ketiga, ditambah ribuan naskah terjemahan awal dan kutipan yang tak terhitung dalam tulisan para penulis Kristen mula-mula. Tidak ada buku kuno lain yang mendekatinya.
 - **Perjanjian Lama:** Gulungan Laut Mati, yang ditemukan pada tahun 1947, berisi salinan kitab-kitab Perjanjian Lama yang sekitar 1.000 tahun lebih tua daripada naskah Ibrani tertua yang dikenal sebelumnya. Teks Yesaya nyaris tidak berubah.
 
 Para penyalin memang membuat kesalahan kecil, kebanyakan dalam ejaan dan urutan kata. Karena kita memiliki begitu banyak salinan, para sarjana dapat melihatnya dan memulihkan kata-kata aslinya dengan sangat yakin. Di tempat yang masih benar-benar belum pasti, Alkitab yang baik menyebutkannya dalam catatan kaki, dan tidak ada keyakinan pokok yang bergantung pada tempat-tempat itu.
@@ -25,7 +25,7 @@ Dan terjemahan modern tidak dibuat dengan menerjemahkan terjemahan dari terjemah
 
 ## Perjanjian Baru
 
-Kita memiliki lebih dari 5.800 salinan tulisan tangan Perjanjian Baru dalam bahasa Yunani, utuh atau sebagian. Sebagian sangat awal: papirus Chester Beatty dan Bodmer berasal dari sekitar tahun 200 sampai 250 M, dan sepotong kecil Injil Yohanes (dikenal sebagai P52) sering ditempatkan pada paruh pertama abad kedua, walaupun sebagian sarjana menempatkannya lebih belakangan. Ada juga lebih dari 10.000 naskah Latin awal dan banyak naskah dalam bahasa Siria, Koptik dan bahasa-bahasa lain, serta begitu banyak kutipan dalam tulisan para penulis Kristen mula-mula sehingga hampir seluruh Perjanjian Baru dapat disusun kembali dari kutipan-kutipan itu saja.
+Kita memiliki lebih dari 5.500 salinan tulisan tangan Perjanjian Baru dalam bahasa Yunani, utuh atau sebagian. Sebagian sangat awal: papirus Chester Beatty dan Bodmer berasal dari sekitar tahun 200 sampai 250 M, dan sepotong kecil Injil Yohanes (dikenal sebagai P52) sering ditempatkan pada paruh pertama abad kedua, walaupun sebagian sarjana menempatkannya lebih belakangan. Ada juga lebih dari 10.000 naskah Latin awal dan banyak naskah dalam bahasa Siria, Koptik dan bahasa-bahasa lain, serta begitu banyak kutipan dalam tulisan para penulis Kristen mula-mula sehingga hampir seluruh Perjanjian Baru dapat disusun kembali dari kutipan-kutipan itu saja.
 
 Bandingkan dengan karya-karya kuno lain. Kita hanya memiliki segelintir naskah dari kebanyakan penulis klasik, sering disalin berabad-abad sesudah mereka menulis, namun para sejarawan mengandalkannya tanpa ragu.
 

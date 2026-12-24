@@ -25,7 +25,7 @@ The universities where science developed were founded by the church. Many early 
 
 ## A list of believers
 
-Johannes Kepler, who discovered the laws of planetary motion, wrote that he was "thinking God's thoughts after him". Robert Boyle, a founder of modern chemistry, wrote books defending Christianity and funded lectures on the subject. Isaac Newton wrote more about theology than physics. Michael Faraday was a lay preacher. Gregor Mendel, the father of genetics, was an Augustinian monk. Georges Lemaître, who first proposed what became the Big Bang theory, was a Catholic priest. In our own day, many leading scientists are Christians.
+Johannes Kepler, who discovered the laws of planetary motion, wrote that God made us in his image so that we could share in his own thoughts. Robert Boyle, a founder of modern chemistry, wrote books defending Christianity and funded lectures on the subject. Isaac Newton wrote more about theology than physics. Michael Faraday was a lay preacher. Gregor Mendel, the father of genetics, was an Augustinian monk. Georges Lemaître, who first proposed what became the Big Bang theory, was a Catholic priest. In our own day, many leading scientists are Christians.
 
 ## What about Galileo?
 

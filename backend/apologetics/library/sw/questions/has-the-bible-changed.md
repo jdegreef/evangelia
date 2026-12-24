@@ -8,7 +8,7 @@ related: bible-contradictions, who-chose-the-books, did-jesus-exist
 ---
 Biblia **imetafsiriwa** mara nyingi, lakini watafsiri wa leo hufanya kazi kutoka kwa lugha za asili, si kutoka kwa mnyororo wa tafsiri. Na tunaweza kulinganisha maandishi ya Kiebrania na Kigiriki na idadi kubwa mno ya nakala za kale.
 
-- **Agano Jipya:** zaidi ya nakala 5,800 za Kigiriki, baadhi za karne ya pili na ya tatu, pamoja na maelfu katika tafsiri za mwanzo na manukuu mengi yasiyohesabika katika maandishi ya Wakristo wa kwanza. Hakuna kitabu kingine cha kale kinachokaribia.
+- **Agano Jipya:** zaidi ya nakala 5,500 za Kigiriki, baadhi za karne ya pili na ya tatu, pamoja na maelfu katika tafsiri za mwanzo na manukuu mengi yasiyohesabika katika maandishi ya Wakristo wa kwanza. Hakuna kitabu kingine cha kale kinachokaribia.
 - **Agano la Kale:** Hati-kunjo za Bahari ya Chumvi, zilizogunduliwa mwaka 1947, zina nakala za vitabu vya Agano la Kale zilizo na umri wa takriban miaka 1,000 zaidi ya nakala za Kiebrania za zamani zaidi zilizojulikana kabla. Maandishi ya Isaya yalikuwa yamebadilika kidogo sana.
 
 Wanakili kweli walifanya makosa madogo, hasa ya tahajia na mpangilio wa maneno. Kwa sababu tuna nakala nyingi hivyo, wasomi wanaweza kuyaona na kurejesha maneno ya asili kwa uhakika mkubwa. Pale ambapo shaka halisi inabaki, Biblia nzuri husema hivyo katika maelezo ya chini, na hakuna imani ya msingi inayotegemea mahali popote kati ya hapo.
@@ -25,7 +25,7 @@ Na tafsiri za kisasa hazifanywi kwa kutafsiri tafsiri ya tafsiri. Zinarudi kweny
 
 ## Agano Jipya
 
-Tuna zaidi ya nakala 5,800 zilizoandikwa kwa mkono za Agano Jipya kwa Kigiriki, kamili au sehemu. Baadhi ni za mapema sana: mafunjo ya Chester Beatty na Bodmer ni ya karibu mwaka 200 hadi 250 BK, na kipande kidogo cha Yohana (kinachojulikana kama P52) mara nyingi huwekwa katika nusu ya kwanza ya karne ya pili, ingawa baadhi ya wasomi hukiweka baadaye. Pia kuna zaidi ya nakala 10,000 za mwanzo za Kilatini na nyingi za Kisiria, Kikopti na lugha nyingine, na manukuu mengi mno katika maandishi ya Wakristo wa kwanza kiasi kwamba karibu Agano Jipya lote lingeweza kujengwa upya kutoka kwayo peke yake.
+Tuna zaidi ya nakala 5,500 zilizoandikwa kwa mkono za Agano Jipya kwa Kigiriki, kamili au sehemu. Baadhi ni za mapema sana: mafunjo ya Chester Beatty na Bodmer ni ya karibu mwaka 200 hadi 250 BK, na kipande kidogo cha Yohana (kinachojulikana kama P52) mara nyingi huwekwa katika nusu ya kwanza ya karne ya pili, ingawa baadhi ya wasomi hukiweka baadaye. Pia kuna zaidi ya nakala 10,000 za mwanzo za Kilatini na nyingi za Kisiria, Kikopti na lugha nyingine, na manukuu mengi mno katika maandishi ya Wakristo wa kwanza kiasi kwamba karibu Agano Jipya lote lingeweza kujengwa upya kutoka kwayo peke yake.
 
 Linganisha hilo na kazi nyingine za kale. Tuna nakala chache tu za waandishi wengi wa kale wa Kigiriki na Kirumi, mara nyingi zilizonakiliwa karne nyingi baada ya wao kuandika, hata hivyo wanahistoria huzitegemea bila kusita.
 

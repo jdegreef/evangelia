@@ -19,7 +19,7 @@ La mayoría de los expertos que estudian este período, creyentes o no, aceptan 
 
 ## Las explicaciones
 
-Se han propuesto muchas otras explicaciones: robaron el cuerpo, las mujeres fueron a la tumba equivocada, los discípulos alucinaron, o Jesús no murió realmente. Cada una explica una parte de la evidencia, pero ninguna la explica toda. Los ladrones no mueren por una historia que saben falsa. Las alucinaciones no les ocurren a cientos de personas a la vez, ni vacían una tumba. Las autoridades que podían mostrar el cuerpo nunca lo hicieron.
+Se han propuesto muchas otras explicaciones: robaron el cuerpo, las mujeres fueron a la tumba equivocada, los discípulos alucinaron, o Jesús no murió realmente. Cada una explica una parte de la evidencia, pero ninguna la explica toda. Los ladrones no suelen sufrir por una historia que saben falsa. Las alucinaciones normalmente son privadas, no compartidas por grupos, y no vacían una tumba. Las autoridades que podían mostrar el cuerpo nunca lo hicieron.
 
 La explicación que dieron los primeros testigos abarca todos los hechos: Dios resucitó a Jesús de entre los muertos.
 

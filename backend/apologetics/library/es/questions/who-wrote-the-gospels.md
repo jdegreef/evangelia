@@ -6,14 +6,14 @@ order: 60
 passages: LUK.1.1-4, JHN.21.24, ACT.12.12, COL.4.14
 related: are-the-gospels-reliable, four-gospels, lost-gospels, has-the-bible-changed
 ---
-Los Evangelios no nombran a sus autores en el texto, pero la iglesia primitiva fue unánime sobre quién los escribió.
+Los Evangelios no nombran a sus autores en el texto, pero todos los escritores cristianos antiguos que nombran a los autores dan los mismos cuatro nombres.
 
 - **Mateo,** el recaudador de impuestos que llegó a ser apóstol.
 - **Marcos,** compañero de Pedro y de Pablo ([Hechos 12:12](owb:ACT.12.12)), que según la tradición antigua puso por escrito la predicación de Pedro.
 - **Lucas,** «Nuestro querido amigo Lucas, el médico», según Pablo ([Colosenses 4:14](owb:COL.4.14)), compañero de viaje de Pablo, que también escribió Hechos y dice que investigó con cuidado ([Lucas 1:1-4](owb:LUK.1.1-4)).
 - **Juan,** el discípulo amado ([Juan 21:24](owb:JHN.21.24)).
 
-Nunca hubo una tradición rival que nombrara a otros autores. Y si los cristianos hubieran inventado nombres para dar autoridad a los libros, difícilmente habrían elegido a Marcos y a Lucas, que no eran apóstoles, o a Mateo, un recaudador de impuestos despreciado, en lugar de Pedro o Santiago.
+No conocemos ninguna tradición antigua rival que nombrara a otros autores. Y si los cristianos hubieran inventado nombres para dar autoridad a los libros, difícilmente habrían elegido a Marcos y a Lucas, que no eran apóstoles, o a Mateo, un recaudador de impuestos despreciado, en lugar de Pedro o Santiago.
 
 <!-- essay -->
 
@@ -21,7 +21,7 @@ Es común leer que «nadie sabe quién escribió los Evangelios» y que los nomb
 
 ## Anónimos, pero no desconocidos
 
-Es cierto que los cuatro Evangelios no empiezan con «Yo, Mateo, escribo...». Pero muchas obras antiguas eran anónimas de la misma manera, y los historiadores no dudan de sus autores cuando la evidencia temprana es coherente. El título de un libro se habría añadido cuando las copias empezaron a circular, para que las iglesias que tenían varios Evangelios pudieran distinguirlos.
+Es cierto que los cuatro Evangelios no empiezan con «Yo, Mateo, escribo...». Pero muchas obras antiguas eran anónimas de la misma manera, y los historiadores a menudo aceptan al autor tradicional cuando la evidencia temprana es coherente. El título de un libro se habría añadido cuando las copias empezaron a circular, para que las iglesias que tenían varios Evangelios pudieran distinguirlos.
 
 La evidencia de los manuscritos es llamativa. Todos los manuscritos antiguos de los Evangelios que conservan un título llevan el nombre tradicional: «Según Mateo», «Según Marcos», etc. No hay copias con otros nombres ni tradiciones rivales. Si los libros hubieran circulado de forma anónima durante décadas, esperaríamos que distintas iglesias adivinaran distintos autores.
 
@@ -31,7 +31,13 @@ Papías, un obispo que escribió a comienzos del siglo II, cuenta lo que aprendi
 
 ## Elecciones poco probables
 
-Si los primeros cristianos inventaban autores para dar autoridad a sus libros, ¿por qué elegir estos nombres? Marcos y Lucas no eran apóstoles. Marcos es conocido en Hechos sobre todo por abandonar a Pablo en un viaje misionero. Mateo había sido recaudador de impuestos, colaborador de Roma despreciado por sus vecinos. Las elecciones obvias habrían sido Pedro, Santiago o María. Los «evangelios» legendarios posteriores hicieron exactamente eso, y afirmaban ser de Pedro, Tomás, Felipe o María. Los autores de los cuatro Evangelios se explican mejor por el sencillo hecho de que fueron los autores reales.
+Si los primeros cristianos inventaban autores para dar autoridad a sus libros, ¿por qué elegir estos nombres? Marcos y Lucas no eran apóstoles. Marcos es conocido en Hechos sobre todo por abandonar a Pablo en un viaje misionero. Mateo había sido recaudador de impuestos, colaborador de Roma despreciado por sus vecinos. Las elecciones obvias habrían sido Pedro, Santiago o María. Los «evangelios» legendarios posteriores hicieron exactamente eso, y afirmaban ser de Pedro, Tomás, Felipe o María. La explicación más sencilla de estos nombres tan poco esperables es que eran los verdaderos.
+
+## La objeción más fuerte
+
+Muchos especialistas en el Nuevo Testamento piensan hoy que los autores son desconocidos. Señalan que nadie que conozcamos nombra a los cuatro hasta Ireneo, alrededor de un siglo después de que se escribieran los libros; que Mateo usa la mayor parte de Marcos, lo que parece raro en un testigo ocular; y que unos pescadores galileos quizá no podían escribir un griego cuidado.
+
+Son argumentos serios. Pero los escritores usaban secretarios, y un apóstol bien podía apoyarse en Marcos si Marcos conservaba los recuerdos de Pedro. Además, lo que cuenta Papías sobre Marcos y Mateo es bastante anterior a Ireneo. Los nombres tradicionales no se pueden demostrar. Pero tienen más respaldo de lo que sugiere la frase «nadie lo sabe».
 
 ## La evidencia interna
 
@@ -40,3 +46,10 @@ Los propios libros encajan con la tradición. Lucas y Hechos están dirigidos al
 ## Lo más importante
 
 Aunque los autores tradicionales no fueran seguros, los Evangelios seguirían siendo fuentes tempranas del círculo de los apóstoles (ver [¿Son los Evangelios historia fiable?](/questions/are-the-gospels-reliable/)). Pero la evidencia da buenas razones para aceptar lo que dijo la iglesia primitiva: estos son los relatos de Mateo, Marcos, Lucas y Juan.
+
+## Fuentes
+
+Casi todas están en inglés.
+
+- [Fragments of Papias](https://www.newadvent.org/fathers/0125.htm), con lo que Papías escribió sobre Marcos y Mateo, conservado por Eusebio (*Historia eclesiástica* 3.39)
+- Ireneo, *Contra las herejías* 3.1.1, sobre los cuatro autores

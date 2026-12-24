@@ -18,15 +18,26 @@ export interface SeasonLink {
 /** Pages each season points to: Questions by slug, plus site pages. */
 export const SEASON_LINKS: Record<Season, { questions: string[]; pages: string[] }> = {
 	advent: { questions: ['did-jesus-exist', 'did-jesus-claim-to-be-god'], pages: ['/share/the-big-story/'] },
-	christmas: { questions: ['did-jesus-exist', 'trinity'], pages: ['/share/the-big-story/'] },
+	christmas: { questions: ['did-jesus-exist', 'trinity'], pages: ['/articles/why-was-jesus-born/', '/share/the-big-story/'] },
 	lent: {
 		questions: ['why-did-jesus-die', 'good-enough'],
 		pages: ['/plans/meet-jesus/', '/guides/easter-invitation/']
 	},
-	holy_week: { questions: ['why-did-jesus-die', 'did-jesus-rise'], pages: ['/evidence/', '/guides/easter-invitation/'] },
-	easter: { questions: ['did-jesus-rise', 'miracles'], pages: ['/evidence/', '/new/'] },
+	holy_week: { questions: ['why-did-jesus-die', 'did-jesus-rise'], pages: ['/articles/what-is-easter/', '/guides/easter-invitation/'] },
+	easter: { questions: ['did-jesus-rise', 'miracles'], pages: ['/articles/what-is-easter/', '/evidence/', '/new/'] },
 	pentecost: { questions: ['doubt'], pages: ['/share/', '/courses/sharing-your-faith/'] }
 };
+
+/** Season pages not yet written in every language, and where they exist. */
+const WRITTEN_IN: Record<string, string[]> = {
+	'/articles/why-was-jesus-born/': ['en', 'es', 'pt'],
+	'/articles/what-is-easter/': ['en', 'es', 'pt']
+};
+
+/** The season's pages that exist in a language, so no link leads nowhere. */
+export function seasonPages(season: Season, locale: string): string[] {
+	return SEASON_LINKS[season].pages.filter((p) => WRITTEN_IN[p]?.includes(locale) ?? true);
+}
 
 const DAY = 86_400_000;
 const utc = (y: number, m: number, d: number) => Date.UTC(y, m - 1, d);

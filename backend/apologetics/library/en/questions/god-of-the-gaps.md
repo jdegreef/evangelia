@@ -39,6 +39,6 @@ These grow stronger, not weaker, as science advances.
 
 ## Science as a gift
 
-Many founders of modern science, including Kepler, Boyle and Newton, saw their work as "thinking God's thoughts after him". Proverbs says, "God is honored for keeping things hidden, and kings are honored for getting to the bottom of things" ([Proverbs 25:2](owb:PRO.25.2)). Every scientific discovery is a glimpse of the Creator's wisdom. "LORD, how many and varied your works are! You made them all with skill and wisdom" ([Psalm 104:24](owb:PSA.104.24)).
+Many founders of modern science, including Kepler, Boyle and Newton, saw their work as a way of discovering how God had ordered the world. Proverbs says, "God is honored for keeping things hidden, and kings are honored for getting to the bottom of things" ([Proverbs 25:2](owb:PRO.25.2)). Every scientific discovery is a glimpse of the Creator's wisdom. "LORD, how many and varied your works are! You made them all with skill and wisdom" ([Psalm 104:24](owb:PSA.104.24)).
 
 So the Christian does not fear the progress of science. The more we understand the world, the more there is to wonder at.

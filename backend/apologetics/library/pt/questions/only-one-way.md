@@ -29,9 +29,15 @@ Então a verdadeira pergunta não é se os cristãos são arrogantes, mas se Jes
 
 As pessoas às vezes dizem: "Todas as religiões levam a Deus", ou "Nenhuma religião tem toda a verdade". Mas essas também são afirmações sobre a verdade, e excluem outras visões, incluindo a crença da maioria dos cristãos, muçulmanos e judeus. Não existe uma posição neutra e humilde a partir da qual olhar todos os outros de cima. A pergunta é qual afirmação é verdadeira. Veja [Todas as religiões não ensinam basicamente a mesma coisa?](/questions/all-religions-same/).
 
+## A objeção mais forte
+
+"A maioria das pessoas segue a religião em que nasceu. É justo Deus julgar alguém por algo que nunca teve uma chance real de conhecer?"
+
+Não seria, e a Bíblia diz que Deus é um juiz justo que faz o que é certo. Os cristãos já pensaram muito em quem nunca ouve o evangelho, e nem todos concordam sobre como Deus trata essas pessoas (veja [E quem nunca ouviu falar de Jesus?](/questions/never-heard/)). Mas o lugar onde nascemos não torna uma crença falsa, nem verdadeira. Isso vale igualmente para ateus e para quem acha que todas as religiões são iguais (veja [Você não é cristão só por causa do lugar onde nasceu?](/questions/born-a-christian/)). Se Jesus é quem disse ser, a justiça com o mundo é motivo para contar às pessoas, e não para ficar calado.
+
 ## Por que o evangelho nos humilha
 
-A maioria dos caminhos religiosos, e a maioria dos nossos próprios instintos, diz que chegamos a Deus sendo bons o bastante: orando o suficiente, cumprindo regras suficientes, fazendo mais bem do que mal. É o caminho que leva ao orgulho os que acham que estão conseguindo, e ao desespero os que sabem que não estão.
+Muitos caminhos religiosos, e a maioria dos nossos próprios instintos, dizem que chegamos a Deus sendo bons o bastante: orando o suficiente, cumprindo regras suficientes, fazendo mais bem do que mal. É o caminho que leva ao orgulho os que acham que estão conseguindo, e ao desespero os que sabem que não estão.
 
 O evangelho diz o contrário. Ninguém é bom o bastante. "Todos pecaram, e todos ficam aquém da glória de Deus" ([Romanos 3:23](owb:ROM.3.23)). A salvação é um presente gratuito, recebido ao confiar em Jesus: "é por essa graça que vocês foram salvos, por meio da fé... Não é resultado do que alguém fez, e assim não há lugar para ninguém se orgulhar" ([Efésios 2:8-9](owb:EPH.2.8-9)). Os cristãos não estão dizendo: "Somos melhores do que vocês." Estão dizendo: "Somos mendigos que encontraram pão."
 

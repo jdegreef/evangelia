@@ -31,6 +31,12 @@ En el Evangelio de Juan, Jesús dice: «En verdad, en verdad les digo que antes 
 
 Algunos dicen que esas son ideas tardías de Juan. Pero las mismas afirmaciones aparecen en Marcos, considerado por lo general el Evangelio más antiguo. En Su juicio, el sumo sacerdote le preguntó a Jesús si era el Cristo, el Hijo del Bendito. Jesús respondió: «Yo soy. Y verán al Hijo del Hombre sentado a la derecha del Poder, y viniendo con las nubes del cielo» ([Marcos 14:62](owb:MRK.14.62)). Combinaba el Salmo 110 y Daniel 7 para reclamar un lugar junto al trono de Dios. El sumo sacerdote rasgó sus vestiduras, y el concilio lo condenó por blasfemia.
 
+## La objeción más fuerte
+
+El erudito Bart Ehrman sostiene que Jesús se veía a Sí mismo como profeta y futuro Mesías, no como Dios. Señala que los dichos más claros, como «Yo soy» y «El Padre y Yo somos uno», están solo en Juan, el Evangelio más tardío.
+
+Es verdad que Juan es más directo. Pero el argumento no depende de Juan. En Marcos, Jesús perdona pecados, se llama Señor del sábado y afirma que se sentará junto a Dios. Y el propio Ehrman reconoce que los seguidores de Jesús creyeron que era divino muy poco después de Su muerte. La pregunta es qué pudo llevar tan rápido a esa fe a judíos estrictamente monoteístas. Lo que Jesús había dicho y hecho, junto con la resurrección, es una buena respuesta.
+
 ## Lo que hicieron Sus seguidores
 
 Los primeros seguidores de Jesús eran judíos que creían apasionadamente que hay un solo Dios. Sin embargo, a pocos años de Su muerte lo adoraban, le oraban y le aplicaban pasajes del Antiguo Testamento sobre el SEÑOR. Pablo, escribiendo en la década del 50, cita lo que parece ser un himno antiguo que dice que Jesús era «en forma de Dios» y que toda rodilla se doblará ante Él ([Filipenses 2:6-11](owb:PHP.2.6-11)). Eso es muy temprano, y es muy elevado.
@@ -40,3 +46,11 @@ Los primeros seguidores de Jesús eran judíos que creían apasionadamente que h
 C. S. Lewis argumentó que Jesús no nos deja la opción de llamarlo simplemente un buen maestro. Un hombre que afirmara lo que Jesús afirmó estaría engañado, sería un engañador, o diría la verdad. Su enseñanza es demasiado sensata y buena para lo primero; Su carácter, demasiado honesto para lo segundo. La resurrección es la respuesta de Dios mismo a cuál de las tres era (ver [¿Resucitó Jesús de entre los muertos?](/questions/did-jesus-rise/)).
 
 Sobre cómo Jesús puede ser Dios y a la vez orar al Padre, ver [¿Cómo puede Dios ser tres y uno?](/questions/trinity/).
+
+## Fuentes
+
+Casi todas están en inglés.
+
+- [Lord and God](https://www.christiancentury.org/reviews/2014-07/lord-and-god), reseña de *How Jesus Became God*, de Bart Ehrman, en *The Christian Century*
+- [How God Became Jesus](https://www.thegospelcoalition.org/themelios/review/how-god-became-jesus-the-real-origins-of-belief-in-jesus-divine-nature/), reseña de la respuesta de Michael Bird y otros
+- C. S. Lewis, *Mero cristianismo*, libro 2, capítulo 3

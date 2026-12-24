@@ -9,7 +9,7 @@ related: does-god-exist, who-made-god, fine-tuning, science-and-faith
 Un argumento sencillo, a menudo llamado argumento *kalam*, dice así:
 
 1. **Todo lo que comienza a existir tiene una causa.** Las cosas no surgen de la nada, sin ninguna razón.
-2. **El universo comenzó a existir.** La cosmología moderna apunta a un comienzo del espacio, el tiempo, la materia y la energía, y una cadena infinita de sucesos pasados choca con enigmas profundos.
+2. **El universo comenzó a existir.** La cosmología moderna encaja bien con un comienzo, aunque no lo ha demostrado, y una cadena infinita de sucesos pasados choca con enigmas profundos.
 3. **Por lo tanto, el universo tiene una causa.**
 
 Esa causa no puede formar parte del universo. Debe estar más allá del espacio y el tiempo, ser enormemente poderosa y capaz de decidir crear. Eso se parece mucho a lo que dice la Biblia en su primera línea: «En el principio Dios creó los cielos y la tierra» ([Génesis 1:1](owb:GEN.1.1)).
@@ -26,9 +26,15 @@ En la vida diaria, y en toda la ciencia, damos por sentado que las cosas tienen 
 
 ## El universo tuvo un comienzo
 
-Durante gran parte de la historia, muchos pensadores supusieron que el universo había existido siempre. En el siglo XX eso cambió. La expansión del universo, la radiación de fondo que dejó su estado inicial y las leyes de la termodinámica apuntan a un comienzo hace un tiempo finito. La mayoría de los cosmólogos hablan hoy de que el universo tuvo un comienzo, aun cuando debaten qué hubo, si hubo algo, «antes».
+Durante gran parte de la historia, muchos pensadores supusieron que el universo había existido siempre. En el siglo XX eso cambió. La expansión del universo, la radiación de fondo que dejó su estado inicial y las leyes de la termodinámica muestran que el universo no siempre ha sido como es ahora. Un teorema publicado en 2003 por Arvind Borde, Alan Guth y Alexander Vilenkin muestra que un universo que, en promedio, se ha estado expandiendo no puede haberlo hecho desde siempre. Los cosmólogos aún debaten qué hubo, si hubo algo, «antes».
 
-También hay una razón filosófica. Si el pasado fuera infinito, tendría que haber transcurrido un número infinito de días antes de hoy. Pero no se puede terminar de contar hasta el infinito, día a día. El día de hoy nunca llegaría.
+También hay una razón filosófica. Si el pasado fuera infinito, tendría que haber transcurrido un número infinito de días antes de hoy. Pero no se puede terminar de contar hasta el infinito, día a día. Los filósofos no están de acuerdo en cuánta fuerza tiene este argumento.
+
+## La objeción más fuerte
+
+«El Big Bang describe cómo se desarrolló el universo desde un estado muy denso y caliente. No dice que antes no hubiera nada. Y nuestra idea cotidiana de causa quizá no se aplique al universo entero».
+
+Ambas cosas son razonables. La física no ha llegado al primer instante, y algunos modelos no tienen comienzo, así que este argumento no debe presentarse como algo que la ciencia haya demostrado. Pero esos modelos también son especulativos. Y aun un universo sin comienzo dejaría una pregunta más profunda: ¿por qué hay un universo, con estas leyes, cuando parece que podría no haber habido nada? Esa pregunta no depende del Big Bang.
 
 ## ¿Qué clase de causa?
 
@@ -43,3 +49,10 @@ El argumento no dice que *todo* tenga una causa, sino solo lo que *comienza* a e
 ## Hacia dónde lleva
 
 Un argumento cosmológico no puede decirnos el nombre de Dios ni mostrarnos Su amor. Para eso necesitamos que Él hable. Pero sí despeja el terreno. Pablo escribió que «Su poder sempiterno y Su naturaleza divina» han estado «a la vista», y se entienden «por las cosas que Él hizo» ([Romanos 1:20](owb:ROM.1.20)). El universo mismo plantea la pregunta; Jesús es la respuesta de Dios sobre quién es el Creador.
+
+## Fuentes
+
+Casi todas están en inglés.
+
+- [Cosmological argument](https://plato.stanford.edu/entries/cosmological-argument/), *Stanford Encyclopedia of Philosophy*, con las principales objeciones
+- [Inflationary spacetimes are not past-complete](https://arxiv.org/abs/gr-qc/0110012), Borde, Guth y Vilenkin

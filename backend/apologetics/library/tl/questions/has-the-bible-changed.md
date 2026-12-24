@@ -8,7 +8,7 @@ related: bible-contradictions, who-chose-the-books, did-jesus-exist
 ---
 Maraming beses nang **isinalin** ang Bibliya, pero ang mga tagasalin ngayon ay gumagamit ng orihinal na mga wika, hindi ng kadena ng mga salin. At maihahambing natin ang tekstong Hebreo at Griyego sa napakaraming sinaunang kopya.
 
-- **Bagong Tipan:** mahigit 5,800 manuskritong Griyego, ang ilan ay mula pa sa ikalawa at ikatlong siglo, dagdag pa ang libu-libo sa mga sinaunang salin at di-mabilang na sipi sa mga sinaunang Kristiyanong manunulat. Walang ibang sinaunang aklat na makalalapit dito.
+- **Bagong Tipan:** mahigit 5,500 manuskritong Griyego, ang ilan ay mula pa sa ikalawa at ikatlong siglo, dagdag pa ang libu-libo sa mga sinaunang salin at di-mabilang na sipi sa mga sinaunang Kristiyanong manunulat. Walang ibang sinaunang aklat na makalalapit dito.
 - **Lumang Tipan:** ang Dead Sea Scrolls, na natagpuan noong 1947, ay may mga kopya ng mga aklat ng Lumang Tipan na mga 1,000 taon na mas matanda kaysa sa pinakamatatandang manuskritong Hebreo na kilala noon. Halos hindi nagbago ang teksto ng Isaias.
 
 Totoong nagkamali ang mga tagakopya ng maliliit na bagay, karamihan sa baybay at pagkakasunod-sunod ng mga salita. Dahil napakarami ng ating kopya, nakikita ito ng mga iskolar at naibabalik nila ang orihinal na pananalita nang may malaking katiyakan. Kung saan may tunay na kawalang-katiyakan pa, sinasabi ito ng mahuhusay na Bibliya sa talababa, at walang pangunahing paniniwala na nakasalalay sa alinman sa mga bahaging ito.
@@ -25,7 +25,7 @@ At ang mga makabagong salin ay hindi ginagawa sa pagsasalin ng salin ng isang sa
 
 ## Ang Bagong Tipan
 
-Mayroon tayong mahigit 5,800 sulat-kamay na kopya ng Bagong Tipan sa Griyego, buo man o bahagi lamang. Napakaaga ng ilan: ang mga papiro ng Chester Beatty at Bodmer ay mula sa mga taong 200 hanggang 250 AD, at ang isang maliit na piraso ng Juan (kilala bilang P52) ay kadalasang itinatakda sa unang kalahati ng ikalawang siglo, bagaman mas huli ang petsang ibinibigay rito ng ilang iskolar. Mayroon ding mahigit 10,000 sinaunang manuskritong Latin at marami sa Siriaco, Coptic at iba pang wika, at napakaraming sipi sa mga sinaunang Kristiyanong manunulat na halos ang buong Bagong Tipan ay maaaring mabuo mula sa mga ito lamang.
+Mayroon tayong mahigit 5,500 sulat-kamay na kopya ng Bagong Tipan sa Griyego, buo man o bahagi lamang. Napakaaga ng ilan: ang mga papiro ng Chester Beatty at Bodmer ay mula sa mga taong 200 hanggang 250 AD, at ang isang maliit na piraso ng Juan (kilala bilang P52) ay kadalasang itinatakda sa unang kalahati ng ikalawang siglo, bagaman mas huli ang petsang ibinibigay rito ng ilang iskolar. Mayroon ding mahigit 10,000 sinaunang manuskritong Latin at marami sa Siriaco, Coptic at iba pang wika, at napakaraming sipi sa mga sinaunang Kristiyanong manunulat na halos ang buong Bagong Tipan ay maaaring mabuo mula sa mga ito lamang.
 
 Ihambing mo iyan sa ibang sinaunang akda. Iilan lang ang manuskritong mayroon tayo sa karamihan ng mga klasikong manunulat, kadalasang kinopya pa maraming siglo matapos nilang isulat ang mga ito, pero umaasa pa rin sa mga ito ang mga historyador nang walang pag-aatubili.
 

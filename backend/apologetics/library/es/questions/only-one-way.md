@@ -29,9 +29,15 @@ Así que la verdadera pregunta no es si los cristianos son arrogantes, sino si J
 
 A veces se dice: «Todas las religiones llevan a Dios», o «Ninguna religión tiene toda la verdad». Pero esas también son afirmaciones sobre la verdad, y excluyen otras posturas, incluida la creencia de la mayoría de los cristianos, musulmanes y judíos. No existe una posición neutral y humilde desde la cual mirar a todos los demás por encima del hombro. La pregunta es qué afirmación es verdadera. Ver [¿No enseñan todas las religiones básicamente lo mismo?](/questions/all-religions-same/).
 
+## La objeción más fuerte
+
+«La mayoría de la gente sigue la religión en la que nació. ¿Es justo que Dios juzgue a alguien por algo que nunca tuvo una verdadera oportunidad de conocer?».
+
+No lo sería, y la Biblia dice que Dios es un juez justo que hace lo correcto. Los cristianos han pensado mucho en quienes nunca oyen el evangelio, y no todos coinciden en cómo los trata Dios (ver [¿Qué pasa con quienes nunca oyeron de Jesús?](/questions/never-heard/)). Pero el lugar donde nacimos no hace falsa una creencia, ni verdadera. Lo mismo vale para los ateos y para quienes creen que todas las religiones son iguales (ver [¿No eres cristiano solo por el lugar donde naciste?](/questions/born-a-christian/)). Si Jesús es quien dijo ser, la justicia con el mundo es una razón para contarlo, no para callar.
+
 ## Por qué el evangelio humilla
 
-La mayoría de los caminos religiosos, y la mayoría de nuestros instintos, dicen que llegamos a Dios siendo lo bastante buenos: orando lo suficiente, cumpliendo suficientes reglas, haciendo más bien que mal. Ese camino lleva al orgullo a quienes creen que lo están logrando, y a la desesperación a quienes saben que no.
+Muchos caminos religiosos, y la mayoría de nuestros instintos, dicen que llegamos a Dios siendo lo bastante buenos: orando lo suficiente, cumpliendo suficientes reglas, haciendo más bien que mal. Ese camino lleva al orgullo a quienes creen que lo están logrando, y a la desesperación a quienes saben que no.
 
 El evangelio dice lo contrario. Nadie es lo bastante bueno. «Todos han pecado, y a todos les falta la gloria de Dios» ([Romanos 3:23](owb:ROM.3.23)). La salvación es un regalo gratuito que se recibe confiando en Jesús: «es por esta gracia que ustedes han sido salvados, por medio de la fe... No es fruto de lo que alguien haya hecho; así nadie tiene de qué jactarse» ([Efesios 2:8-9](owb:EPH.2.8-9)). Los cristianos no dicen: «Somos mejores que ustedes». Dicen: «Somos mendigos que han encontrado pan».
 

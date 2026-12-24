@@ -10,7 +10,7 @@ Muitas pessoas morreram pelas suas crenças, incluindo crenças falsas. Então p
 
 - **Os apóstolos não eram só crentes; eram testemunhas.** Eles afirmavam ter visto, tocado e comido com Jesus ressuscitado. Sabiam se isso era verdade.
 - **Eles sofreram por isso.** Foram ameaçados, açoitados e presos, e responderam: "não podemos ficar calados sobre as coisas que vimos e ouvimos" ([Atos 4:20](owb:ACT.4.18-20)). Tiago foi executado ([Atos 12:2](owb:ACT.12.2)). Paulo foi espancado, apedrejado e sofreu naufrágios ([2 Coríntios 11:24-25](owb:2CO.11.24-25)).
-- **Ninguém cedeu.** Uma conspiração de mentirosos normalmente se desfaz sob pressão. Nenhum deles jamais disse: "Nós inventamos tudo."
+- **Não há registro de que alguém tenha cedido.** Uma conspiração de mentirosos tende a se desfazer sob pressão. Não temos registro de que algum deles tenha dito: "Nós inventamos tudo."
 
 Isso não prova a ressurreição sozinho, mas mostra que os apóstolos acreditavam sinceramente que tinham visto Jesus vivo. Mentiras normalmente não produzem mártires; enganos raramente produzem tantas testemunhas concordando sobre os mesmos acontecimentos.
 
@@ -32,8 +32,22 @@ Paulo lista os seus próprios sofrimentos: "Cinco vezes as autoridades judaicas 
 
 ## O que a história acrescenta
 
-Os detalhes de como a maioria dos apóstolos morreu vêm da tradição posterior, e algumas tradições são mais confiáveis do que outras. Fontes antigas, como Clemente de Roma (por volta de 95 d.C.), e escritores posteriores relatam que Pedro e Paulo foram executados em Roma sob Nero. Sejam quais forem os detalhes exatos de cada apóstolo, está claro que eles viveram vidas de dificuldade e perigo, e que nenhum deles jamais se retratou.
+Os detalhes de como a maioria dos apóstolos morreu vêm da tradição posterior, e algumas tradições são mais confiáveis do que outras. Fontes antigas, como Clemente de Roma (por volta de 95 d.C.), e escritores posteriores relatam que Pedro e Paulo foram executados em Roma sob Nero. As evidências são boas para Pedro, Paulo, Tiago, filho de Zebedeu, e Tiago, irmão de Jesus, cuja morte Josefo registra. Para a maioria dos outros, são tardias e incertas, então não devemos afirmar que todos os apóstolos foram mártires. O que podemos dizer é que eles estavam dispostos a sofrer, e que nenhuma fonte antiga, amiga ou hostil, conta que algum deles tenha se retratado.
+
+## A objeção mais forte
+
+"Não sabemos se eles tiveram a chance de se retratar. Talvez tenham sido mortos dissessem o que dissessem, e talvez alguma negação tenha sido esquecida."
+
+É possível, e por isso este argumento deve ser usado com modéstia. Mas o perigo não os pegou de surpresa. Eles continuaram pregando em público depois de prisões, espancamentos e da morte de Tiago, quando calar teria sido mais seguro. É assim que as pessoas agem quando acreditam no que dizem. Isso descarta a fraude muito melhor do que descarta o engano sincero, então precisa ser pesado junto com [as aparições](/questions/hallucinations/) e [o túmulo vazio](/questions/empty-tomb/).
 
 ## Por que isso importa
 
-Conspirações são difíceis de manter. Sob ameaça de morte, as pessoas tendem a confessar. Mesmo assim, nenhum dos apóstolos jamais disse que a ressurreição foi inventada. A transformação deles, de homens assustados e escondidos em testemunhas ousadas, é um dos fatos que qualquer teoria precisa explicar. A explicação mais simples é que eles realmente viram o que disseram ter visto (veja [Jesus ressuscitou dos mortos?](/questions/did-jesus-rise/)).
+Conspirações são difíceis de manter. Sob ameaça de morte, as pessoas tendem a confessar. Mesmo assim, não temos registro de um apóstolo dizendo que a ressurreição foi inventada. A transformação deles, de homens assustados e escondidos em testemunhas ousadas, é um dos fatos que qualquer teoria precisa explicar. A explicação mais simples é que eles realmente viram o que disseram ter visto (veja [Jesus ressuscitou dos mortos?](/questions/did-jesus-rise/)).
+
+## Fontes
+
+Quase todas estão em inglês.
+
+- [Did the apostles really die as martyrs for their faith?](https://www.biola.edu/blogs/biola-magazine/2013/did-the-apostles-really-die-as-martyrs-for-their-f), Sean McDowell, que estudou as evidências sobre cada apóstolo
+- Clemente de Roma, *1 Clemente* 5, sobre Pedro e Paulo
+- Josefo, *Antiguidades* 20.200, sobre Tiago, irmão de Jesus

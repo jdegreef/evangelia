@@ -17,7 +17,7 @@ Ang mga sumulat ng Ebanghelyo ay mga nakasaksi mismo o sumulat batay sa patotoo 
 
 ## Tapat na ipinasa
 
-Mayroon tayong mahigit 5,800 manuskritong Griego ng Bagong Tipan, ang ilan ay mula pa sa ikalawang siglo, higit na marami kaysa sa anumang ibang sinaunang aklat. Sa paghahambing sa mga ito, nababawi ng mga iskolar nang may malaking katiyakan kung ano ang orihinal na isinulat. Karamihan sa mga pagkakaiba ng mga kopya ay maliliit, at walang paniniwalang Kristiyano na nakasalalay sa isang kahina-hinalang bersyon ng teksto. (Tingnan ang [Hindi ba't binago na ang Bibliya sa paglipas ng mga siglo?](/questions/has-the-bible-changed/).)
+Mayroon tayong mahigit 5,500 manuskritong Griego ng Bagong Tipan, ang ilan ay mula pa sa ikalawang siglo, higit na marami kaysa sa anumang ibang sinaunang aklat. Sa paghahambing sa mga ito, nababawi ng mga iskolar nang may malaking katiyakan kung ano ang orihinal na isinulat. Karamihan sa mga pagkakaiba ng mga kopya ay maliliit, at walang paniniwalang Kristiyano na nakasalalay sa isang kahina-hinalang bersyon ng teksto. (Tingnan ang [Hindi ba't binago na ang Bibliya sa paglipas ng mga siglo?](/questions/has-the-bible-changed/).)
 
 ## Higit pa sa isang aklat ng kasaysayan
 

@@ -17,7 +17,7 @@ Los evangelistas eran testigos o escribieron a partir del testimonio de testigos
 
 ## Transmitido fielmente
 
-Tenemos más de 5800 manuscritos griegos del Nuevo Testamento, algunos del siglo II, muchos más que de cualquier otro libro antiguo. Compararlos permite a los expertos recuperar lo escrito originalmente con gran confianza. Las diferencias entre copias son en su mayoría pequeñas, y ninguna creencia cristiana depende de una lectura dudosa. (Ver [¿No ha sido cambiada la Biblia?](/questions/has-the-bible-changed/).)
+Tenemos más de 5500 manuscritos griegos del Nuevo Testamento, algunos del siglo II, muchos más que de cualquier otro libro antiguo. Compararlos permite a los expertos recuperar lo escrito originalmente con gran confianza. Las diferencias entre copias son en su mayoría pequeñas, y ninguna creencia cristiana depende de una lectura dudosa. (Ver [¿No ha sido cambiada la Biblia?](/questions/has-the-bible-changed/).)
 
 ## Más que un libro de historia
 

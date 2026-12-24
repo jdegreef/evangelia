@@ -219,7 +219,7 @@ body = """
 
 ## Los hechos
 
-La mayoría de los historiadores que estudian la época, incluidos muchos que no son cristianos, aceptan estos hechos:
+La mayoría de los estudiosos que examinan la cuestión, incluidos muchos que no son cristianos, aceptan casi todos estos hechos. El más debatido es la tumba vacía:
 
 1. Jesús murió crucificado.
 2. Un grupo de mujeres encontró Su tumba vacía.
@@ -229,9 +229,9 @@ La mayoría de los historiadores que estudian la época, incluidos muchos que no
 
 ## Las explicaciones
 
-¿Robaron el cuerpo? ¿Quién, y por qué morirían luego los discípulos por una mentira? ¿Fueron las mujeres a la tumba equivocada? Entonces las autoridades habrían podido mostrar el cuerpo. ¿Fueron alucinaciones las apariciones? Los grupos no comparten alucinaciones, y las alucinaciones no vacían tumbas.
+¿Robaron el cuerpo? ¿Quién, y por qué sufrirían luego los discípulos por una mentira? ¿Fueron las mujeres a la tumba equivocada? Entonces las autoridades habrían podido mostrar el cuerpo. ¿Fueron alucinaciones las apariciones? Las alucinaciones normalmente son privadas, y no vacían tumbas.
 
-La explicación que dieron los primeros cristianos es que Dios resucitó a Jesús de entre los muertos. Encaja con todos los hechos. La razón principal para rechazarla es la creencia de que los milagros no pueden ocurrir. Pero si Dios existe, puede resucitar a los muertos.
+La explicación que dieron los primeros cristianos es que Dios resucitó a Jesús de entre los muertos. Encaja con todos los hechos. Muchos la rechazan porque creen que los milagros no pueden ocurrir. Pero si Dios existe, puede resucitar a los muertos.
 
 Esta lección es una versión breve de un curso completo: [La resurrección de Jesús](/courses/the-resurrection/).
 
@@ -252,7 +252,7 @@ explanation = "Los cuatro Evangelios dicen que unas mujeres encontraron la tumba
 
 [[lessons.questions]]
 prompt = "¿Por qué es débil la teoría de las alucinaciones?"
-choices = ["Los grupos no comparten alucinaciones, y estas no vacían tumbas", "Las alucinaciones son muy comunes", "Nadie afirmó ver a Jesús"]
+choices = ["Las alucinaciones normalmente son privadas, y no vacían tumbas", "Las alucinaciones son muy comunes", "Nadie afirmó ver a Jesús"]
 answer = 0
 explanation = "No puede explicar las apariciones en grupo ni la tumba vacía."
 

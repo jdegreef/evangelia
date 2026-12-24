@@ -14,7 +14,7 @@ Esta é a pergunta mais difícil de todas, e os cristãos devem respondê-la com
 - **Deus não ficou de longe.** Em Jesus ele entrou no nosso sofrimento, chorou no túmulo de um amigo ([João 11:35](owb:JHN.11.35)) e morreu numa cruz.
 - **O mal não terá a última palavra.** "Toda lágrima dos olhos deles Ele enxugará. Não haverá mais morte" ([Apocalipse 21:4](owb:REV.21.4)).
 
-E, se não existe Deus, o mal não é realmente "mal", apenas acontecimentos de que não gostamos. A nossa indignação diante do mal é, ela mesma, uma pista de que o mundo foi feito para ser bom.
+E a nossa indignação diante do mal é, ela mesma, uma pista de que o mundo foi feito para ser bom.
 
 <!-- essay -->
 
@@ -26,9 +26,15 @@ O que vem a seguir não é uma explicação arrumada que faz a dor ir embora. É
 
 O argumento é assim: se Deus fosse totalmente bom, ele iria querer acabar com o mal; se fosse todo-poderoso, poderia acabar com ele; o mal existe, então esse Deus não existe. Parece simples. Mas pressupõe que um Deus bom não poderia ter nenhuma boa razão para permitir o sofrimento, pelo menos por enquanto. Não estamos em condições de saber isso. Uma criança pequena no médico não consegue entender por que o pai ou a mãe que a ama deixa a agulha machucá-la. A distância entre o nosso entendimento e o de Deus é muito maior.
 
+## A objeção mais forte
+
+A maioria dos filósofos aceita hoje que Deus e o mal poderiam existir ao mesmo tempo. A pergunta mais difícil é sobre a quantidade e o tipo de mal. O filósofo William Rowe nos pediu para imaginar um filhote de cervo morrendo aos poucos num incêndio na floresta, sem que ninguém o veja. Que bem poderia precisar disso?
+
+Os cristãos devem ser honestos: não sabemos. A resposta é que não enxergar uma razão não é o mesmo que não haver uma, se Deus sabe muito mais do que nós. Isso não explica o filhote, nem uma criança com câncer. Significa apenas que esse sofrimento não prova que Deus não existe. No fim, a resposta cristã não é uma explicação. É que o próprio Deus entrou no sofrimento e prometeu acabar com ele.
+
 ## A liberdade
 
-Deus criou as pessoas para o amor, e o amor exige liberdade. Um robô não pode amar. Mas a liberdade de amar é também a liberdade de odiar, mentir, roubar e matar. Grande parte do sofrimento do mundo, da guerra ao abuso e à injustiça, vem diretamente de escolhas humanas. Deus só poderia eliminar todo esse mal eliminando a nós.
+Deus criou as pessoas para o amor, e o amor exige liberdade. Um robô não pode amar. Mas a liberdade de amar é também a liberdade de odiar, mentir, roubar e matar. Grande parte do sofrimento do mundo, da guerra ao abuso e à injustiça, vem diretamente de escolhas humanas. Deus não poderia eliminar todo esse mal e ainda nos deixar livres.
 
 ## Um mundo fora do lugar
 
@@ -40,7 +46,7 @@ As Escrituras mostram Deus tecendo até acontecimentos terríveis em bons propó
 
 ## Deus conosco no sofrimento
 
-O cristianismo é único ao dizer que o próprio Deus sofreu. Jesus chorou no túmulo do seu amigo ([João 11:35](owb:JHN.11.35)), mesmo sabendo que estava prestes a ressuscitá-lo. Ele foi traído, torturado e executado. Na cruz ele gritou: "Meu Deus, Meu Deus, por que Me abandonaste?" ([Mateus 27:46](owb:MAT.27.46)). Sejam quais forem as razões de Deus para permitir o sofrimento, não é que ele seja indiferente a ele. Ele é o Deus que tem cicatrizes.
+No centro do cristianismo está a afirmação de que o próprio Deus sofreu. Jesus chorou no túmulo do seu amigo ([João 11:35](owb:JHN.11.35)), mesmo sabendo que estava prestes a ressuscitá-lo. Ele foi traído, torturado e executado. Na cruz ele gritou: "Meu Deus, Meu Deus, por que Me abandonaste?" ([Mateus 27:46](owb:MAT.27.46)). Sejam quais forem as razões de Deus para permitir o sofrimento, não é que ele seja indiferente a ele. Ele é o Deus que tem cicatrizes.
 
 ## O fim da história
 
@@ -48,4 +54,11 @@ A Bíblia promete um dia em que Deus fará novas todas as coisas. "Toda lágrima
 
 ## Sem Deus
 
-Por fim, vale a pena perguntar o que acontece com o problema se não existe Deus. O sofrimento não desaparece. O que desaparece é qualquer razão para chamá-lo de mal, qualquer esperança de que ele seja consertado e qualquer sentido em suportá-lo. A nossa sensação profunda de que o mundo não é como deveria ser é, ela mesma, uma pista de que ele foi feito para ser diferente.
+Por fim, vale a pena perguntar o que acontece com o problema se não existe Deus. O sofrimento não desaparece. Muitos ateus se importam de verdade com ele e trabalham muito para aliviá-lo. Mas fica mais difícil dizer por que ele é realmente errado, e não só doloroso, e não há esperança de que um dia cada vítima receba justiça. A nossa sensação profunda de que o mundo não é como deveria ser é, ela mesma, uma pista de que ele foi feito para ser diferente.
+
+## Fontes
+
+Quase todas estão em inglês.
+
+- [The problem of evil](https://plato.stanford.edu/entries/evil/), *Stanford Encyclopedia of Philosophy*, que defende que as respostas habituais não bastam
+- William Rowe, "The Problem of Evil and Some Varieties of Atheism", *American Philosophical Quarterly* 16 (1979), sobre o filhote de cervo

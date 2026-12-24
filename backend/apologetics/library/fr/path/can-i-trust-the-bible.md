@@ -17,7 +17,7 @@ Les auteurs des Évangiles étaient soit des témoins oculaires, soit des écriv
 
 ## Transmis fidèlement
 
-Nous possédons plus de 5 800 manuscrits grecs du Nouveau Testament, certains du IIe siècle, bien plus que pour n’importe quel autre livre antique. Leur comparaison permet aux spécialistes de retrouver avec une grande assurance ce qui a été écrit à l’origine. Les différences entre les copies sont pour la plupart minimes, et aucune croyance chrétienne ne dépend d’une leçon douteuse. (Voir [La Bible n’a-t-elle pas été modifiée au fil des siècles ?](/questions/has-the-bible-changed/).)
+Nous possédons plus de 5 500 manuscrits grecs du Nouveau Testament, certains du IIe siècle, bien plus que pour n’importe quel autre livre antique. Leur comparaison permet aux spécialistes de retrouver avec une grande assurance ce qui a été écrit à l’origine. Les différences entre les copies sont pour la plupart minimes, et aucune croyance chrétienne ne dépend d’une leçon douteuse. (Voir [La Bible n’a-t-elle pas été modifiée au fil des siècles ?](/questions/has-the-bible-changed/).)
 
 ## Plus qu’un livre d’histoire
 

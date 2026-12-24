@@ -39,6 +39,6 @@ Estos argumentos se fortalecen, no se debilitan, a medida que avanza la ciencia.
 
 ## La ciencia como regalo
 
-Muchos fundadores de la ciencia moderna, como Kepler, Boyle y Newton, veían su trabajo como «pensar los pensamientos de Dios después de Él». Proverbios dice: «Dios recibe honra por mantener las cosas escondidas, y los reyes reciben honra por llegar al fondo de los asuntos» ([Proverbios 25:2](owb:PRO.25.2)). Cada descubrimiento científico es un atisbo de la sabiduría del Creador. «SEÑOR, ¡qué numerosas y variadas son Tus obras! Todas las hiciste con habilidad y sabiduría» ([Salmo 104:24](owb:PSA.104.24)).
+Muchos fundadores de la ciencia moderna, como Kepler, Boyle y Newton, veían su trabajo como una manera de descubrir cómo había ordenado Dios el mundo. Proverbios dice: «Dios recibe honra por mantener las cosas escondidas, y los reyes reciben honra por llegar al fondo de los asuntos» ([Proverbios 25:2](owb:PRO.25.2)). Cada descubrimiento científico es un atisbo de la sabiduría del Creador. «SEÑOR, ¡qué numerosas y variadas son Tus obras! Todas las hiciste con habilidad y sabiduría» ([Salmo 104:24](owb:PSA.104.24)).
 
 Así que el cristiano no teme el progreso de la ciencia. Cuanto más entendemos el mundo, más hay que admirar.

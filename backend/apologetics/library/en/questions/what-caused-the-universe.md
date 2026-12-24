@@ -9,7 +9,7 @@ related: does-god-exist, who-made-god, fine-tuning, science-and-faith
 A simple argument, often called the *kalam* argument, runs like this:
 
 1. **Whatever begins to exist has a cause.** Things do not pop into being from nothing, with no reason at all.
-2. **The universe began to exist.** Modern cosmology points to a beginning of space, time, matter and energy, and an infinite chain of past events runs into deep puzzles.
+2. **The universe began to exist.** Modern cosmology fits well with a beginning, though it hasn't proved one, and an infinite chain of past events runs into deep puzzles.
 3. **So the universe has a cause.**
 
 That cause cannot be part of the universe. It must be beyond space and time, enormously powerful, and able to choose to create. That sounds very much like what the Bible says in its first line: "In the beginning God created the heavens and the earth" ([Genesis 1:1](owb:GEN.1.1)).
@@ -26,9 +26,15 @@ In everyday life, and in all of science, we assume that things have causes. If a
 
 ## The universe had a beginning
 
-For much of history, many thinkers assumed the universe had always existed. In the twentieth century that changed. The expansion of the universe, the background radiation left from its early state, and the laws of thermodynamics all point to a beginning a finite time ago. Most cosmologists now speak of the universe having a beginning, even when they debate what, if anything, came "before".
+For much of history, many thinkers assumed the universe had always existed. In the twentieth century that changed. The expansion of the universe, the background radiation left from its early state, and the laws of thermodynamics all show that the universe has not always been as it is now. A theorem published in 2003 by Arvind Borde, Alan Guth and Alexander Vilenkin shows that a universe that has, on average, been expanding cannot have been doing so for ever. Cosmologists still debate what, if anything, came "before".
 
-There is a philosophical reason too. If the past were infinite, an infinite number of days would have had to pass before today. But you cannot finish counting to infinity, one day at a time. Today could never arrive.
+There is a philosophical reason too. If the past were infinite, an infinite number of days would have had to pass before today. But you cannot finish counting to infinity, one day at a time. Philosophers disagree about how strong this argument is.
+
+## The strongest objection
+
+"The Big Bang describes how the universe developed from a very hot, dense state. It doesn't say there was nothing before. And our everyday idea of cause may not apply to the universe as a whole."
+
+Both points are fair. Physics has not reached the first moment, and some models have no beginning, so this argument should not be presented as something science has proved. But those models are speculative too. And even a universe with no beginning would leave a deeper question: why is there a universe at all, with these laws, when it seems there might have been nothing? That question does not depend on the Big Bang.
 
 ## What kind of cause?
 
@@ -43,3 +49,8 @@ The argument does not say that *everything* has a cause, only that whatever *beg
 ## Where this leads
 
 An argument from cosmology cannot tell us God's name or show us his love. For that, we need him to speak. But it does clear the ground. Paul wrote that God's "everlasting power and divine nature" have been "in plain view, understood from the things he made" ([Romans 1:20](owb:ROM.1.20)). The universe itself raises the question; Jesus is God's answer to who the Creator is.
+
+## Sources
+
+- [Cosmological argument](https://plato.stanford.edu/entries/cosmological-argument/), *Stanford Encyclopedia of Philosophy*, with the main objections
+- [Inflationary spacetimes are not past-complete](https://arxiv.org/abs/gr-qc/0110012), Borde, Guth and Vilenkin

@@ -21,7 +21,7 @@ People sometimes assume the Gospels are legends written long after the events by
 
 ## Written within living memory
 
-Most scholars, including sceptical ones, date Mark to around AD 65-70, Matthew and Luke to the 70s or 80s, and John to the 90s. Some date them earlier. Even on the later dates, that is within forty to sixty years of Jesus' death, while eyewitnesses and those who knew them were still alive. By comparison, our main sources for Alexander the Great were written more than three hundred years after his death, and historians still use them.
+Most scholars, including sceptical ones, date Mark to around AD 65-70, Matthew and Luke to the 70s or 80s, and John to the 90s. Some date them earlier. Even on the later dates, that is within forty to sixty years of Jesus' death, while eyewitnesses and those who knew them were still alive. By comparison, the main surviving accounts of Alexander the Great were written about three hundred years or more after his death, using earlier works now lost, and historians still use them.
 
 Paul's letters are earlier still. In 1 Corinthians, written around AD 55, Paul passes on a summary of the faith he had "received", probably within a few years of the crucifixion: Jesus died, was buried, rose and appeared to named witnesses ([1 Corinthians 15:3-8](owb:1CO.15.3-8)).
 
@@ -31,12 +31,24 @@ Luke opens his Gospel like a Greek historian. He says many accounts had been wri
 
 ## Fitting the world they describe
 
-The Gospels mention dozens of real places, rulers and customs. Luke names Roman officials accurately; John describes features of Jerusalem, such as the Pool of Bethesda with its five porches, that were destroyed in AD 70 and later confirmed by excavation. Studies of personal names in the Gospels show they match the frequency of names in first-century Palestine, which later forgers living elsewhere would struggle to imitate. (See [Archaeology](/evidence/archaeology/).)
+The Gospels mention dozens of real places, rulers and customs. Luke names Roman officials accurately; John describes features of Jerusalem, such as the Pool of Bethesda with its five porches, that were destroyed in AD 70 and later confirmed by excavation. Studies of personal names in the Gospels have found that they fit the names common in first-century Palestine, which later writers living elsewhere would struggle to imitate. (See [Archaeology](/evidence/archaeology/).)
 
 ## Details no one would invent
 
-The Gospels portray the apostles as slow, proud and cowardly. Peter, the leader of the early church, denies Jesus three times. Jesus is baptized by John, which seemed to make him John's inferior. He cries out from the cross that God has abandoned him ([Mark 15:34](owb:MRK.15.34)). Women, whose testimony counted for little, find the empty tomb. Historians call these "criteria of embarrassment": details that a writer would include only because they were true.
+The Gospels portray the apostles as slow, proud and cowardly. Peter, the leader of the early church, denies Jesus three times. Jesus is baptized by John, which seemed to make him John's inferior. He cries out from the cross that God has abandoned him ([Mark 15:34](owb:MRK.15.34)). Women, whose testimony counted for little, find the empty tomb. Historians call this the "criterion of embarrassment": a detail that is awkward for the writer is less likely to be invented.
+
+## The strongest objection
+
+Luke says Jesus was born when Herod was king, during a registration that "took place while Quirinius was governor of Syria" ([Luke 2:2](owb:LUK.2.2)). But Herod died around 4 BC, and Josephus dates Quirinius's census to AD 6. Did Luke make a mistake?
+
+This is the hardest historical problem in Luke, and it has no agreed answer. Some scholars translate the verse as a census *before* Quirinius was governor. Others suggest an earlier registration that Josephus does not mention, or that Josephus has the date wrong. Others think Luke was mistaken. We should not pretend it is solved. But one unsolved date does not cancel the many places where Luke can be checked and is right. Historians treat other ancient writers the same way.
 
 ## Written with a purpose
 
 John says plainly that he wrote "so that you may believe Jesus is the Christ, the Son of God" ([John 20:31](owb:JHN.20.30-31)). Some think that makes the Gospels biased. But every historian writes with a purpose. A Holocaust survivor's account is not unreliable because the survivor wants us to care. The question is whether the account is accurate, and the Gospels give us good reasons to think they are.
+
+## Sources
+
+- [Was Luke wrong about the census?](https://tyndale.cam.ac.uk/explore/articles/was-luke-wrong-about-the-census/), Tyndale House, Cambridge
+- [Historiography of Alexander the Great](https://en.wikipedia.org/wiki/Historiography_of_Alexander_the_Great), on the dates of the surviving accounts
+- Richard Bauckham, *Jesus and the Eyewitnesses* (2nd edition, 2017), on eyewitnesses and personal names

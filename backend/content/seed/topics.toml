@@ -54,6 +54,7 @@ ja = ["イエス", "イエスとは誰か？"]
 slug = "resurrection"
 order = 3
 questions = ["did-jesus-rise", "empty-tomb", "hallucinations", "apostles-martyrs", "did-jesus-really-die", "why-the-resurrection-matters"]
+articles = ["what-is-easter"]
 guides = ["easter-invitation"]
 courses = ["the-resurrection"]
 plans = ["holy-week"]

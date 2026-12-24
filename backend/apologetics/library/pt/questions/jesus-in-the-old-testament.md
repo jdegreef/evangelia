@@ -26,7 +26,7 @@ A promessa cresce. Deus promete a Abraão que todas as nações serão abençoad
 
 ## Profecias específicas
 
-Algumas profecias são impressionantemente específicas. Miqueias dá o nome da cidade: "Mas tu, Belém Efrata... de ti sairá para Mim aquele que governará Israel, aquele cujas origens vêm de longe, dos tempos antigos" ([Miqueias 5:2](owb:MIC.5.2)). O Salmo 22, escrito séculos antes de a crucificação ser inventada, descreve um homem cercado de inimigos que "avançam sobre as minhas mãos e os meus pés", enquanto outros "repartem entre si as minhas vestes e sobre a minha roupa lançam sortes" ([Salmo 22:16-18](owb:PSA.22.16-18)). Jesus citou a sua primeira linha na cruz.
+Algumas profecias são impressionantemente específicas. Miqueias dá o nome da cidade: "Mas tu, Belém Efrata... de ti sairá para Mim aquele que governará Israel, aquele cujas origens vêm de longe, dos tempos antigos" ([Miqueias 5:2](owb:MIC.5.2)). O Salmo 22, escrito séculos antes de Jesus, descreve um homem cercado de inimigos que "avançam sobre as minhas mãos e os meus pés", enquanto outros "repartem entre si as minhas vestes e sobre a minha roupa lançam sortes" ([Salmo 22:16-18](owb:PSA.22.16-18)). Jesus citou a sua primeira linha na cruz.
 
 Acima de tudo, Isaías 53 descreve o servo do Senhor que sofre pelos outros: "foi pelas nossas rebeldias que ele foi perfurado, foi pela nossa culpa que ele foi triturado. Sobre ele caiu a disciplina que nos deu a paz, e as marcas das pancadas que ele levou nos trouxeram cura" ([Isaías 53:5](owb:ISA.53.5-6)). (Veja [Profecia](/evidence/prophecy/) para saber mais.)
 

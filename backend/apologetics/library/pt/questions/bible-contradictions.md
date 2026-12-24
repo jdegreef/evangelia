@@ -6,7 +6,7 @@ order: 20
 passages: 2TI.3.16, LUK.1.1-4, JHN.20.30-31
 related: has-the-bible-changed, who-chose-the-books, old-testament-violence
 ---
-Listas de "contradições da Bíblia" são comuns na internet, mas a maioria se encaixa em alguns tipos que se desfazem quando olhamos de perto.
+Listas de "contradições da Bíblia" são comuns na internet, mas a maioria se encaixa em alguns tipos que parecem diferentes quando olhamos de perto.
 
 - **Detalhes diferentes, não afirmações opostas.** Mateus menciona um anjo no túmulo e Lucas menciona dois. Se havia dois, certamente havia um. Deixar algo de fora não é contradizer.
 - **Propósitos diferentes.** Os autores dos Evangelhos organizaram o material por tema e também por tempo, como os biógrafos antigos muitas vezes faziam. Eles resumiam discursos com as próprias palavras.
@@ -30,7 +30,7 @@ Duas afirmações se contradizem quando não podem ser verdadeiras ao mesmo temp
 
 **Organização.** As biografias antigas muitas vezes eram organizadas por tema. Lucas nos diz que escreveu "numa sequência ordenada" ([Lucas 1:3](owb:LUK.1.3)), mas essa ordem nem sempre é estritamente cronológica. Mateus agrupa o ensino de Jesus em cinco grandes blocos.
 
-**Ângulos diferentes de um mesmo acontecimento.** Mateus diz que Judas se enforcou; Atos diz que ele caiu de cabeça e o seu corpo se rompeu. As duas coisas podem ser verdadeiras sobre a mesma morte, como muitos leitores observaram desde a igreja primitiva.
+**Ângulos diferentes de um mesmo acontecimento.** Mateus diz que Judas se enforcou; Atos diz que ele caiu de cabeça e o seu corpo se rompeu. Desde a igreja primitiva, muitos leitores acham que as duas coisas podem ser verdadeiras sobre a mesma morte. Outros acham que os dois escritores conheciam tradições diferentes.
 
 **Deslizes de cópia.** Alguns números, especialmente em Reis e Crônicas, diferem de maneiras que parecem erros de copistas nos manuscritos, e não erros dos autores. Os cristãos há muito sustentam que são os escritos originais que não têm erro.
 
@@ -40,8 +40,15 @@ Historiadores e advogados sabem que testemunhas honestas raramente contam histó
 
 ## Casos difíceis
 
-Algumas passagens são realmente difíceis, e bons estudiosos às vezes discordam sobre como se encaixam. Não há problema em dizer "ainda não sei". Muitos enigmas que antes pareciam impossíveis foram resolvidos com novos conhecimentos de línguas antigas, costumes ou arqueologia. Uma dificuldade é motivo para cavar mais fundo, e não para desistir do livro inteiro.
+Algumas passagens são realmente difíceis, e bons estudiosos discordam sobre como se encaixam. O exemplo mais forte é a data do nascimento de Jesus. Mateus e Lucas a situam no reinado de Herodes, que morreu por volta de 4 a.C., mas Lucas também a liga a um recenseamento de Quirino, que Josefo data em 6 d.C. Várias soluções foram propostas, e nenhuma convenceu a todos (veja [Os Evangelhos são história confiável?](/questions/are-the-gospels-reliable/)). Mateus e Lucas também dão genealogias diferentes de Jesus. Não há problema em dizer "ainda não sei". Alguns enigmas que antes pareciam impossíveis foram resolvidos com novos conhecimentos de línguas antigas, costumes ou arqueologia. Uma dificuldade é motivo para cavar mais fundo, e não para desistir do livro inteiro.
 
 ## O quadro maior
 
 A Bíblia é uma biblioteca de 66 livros escritos ao longo de mais de mil anos por uns 40 autores, em três línguas e em muitos contextos. O impressionante não é que ela contenha enigmas, mas que conte uma única história coerente: a de uma boa criação, de uma rebelião humana e de um Deus que cumpre a sua promessa de resgatar o seu povo, por meio de Jesus. Essa unidade é, em si, uma razão para levar a sério a afirmação de que "toda a Escritura procede do sopro de Deus" ([2 Timóteo 3:16](owb:2TI.3.16)).
+
+## Fontes
+
+Quase todas estão em inglês.
+
+- [Was Luke wrong about the census?](https://tyndale.cam.ac.uk/explore/articles/was-luke-wrong-about-the-census/), Tyndale House, Cambridge
+- [How to face apparent contradictions in the Gospels](https://www.thegospelcoalition.org/article/apparent-contradictions-gospels/), Michael Kruger, The Gospel Coalition

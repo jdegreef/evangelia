@@ -21,7 +21,7 @@ A veces se da por hecho que los Evangelios son leyendas escritas mucho después 
 
 ## Escritos en vida de los testigos
 
-La mayoría de los estudiosos, incluidos los escépticos, fechan Marcos hacia el año 65-70, Mateo y Lucas en los años 70 u 80, y Juan en los 90. Algunos los fechan antes. Aun con las fechas más tardías, eso es entre cuarenta y sesenta años después de la muerte de Jesús, cuando aún vivían testigos oculares y quienes los conocieron. En comparación, nuestras principales fuentes sobre Alejandro Magno se escribieron más de trescientos años después de su muerte, y los historiadores las siguen usando.
+La mayoría de los estudiosos, incluidos los escépticos, fechan Marcos hacia el año 65-70, Mateo y Lucas en los años 70 u 80, y Juan en los 90. Algunos los fechan antes. Aun con las fechas más tardías, eso es entre cuarenta y sesenta años después de la muerte de Jesús, cuando aún vivían testigos oculares y quienes los conocieron. En comparación, los principales relatos conservados sobre Alejandro Magno se escribieron unos trescientos años o más después de su muerte, a partir de obras anteriores hoy perdidas, y los historiadores los siguen usando.
 
 Las cartas de Pablo son todavía anteriores. En 1 Corintios, escrita hacia el año 55, Pablo transmite un resumen de la fe que él mismo «había recibido», probablemente pocos años después de la crucifixión: Jesús murió, fue sepultado, resucitó y se apareció a testigos con nombre ([1 Corintios 15:3-8](owb:1CO.15.3-8)).
 
@@ -31,12 +31,26 @@ Lucas abre su Evangelio como un historiador griego. Dice que se habían escrito 
 
 ## Encajan con el mundo que describen
 
-Los Evangelios mencionan decenas de lugares, gobernantes y costumbres reales. Lucas nombra con exactitud a funcionarios romanos; Juan describe rasgos de Jerusalén, como el estanque de Betesda con sus cinco pórticos, que fueron destruidos en el año 70 y más tarde confirmados por las excavaciones. Los estudios de los nombres de persona en los Evangelios muestran que coinciden con la frecuencia de nombres en la Palestina del siglo I, algo que falsificadores posteriores que vivieran en otro lugar difícilmente podrían imitar. (Ver [La arqueología](/evidence/archaeology/)).
+Los Evangelios mencionan decenas de lugares, gobernantes y costumbres reales. Lucas nombra con exactitud a funcionarios romanos; Juan describe rasgos de Jerusalén, como el estanque de Betesda con sus cinco pórticos, que fueron destruidos en el año 70 y más tarde confirmados por las excavaciones. Los estudios de los nombres de persona en los Evangelios han encontrado que encajan con los nombres comunes en la Palestina del siglo I, algo que escritores posteriores que vivieran en otro lugar difícilmente podrían imitar. (Ver [La arqueología](/evidence/archaeology/)).
 
 ## Detalles que nadie inventaría
 
-Los Evangelios retratan a los apóstoles como lentos, orgullosos y cobardes. Pedro, el líder de la iglesia primitiva, niega a Jesús tres veces. Jesús es bautizado por Juan, lo que parecía hacerlo inferior a Juan. Clama desde la cruz que Dios Lo ha abandonado ([Marcos 15:34](owb:MRK.15.34)). Unas mujeres, cuyo testimonio valía poco, encuentran la tumba vacía. Los historiadores llaman a esto «criterio de dificultad»: detalles que un escritor incluiría solo porque eran verdad.
+Los Evangelios retratan a los apóstoles como lentos, orgullosos y cobardes. Pedro, el líder de la iglesia primitiva, niega a Jesús tres veces. Jesús es bautizado por Juan, lo que parecía hacerlo inferior a Juan. Clama desde la cruz que Dios Lo ha abandonado ([Marcos 15:34](owb:MRK.15.34)). Unas mujeres, cuyo testimonio valía poco, encuentran la tumba vacía. Los historiadores llaman a esto «criterio de dificultad»: un detalle incómodo para el escritor tiene menos probabilidades de ser inventado.
+
+## La objeción más fuerte
+
+Lucas dice que Jesús nació cuando Herodes era rey, durante un censo hecho cuando Quirinio gobernaba Siria ([Lucas 2:2](owb:LUK.2.2)). Pero Herodes murió hacia el año 4 a. C., y Josefo fecha el censo de Quirinio en el año 6 d. C. ¿Se equivocó Lucas?
+
+Es el problema histórico más difícil de Lucas, y no tiene una respuesta aceptada por todos. Algunos expertos traducen el versículo como un censo *anterior* al gobierno de Quirinio. Otros sugieren un registro previo que Josefo no menciona, o que Josefo se equivocó de fecha. Otros piensan que Lucas cometió un error. No debemos fingir que está resuelto. Pero una fecha sin resolver no anula los muchos lugares en que podemos comprobar a Lucas y acierta. Los historiadores tratan igual a otros escritores antiguos.
 
 ## Escritos con un propósito
 
 Juan dice claramente que escribió «para que ustedes crean que Jesús es el Cristo, el Hijo de Dios» ([Juan 20:31](owb:JHN.20.30-31)). Algunos piensan que eso hace a los Evangelios parciales. Pero todo historiador escribe con un propósito. El relato de un sobreviviente del Holocausto no es poco fiable porque el sobreviviente quiera que nos importe. La pregunta es si el relato es exacto, y los Evangelios nos dan buenas razones para pensar que lo es.
+
+## Fuentes
+
+Casi todas están en inglés.
+
+- [Was Luke wrong about the census?](https://tyndale.cam.ac.uk/explore/articles/was-luke-wrong-about-the-census/), Tyndale House, Cambridge
+- [Historiography of Alexander the Great](https://en.wikipedia.org/wiki/Historiography_of_Alexander_the_Great), sobre las fechas de los relatos conservados
+- Richard Bauckham, *Jesus and the Eyewitnesses* (2.ª edición, 2017), sobre los testigos oculares y los nombres de persona

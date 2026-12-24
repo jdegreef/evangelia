@@ -11,7 +11,7 @@ Most of what we know about Jesus comes from the New Testament, which is itself a
 
 Flavius Josephus was a Jewish historian who wrote for a Roman audience. In his *Antiquities of the Jews* he mentions Jesus twice.
 
-- **Book 20.200** describes the execution of "James, the brother of Jesus who was called Christ," in AD 62. Almost all scholars accept this passage as genuine.
+- **Book 20.200** describes the execution of "James, the brother of Jesus who was called Christ," in AD 62. Most scholars accept this passage as genuine, though a few have argued that the words about Christ were added.
 - **Book 18.63-64**, known as the *Testimonium Flavianum*, describes Jesus as a wise man who did surprising deeds, was condemned to the cross by Pilate, and whose followers did not abandon him. As we have it, the passage contains phrases a Jew like Josephus would hardly have written, such as "He was the Christ," which are probably later Christian additions. But most scholars believe a core of the passage is original.
 
 ## Tacitus (about AD 116)
@@ -42,3 +42,14 @@ From these sources alone, without the New Testament, we would know that:
 - His followers called him Christ, worshipped him as divine, and spread quickly from Judea to Rome despite persecution.
 
 That is exactly the outline the Gospels give. The question these writers could not answer is the one the Gospels do: why did his followers believe he had risen from the dead?
+
+## How strong is this evidence?
+
+None of these writers met Jesus, and all of them wrote sixty years or more after his death. Some may have learned what they report from Christians, directly or indirectly. So they do not prove what the Gospels say. They show that, within a few generations, Jewish and Roman writers who had no sympathy for Christians took it for granted that Jesus had lived and been executed.
+
+## Sources
+
+- [Tacitus, *Annals* 15.44](https://www.livius.org/sources/content/tacitus/tacitus-on-the-christians/)
+- [Josephus on Christianity](https://www.worldhistory.org/article/1848/josephus-on-christianity/), World History Encyclopedia, on what is original in his two passages
+- [Pliny, *Letters* 10.96-97](https://faculty.georgetown.edu/jod/texts/pliny.html), in English
+- [Origen, Eusebius, and the accidental interpolation in Josephus](https://muse.jhu.edu/article/492357), Richard Carrier, who doubts the passage about James

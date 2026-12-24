@@ -14,7 +14,7 @@ This is the hardest question of all, and Christians should answer it gently.
 - **God has not stood far off.** In Jesus he entered our suffering, wept at a friend's grave ([John 11:35](owb:JHN.11.35)) and died on a cross.
 - **Evil will not have the last word.** "Every tear he will wipe from their eyes. Death will be no more" ([Revelation 21:4](owb:REV.21.4)).
 
-And if there is no God, evil is not really "evil" at all, only events we dislike. Our outrage at evil is itself a clue that the world was meant to be good.
+And our outrage at evil is itself a clue that the world was meant to be good.
 
 <!-- essay -->
 
@@ -26,9 +26,15 @@ What follows is not a tidy explanation that makes pain go away. It is a set of r
 
 The argument goes like this: if God were all-good, he would want to stop evil; if he were all-powerful, he could stop it; evil exists, so such a God does not. It sounds simple. But it assumes that a good God could have no good reason for allowing suffering, at least for now. We are not in a position to know that. A small child at the doctor cannot see why her loving parent lets the needle hurt her. Our gap in understanding God is far greater.
 
+## The strongest objection
+
+Most philosophers now accept that God and evil could both exist. The harder question is about the amount and kind of evil. The philosopher William Rowe asked us to picture a fawn dying slowly in a forest fire, seen by no one. What good could possibly need that?
+
+Christians should be honest: we do not know. The reply is that not being able to see a reason is different from there being none, if God knows far more than we do. That does not explain the fawn, or a child with cancer. It means only that such suffering does not prove there is no God. The Christian answer is not finally an explanation. It is that God has come into the suffering himself, and has promised to end it.
+
 ## Freedom
 
-God created people for love, and love requires freedom. A robot cannot love. But freedom to love is also freedom to hate, to lie, to steal and to kill. A great deal of the world's suffering, from war to abuse to injustice, comes directly from human choices. God could remove all such evil only by removing us.
+God created people for love, and love requires freedom. A robot cannot love. But freedom to love is also freedom to hate, to lie, to steal and to kill. A great deal of the world's suffering, from war to abuse to injustice, comes directly from human choices. God could not remove all such evil and still leave us free.
 
 ## A world out of joint
 
@@ -40,7 +46,7 @@ Scripture shows God weaving even terrible events into good purposes. Joseph was 
 
 ## God with us in suffering
 
-Christianity is unique in saying that God himself has suffered. Jesus wept at the tomb of his friend ([John 11:35](owb:JHN.11.35)), even knowing he was about to raise him. He was betrayed, tortured and executed. On the cross he cried, "My God, my God, why have you abandoned me?" ([Matthew 27:46](owb:MAT.27.46)). Whatever God's reasons for allowing suffering, it is not that he is indifferent to it. He is the God who has scars.
+At the center of Christianity is the claim that God himself has suffered. Jesus wept at the tomb of his friend ([John 11:35](owb:JHN.11.35)), even knowing he was about to raise him. He was betrayed, tortured and executed. On the cross he cried, "My God, my God, why have you abandoned me?" ([Matthew 27:46](owb:MAT.27.46)). Whatever God's reasons for allowing suffering, it is not that he is indifferent to it. He is the God who has scars.
 
 ## The end of the story
 
@@ -48,4 +54,9 @@ The Bible promises a day when God will make all things new. "Every tear he will 
 
 ## Without God
 
-Finally, it is worth asking what happens to the problem if there is no God. Suffering does not disappear. What disappears is any reason to call it evil, any hope that it will be put right, and any meaning in enduring it. Our deep sense that the world is not the way it should be is itself a clue that it was made to be otherwise.
+Finally, it is worth asking what happens to the problem if there is no God. Suffering does not disappear. Many atheists care deeply about it and work hard to relieve it. But it becomes harder to say why it is truly wrong and not only painful, and there is no hope that every victim will one day see it put right. Our deep sense that the world is not the way it should be is itself a clue that it was made to be otherwise.
+
+## Sources
+
+- [The problem of evil](https://plato.stanford.edu/entries/evil/), *Stanford Encyclopedia of Philosophy*, which argues that the usual replies fall short
+- William Rowe, "The Problem of Evil and Some Varieties of Atheism", *American Philosophical Quarterly* 16 (1979), on the fawn

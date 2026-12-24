@@ -13,7 +13,7 @@ Se milagres são possíveis depende de Deus existir.
 - **Milagres são raros por definição.** Eles se destacam porque a natureza normalmente é regular. Os cristãos creem nas leis da ciência com a mesma firmeza que qualquer pessoa.
 - **Milagres têm um propósito.** Na Bíblia eles são "sinais" que apontam para quem Jesus é ([João 20:30-31](owb:JHN.20.30-31)), e não demonstrações aleatórias de poder.
 
-A pergunta não é "Milagres podem acontecer?", mas "Este aconteceu?". É uma questão de evidências. A afirmação de milagre mais importante, a ressurreição de Jesus, tem forte apoio histórico. Veja [Jesus ressuscitou dos mortos?](/questions/did-jesus-rise/).
+A pergunta não é "Milagres podem acontecer?", mas "Este aconteceu?". É uma questão de evidências. A afirmação de milagre mais importante, a ressurreição de Jesus, tem evidências que podem ser examinadas. Veja [Jesus ressuscitou dos mortos?](/questions/did-jesus-rise/).
 
 <!-- essay -->
 
@@ -29,11 +29,11 @@ Se eu solto uma maçã, a gravidade a puxa para o chão. Se eu a pego no ar, nã
 
 Então, se milagres são possíveis depende de Deus existir. Se não existe Deus, a natureza é tudo o que há, e milagres não podem acontecer. Mas, se existe um Deus que criou o universo a partir do nada, ressuscitar um morto ou curar doentes não está além dele. O maior milagre é a existência do universo; o resto é fácil em comparação.
 
-Isso quer dizer que quem rejeita os milagres de antemão não está seguindo as evidências. Está pressupondo que Deus não existe e lendo as evidências a partir desse pressuposto.
+Por isso, se alguém descarta os milagres antes de olhar as evidências, essa decisão vem de uma ideia sobre Deus, e não das próprias evidências.
 
-## A objeção de Hume
+## A objeção mais forte: David Hume
 
-O filósofo David Hume argumentou que é sempre mais provável que o relato de um milagre esteja errado do que o milagre ter acontecido, porque a nossa experiência da regularidade da natureza é imensa. Mas, se aplicássemos essa regra com coerência, nunca poderíamos crer em nenhum acontecimento único, por mais fortes que fossem as evidências. E ela pressupõe que já sabemos que nenhum milagre jamais aconteceu, que é justamente a questão em debate. As evidências devem ser pesadas, e não descartadas de antemão.
+O filósofo David Hume argumentou que é sempre mais provável que o relato de um milagre esteja errado do que o milagre ter acontecido, porque a nossa experiência da regularidade da natureza é imensa. Ele tinha razão em que um milagre exige evidências muito mais fortes do que um fato comum, e a maioria dos relatos de milagres não as tem. Mas os seus críticos respondem que evidências fortes o bastante podem superar até uma probabilidade inicial muito baixa, e que o quanto ela é baixa no início depende de acharmos ou não que Deus pode existir. Se o argumento quer dizer que nenhum testemunho jamais poderia bastar, ele resolveu a questão antes de olhar. As evidências devem ser pesadas, e não descartadas de antemão.
 
 ## Milagres com sentido
 
@@ -41,4 +41,11 @@ Os milagres da Bíblia não são truques de mágica. Eles se concentram em momen
 
 ## Milagres acontecem hoje?
 
-Muitos cristãos no mundo inteiro relatam orações respondidas e curas, algumas cuidadosamente documentadas. Os cristãos divergem sobre com que frequência Deus age assim hoje. Todos concordam que Deus é livre para agir, e que o milagre central, sobre o qual a fé se apoia, é a ressurreição de Jesus. Paulo disse que, se ela não aconteceu, a fé cristã é vazia ([1 Coríntios 15:14](owb:1CO.15.14)). É o milagre a investigar primeiro.
+Muitos cristãos no mundo inteiro relatam orações respondidas e curas, e umas poucas foram publicadas com registros médicos, embora a maioria seja difícil de verificar. Os cristãos divergem sobre com que frequência Deus age assim hoje. Todos concordam que Deus é livre para agir, e que o milagre central, sobre o qual a fé se apoia, é a ressurreição de Jesus. Paulo disse que, se ela não aconteceu, a fé cristã é vazia ([1 Coríntios 15:14](owb:1CO.15.14)). É o milagre a investigar primeiro.
+
+## Fontes
+
+Quase todas estão em inglês.
+
+- [Miracles](https://plato.stanford.edu/entries/miracles/), *Stanford Encyclopedia of Philosophy*, sobre o argumento de Hume e as respostas
+- [Hume on religion](https://plato.stanford.edu/entries/hume-religion/), *Stanford Encyclopedia of Philosophy*

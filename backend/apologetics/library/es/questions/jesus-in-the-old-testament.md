@@ -26,7 +26,7 @@ La promesa crece. Dios promete a Abraham que todas las naciones serán bendecida
 
 ## Profecías concretas
 
-Algunas profecías son sorprendentemente concretas. Miqueas nombra el pueblo: «Pero tú, Belén Efrata... de ti Me saldrá el que ha de gobernar a Israel, cuyos orígenes vienen desde antiguo» ([Miqueas 5:2](owb:MIC.5.2)). El Salmo 22, escrito siglos antes de que se inventara la crucifixión, describe a un hombre rodeado de enemigos que «van por mis manos y mis pies», mientras otros «Se reparten mi ropa y se juegan a suertes lo que llevo puesto» ([Salmo 22:16-18](owb:PSA.22.16-18)). Jesús citó su primera línea desde la cruz.
+Algunas profecías son sorprendentemente concretas. Miqueas nombra el pueblo: «Pero tú, Belén Efrata... de ti Me saldrá el que ha de gobernar a Israel, cuyos orígenes vienen desde antiguo» ([Miqueas 5:2](owb:MIC.5.2)). El Salmo 22, escrito siglos antes de Jesús, describe a un hombre rodeado de enemigos que «van por mis manos y mis pies», mientras otros «Se reparten mi ropa y se juegan a suertes lo que llevo puesto» ([Salmo 22:16-18](owb:PSA.22.16-18)). Jesús citó su primera línea desde la cruz.
 
 Sobre todo, Isaías 53 describe al siervo del Señor que sufre por otros: «fue por nuestras rebeliones que lo atravesaron, por nuestra culpa que lo quebrantaron. Sobre él cayó el castigo que nos dio la paz, y sus heridas nos han traído sanidad» ([Isaías 53:5](owb:ISA.53.5-6)). (Ver [La profecía](/evidence/prophecy/) para más).
 

@@ -17,7 +17,7 @@ The Gospel writers were either eyewitnesses or wrote from eyewitness testimony. 
 
 ## Handed down faithfully
 
-We have more than 5,800 Greek manuscripts of the New Testament, some from the second century, far more than for any other ancient book. Comparing them lets scholars recover what was originally written with great confidence. The differences between copies are mostly small, and no Christian belief depends on a doubtful reading. (See [Hasn't the Bible been changed?](/questions/has-the-bible-changed/).)
+We have more than 5,500 Greek manuscripts of the New Testament, some from the second century, far more than for any other ancient book. Comparing them lets scholars recover what was originally written with great confidence. The differences between copies are mostly small, and no Christian belief depends on a doubtful reading. (See [Hasn't the Bible been changed?](/questions/has-the-bible-changed/).)
 
 ## More than a history book
 
