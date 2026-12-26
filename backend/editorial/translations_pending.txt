@@ -40,7 +40,6 @@ ja learn/seed/peace-for-anxious-hearts.ja.toml
 fr apologetics/library/fr/questions/unforgivable-sin.md
 id apologetics/library/id/questions/unforgivable-sin.md
 sw apologetics/library/sw/questions/unforgivable-sin.md
-hi apologetics/library/hi/questions/unforgivable-sin.md
 ar apologetics/library/ar/questions/unforgivable-sin.md
 fa apologetics/library/fa/questions/unforgivable-sin.md
 tl apologetics/library/tl/questions/unforgivable-sin.md
@@ -50,7 +49,6 @@ ja apologetics/library/ja/questions/unforgivable-sin.md
 fr apologetics/library/fr/questions/angels-and-demons.md
 id apologetics/library/id/questions/angels-and-demons.md
 sw apologetics/library/sw/questions/angels-and-demons.md
-hi apologetics/library/hi/questions/angels-and-demons.md
 ar apologetics/library/ar/questions/angels-and-demons.md
 fa apologetics/library/fa/questions/angels-and-demons.md
 tl apologetics/library/tl/questions/angels-and-demons.md
@@ -60,7 +58,6 @@ ja apologetics/library/ja/questions/angels-and-demons.md
 fr apologetics/library/fr/questions/what-do-christians-believe.md
 id apologetics/library/id/questions/what-do-christians-believe.md
 sw apologetics/library/sw/questions/what-do-christians-believe.md
-hi apologetics/library/hi/questions/what-do-christians-believe.md
 ar apologetics/library/ar/questions/what-do-christians-believe.md
 fa apologetics/library/fa/questions/what-do-christians-believe.md
 tl apologetics/library/tl/questions/what-do-christians-believe.md
@@ -358,7 +355,6 @@ ja learn/seed/gospel-of-mark.ja.toml
 fr apologetics/library/fr/questions/divorce.md
 id apologetics/library/id/questions/divorce.md
 sw apologetics/library/sw/questions/divorce.md
-hi apologetics/library/hi/questions/divorce.md
 ar apologetics/library/ar/questions/divorce.md
 fa apologetics/library/fa/questions/divorce.md
 tl apologetics/library/tl/questions/divorce.md
@@ -368,7 +364,6 @@ ja apologetics/library/ja/questions/divorce.md
 fr apologetics/library/fr/questions/addiction.md
 id apologetics/library/id/questions/addiction.md
 sw apologetics/library/sw/questions/addiction.md
-hi apologetics/library/hi/questions/addiction.md
 ar apologetics/library/ar/questions/addiction.md
 fa apologetics/library/fa/questions/addiction.md
 tl apologetics/library/tl/questions/addiction.md
