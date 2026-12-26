@@ -234,7 +234,6 @@ ja learn/seed/how-to-read-the-bible.ja.toml
 fr learn/seed/how-to-pray.fr.toml
 id learn/seed/how-to-pray.id.toml
 sw learn/seed/how-to-pray.sw.toml
-hi learn/seed/how-to-pray.hi.toml
 ar learn/seed/how-to-pray.ar.toml
 fa learn/seed/how-to-pray.fa.toml
 tl learn/seed/how-to-pray.tl.toml
@@ -343,7 +342,6 @@ ja share/seed/ja/marriage.md
 fr learn/seed/gospel-of-mark.fr.toml
 id learn/seed/gospel-of-mark.id.toml
 sw learn/seed/gospel-of-mark.sw.toml
-hi learn/seed/gospel-of-mark.hi.toml
 ar learn/seed/gospel-of-mark.ar.toml
 fa learn/seed/gospel-of-mark.fa.toml
 tl learn/seed/gospel-of-mark.tl.toml
