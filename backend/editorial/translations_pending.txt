@@ -20,7 +20,6 @@ ja content/seed/guides/ja/how-to-lead-someone-to-christ.md
 fr learn/seed/holy-week.fr.toml
 id learn/seed/holy-week.id.toml
 sw learn/seed/holy-week.sw.toml
-hi learn/seed/holy-week.hi.toml
 ar learn/seed/holy-week.ar.toml
 fa learn/seed/holy-week.fa.toml
 tl learn/seed/holy-week.tl.toml
@@ -30,7 +29,6 @@ ja learn/seed/holy-week.ja.toml
 fr learn/seed/peace-for-anxious-hearts.fr.toml
 id learn/seed/peace-for-anxious-hearts.id.toml
 sw learn/seed/peace-for-anxious-hearts.sw.toml
-hi learn/seed/peace-for-anxious-hearts.hi.toml
 ar learn/seed/peace-for-anxious-hearts.ar.toml
 fa learn/seed/peace-for-anxious-hearts.fa.toml
 tl learn/seed/peace-for-anxious-hearts.tl.toml
