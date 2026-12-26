@@ -18,7 +18,7 @@ from html import escape
 from pathlib import Path
 
 OUT = Path(__file__).resolve().parents[2] / "frontend" / "static" / "maps"
-LANGUAGES = ("en", "es", "pt")
+LANGUAGES = ("en", "es", "pt", "zh", "hi")
 WIDTH = 600
 
 # The family palette's paper tones: a printed map, the same by lamplight.
@@ -26,77 +26,87 @@ LAND, SEA, SHORE, INK, SOFT, ROUTE, PAPER = (
     "#f3ead8", "#cddcdc", "#a9b8b4", "#2b2620", "#7d7362", "#8c2f2b", "#fffaf0",
 )  # fmt: skip
 
-# id: (latitude, longitude, English, Spanish, Portuguese)
+# id: (latitude, longitude, English, Spanish, Portuguese, Chinese, Hindi)
 NAMES = {
     # The land of the Gospels
-    "nazareth": (32.70, 35.30, "Nazareth", "Nazaret", "Nazaré"),
-    "capernaum": (32.881, 35.575, "Capernaum", "Cafarnaúm", "Cafarnaum"),
-    "cana": (32.82, 35.30, "Cana", "Caná", "Caná"),
-    "nain": (32.63, 35.35, "Nain", "Naín", "Naim"),
-    "philippi-c": (33.248, 35.694, "Caesarea Philippi", "Cesarea de Filipo", "Cesareia de Filipe"),
-    "sychar": (32.21, 35.285, "Sychar", "Sicar", "Sicar"),
-    "jericho": (31.87, 35.444, "Jericho", "Jericó", "Jericó"),
-    "bethlehem": (31.705, 35.205, "Bethlehem", "Belén", "Belém"),
-    "baptism": (31.837, 35.55, "Baptism", "Bautismo", "Batismo"),
-    "jerusalem": (31.777, 35.235, "Jerusalem", "Jerusalén", "Jerusalém"),
-    "tyre": (33.27, 35.20, "Tyre", "Tiro", "Tiro"),
-    "sidon": (33.56, 35.37, "Sidon", "Sidón", "Sidom"),
+    "nazareth": (32.70, 35.30, "Nazareth", "Nazaret", "Nazaré", "拿撒勒", "नासरत"),
+    "capernaum": (32.881, 35.575, "Capernaum", "Cafarnaúm", "Cafarnaum", "迦百农", "कफ़रनहूम"),
+    "cana": (32.82, 35.30, "Cana", "Caná", "Caná", "迦拿", "काना"),
+    "nain": (32.63, 35.35, "Nain", "Naín", "Naim", "拿因", "नाईन"),
+    "philippi-c": (33.248, 35.694, "Caesarea Philippi", "Cesarea de Filipo", "Cesareia de Filipe", "凯撒利亚腓立比", "कैसरिया फिलिप्पी"),
+    "sychar": (32.21, 35.285, "Sychar", "Sicar", "Sicar", "叙加", "सूखार"),
+    "jericho": (31.87, 35.444, "Jericho", "Jericó", "Jericó", "耶利哥", "यरीहो"),
+    "bethlehem": (31.705, 35.205, "Bethlehem", "Belén", "Belém", "伯利恒", "बैतलहम"),
+    "baptism": (31.837, 35.55, "Baptism", "Bautismo", "Batismo", "受洗处", "बपतिस्मा"),
+    "jerusalem": (31.777, 35.235, "Jerusalem", "Jerusalén", "Jerusalém", "耶路撒冷", "यरूशलेम"),
+    "tyre": (33.27, 35.20, "Tyre", "Tiro", "Tiro", "推罗", "सूर"),
+    "sidon": (33.56, 35.37, "Sidon", "Sidón", "Sidom", "西顿", "सैदा"),
     # Paul
-    "antioch": (36.20, 36.16, "Antioch", "Antioquía", "Antioquia"),
-    "seleucia": (36.12, 35.93, "Seleucia", "Seleucia", "Selêucia"),
-    "salamis": (35.185, 33.90, "Salamis", "Salamina", "Salamina"),
-    "paphos": (34.757, 32.41, "Paphos", "Pafos", "Pafos"),
-    "perga": (36.961, 30.853, "Perga", "Perge", "Perge"),
-    "attalia": (36.885, 30.70, "Attalia", "Atalia", "Atália"),
-    "antioch-p": (38.306, 31.189, "Pisidian Antioch", "Antioquía de Pisidia", "Antioquia da Pisídia"),
-    "iconium": (37.87, 32.49, "Iconium", "Iconio", "Icônio"),
-    "lystra": (37.60, 32.34, "Lystra", "Listra", "Listra"),
-    "derbe": (37.35, 33.36, "Derbe", "Derbe", "Derbe"),
-    "troas": (39.75, 26.16, "Troas", "Troas", "Trôade"),
-    "samothrace": (40.47, 25.52, "Samothrace", "Samotracia", "Samotrácia"),
-    "neapolis": (40.935, 24.41, "Neapolis", "Neápolis", "Neápolis"),
-    "philippi": (41.013, 24.286, "Philippi", "Filipos", "Filipos"),
-    "thessalonica": (40.64, 22.94, "Thessalonica", "Tesalónica", "Tessalônica"),
-    "berea": (40.52, 22.20, "Berea", "Berea", "Bereia"),
-    "athens": (37.97, 23.72, "Athens", "Atenas", "Atenas"),
-    "corinth": (37.906, 22.88, "Corinth", "Corinto", "Corinto"),
-    "ephesus": (37.94, 27.34, "Ephesus", "Éfeso", "Éfeso"),
-    "miletus": (37.53, 27.28, "Miletus", "Mileto", "Mileto"),
-    "rhodes": (36.44, 28.22, "Rhodes", "Rodas", "Rodes"),
-    "patara": (36.26, 29.31, "Patara", "Pátara", "Pátara"),
-    "caesarea": (32.50, 34.89, "Caesarea", "Cesarea", "Cesareia"),
-    "myra": (36.26, 29.985, "Myra", "Mira", "Mirra"),
-    "fair-havens": (34.93, 24.75, "Fair Havens", "Buenos Puertos", "Bons Portos"),
-    "malta": (35.93, 14.42, "Malta", "Malta", "Malta"),
-    "syracuse": (37.06, 15.29, "Syracuse", "Siracusa", "Siracusa"),
-    "rhegium": (38.11, 15.65, "Rhegium", "Regio", "Régio"),
-    "puteoli": (40.82, 14.12, "Puteoli", "Puteoli", "Putéoli"),
-    "rome": (41.89, 12.48, "Rome", "Roma", "Roma"),
+    "antioch": (36.20, 36.16, "Antioch", "Antioquía", "Antioquia", "安提阿", "अन्ताकिया"),
+    "seleucia": (36.12, 35.93, "Seleucia", "Seleucia", "Selêucia", "西流基", "सिलूकिया"),
+    "salamis": (35.185, 33.90, "Salamis", "Salamina", "Salamina", "撒拉米", "सलमीस"),
+    "paphos": (34.757, 32.41, "Paphos", "Pafos", "Pafos", "帕弗", "पाफ़ुस"),
+    "perga": (36.961, 30.853, "Perga", "Perge", "Perge", "别加", "पिरगा"),
+    "attalia": (36.885, 30.70, "Attalia", "Atalia", "Atália", "亚大利", "अत्तलिया"),
+    "antioch-p": (38.306, 31.189, "Pisidian Antioch", "Antioquía de Pisidia", "Antioquia da Pisídia", "彼西底的安提阿", "पिसिदिया का अन्ताकिया"),
+    "iconium": (37.87, 32.49, "Iconium", "Iconio", "Icônio", "以哥念", "इकुनियुम"),
+    "lystra": (37.60, 32.34, "Lystra", "Listra", "Listra", "路司得", "लुस्त्रा"),
+    "derbe": (37.35, 33.36, "Derbe", "Derbe", "Derbe", "特庇", "दिरबे"),
+    "troas": (39.75, 26.16, "Troas", "Troas", "Trôade", "特罗亚", "त्रोआस"),
+    "samothrace": (40.47, 25.52, "Samothrace", "Samotracia", "Samotrácia", "撒摩特喇", "सामोथ्राके"),
+    "neapolis": (40.935, 24.41, "Neapolis", "Neápolis", "Neápolis", "尼亚坡里", "नियापुलिस"),
+    "philippi": (41.013, 24.286, "Philippi", "Filipos", "Filipos", "腓立比", "फिलिप्पी"),
+    "thessalonica": (40.64, 22.94, "Thessalonica", "Tesalónica", "Tessalônica", "帖撒罗尼迦", "थिस्सलुनीके"),
+    "berea": (40.52, 22.20, "Berea", "Berea", "Bereia", "庇哩亚", "बिरीया"),
+    "athens": (37.97, 23.72, "Athens", "Atenas", "Atenas", "雅典", "एथेंस"),
+    "corinth": (37.906, 22.88, "Corinth", "Corinto", "Corinto", "哥林多", "कुरिन्थुस"),
+    "ephesus": (37.94, 27.34, "Ephesus", "Éfeso", "Éfeso", "以弗所", "इफिसुस"),
+    "miletus": (37.53, 27.28, "Miletus", "Mileto", "Mileto", "米利都", "मीलेतुस"),
+    "rhodes": (36.44, 28.22, "Rhodes", "Rodas", "Rodes", "罗得岛", "रुदुस"),
+    "patara": (36.26, 29.31, "Patara", "Pátara", "Pátara", "帕大喇", "पतरा"),
+    "caesarea": (32.50, 34.89, "Caesarea", "Cesarea", "Cesareia", "凯撒利亚", "कैसरिया"),
+    "myra": (36.26, 29.985, "Myra", "Mira", "Mirra", "每拉", "मूरा"),
+    "fair-havens": (34.93, 24.75, "Fair Havens", "Buenos Puertos", "Bons Portos", "美港", "सुंदर बंदरगाह"),
+    "malta": (35.93, 14.42, "Malta", "Malta", "Malta", "马耳他", "माल्टा"),
+    "syracuse": (37.06, 15.29, "Syracuse", "Siracusa", "Siracusa", "叙拉古", "सुरकूसा"),
+    "rhegium": (38.11, 15.65, "Rhegium", "Regio", "Régio", "利基翁", "रेगियुम"),
+    "puteoli": (40.82, 14.12, "Puteoli", "Puteoli", "Putéoli", "部丢利", "पुतियुली"),
+    "rome": (41.89, 12.48, "Rome", "Roma", "Roma", "罗马", "रोम"),
     # Regions and seas: names only
-    "GALILEE": (32.99, 35.29, "GALILEE", "GALILEA", "GALILEIA"),
-    "SAMARIA": (32.36, 35.13, "SAMARIA", "SAMARIA", "SAMARIA"),
-    "JUDEA": (31.60, 34.93, "JUDEA", "JUDEA", "JUDEIA"),
-    "DECAPOLIS": (32.45, 35.96, "DECAPOLIS", "DECÁPOLIS", "DECÁPOLIS"),
-    "PEREA": (32.05, 35.80, "PEREA", "PEREA", "PEREIA"),
-    "CYPRUS": (35.02, 33.12, "CYPRUS", "CHIPRE", "CHIPRE"),
-    "GALATIA": (38.75, 32.90, "GALATIA", "GALACIA", "GALÁCIA"),
-    "GALATIA2": (39.2, 32.6, "GALATIA", "GALACIA", "GALÁCIA"),
-    "ASIA": (38.75, 28.75, "ASIA", "ASIA", "ÁSIA"),
-    "MACEDONIA": (41.65, 21.2, "MACEDONIA", "MACEDONIA", "MACEDÔNIA"),
-    "ITALY": (41.55, 14.55, "ITALY", "ITALIA", "ITÁLIA"),
-    "CRETE": (35.62, 24.9, "CRETE", "CRETA", "CRETA"),
-    "med": (32.52, 34.52, "Mediterranean Sea", "Mar Mediterráneo", "Mar Mediterrâneo"),
-    "med1": (34.15, 34.3, "Mediterranean Sea", "Mar Mediterráneo", "Mar Mediterrâneo"),
-    "med2": (33.4, 27.5, "Mediterranean Sea", "Mar Mediterráneo", "Mar Mediterrâneo"),
-    "med4": (33.5, 18.5, "Mediterranean Sea", "Mar Mediterráneo", "Mar Mediterrâneo"),
-    "galilee-sea": (32.77, 35.70, "Sea of Galilee", "Mar de Galilea", "Mar da Galileia"),
-    "jordan": (32.27, 35.60, "River Jordan", "Río Jordán", "Rio Jordão"),
-    "dead": (31.36, 35.56, "Dead Sea", "Mar Muerto", "Mar Morto"),
+    "GALILEE": (32.99, 35.29, "GALILEE", "GALILEA", "GALILEIA", "加利利", "गलील"),
+    "SAMARIA": (32.36, 35.13, "SAMARIA", "SAMARIA", "SAMARIA", "撒玛利亚", "सामरिया"),
+    "JUDEA": (31.60, 34.93, "JUDEA", "JUDEA", "JUDEIA", "犹太", "यहूदिया"),
+    "DECAPOLIS": (32.45, 35.96, "DECAPOLIS", "DECÁPOLIS", "DECÁPOLIS", "低加波利", "दिकापुलिस"),
+    "PEREA": (32.05, 35.80, "PEREA", "PEREA", "PEREIA", "比利亚", "पेरिया"),
+    "CYPRUS": (35.02, 33.12, "CYPRUS", "CHIPRE", "CHIPRE", "塞浦路斯", "कुप्रुस"),
+    "GALATIA": (38.75, 32.90, "GALATIA", "GALACIA", "GALÁCIA", "加拉太", "गलातिया"),
+    "GALATIA2": (39.2, 32.6, "GALATIA", "GALACIA", "GALÁCIA", "加拉太", "गलातिया"),
+    "ASIA": (38.75, 28.75, "ASIA", "ASIA", "ÁSIA", "亚细亚", "आसिया"),
+    "MACEDONIA": (41.65, 21.2, "MACEDONIA", "MACEDONIA", "MACEDÔNIA", "马其顿", "मकिदुनिया"),
+    "ITALY": (41.55, 14.55, "ITALY", "ITALIA", "ITÁLIA", "意大利", "इटली"),
+    "CRETE": (35.62, 24.9, "CRETE", "CRETA", "CRETA", "克里特", "क्रेते"),
+    "med": (32.52, 34.52, "Mediterranean Sea", "Mar Mediterráneo", "Mar Mediterrâneo", "地中海", "भूमध्य सागर"),
+    "med1": (34.15, 34.3, "Mediterranean Sea", "Mar Mediterráneo", "Mar Mediterrâneo", "地中海", "भूमध्य सागर"),
+    "med2": (33.4, 27.5, "Mediterranean Sea", "Mar Mediterráneo", "Mar Mediterrâneo", "地中海", "भूमध्य सागर"),
+    "med4": (33.5, 18.5, "Mediterranean Sea", "Mar Mediterráneo", "Mar Mediterrâneo", "地中海", "भूमध्य सागर"),
+    "galilee-sea": (32.77, 35.70, "Sea of Galilee", "Mar de Galilea", "Mar da Galileia", "加利利湖", "गलील की झील"),
+    "jordan": (32.27, 35.60, "River Jordan", "Río Jordán", "Rio Jordão", "约旦河", "यरदन नदी"),
+    "dead": (31.36, 35.56, "Dead Sea", "Mar Muerto", "Mar Morto", "死海", "मृत सागर"),
 }  # fmt: skip
 
-LINE = {"en": 0, "es": 1, "pt": 2}
-WAY_OUT = ("Way out", "Ida", "Ida")
-WAY_BACK = ("Way back", "Regreso", "Volta")
+# A map is shown as an image, so it can't use the site's web fonts: Chinese
+# and Hindi names come from the reader's own fonts, upright (neither script
+# has italics) and, for Devanagari, without the tracking that would break its
+# joined letters apart.
+SCRIPT_STYLE = {
+    "zh": "text{font-family:Georgia,'Songti SC','STSong','Noto Serif CJK SC','Noto Serif SC','SimSun',serif}"
+    ".w{font-style:normal}",
+    "hi": "text{font-family:Georgia,'Noto Serif Devanagari','Kohinoor Devanagari','Mangal','Nirmala UI',serif}"
+    ".r{letter-spacing:0}.w{font-style:normal}",
+}
+LINE = {"en": 0, "es": 1, "pt": 2, "zh": 3, "hi": 4}
+WAY_OUT = ("Way out", "Ida", "Ida", "去程", "जाते समय")
+WAY_BACK = ("Way back", "Regreso", "Volta", "回程", "लौटते समय")
 
 # box: west, south, east, north. places: id -> where its name goes (r l t b, or
 # tr tl br bl). A route point is a place or a (latitude, longitude) at sea.
@@ -294,7 +304,7 @@ class Map:
             f"fill:{INK};stroke:{PAPER};stroke-width:3.5px;stroke-linejoin:round;paint-order:stroke}}"
             f".r{{font-size:14px;letter-spacing:3px;fill:{SOFT};stroke-width:0}}"
             f".w{{font-size:15px;font-style:italic;fill:#4d6a6c;stroke-width:0}}"
-            ".p{font-size:18px}</style>",
+            ".p{font-size:18px}" + SCRIPT_STYLE.get(language, "") + "</style>",
             f'<rect width="{w}" height="{h}" fill="{SEA}"/>',
             f'<path d="{land}" fill="{LAND}" stroke="{SHORE}" stroke-width="1" fill-rule="evenodd"/>',
             f'<path d="{rivers}" fill="none" stroke="#8fb0b3" stroke-width="2"/>'
