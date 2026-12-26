@@ -191,7 +191,6 @@ ja learn/seed/who-is-jesus.ja.toml
 fr learn/seed/where-is-god-in-suffering.fr.toml
 id learn/seed/where-is-god-in-suffering.id.toml
 sw learn/seed/where-is-god-in-suffering.sw.toml
-hi learn/seed/where-is-god-in-suffering.hi.toml
 ar learn/seed/where-is-god-in-suffering.ar.toml
 fa learn/seed/where-is-god-in-suffering.fa.toml
 tl learn/seed/where-is-god-in-suffering.tl.toml
