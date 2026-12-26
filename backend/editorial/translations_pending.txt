@@ -183,7 +183,6 @@ fr learn/seed/is-there-a-god.fr.toml
 id learn/seed/is-there-a-god.id.toml
 sw learn/seed/is-there-a-god.sw.toml
 hi learn/seed/is-there-a-god.hi.toml
-zh learn/seed/is-there-a-god.zh.toml
 ar learn/seed/is-there-a-god.ar.toml
 fa learn/seed/is-there-a-god.fa.toml
 tl learn/seed/is-there-a-god.tl.toml
@@ -205,7 +204,6 @@ fr learn/seed/who-is-jesus.fr.toml
 id learn/seed/who-is-jesus.id.toml
 sw learn/seed/who-is-jesus.sw.toml
 hi learn/seed/who-is-jesus.hi.toml
-zh learn/seed/who-is-jesus.zh.toml
 ar learn/seed/who-is-jesus.ar.toml
 fa learn/seed/who-is-jesus.fa.toml
 tl learn/seed/who-is-jesus.tl.toml
