@@ -214,7 +214,6 @@ ja learn/seed/christianity-and-other-religions.ja.toml
 fr learn/seed/following-jesus.fr.toml
 id learn/seed/following-jesus.id.toml
 sw learn/seed/following-jesus.sw.toml
-hi learn/seed/following-jesus.hi.toml
 ar learn/seed/following-jesus.ar.toml
 fa learn/seed/following-jesus.fa.toml
 tl learn/seed/following-jesus.tl.toml
