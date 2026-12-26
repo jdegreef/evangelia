@@ -115,7 +115,6 @@ ja content/seed/articles/ja/john-14-6-explained.md
 fr share/seed/fr/anxiety.md
 id share/seed/id/anxiety.md
 sw share/seed/sw/anxiety.md
-hi share/seed/hi/anxiety.md
 ar share/seed/ar/anxiety.md
 fa share/seed/fa/anxiety.md
 tl share/seed/tl/anxiety.md
@@ -125,7 +124,6 @@ ja share/seed/ja/anxiety.md
 fr share/seed/fr/hope.md
 id share/seed/id/hope.md
 sw share/seed/sw/hope.md
-hi share/seed/hi/hope.md
 ar share/seed/ar/hope.md
 fa share/seed/fa/hope.md
 tl share/seed/tl/hope.md
@@ -135,7 +133,6 @@ ja share/seed/ja/hope.md
 fr share/seed/fr/healing.md
 id share/seed/id/healing.md
 sw share/seed/sw/healing.md
-hi share/seed/hi/healing.md
 ar share/seed/ar/healing.md
 fa share/seed/fa/healing.md
 tl share/seed/tl/healing.md
@@ -145,7 +142,6 @@ ja share/seed/ja/healing.md
 fr share/seed/fr/fear.md
 id share/seed/id/fear.md
 sw share/seed/sw/fear.md
-hi share/seed/hi/fear.md
 ar share/seed/ar/fear.md
 fa share/seed/fa/fear.md
 tl share/seed/tl/fear.md
@@ -155,7 +151,6 @@ ja share/seed/ja/fear.md
 fr share/seed/fr/grief.md
 id share/seed/id/grief.md
 sw share/seed/sw/grief.md
-hi share/seed/hi/grief.md
 ar share/seed/ar/grief.md
 fa share/seed/fa/grief.md
 tl share/seed/tl/grief.md
@@ -165,7 +160,6 @@ ja share/seed/ja/grief.md
 fr share/seed/fr/gods-love.md
 id share/seed/id/gods-love.md
 sw share/seed/sw/gods-love.md
-hi share/seed/hi/gods-love.md
 ar share/seed/ar/gods-love.md
 fa share/seed/fa/gods-love.md
 tl share/seed/tl/gods-love.md
@@ -318,7 +312,6 @@ ja content/seed/guides/ja/how-to-fast.md
 fr share/seed/fr/strength.md
 id share/seed/id/strength.md
 sw share/seed/sw/strength.md
-hi share/seed/hi/strength.md
 ar share/seed/ar/strength.md
 fa share/seed/fa/strength.md
 tl share/seed/tl/strength.md
@@ -328,7 +321,6 @@ ja share/seed/ja/strength.md
 fr share/seed/fr/peace.md
 id share/seed/id/peace.md
 sw share/seed/sw/peace.md
-hi share/seed/hi/peace.md
 ar share/seed/ar/peace.md
 fa share/seed/fa/peace.md
 tl share/seed/tl/peace.md
@@ -338,7 +330,6 @@ ja share/seed/ja/peace.md
 fr share/seed/fr/forgiveness.md
 id share/seed/id/forgiveness.md
 sw share/seed/sw/forgiveness.md
-hi share/seed/hi/forgiveness.md
 ar share/seed/ar/forgiveness.md
 fa share/seed/fa/forgiveness.md
 tl share/seed/tl/forgiveness.md
@@ -348,7 +339,6 @@ ja share/seed/ja/forgiveness.md
 fr share/seed/fr/marriage.md
 id share/seed/id/marriage.md
 sw share/seed/sw/marriage.md
-hi share/seed/hi/marriage.md
 ar share/seed/ar/marriage.md
 fa share/seed/fa/marriage.md
 tl share/seed/tl/marriage.md
