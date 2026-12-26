@@ -23,7 +23,6 @@ fr learn/seed/holy-week.fr.toml
 id learn/seed/holy-week.id.toml
 sw learn/seed/holy-week.sw.toml
 hi learn/seed/holy-week.hi.toml
-zh learn/seed/holy-week.zh.toml
 ar learn/seed/holy-week.ar.toml
 fa learn/seed/holy-week.fa.toml
 tl learn/seed/holy-week.tl.toml
@@ -34,7 +33,6 @@ fr learn/seed/peace-for-anxious-hearts.fr.toml
 id learn/seed/peace-for-anxious-hearts.id.toml
 sw learn/seed/peace-for-anxious-hearts.sw.toml
 hi learn/seed/peace-for-anxious-hearts.hi.toml
-zh learn/seed/peace-for-anxious-hearts.zh.toml
 ar learn/seed/peace-for-anxious-hearts.ar.toml
 fa learn/seed/peace-for-anxious-hearts.fa.toml
 tl learn/seed/peace-for-anxious-hearts.tl.toml
@@ -262,7 +260,6 @@ fr learn/seed/how-to-pray.fr.toml
 id learn/seed/how-to-pray.id.toml
 sw learn/seed/how-to-pray.sw.toml
 hi learn/seed/how-to-pray.hi.toml
-zh learn/seed/how-to-pray.zh.toml
 ar learn/seed/how-to-pray.ar.toml
 fa learn/seed/how-to-pray.fa.toml
 tl learn/seed/how-to-pray.tl.toml
@@ -383,7 +380,6 @@ fr learn/seed/gospel-of-mark.fr.toml
 id learn/seed/gospel-of-mark.id.toml
 sw learn/seed/gospel-of-mark.sw.toml
 hi learn/seed/gospel-of-mark.hi.toml
-zh learn/seed/gospel-of-mark.zh.toml
 ar learn/seed/gospel-of-mark.ar.toml
 fa learn/seed/gospel-of-mark.fa.toml
 tl learn/seed/gospel-of-mark.tl.toml
