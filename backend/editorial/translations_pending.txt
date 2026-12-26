@@ -164,7 +164,6 @@ ja share/seed/ja/gods-love.md
 fr learn/seed/is-there-a-god.fr.toml
 id learn/seed/is-there-a-god.id.toml
 sw learn/seed/is-there-a-god.sw.toml
-hi learn/seed/is-there-a-god.hi.toml
 ar learn/seed/is-there-a-god.ar.toml
 fa learn/seed/is-there-a-god.fa.toml
 tl learn/seed/is-there-a-god.tl.toml
