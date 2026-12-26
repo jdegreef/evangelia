@@ -11,7 +11,6 @@ ja content/seed/articles/ja/why-was-jesus-born.md
 fr content/seed/guides/fr/how-to-lead-someone-to-christ.md
 id content/seed/guides/id/how-to-lead-someone-to-christ.md
 sw content/seed/guides/sw/how-to-lead-someone-to-christ.md
-hi content/seed/guides/hi/how-to-lead-someone-to-christ.md
 ar content/seed/guides/ar/how-to-lead-someone-to-christ.md
 fa content/seed/guides/fa/how-to-lead-someone-to-christ.md
 tl content/seed/guides/tl/how-to-lead-someone-to-christ.md
@@ -310,7 +309,6 @@ ja content/seed/articles/ja/lords-prayer-explained.md
 fr content/seed/guides/fr/how-to-fast.md
 id content/seed/guides/id/how-to-fast.md
 sw content/seed/guides/sw/how-to-fast.md
-hi content/seed/guides/hi/how-to-fast.md
 ar content/seed/guides/ar/how-to-fast.md
 fa content/seed/guides/fa/how-to-fast.md
 tl content/seed/guides/tl/how-to-fast.md
