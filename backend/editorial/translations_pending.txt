@@ -183,7 +183,6 @@ ja learn/seed/can-i-trust-the-bible.ja.toml
 fr learn/seed/who-is-jesus.fr.toml
 id learn/seed/who-is-jesus.id.toml
 sw learn/seed/who-is-jesus.sw.toml
-hi learn/seed/who-is-jesus.hi.toml
 ar learn/seed/who-is-jesus.ar.toml
 fa learn/seed/who-is-jesus.fa.toml
 tl learn/seed/who-is-jesus.tl.toml
