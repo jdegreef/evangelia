@@ -1,5 +1,7 @@
+import { existsSync } from 'node:fs';
 import { describe, expect, it } from 'vitest';
-import { SEASON_LINKS, easter, seasonOn, seasonPages } from './seasons';
+import { locales } from './paraglide/runtime';
+import { SEASON_LINKS, WRITTEN_IN, easter, seasonOn, seasonPages } from './seasons';
 
 const day = (s: string) => new Date(s + 'T12:00:00');
 
@@ -28,6 +30,15 @@ describe('the Christian year', () => {
 		expect(seasonOn(day('2027-03-01'))).toBe('lent');
 		expect(SEASON_LINKS.lent.pages).toContain('/guides/easter-invitation/');
 		expect(SEASON_LINKS.holy_week.pages).toContain('/guides/easter-invitation/');
+	});
+	it('knows every language each season article is written in', () => {
+		for (const [path, written] of Object.entries(WRITTEN_IN)) {
+			const slug = path.split('/')[2];
+			const found = locales.filter((l) =>
+				existsSync(new URL(`../../../backend/content/seed/articles/${l}/${slug}.md`, import.meta.url))
+			);
+			expect([...written].sort(), path).toEqual([...found].sort());
+		}
 	});
 	it('links an article only in the languages it is written in', () => {
 		expect(seasonPages('easter', 'es')).toContain('/articles/what-is-easter/');

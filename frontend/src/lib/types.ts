@@ -201,6 +201,8 @@ export interface SearchResult {
 
 export interface SearchResponse {
   query: string;
+  /** The query with its spelling corrected, when the words typed found nothing. */
+  corrected: string | null;
   results: SearchResult[];
   scripture: {
     passage: Passage | null;

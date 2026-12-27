@@ -23,6 +23,12 @@ export interface Section {
 	content?: ContentSection;
 	/** Also shown as a pill in the wide header. */
 	primary?: boolean;
+	/**
+	 * Listed in the footer only, to keep the menus short: a section reached
+	 * from another page (presentations from Share and Courses), from every
+	 * footer (the weekly email, Ochorus's books) or from the home page's doors.
+	 */
+	footerOnly?: boolean;
 }
 
 export const SECTIONS: Section[] = [
@@ -33,14 +39,14 @@ export const SECTIONS: Section[] = [
 	{ href: '/verses/', key: 'verses', icon: 'library', group: 'learn' },
 	{ href: '/articles/', key: 'articles', icon: 'articles', group: 'learn', content: 'articles', primary: true },
 	{ href: '/guides/', key: 'guides', icon: 'guides', group: 'learn', content: 'guides', primary: true },
-	{ href: '/presentations/', key: 'presentations', icon: 'presentations', group: 'learn', primary: true },
-	{ href: '/library/', key: 'library', icon: 'library', group: 'learn', primary: true },
+	{ href: '/presentations/', key: 'presentations', icon: 'presentations', group: 'learn', primary: true, footerOnly: true },
+	{ href: '/library/', key: 'library', icon: 'library', group: 'learn', primary: true, footerOnly: true },
 	{ href: '/share/', key: 'share', icon: 'share', group: 'share', primary: true },
 	{ href: '/testimonies/', key: 'testimonies', icon: 'testimonies', group: 'share', content: 'testimonies', primary: true },
 	{ href: '/prayer/', key: 'prayer', icon: 'friends', group: 'share' },
 	{ href: '/saved/', key: 'saved', icon: 'saved', group: 'yours' },
-	{ href: '/newsletter/', key: 'newsletter', icon: 'mail', group: 'yours' },
-	{ href: '/for/', key: 'hubs', icon: 'guides', group: 'about' },
+	{ href: '/newsletter/', key: 'newsletter', icon: 'mail', group: 'yours', footerOnly: true },
+	{ href: '/for/', key: 'hubs', icon: 'guides', group: 'about', footerOnly: true },
 	{ href: '/churches/', key: 'churches', icon: 'church', group: 'about' },
 	{ href: '/about/', key: 'about', icon: 'about', group: 'about', primary: true }
 ];
@@ -51,6 +57,9 @@ export const GROUPS: Group[] = ['learn', 'share', 'yours', 'about'];
 export function visibleSections(empty: readonly string[], sections: Section[] = SECTIONS): Section[] {
 	return sections.filter((s) => !s.content || !empty.includes(s.content));
 }
+
+/** The sections the menus list: all but those kept to the footer. */
+export const menuSections = (sections: Section[] = SECTIONS) => sections.filter((s) => !s.footerOnly);
 
 /** Visible sections in their groups, empty groups dropped. */
 export function groupSections(empty: readonly string[], sections: Section[] = SECTIONS) {

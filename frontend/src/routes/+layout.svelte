@@ -11,7 +11,7 @@
 	import VerseArt from '$lib/components/VerseArt.svelte';
 	import { watchReveals } from '$lib/reveal';
 	import Icon from '$lib/components/Icon.svelte';
-	import { groupSections, visibleSections, type Group } from '$lib/menu';
+	import { groupSections, menuSections, visibleSections, type Group } from '$lib/menu';
 	import SearchDialog from '$lib/components/SearchDialog.svelte';
 	import VersePreview from '$lib/components/VersePreview.svelte';
 	import FeedbackLink from '$lib/components/FeedbackLink.svelte';
@@ -90,11 +90,12 @@
 	const empty = $derived<string[]>(data.empty ?? []);
 	// The wide header's five doors: Questions, Testimonies, Learn and Share
 	// (each a panel of its sections) and About.
-	const shown = $derived(visibleSections(empty));
+	const shown = $derived(visibleSections(empty, menuSections()));
 	const has = (key: string) => shown.some((s) => s.key === key);
 	const item = (s: (typeof shown)[number]) => ({ href: s.href, icon: s.icon, title: words[s.key][0](), line: words[s.key][1]() });
 	const learnItems = $derived(shown.filter((s) => s.group === 'learn' && s.key !== 'questions').map(item));
 	const shareItems = $derived(shown.filter((s) => s.group === 'share' && s.key !== 'testimonies').map(item));
+	const menuGroups = $derived(groupSections(empty, menuSections()));
 	const groups = $derived(groupSections(empty));
 	const here = $derived(deLocalizeHref(page.url.pathname));
 	const embedded = $derived(here.startsWith('/embed/'));
@@ -317,7 +318,7 @@
 			<button type="button" class="menu-search" onclick={search}
 				><Icon name="search" size={18} /><span>{m.menu_search()}</span></button
 			>
-			{#each groups as { group, sections } (group)}
+			{#each menuGroups as { group, sections } (group)}
 			<section class="menu-group" aria-labelledby="menu-{group}">
 				<h3 id="menu-{group}">{groupNames[group]()}</h3>
 				<ul>

@@ -216,6 +216,8 @@
 		if (event.target === dialog) closeSearch();
 	}
 
+	// What the results were found by: the words typed, or their corrected spelling.
+	const matched = $derived(results?.corrected ?? searchUi.query);
 	const empty = $derived(results !== null && hits.length === 0);
 </script>
 
@@ -313,6 +315,9 @@
 						</div>
 					</div>
 				{/if}
+				{#if results.corrected}
+					<p class="search-hint" role="status">{m.search_corrected({ query: results.corrected })}</p>
+				{/if}
 				{#if hits.length}
 				<div class="search-filters">
 					<p class="search-count">{m.search_count({ count: hits.length })}</p>
@@ -352,10 +357,10 @@
 									onmousemove={() => (active = i)}
 								>
 									<span class="search-hit-title"
-										>{#each highlight(hit.title, searchUi.query) as part, n (n)}{#if part.hit}<mark>{part.text}</mark>{:else}{part.text}{/if}{/each}</span
+										>{#each highlight(hit.title, matched) as part, n (n)}{#if part.hit}<mark>{part.text}</mark>{:else}{part.text}{/if}{/each}</span
 									>
 									{#if hit.summary}<span class="search-hit-summary" class:verse={hit.kind === 'bible'}
-											>{#each highlight(hit.summary, searchUi.query) as part, n (n)}{#if part.hit}<mark>{part.text}</mark>{:else}{part.text}{/if}{/each}</span
+											>{#each highlight(hit.summary, matched) as part, n (n)}{#if part.hit}<mark>{part.text}</mark>{:else}{part.text}{/if}{/each}</span
 										>{/if}
 								</a>
 							{/each}

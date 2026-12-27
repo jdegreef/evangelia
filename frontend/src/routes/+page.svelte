@@ -53,21 +53,12 @@
 
 	// Sections with nothing in this language yet are left out ($lib/menu).
 	const storiesOn = $derived(!(data.empty ?? []).includes('testimonies'));
-	const tiles = $derived<[IconName, string, () => string, () => string][]>([
-		['questions', '/questions/', m.nav_questions, m.home_tile_questions],
-		storiesOn
-			? ['testimonies', '/testimonies/', m.nav_testimonies, m.home_tile_testimonies]
-			: ['plans', '/plans/', m.nav_plans, m.menu_text_plans],
-		['courses', '/courses/', m.nav_courses, m.home_tile_courses],
-		['share', '/share/', m.nav_share, m.home_tile_share]
-	]);
-
-	// Three front doors, by where the reader is.
-	// Four front doors, by where the reader is. "I need hope" goes to the
+	// Five front doors, by where the reader is. "I need hope" goes to the
 	// psalms plan where this language has it, else to the questions.
 	const hopeHref = $derived(data.plans.some((p) => p.slug === 'psalms-for-hard-days') ? '/plans/psalms-for-hard-days/' : '/questions/');
 	const paths = $derived<[IconName, string, () => string, () => string][]>([
 		['questions', '/why-i-believe/', m.home_path_questions, m.home_path_questions_text],
+		['testimonies', '/questions/become-a-christian/', m.home_path_follow, m.home_path_follow_text],
 		['about', '/new/', m.home_path_new, m.home_path_new_text],
 		['share', '/share/', m.home_path_share, m.home_path_share_text],
 		['prayer', hopeHref, m.home_path_hope, m.home_path_hope_text]
@@ -112,11 +103,12 @@
 		</div>
 		{#if data.topics.length}
 			<div class="hero-try">
-				<span id="start-here">{m.home_start_here()}:</span>
-				<ul aria-labelledby="start-here">
-					{#each data.topics as topic (topic.slug)}
+				<span id="popular">{m.home_popular()}:</span>
+				<ul aria-labelledby="popular">
+					{#each data.topics.slice(0, 4) as topic (topic.slug)}
 						<li><a class="pill" href={localizeHref(`/topics/${topic.slug}/`)}>{topic.question || topic.name}</a></li>
 					{/each}
+					<li><a class="hero-try-all" href={localizeHref('/topics/')}>{m.see_all()} <span class="flip">→</span></a></li>
 				</ul>
 			</div>
 		{/if}
@@ -176,22 +168,6 @@
 		</ul>
 	</section>
 {/if}
-
-<section class="block" aria-labelledby="home-sections">
-	<div class="block-head"><h2 id="home-sections">{m.home_sections()}</h2></div>
-	<ul class="tiles tiles-home">
-		{#each tiles as [icon, href, title, text] (href)}
-			<li>
-				<a class="tile" href={localizeHref(href)}>
-					<span class="icon-badge"><Icon name={icon} /></span>
-					<span class="tile-title">{title()}</span>
-					<span class="tile-text">{text()}</span>
-					<span class="tile-go" aria-hidden="true"><span class="flip">→</span></span>
-				</a>
-			</li>
-		{/each}
-	</ul>
-</section>
 
 {#if data.featured}
 	<section class="block" aria-labelledby="home-featured">

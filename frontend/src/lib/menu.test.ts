@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { emptyFrom, groupSections, SECTIONS, visibleSections } from './menu';
+import { emptyFrom, groupSections, menuSections, SECTIONS, visibleSections } from './menu';
 
 describe('menu sections', () => {
 	it('hides a content section only when it is empty', () => {
@@ -12,6 +12,15 @@ describe('menu sections', () => {
 
 	it('keeps every section when nothing is empty', () => {
 		expect(visibleSections([])).toHaveLength(SECTIONS.length);
+	});
+
+	it('keeps the menus shorter than the footer, with no group lost', () => {
+		const menu = groupSections([], menuSections());
+		expect(menu.map((g) => g.group)).toEqual(['learn', 'share', 'yours', 'about']);
+		const hrefs = menu.flatMap((g) => g.sections.map((s) => s.href));
+		expect(hrefs).not.toContain('/library/');
+		expect(hrefs).not.toContain('/presentations/');
+		expect(groupSections([]).flatMap((g) => g.sections)).toHaveLength(SECTIONS.length);
 	});
 
 	it('groups the sections in order and drops empty groups', () => {
