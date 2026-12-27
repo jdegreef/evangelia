@@ -7,6 +7,8 @@ from content.models import Article, Story, Topic, TopicTranslation
 from learn.models import Course, Presentation, ReadingPlan
 from scripture import lookup
 
+from .engine import correct
+
 
 def publish(model, **fields):
     defaults = {"body": "Text", "status": "published", "published_at": timezone.now()}
@@ -112,6 +114,25 @@ class SearchApiTests(TestCase):
         )
         paths = [r["path"] for r in self.search("romans", kind="share")["results"]]
         self.assertEqual(sorted(paths), ["/next-steps/", "/share/romans-road/"])
+
+    def test_a_misspelled_word_finds_the_nearest_spelling(self):
+        found = self.search("revivel")
+        self.assertEqual(found["corrected"], "revival")
+        self.assertEqual([r["title"] for r in found["results"]], ["Revival in Wales"])
+
+    def test_a_missing_accent_is_put_back(self):
+        # Postgres's Spanish stemming may find it unaided; either way it is found.
+        self.assertEqual(correct("vacia", "es"), "vacía")
+        found = self.search("vacia", language="es")
+        self.assertEqual([r["title"] for r in found["results"]], ["La tumba vacía"])
+
+    def test_no_correction_when_found_or_when_nothing_is_close(self):
+        self.assertIsNone(self.search("tomb")["corrected"])
+        # A real word the site doesn't cover is not turned into another.
+        self.assertIsNone(self.search("tithes")["corrected"])
+        found = self.search("xylophone")
+        self.assertIsNone(found["corrected"])
+        self.assertEqual(found["results"], [])
 
     def test_kind_filter(self):
         found = self.search("tomb", kind="testimonies")["results"]

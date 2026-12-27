@@ -138,6 +138,14 @@
 		</section>
 	{/if}
 
+	{#if q.slug === 'become-a-christian'}
+		<!-- Someone who has just said yes: the way on, before anything else to read. -->
+		<section class="panel mt-10 no-print" aria-labelledby="become-next">
+			<h2 id="become-next" class="font-serif text-2xl font-semibold">{m.become_next()}</h2>
+			<p class="mt-4"><a class="button" href={localizeHref('/new/')}>{m.new_step_next_steps()}</a></p>
+		</section>
+	{/if}
+
 	<aside class="reading-aside"><Passages passages={data.passages} /></aside>
 	<RelatedQuestions questions={q.related} />
 	{#if onward.length}

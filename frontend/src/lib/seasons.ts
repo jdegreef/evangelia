@@ -29,9 +29,9 @@ export const SEASON_LINKS: Record<Season, { questions: string[]; pages: string[]
 };
 
 /** Season pages not yet written in every language, and where they exist. */
-const WRITTEN_IN: Record<string, string[]> = {
-	'/articles/why-was-jesus-born/': ['en', 'es', 'pt'],
-	'/articles/what-is-easter/': ['en', 'es', 'pt']
+export const WRITTEN_IN: Record<string, string[]> = {
+	'/articles/why-was-jesus-born/': ['en', 'es', 'pt', 'hi', 'zh'],
+	'/articles/what-is-easter/': ['en', 'es', 'pt', 'hi', 'zh']
 };
 
 /** The season's pages that exist in a language, so no link leads nowhere. */

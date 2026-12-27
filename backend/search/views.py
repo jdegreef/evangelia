@@ -8,7 +8,7 @@ from rest_framework.throttling import AnonRateThrottle
 
 from scripture import lookup
 
-from .engine import search
+from .engine import correct, same_letters, search
 from .registry import searchables
 
 
@@ -28,24 +28,47 @@ def _language(request) -> str:
 def site_search(request):
     """GET /api/search/?q=...&language=en[&kind=articles,stories]
 
-    {query, results: [{kind, title, summary, path, ...}], scripture: {passage, verses}}
+    {query, corrected, results: [{kind, title, summary, path, ...}],
+     scripture: {passage, verses}}
+
+    When the words typed find nothing at all, the closest spelling the site
+    knows is searched instead, and `corrected` says what that was.
     """
     language = _language(request)
     query = request.query_params.get("q", "").strip()
     kinds = [k for k in request.query_params.get("kind", "").split(",") if k]
     if not query:
         return Response(
-            {"query": "", "results": [], "scripture": {"passage": None, "verses": []}}
+            {
+                "query": "",
+                "corrected": None,
+                "results": [],
+                "scripture": {"passage": None, "verses": []},
+            }
         )
     results = search(query, language, kinds=kinds or None)
     scripture = {"passage": None, "verses": []}
     if not kinds or "scripture" in kinds:
         scripture = lookup.find(query, language)
-        # One common word ("tomb") matches verses all over the Bible, mostly
-        # unhelpfully; show them only when the site itself has nothing.
-        if results and len(query.split()) == 1:
-            scripture["verses"] = []
-    return Response({"query": query, "results": results, "scripture": scripture})
+    corrected = None
+    if not results and not scripture["passage"]:
+        guess = correct(query, language)
+        # A word the Bible has is spelled right, unless only its accents are missing.
+        if guess and (not scripture["verses"] or same_letters(guess, query)):
+            results = search(guess, language, kinds=kinds or None)
+            corrected = guess if results else None
+    # One common word ("tomb") matches verses all over the Bible, mostly
+    # unhelpfully; show them only when the site itself has nothing.
+    if results and len(query.split()) == 1:
+        scripture["verses"] = []
+    return Response(
+        {
+            "query": query,
+            "corrected": corrected,
+            "results": results,
+            "scripture": scripture,
+        }
+    )
 
 
 @api_view(["GET"])

@@ -5,6 +5,7 @@
 	import { m } from '$lib/paraglide/messages';
 	import { localizeHref } from '$lib/paraglide/runtime';
 	import { resourcePath, type ResourceKind } from '$lib/share';
+	import { CONVERSATION_GROUPS, inGroups } from '$lib/groups';
 	import Icon, { type IconName } from '$lib/components/Icon.svelte';
 	import Cover from '$lib/components/art/Cover.svelte';
 
@@ -22,6 +23,12 @@
 		{ href: '/share/verse-cards/', icon: 'saved', title: m.cards_title, text: m.cards_link_text },
 		{ href: '/presentations/', icon: 'presentations', title: m.nav_presentations, text: m.menu_text_presentations }
 	];
+	const talkNames = {
+		close: m.share_group_close,
+		beliefs: m.share_group_beliefs,
+		hurting: m.share_group_hurting,
+		more: m.group_more
+	};
 	const ofKind = (kind: ResourceKind) => data.resources.filter((r) => r.kind === kind);
 	// Three steps, in order: start a conversation, explain the good news,
 	// help a next step. Each goes to its group below.
@@ -39,6 +46,19 @@
 <Seo title={m.share_title()} description={m.share_intro()} />
 
 <PageHead title={m.share_title()} dek={m.share_intro()} />
+
+{#snippet cards(rows: typeof data.resources)}
+	<ul class="cards">
+		{#each rows as r (r.slug)}
+			<li>
+				<a class="card" href={localizeHref(resourcePath(r))}>
+					<span class="card-title">{r.title}</span>
+					{#if r.summary}<span class="card-summary">{r.summary}</span>{/if}
+				</a>
+			</li>
+		{/each}
+	</ul>
+{/snippet}
 
 {#if data.resources.length === 0}
 	<Empty />
@@ -64,16 +84,14 @@
 		<section class="group" id="group-{kind}">
 			<h2>{heading()}</h2>
 			<p class="group-intro">{intro()}</p>
-			<ul class="cards">
-				{#each rows as r (r.slug)}
-					<li>
-						<a class="card" href={localizeHref(resourcePath(r))}>
-							<span class="card-title">{r.title}</span>
-							{#if r.summary}<span class="card-summary">{r.summary}</span>{/if}
-						</a>
-					</li>
+			{#if kind === 'conversation'}
+				{#each inGroups(CONVERSATION_GROUPS, rows) as g (g.key)}
+					<h3 class="list-group">{talkNames[g.key]()}</h3>
+					{@render cards(g.rows)}
 				{/each}
-			</ul>
+			{:else}
+				{@render cards(rows)}
+			{/if}
 		</section>
 	{/if}
 {/each}
