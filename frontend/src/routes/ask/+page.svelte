@@ -7,6 +7,8 @@
 	 * for links from search.
 	 */
 	import { onMount } from 'svelte';
+	import HelpNow from '$lib/components/HelpNow.svelte';
+	import { soundsLikeCrisis } from '$lib/crisis';
 	import PageHead from '$lib/components/PageHead.svelte';
 	import Seo from '$lib/components/Seo.svelte';
 	import { ask, askEnabled, renderAnswer, sourceHref, type AskAnswer, type AskError } from '$lib/ask';
@@ -104,6 +106,7 @@
 	{#each turns as turn, i (turns.length - i)}
 		<article class="card ask-turn" aria-busy={turn.result === null}>
 			<h2 class="ask-question">{turn.question}</h2>
+			{#if soundsLikeCrisis(turn.question)}<HelpNow />{/if}
 			{#if turn.result === null}
 				<p class="ask-thinking" role="status">{m.assistant_thinking()}</p>
 			{:else if typeof turn.result === 'string'}

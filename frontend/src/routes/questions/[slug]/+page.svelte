@@ -7,6 +7,8 @@
 	import LinkCards, { type LinkCard } from '$lib/components/LinkCards.svelte';
 	import Provenance from '$lib/components/Provenance.svelte';
 	import { CATEGORIES } from '$lib/components/apologetics/sections';
+	import HelpNow from '$lib/components/HelpNow.svelte';
+	import { showsHelp } from '$lib/crisis';
 	import Seo from '$lib/components/Seo.svelte';
 	import ReadingProgress from '$lib/components/ReadingProgress.svelte';
 	import { readingMinutes } from '$lib/reading';
@@ -130,6 +132,8 @@
 			<button type="button" class="button ghost" onclick={printOnePage}>{m.print_one_page()}</button>
 		</p>
 	</section>
+
+	{#if showsHelp('questions', q.slug)}<HelpNow />{/if}
 
 	{#if q.body}
 		<section class="mt-10" aria-labelledby="long-answer">

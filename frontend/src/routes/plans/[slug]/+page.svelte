@@ -1,4 +1,6 @@
 <script lang="ts">
+	import HelpNow from '$lib/components/HelpNow.svelte';
+	import { showsHelp } from '$lib/crisis';
 	import Seo from '$lib/components/Seo.svelte';
 	import Cover from '$lib/components/art/Cover.svelte';
 	import ReadTogether from '$lib/components/ReadTogether.svelte';
@@ -51,6 +53,7 @@
 			{#if plan.summary}<p class="dek">{plan.summary}</p>{/if}
 		</header>
 	</div>
+	{#if showsHelp('plans', plan.slug)}<HelpNow />{/if}
 	<div class="reading">{@html html}</div>
 	<KeepOffline paths={[localizeHref(`/plans/${plan.slug}/`)]} />
 	<ReadTogether titles={plan.days.map((d) => d.title)} defaultPace="daily" unit="day" bind:current={groupDay} />

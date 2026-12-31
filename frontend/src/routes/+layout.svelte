@@ -414,6 +414,10 @@
 				<a class="foot-top" href="#main">↑ {m.footer_top()}</a>
 			</div>
 		<div class="foot-base">
+			<p class="foot-legal">
+				<a href={localizeHref('/help/')}>{m.help_button()}</a>
+				<a href={localizeHref('/privacy/')}>{m.privacy_title()}</a>
+			</p>
 			<p>{m.scripture_credit()}</p>
 			<p>© {new Date().getFullYear()} {m.site_name()}</p>
 		</div>

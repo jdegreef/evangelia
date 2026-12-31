@@ -1108,6 +1108,15 @@ footer.site [aria-current] {
 .foot-base p {
 	margin: 0;
 }
+.foot-legal {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 4px 18px;
+	font-weight: 600;
+}
+.search-help {
+	padding: 0 16px;
+}
 
 /* Buttons: one solid call, one outline (Open Word Bible's .button). */
 .button {
