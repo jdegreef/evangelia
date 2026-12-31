@@ -29,6 +29,8 @@ export function watchReveals(root: ParentNode = document): void {
 	const fold = window.innerHeight;
 	for (const el of root.querySelectorAll<HTMLElement>(SELECTOR)) {
 		if (el.dataset.reveal) continue;
+		// A phone line someone needs now (/help/) never waits to appear.
+		if (el.closest('[data-no-reveal]')) continue;
 		el.dataset.reveal = '';
 		// What is already on screen shows at once; only what lies below waits.
 		if (el.getBoundingClientRect().top < fold) el.classList.add('in');

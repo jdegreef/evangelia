@@ -41,6 +41,8 @@ const SECTIONS = [
 	'/guides/',
 	'/library/',
 	'/about/',
+	'/help/',
+	'/privacy/',
 	'/newsletter/'
 ];
 

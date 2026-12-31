@@ -3,6 +3,8 @@
 	// stays inside, Escape closes it and the page behind is inert. Results come
 	// as you type (GET /api/search/), grouped by kind, with the Bible last; the
 	// arrow keys move through them and Enter opens one.
+	import HelpNow from '$lib/components/HelpNow.svelte';
+	import { soundsLikeCrisis } from '$lib/crisis';
 	import { tick } from 'svelte';
 	import { goto } from '$app/navigation';
 	import { listQuestions, search } from '$lib/api';
@@ -112,6 +114,8 @@
 		});
 	});
 	function remember() {
+		// Someone else may use this phone: a cry for help is not kept in the list.
+		if (soundsLikeCrisis(searchUi.query)) return;
 		recent = addRecent(recent, searchUi.query);
 		storeRecent(recent);
 	}
@@ -257,6 +261,9 @@
 			<p class="sr-only" role="status" aria-live="polite">
 				{#if loading}{m.search_loading()}{:else if results}{m.search_count({ count: hits.length })}{/if}
 			</p>
+			{#if soundsLikeCrisis(searchUi.query)}
+				<div class="search-help"><HelpNow onclick={closeSearch} /></div>
+			{/if}
 			{#if !searchUi.query.trim()}
 				<div class="search-start">
 					{#if recent.length}

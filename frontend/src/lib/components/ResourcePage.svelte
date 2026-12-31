@@ -1,4 +1,6 @@
 <script lang="ts">
+	import HelpNow from '$lib/components/HelpNow.svelte';
+	import { showsHelp } from '$lib/crisis';
 	import Seo from '$lib/components/Seo.svelte';
 	import { renderMarkdown } from '$lib/markdown';
 	import ShareTools from '$lib/components/ShareTools.svelte';
@@ -79,6 +81,7 @@
 			</p>
 		{/if}
 	</header>
+	{#if showsHelp('resources', resource.slug)}<HelpNow />{/if}
 	{#if friendMode}<ShowAFriend {resource} bind:this={friend} />{/if}
 
 	{#if stepped}
