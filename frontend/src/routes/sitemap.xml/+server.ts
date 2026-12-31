@@ -26,6 +26,7 @@ const SECTIONS = [
 	'/testimonies/share/church/',
 	'/share/',
 	'/verses/',
+	'/follow/',
 	'/new/',
 	'/prayer/',
 	'/share/daily/',

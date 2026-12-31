@@ -61,6 +61,7 @@ All reads take `?language=en|es|pt`.
 - `GET`/`POST /api/content/testimonies/<slug>/responses/` (`{"response": "prayed" | "encouraged"}`)
 - `POST /api/content/testimonies/submit/` ("Share your story", in three parts or as a request for a call; private, for editors)
 - `POST /api/apologetics/ask/` ("Ask a question"; private, for editors, who answer in the Questions hub)
+- `GET /api/connect/` (`{languages}` the form is open in), `POST /api/connect/` ("Write to us" on /follow/; private, answered by a person; docs/connect.md)
 - `GET /api/share/` (`?kind=presentation|conversation|next_steps`), `/api/share/<slug>/` (sections with their verses in the asked language)
 - `GET /api/scripture/passage/?ref=JHN.3.16-18`
 - `GET /api/learn/courses/`, `.../<slug>/`, `.../<slug>/lessons/<lesson>/`

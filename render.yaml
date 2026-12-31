@@ -56,6 +56,10 @@ services:
         sync: false
       - key: DEFAULT_FROM_EMAIL
         value: Evangelia <hello@evangelia.life>
+      # Who is emailed when someone writes from /follow/, comma-separated. The
+      # form stays hidden until this and EMAIL_HOST are set (docs/connect.md).
+      - key: CONNECT_EMAILS
+        sync: false
       - key: ANTHROPIC_API_KEY # turns on Ask Evangelia (docs/ask.md)
         sync: false
       # evangelia-web's deploy hook (Settings → Deploy Hook). The release command

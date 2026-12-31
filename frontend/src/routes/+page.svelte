@@ -58,7 +58,7 @@
 	const hopeHref = $derived(data.plans.some((p) => p.slug === 'psalms-for-hard-days') ? '/plans/psalms-for-hard-days/' : '/questions/');
 	const paths = $derived<[IconName, string, () => string, () => string][]>([
 		['questions', '/why-i-believe/', m.home_path_questions, m.home_path_questions_text],
-		['testimonies', '/questions/become-a-christian/', m.home_path_follow, m.home_path_follow_text],
+		['testimonies', '/follow/', m.home_path_follow, m.home_path_follow_text],
 		['about', '/new/', m.home_path_new, m.home_path_new_text],
 		['share', '/share/', m.home_path_share, m.home_path_share_text],
 		['prayer', hopeHref, m.home_path_hope, m.home_path_hope_text]

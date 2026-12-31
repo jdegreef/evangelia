@@ -43,6 +43,10 @@
 	</header>
 
 	<Prose source={study.body} dropcap />
+	{#if study.slug === 'what-it-means'}
+		<!-- The last step of "Why I believe" asks for an answer: here is the way to give one. -->
+		<p class="mt-8 no-print"><a class="button" href={localizeHref('/follow/')}>{m.home_path_follow()} <span class="flip">→</span></a></p>
+	{/if}
 	<aside class="reading-aside"><Passages {passages} /></aside>
 	<RelatedQuestions questions={study.related} />
 	<ShareBar url={SITE_URL + page.url.pathname} title={study.title} heading={m.share_page_heading()} message={m.share_page_message()} />

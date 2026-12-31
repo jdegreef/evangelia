@@ -142,8 +142,11 @@
 		<!-- Someone who has just said yes: the way on, before anything else to read. -->
 		<section class="panel mt-10 no-print" aria-labelledby="become-next">
 			<h2 id="become-next" class="font-serif text-2xl font-semibold">{m.become_next()}</h2>
-			<p class="mt-4"><a class="button" href={localizeHref('/new/')}>{m.new_step_next_steps()}</a></p>
+			<p class="mt-4 flex flex-wrap gap-2"><a class="button" href={localizeHref('/new/')}>{m.new_step_next_steps()}</a>
+				<a class="button ghost" href={localizeHref('/follow/#talk')}>{m.follow_talk_link()}</a></p>
 		</section>
+	{:else}
+		<p class="mt-10 no-print"><a class="pill" href={localizeHref('/follow/')}>{m.follow_link()} <span class="flip">→</span></a></p>
 	{/if}
 
 	<aside class="reading-aside"><Passages passages={data.passages} /></aside>

@@ -67,6 +67,7 @@ INSTALLED_APPS = [
     "newsletter",
     "share",
     "feedback",
+    "connect",
     "prayer",
     "ask",
 ]
@@ -172,6 +173,7 @@ REST_FRAMEWORK = {
         "testimony_submissions": "5/hour",
         "testimony_responses": "60/hour",
         "feedback": "10/hour",
+        "connect": "5/hour",
         "reader_questions": "5/hour",
         "lesson_checks": "120/hour",
         "prayer_requests": "5/hour",
@@ -207,6 +209,13 @@ DEFAULT_FROM_EMAIL = os.environ.get(
 NEWSLETTER_OPEN = bool(EMAIL_HOST) or DEBUG
 # The day the weekly email goes out (Monday is 0; Friday is 4).
 NEWSLETTER_WEEKDAY = int(os.environ.get("NEWSLETTER_WEEKDAY", "4"))
+
+# "Write to us" on /follow/ (connect app, docs/connect.md): who is emailed when
+# someone writes, and the languages they can answer in. The form stays hidden
+# until there is someone to reply and mail can be sent.
+CONNECT_EMAILS = env_list("CONNECT_EMAILS")
+CONNECT_LANGUAGES = env_list("CONNECT_LANGUAGES") or ["en", "es"]
+CONNECT_OPEN = bool(CONNECT_EMAILS) and (bool(EMAIL_HOST) or DEBUG)
 
 # Sign-in belongs to Open Word Bible (accounts/authentication.py).
 OWB_API_URL = os.environ.get("OWB_API_URL", "https://api.openwordbible.org").rstrip("/")
