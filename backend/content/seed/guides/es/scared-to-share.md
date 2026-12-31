@@ -6,7 +6,7 @@ passages: 1CO.2.1-5, ACT.4.29-31
 Casi todo cristiano siente miedo de hablar de Jesús en algún momento. El mismo Pablo llegó a Corinto débil y con temor (1CO.2.3), y aun así allí nació una iglesia. El miedo no significa que seas un mal cristiano ni que no debas hablar. Significa que te importa. Dios no te pide que dejes de tener miedo primero; te promete ir contigo.
 
 ## 1. "No sabré qué decir."
-No necesitas un discurso. Conoce dos cosas: tu propia historia y el mensaje en cuatro palabras (Dios, pecado, Jesús, respuesta). Jesús también prometió ayuda en el momento (LUK.12.12). Mira [Escribe tu historia en 3 minutos](/es/guides/write-your-3-minute-story/) y [El mensaje en cuatro palabras](/es/courses/sharing-your-faith/the-message/).
+No necesitas un discurso. Conoce dos cosas: tu propia historia y el mensaje en cuatro palabras (Dios, pecado, Jesús, respuesta). Jesús también prometió ayuda en el momento (LUK.12.12). Mira [Escribe tu historia de 3 minutos](/es/guides/write-your-3-minute-story/) y [El mensaje en cuatro palabras](/es/courses/sharing-your-faith/the-message/).
 
 ## 2. "¿Y si me preguntan algo que no sé responder?"
 Dilo: "Buena pregunta. No lo sé, pero me gustaría averiguarlo. ¿Lo conversamos otro día?". La honestidad genera más confianza que una respuesta rápida. Luego búsquenlo juntos en las [preguntas](/es/questions/).

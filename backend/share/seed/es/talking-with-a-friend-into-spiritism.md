@@ -14,7 +14,7 @@ No te rías ni lo llames "superstición"; para tu amigo es algo serio. Pregunta:
 
 ## El duelo y los muertos
 refs: 1TH.4.13-18, PHP.1.21-23
-Jesús venció a la muerte. Quienes mueren confiando en él están con él, y los volveremos a ver en la resurrección. No necesitamos buscarlos por medio de médiums. Mira [¿Cómo puedo confiar en Dios después de perder a alguien que amo?](/es/questions/grief/)
+Jesús venció a la muerte. Quienes mueren confiando en él están con él, y los volveremos a ver en la resurrección. No necesitamos buscarlos por medio de médiums. Mira [¿Cómo puedo confiar en Dios después de perder a un ser querido?](/es/questions/grief/)
 
 ## El miedo y la protección
 refs: COL.2.15, 1JN.4.4

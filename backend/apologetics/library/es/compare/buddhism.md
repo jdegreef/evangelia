@@ -9,7 +9,7 @@ El budismo tiene unos quinientos millones de seguidores, sobre todo en el este y
 
 ## Qué creen los budistas
 
-El budismo comenzó con Siddhartha Gautama, el Buda («el despierto»), que vivió en el norte de la India unos cinco siglos antes de Jesús. Nacido príncipe, le perturbaron la enfermedad, la vejez y la muerte, dejó su vida cómoda y, tras años de búsqueda, buscó la iluminación por medio de la meditación.
+El budismo comenzó con Siddhartha Gautama, el Buda («el despierto»), que vivió en el norte de la India unos cinco siglos antes de Jesús. Nacido príncipe, le perturbaron la enfermedad, la vejez y la muerte, dejó su vida cómoda y, tras años de búsqueda, persiguió la iluminación por medio de la meditación.
 
 Su enseñanza se resume en las **Cuatro Nobles Verdades**:
 

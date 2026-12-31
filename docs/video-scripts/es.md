@@ -46,7 +46,7 @@ Ver README.md para saber cómo usarlos. Los enlaces de la tarjeta final llevan a
 
 **Gancho:** ¿No es arrogante decir que Jesús es el único camino?
 
-**Guion:** Lo sería, si los cristianos dijéramos que somos mejores que los demás. Pero el mensaje cristiano dice lo contrario. Dice que ninguno de nosotros es lo bastante bueno para llegar a Dios por su cuenta. Ni los religiosos, ni los morales, ni nadie. Jesús no es un premio para los mejores. Es un rescate para quienes lo necesitan. Y fue Jesús mismo quien dijo que Él es el camino, la verdad y la vida. Tenía razón o no, pero la afirmación fue Suya, no nuestra. Toda visión del mundo, incluida «todos los caminos llevan a Dios», dice que algunas ideas están equivocadas. La pregunta es cuál es verdad. Y el camino que ofrece Jesús está abierto a todos, de toda nación, que quieran venir.
+**Guion:** Lo sería, si los cristianos dijéramos que somos mejores que los demás. Pero el mensaje cristiano dice lo contrario. Dice que ninguno de nosotros es lo bastante bueno para llegar a Dios por su cuenta. Ni los religiosos, ni los morales, ni nadie. Jesús no es un premio para los mejores. Es un rescate para quienes lo necesitan. Y fue Jesús mismo quien dijo que Él es el camino, la verdad y la vida. Tuviera razón o no, la afirmación fue Suya, no nuestra. Toda visión del mundo, incluida «todos los caminos llevan a Dios», dice que algunas ideas están equivocadas. La pregunta es cuál es verdad. Y el camino que ofrece Jesús está abierto a todos, de toda nación, que quieran venir.
 
 **En pantalla:** «Yo soy el camino, la verdad y la vida» (Juan 14:6)
 

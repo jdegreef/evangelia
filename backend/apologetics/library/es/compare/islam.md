@@ -31,7 +31,7 @@ La práctica islámica se centra en los Cinco Pilares: la confesión de fe, las 
 
 **La cruz.** El Corán (4:157) suele leerse como diciendo que Jesús no fue crucificado, sino que así lo pareció. Para los cristianos, la muerte y resurrección de Jesús son el centro de todo, y están entre los hechos mejor atestiguados de la historia antigua ([1 Corintios 15:3-8](owb:1CO.15.3-8)).
 
-**La Escritura.** Los musulmanes suelen creer que las Escrituras anteriores (la Torá, los Salmos y el Evangelio) fueron reveladas por Dios pero después se corrompieron. Los cristianos señalan que nuestros manuscritos son muy anteriores a Mahoma y muestran que el texto se ha conservado fielmente (ver [¿No ha sido cambiada la Biblia?](/questions/has-the-bible-changed/)).
+**La Escritura.** Los musulmanes suelen creer que las Escrituras anteriores (la Torá, los Salmos y el Evangelio) fueron reveladas por Dios pero después se corrompieron. Los cristianos señalan que nuestros manuscritos son muy anteriores a Mahoma y muestran que el texto se ha conservado fielmente (ver [¿No ha sido cambiada la Biblia con los siglos?](/questions/has-the-bible-changed/)).
 
 **La salvación.** En el islam, una persona espera la misericordia de Dios con base en la fe y las obras, sin certeza. El cristianismo enseña que la salvación es un regalo de gracia por medio de Cristo, que «no es fruto de lo que alguien haya hecho» ([Efesios 2:8-9](owb:EPH.2.8-9)), y que los creyentes pueden saber que están perdonados.
 

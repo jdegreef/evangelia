@@ -1,7 +1,7 @@
 ---
 kind: conversation
 title: Hablar de Jesús con alguien "espiritual pero no religioso"
-summary: Empieza por sus anhelos y experiencias, muéstrale que Jesús fue duro con la religión vacía e invítale a conocerlo.
+summary: Empieza por sus anhelos y experiencias, muéstrale que Jesús fue duro con la religión vacía e invítalo a conocerlo.
 share_text: Cómo hablar de Jesús con amigos que se consideran espirituales pero no religiosos.
 card_ref: MAT.11.28
 order: 6
@@ -34,7 +34,7 @@ Una espiritualidad sin un Dios personal puede ofrecer experiencias, pero no perd
 refs: JHN.14.6
 Estas pueden ayudar: [¿No enseñan todas las religiones básicamente lo mismo?](/es/questions/all-religions-same/), [¿No es arrogante decir que Jesús es el único camino?](/es/questions/only-one-way/), [¿No es el karma más justo que la gracia?](/es/questions/karma-and-grace/), [¿Vivimos más de una vida?](/es/questions/reincarnation/) y [El cristianismo y otras creencias](/es/compare/).
 
-## Invítale a probar
+## Invítalo a probar
 refs: JER.29.13
 Las personas que valoran la experiencia suelen responder a una invitación: "¿Leerías un Evangelio conmigo para ver qué piensas de Jesús?" ([Conoce a Jesús: 7 días en Juan](/es/plans/meet-jesus/)). O: "¿Probarías orar a Jesús con honestidad durante una semana y pedirle que te muestre si es real?"
 

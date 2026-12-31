@@ -19,7 +19,7 @@ Es bueno leer las escrituras de otras religiones con respeto y cuidado. A menudo
 
 ## Dónde no están de acuerdo
 
-El desacuerdo más fuerte tiene que ver con Jesús mismo. El Corán honra a Jesús como profeta, nacido de una virgen, que hizo milagros. Pero niega que sea el Hijo de Dios y dice que no fue crucificado. El Nuevo Testamento dice lo contrario: que Jesús es el Hijo de Dios, que murió en la cruz por nuestros pecados y que resucitó (ver [¿Resucitó Jesús de entre los muertos?](/questions/did-jesus-rise/)). El Libro de Mormón y la enseñanza posterior de los Santos de los Últimos Días describen a Dios y la salvación de maneras que también difieren profundamente de la Biblia.
+El desacuerdo más fuerte tiene que ver con Jesús mismo. El Corán honra a Jesús como profeta, nacido de una virgen, que hizo milagros. Pero niega que sea el Hijo de Dios y dice que no fue crucificado. El Nuevo Testamento dice lo contrario: que Jesús es el Hijo de Dios, que murió en la cruz por nuestros pecados y que resucitó. Pablo resumió así el mensaje que había recibido: «que Cristo murió por nuestros pecados, de acuerdo con las Escrituras; que fue sepultado; que ha sido resucitado al tercer día» ([1 Corintios 15:3-4](owb:1CO.15.3-4); ver [¿Resucitó Jesús de entre los muertos?](/questions/did-jesus-rise/)). El Libro de Mormón y la enseñanza posterior de los Santos de los Últimos Días describen a Dios y la salvación de maneras que también difieren profundamente de la Biblia.
 
 Estos libros no pueden ser todos palabra de Dios, porque se contradicen en las preguntas más importantes.
 

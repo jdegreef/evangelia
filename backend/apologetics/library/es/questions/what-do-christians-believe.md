@@ -1,6 +1,6 @@
 ---
 title: ¿Qué creen los cristianos? El Credo de los Apóstoles explicado
-summary: Un solo Dios, Padre, Hijo y Espíritu Santo; Jesús, Dios Hijo, que se hizo hombre, murió por nuestros pecados y resucitó; y perdón y vida eterna por medio de Él. El Credo de los Apóstoles, usado por las iglesias desde hace más de 1.500 años, lo resume en pocas líneas.
+summary: Un solo Dios, Padre, Hijo y Espíritu Santo; Jesús, Dios Hijo, que se hizo hombre, murió por nuestros pecados y resucitó; y perdón y vida eterna por medio de Él. El Credo de los Apóstoles, usado por las iglesias desde hace más de 1500 años, lo resume en pocas líneas.
 category: god
 order: 160
 passages: 1CO.15.3-4, MAT.28.19, DEU.6.4, JHN.1.1, JHN.11.25-26

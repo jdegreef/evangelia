@@ -35,7 +35,7 @@ Los cristianos han discrepado en algunos detalles, como si los perdidos existen 
 
 ## Una elección respetada
 
-El infierno no es Dios arrastrando a gente que no quiere hacia lejos de un cielo que anhela. Jesús dijo que el juicio llega porque «la gente amó más la oscuridad que la luz» ([Juan 3:19](owb:JHN.3.19)). C. S. Lewis lo expresó así: al final solo hay dos clases de personas, las que dicen a Dios «hágase Tu voluntad» y aquellas a quienes Dios dice «hágase tu voluntad». También escribió que las puertas del infierno están cerradas por dentro.
+El infierno no es Dios alejando a la fuerza a personas que anhelan el cielo. Jesús dijo que el juicio llega porque «la gente amó más la oscuridad que la luz» ([Juan 3:19](owb:JHN.3.19)). C. S. Lewis lo expresó así: al final solo hay dos clases de personas, las que dicen a Dios «hágase Tu voluntad» y aquellas a quienes Dios dice «hágase tu voluntad». También escribió que las puertas del infierno están cerradas por dentro.
 
 ## Un juicio justo
 

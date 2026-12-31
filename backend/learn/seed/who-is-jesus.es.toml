@@ -8,7 +8,7 @@ passages = ["MRK.8.27-30", "JHN.20.30-31"]
 body = """
 Jesús preguntó una vez a Sus amigos: «Y ustedes, ¿quién dicen que soy yo?». Sigue siendo la pregunta más importante que alguien puede responder. ¿Fue un buen maestro, un profeta, una leyenda, o Dios mismo venido entre nosotros?
 
-Este curso examina la evidencia. En seis lecciones verás si Jesús existió de verdad, qué dijo de Sí mismo, cómo el Antiguo Testamento preparó Su llegada, por qué murió, si resucitó y qué significa seguirle.
+Este curso examina la evidencia. En seis lecciones verás si Jesús existió de verdad, qué dijo de Sí mismo, cómo el Antiguo Testamento preparó Su llegada, por qué murió, si resucitó y qué significa seguirlo.
 
 Cada lección dura entre diez y quince minutos. Si puedes, lee primero los pasajes. Inicia sesión con tu cuenta de Open Word Bible para guardar tu progreso y recibir un certificado al terminar.
 
@@ -86,7 +86,7 @@ Cuando bajaron a un paralítico por el techo, Jesús le dijo: «Hijo mío, tus p
 
 ## «Antes que Abraham existiera, yo soy»
 
-En una discusión sobre Abraham, Jesús dijo: «En verdad, en verdad les digo que antes que Abraham existiera, yo soy» ([Juan 8:58](owb:JHN.8.56-59)). «Yo soy» era el nombre que Dios se dio a Sí mismo en la zarza ardiente. Sus oyentes tomaron piedras para matarle por blasfemia.
+En una discusión sobre Abraham, Jesús dijo: «En verdad, en verdad les digo que antes que Abraham existiera, yo soy» ([Juan 8:58](owb:JHN.8.56-59)). «Yo soy» era el nombre que Dios se dio a Sí mismo en la zarza ardiente. Sus oyentes tomaron piedras para matarlo por blasfemia.
 
 ## En Su juicio
 
@@ -243,7 +243,7 @@ La mayoría de los estudiosos que examinan la cuestión, incluidos muchos que no
 
 1. Jesús murió crucificado.
 2. Un grupo de mujeres encontró Su tumba vacía.
-3. Sus seguidores creyeron sinceramente que Le habían visto vivo de nuevo, por separado y en grupos.
+3. Sus seguidores creyeron sinceramente que Lo habían visto vivo de nuevo, por separado y en grupos.
 4. Esos seguidores pasaron de ser gente asustada a testigos valientes dispuestos a morir.
 5. Escépticos como Santiago, el hermano de Jesús, y Pablo, un perseguidor, se hicieron creyentes tras experiencias que describieron como encuentros con Jesús resucitado.
 
@@ -297,9 +297,9 @@ Todos tenemos que responder esa pregunta, de una u otra forma.
 
 Tomás dudó de la resurrección hasta que vio a Jesús con sus propios ojos. Entonces dijo: «¡Señor mío y Dios mío!» ([Juan 20:28](owb:JHN.20.28)). Esa es la respuesta adecuada ante Jesús resucitado: no solo admiración, sino adoración y confianza.
 
-## Cómo es seguirle
+## Cómo es seguirlo
 
-Jesús no pide un simple gesto de acuerdo. «El que quiera venir detrás de Mí tiene que negarse a sí mismo, cargar su cruz cada día y seguirme» ([Lucas 9:23](owb:LUK.9.23)). Seguirle significa dejar nuestro propio camino, confiar en Él para el perdón y vivir para Él.
+Jesús no pide un simple gesto de acuerdo. «El que quiera venir detrás de Mí tiene que negarse a sí mismo, cargar su cruz cada día y seguirme» ([Lucas 9:23](owb:LUK.9.23)). Seguirlo significa dejar nuestro propio camino, confiar en Él para el perdón y vivir para Él.
 
 Cuesta. Pero Jesús promete mucho más de lo que pide: perdón, una vida nueva, Su presencia cada día y una vida que la muerte no puede terminar.
 
@@ -324,6 +324,6 @@ explanation = "Tomás adoró a Jesús como Señor y Dios."
 
 [[lessons.questions]]
 prompt = "Según Lucas 9:23, ¿qué implica seguir a Jesús?"
-choices = ["Negarnos a nosotros mismos y seguirle cada día", "Ir a la iglesia solo en Navidad", "Aceptar que existió"]
+choices = ["Negarnos a nosotros mismos y seguirlo cada día", "Ir a la iglesia solo en Navidad", "Aceptar que existió"]
 answer = 0
 explanation = "Seguir a Jesús significa confiar y obedecer cada día."
