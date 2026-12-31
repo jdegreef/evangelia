@@ -50,8 +50,11 @@ engines points there): it opens the pop-up with the query.
 - Every language in `project.inlang/settings.json` is prerendered
   (`svelte.config.js` reads it), so no page in the sitemap is drawn only in
   the browser.
-- Unknown addresses get the fallback page with status 200 (render.yaml), so
-  the not-found page says `noindex`, as does any page showing an empty list
+- Every page's text, title and card tags are in the HTML the server sends, so
+  crawlers and link previews need no JavaScript. This depends on Render having
+  no `/*` rewrite (docs/deploy.md, "When inner pages arrive blank").
+- Unknown addresses get the fallback page, `404.html`, with status 404. The
+  not-found page also says `noindex`, as does any page showing an empty list
   (`Empty.svelte`): a section with nothing yet in a language stays out of
   search results, and the sitemap lists section pages only in languages with
   something written in them.

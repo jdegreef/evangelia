@@ -87,10 +87,11 @@ services:
         value: https://evangelia.life
       - key: PUBLIC_CF_ANALYTICS_TOKEN # Cloudflare Web Analytics (docs/analytics.md); optional
         sync: false
-    routes:
-      - type: rewrite
-        source: /*
-        destination: /200.html
+    # No `/*` rewrite: Render applies one even to prerendered pages (it does
+    # not see that /courses/ is courses/index.html), so every page but the home
+    # page arrived blank. Unknown addresses get build/404.html, which starts
+    # the app. Taking a rule out of this file does not remove it from the
+    # service; that is done in the dashboard (docs/deploy.md).
     headers:
       - path: /*
         name: X-Content-Type-Options
