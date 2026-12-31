@@ -98,6 +98,7 @@
 	<section class="mt-10" aria-labelledby="new-church">
 		<h2 id="new-church" class="font-display text-h2">{m.new_church_title()}</h2>
 		<p class="mt-2">{m.new_church_text()}</p>
+		<p class="mt-3"><a class="pill" href={localizeHref('/follow/#talk')}>{m.follow_talk_link()} <span class="flip">→</span></a></p>
 	</section>
 
 	<p class="text-small text-muted mt-8">{m.scripture_credit()}</p>
