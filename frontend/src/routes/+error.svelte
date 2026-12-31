@@ -5,8 +5,8 @@
 	import { localizeHref } from '$lib/paraglide/runtime';
 </script>
 
-<!-- Unknown addresses are answered by the fallback page with status 200
-(render.yaml), so this tells search engines not to index them (no "soft 404"). -->
+<!-- Unknown addresses are answered by the fallback page (404.html), which draws
+this one. Search engines are told not to index it either way. -->
 <Seo title={m.not_found()} noindex />
 <PageHead title={m.not_found()} />
 <a class="button" href={localizeHref('/')}>{m.site_name()}</a>

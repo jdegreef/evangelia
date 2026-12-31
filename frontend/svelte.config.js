@@ -12,8 +12,10 @@ const config = {
 		// Static site: public pages are prerendered for search engines (their
 		// load functions call the Django API during the build); sign-in pages
 		// run in the browser only. The output is served from Render's static
-		// site behind Cloudflare (docs/deploy.md).
-		adapter: adapter({ fallback: '200.html' }),
+		// site behind Cloudflare (docs/deploy.md), which answers an address with
+		// no file with 404.html: that starts the app, so a piece published
+		// since the last build still opens.
+		adapter: adapter({ fallback: '404.html' }),
 		paths: { relative: false },
 		prerender: {
 			// Each language's home page, from which the crawl finds the rest.

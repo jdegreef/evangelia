@@ -63,6 +63,18 @@ The site is prerendered from `api.evangelia.life` when it builds.
    release command (`load_apologetics`, `load_learning_seed`…).
 3. Then Render → evangelia-web → Manual Deploy → Deploy latest commit.
 
+### When inner pages arrive blank
+
+A page that is empty until JavaScript runs (view source on
+`https://evangelia.life/courses/`) means Render is answering with the fallback
+page instead of the prerendered one. Render applies a `/*` rewrite even where
+`courses/index.html` exists, so `evangelia-web` must have none:
+Render → evangelia-web → Redirects/Rewrites → delete `/*` → `/200.html`.
+A blueprint sync adds and changes rules but never deletes one, so leaving it
+out of `render.yaml` is not enough. The build still writes `200.html` (a copy
+of `404.html`) so that the site keeps working while that rule exists; once it
+is deleted the copy can go from the `build` script.
+
 ## 5. Open Word Bible
 
 Sign-in needs Evangelia registered as a partner site on Open Word Bible

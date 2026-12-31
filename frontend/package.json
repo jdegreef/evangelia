@@ -8,7 +8,7 @@
 	},
 	"scripts": {
 		"dev": "vite dev",
-		"build": "node scripts/check-api.mjs && vite build && node scripts/og-images.mjs",
+		"build": "node scripts/check-api.mjs && vite build && cp build/404.html build/200.html && node scripts/og-images.mjs",
 		"preview": "vite preview",
 		"paraglide": "paraglide-js compile --project ./project.inlang --outdir ./src/lib/paraglide",
 		"prepare": "npm run paraglide && svelte-kit sync || echo ''",
