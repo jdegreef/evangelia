@@ -5,7 +5,7 @@ passages: JHN.14.1-11, ACT.4.12, 1TI.2.5-6
 ---
 En Juan 14:6 Jesús dice: «Yo soy el camino, la verdad y la vida. Solo por Mí se llega al Padre». Quiere decir que no es solo un guía que señala hacia Dios, sino el camino mismo: quien revela a Dios con verdad y da vida eterna. Es la afirmación más clara de los Evangelios de que Jesús es el único camino a Dios. La dijo la noche antes de morir, para consolar a sus discípulos asustados.
 
-> Jesús le respondió: «Yo soy el camino, la verdad y la vida. Solo por Mí se llega al Padre. (JHN.14.6)
+> Jesús le respondió: «Yo soy el camino, la verdad y la vida. Solo por Mí se llega al Padre». (JHN.14.6)
 
 ## El contexto
 Es la Última Cena. Jesús ha dicho a sus amigos que se va. Los consuela: «Que no se angustie su corazón... En la casa de Mi Padre hay muchas moradas... voy a prepararles un lugar» (JHN.14.1-2). Tomás, sincero como siempre, objeta: «Señor, no sabemos adónde vas. Entonces, ¿cómo vamos a saber el camino?» (JHN.14.5). La respuesta de Jesús no es un mapa, sino Él mismo.

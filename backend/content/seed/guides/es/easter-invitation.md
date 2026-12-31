@@ -18,7 +18,7 @@ Pregunta por sus planes con naturalidad: "¿Vas a hacer algo en Semana Santa?" C
 Hazlo personal y concreto: "El domingo de Resurrección a las diez tenemos un culto en mi iglesia. Me encantaría que vinieras conmigo y después almorzaras en casa." Ofrece elegir entre el Viernes Santo y el domingo. Si dice que no: "No pasa nada. La invitación sigue en pie." Más ayuda: [Cómo invitar a un amigo a la iglesia o a un evento](/es/guides/invite-to-church/).
 
 ## Semana Santa: vayan juntos
-Confirma unos días antes y quedan en verse afuera. Siéntate con él, preséntale a tus amigos y explícale lo que pasa. Almuercen después y pregúntale: "¿Qué te pareció?"
+Confirma unos días antes y queden en verse afuera. Siéntate con él, preséntale a tus amigos y explícale lo que pasa. Almuercen después y pregúntale: "¿Qué te pareció?"
 
 ## La semana siguiente: da seguimiento
 Agradécele por venir y pregúntale si algo le hizo pensar. Ofrece un siguiente paso: "¿Te gustaría leer el Evangelio de Juan conmigo? Son 21 lecturas cortas." [El Evangelio de Juan en 21 días](/es/plans/gospel-of-john/).

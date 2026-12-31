@@ -52,7 +52,7 @@ Claro que participaron personas, y hubo un debate real en los márgenes. Algunos
 
 ## El cuidado de Dios
 
-Los cristianos creen que Dios guió no solo la escritura de la Escritura sino también su reconocimiento. El mismo Espíritu que inspiró a los autores ([2 Timoteo 3:16](owb:2TI.3.16)) llevó a la iglesia a reconocer Su voz. Como dijo Jesús: «Las ovejas que son Mías escuchan Mi voz» ([Juan 10:27](owb:JHN.10.27)).
+Los cristianos creen que Dios guio no solo la escritura de la Escritura sino también su reconocimiento. El mismo Espíritu que inspiró a los autores ([2 Timoteo 3:16](owb:2TI.3.16)) llevó a la iglesia a reconocer Su voz. Como dijo Jesús: «Las ovejas que son Mías escuchan Mi voz» ([Juan 10:27](owb:JHN.10.27)).
 
 ## Cómo decírselo a un amigo
 

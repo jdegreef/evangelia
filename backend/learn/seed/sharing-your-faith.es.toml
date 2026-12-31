@@ -226,7 +226,7 @@ Una de las cosas más sencillas y poderosas que puedes hacer es ofrecerte a orar
 
 [[lessons.questions]]
 prompt = "¿Qué pidió Pablo a los colosenses que oraran?"
-choices = ["Que Dios abriera una puerta al mensaje y lo diera a conocer con claridad", "Que ganara todos los debates", "Que terminara la persecución"]
+choices = ["Que Dios abriera una puerta al mensaje y que Pablo lo diera a conocer con claridad", "Que ganara todos los debates", "Que terminara la persecución"]
 answer = 0
 explanation = "Colosenses 4:3–4. Pablo dependía de la oración, no de la técnica."
 

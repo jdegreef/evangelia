@@ -10,7 +10,7 @@ Todos interpretamos la Biblia, pero eso no hace que todas las interpretaciones s
 
 - **Todo texto hay que interpretarlo,** desde una noticia hasta un contrato. Eso no significa que todas las interpretaciones valgan lo mismo. Podemos preguntar qué quiso decir el autor, en su contexto.
 - **La Biblia reconoce que algunas partes son difíciles.** Pedro dice que en las cartas de Pablo hay «cosas... difíciles de comprender», que algunos «deforman» ([2 Pedro 3:16](owb:2PE.3.15-16)). Se puede torcer precisamente porque hay un sentido verdadero que torcer.
-- **El mensaje principal es claro.** Dios nos hizo, nos hemos apartado de Él, Jesús murió y resucitó para salvarnos, y se nos llama a confiar en Él y seguirle. Cristianos de toda tradición y de todos los siglos han coincidido en este centro.
+- **El mensaje principal es claro.** Dios nos hizo, nos hemos apartado de Él, Jesús murió y resucitó para salvarnos, y se nos llama a confiar en Él y seguirlo. Cristianos de toda tradición y de todos los siglos han coincidido en este centro.
 - **Algunas cosas no se han revelado.** «Lo oculto pertenece al SEÑOR nuestro Dios, pero lo revelado nos pertenece a nosotros» ([Deuteronomio 29:29](owb:DEU.29.29)). La humildad ante lo que no está claro nos ayuda a aferrarnos a lo que sí lo está.
 
 <!-- essay -->

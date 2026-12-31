@@ -6,7 +6,7 @@ summary = "Seis lecciones sobre la pregunta más importante que existe: el comie
 level = "beginner"
 passages = ["ROM.1.20", "PSA.19.1", "ACT.17.24-28"]
 body = """
-«¿Existe Dios?» es la pregunta sobre la fe más buscada en internet, y la más importante que cualquiera de nosotros puede hacerse. Si no hay Dios, estamos solos. Si lo hay, todo lo demás depende de conocerle.
+«¿Existe Dios?» es la pregunta sobre la fe más buscada en internet, y la más importante que cualquiera de nosotros puede hacerse. Si no hay Dios, estamos solos. Si lo hay, todo lo demás depende de conocerlo.
 
 Este curso examina la pregunta con honestidad. En seis lecciones sopesarás las principales razones que se dan para creer en Dios: el comienzo del universo, su ajuste fino para la vida, la realidad del bien y del mal. Conocerás las objeciones más fuertes, incluida la acusación de que Dios es solo un «hueco» en nuestro conocimiento. Y te preguntarás qué clase de Dios señala la evidencia.
 
@@ -44,7 +44,7 @@ Cuando Pablo habló a los filósofos de Atenas, dijo que Dios hizo a la humanida
 
 Así que esto no es un acertijo que Dios nos haya escondido. Es una invitación.
 
-**Esta semana:** pregúntate con sinceridad: si Dios existe, ¿querría conocerle? ¿Qué cambiaría?
+**Esta semana:** pregúntate con sinceridad: si Dios existe, ¿querría conocerlo? ¿Qué cambiaría?
 
 Lee también: [¿Existe Dios?](/questions/does-god-exist/)
 """
@@ -63,9 +63,9 @@ explanation = "Como en la historia o la cosmología, sopesamos la evidencia y co
 
 [[lessons.questions]]
 prompt = "Según Hechos 17, ¿para qué hizo Dios a las personas?"
-choices = ["Para que Le buscaran y Le encontraran", "Para que nunca Le encontraran", "Para mantenerlas lejos de Él"]
+choices = ["Para que Lo buscaran y Lo encontraran", "Para que nunca Lo encontraran", "Para mantenerlas lejos de Él"]
 answer = 0
-explanation = "Pablo dijo a los atenienses que Dios hizo a las personas para que Le buscaran, y que no está lejos de ninguno de nosotros."
+explanation = "Pablo dijo a los atenienses que Dios hizo a las personas para que Lo buscaran, y que no está lejos de ninguno de nosotros."
 
 [[lessons]]
 slug = "a-beginning"
@@ -192,7 +192,7 @@ Torturar a un niño por diversión está mal. No solo es impopular ni va solo co
 
 ## ¿De dónde viene?
 
-Si no hay Dios, cuesta explicar por qué algo está *realmente* bien o mal. La evolución podría explicar por qué *sentimos* que algunas cosas están mal, porque esos sentimientos ayudaron a sobrevivir a nuestros antepasados. Pero sentir que algo está mal no es lo mismo que que lo esté. Desde ese punto de vista, la moral sería al final una ilusión útil.
+Si no hay Dios, cuesta explicar por qué algo está *realmente* bien o mal. La evolución podría explicar por qué *sentimos* que algunas cosas están mal, porque esos sentimientos ayudaron a sobrevivir a nuestros antepasados. Pero sentir que algo está mal no es lo mismo que estar mal de verdad. Desde ese punto de vista, la moral sería al final una ilusión útil.
 
 Sin embargo, muy poca gente puede vivir así. Cuando decimos «el Holocausto fue malvado», no queremos decir «no me gusta» ni «no ayudó a sobrevivir». Queremos decir que fue malvado, pensara lo que pensara cualquiera.
 
@@ -312,13 +312,13 @@ Si quieres saber cómo es Dios, mira a Jesús: Su compasión por los marginados,
 
 ## La pregunta decisiva
 
-Así que la pregunta «¿Existe Dios?» lleva a otra: «¿Quién es Jesús?» Si resucitó de entre los muertos, como afirmaron Sus seguidores, entonces Dios no solo ha hablado, sino que ha actuado, y se Le puede conocer personalmente.
+Así que la pregunta «¿Existe Dios?» lleva a otra: «¿Quién es Jesús?» Si resucitó de entre los muertos, como afirmaron Sus seguidores, entonces Dios no solo ha hablado, sino que ha actuado, y se Lo puede conocer personalmente.
 
 Ahí están los siguientes pasos. Haz el curso [¿Quién es Jesús?](/courses/who-is-jesus/) o [La resurrección de Jesús](/courses/the-resurrection/), o lee [¿Cómo es Dios?](/questions/what-is-god-like/)
 
 ## Una oración para empezar
 
-Si no estás seguro de que Dios esté ahí, aun así puedes orar con sinceridad: «Dios, si eres real, muéstramelo. Quiero conocer la verdad.» Dios promete que quienes Le buscan de todo corazón Le encontrarán.
+Si no estás seguro de que Dios esté ahí, aun así puedes orar con sinceridad: «Dios, si eres real, muéstramelo. Quiero conocer la verdad.» Dios promete que quienes Lo buscan de todo corazón Lo encontrarán.
 """
 
 [[lessons.questions]]

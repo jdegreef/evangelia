@@ -136,11 +136,11 @@ discussion = [
 body = """
 ## Jesús lloró
 
-Cuando Jesús llegó a la tumba de Su amigo Lázaro, sabía que iba a resucitarle. Y aun así, al ver llorar a María y a los demás, se conmovió profundamente. «Jesús lloró» ([Juan 11:35](owb:JHN.11.35)). Es uno de los versículos más cortos de la Biblia, y uno de los más importantes. Dios no es frío ante nuestro dolor.
+Cuando Jesús llegó a la tumba de Su amigo Lázaro, sabía que iba a resucitarlo. Y aun así, al ver llorar a María y a los demás, se conmovió profundamente. «Jesús lloró» ([Juan 11:35](owb:JHN.11.35)). Es uno de los versículos más cortos de la Biblia, y uno de los más importantes. Dios no es frío ante nuestro dolor.
 
 ## Un hombre de dolores
 
-Siete siglos antes de Jesús, Isaías describió a un siervo de Dios que sufriría: «Fue despreciado y rehuido por todos, un hombre de dolores, nada ajeno a la enfermedad» ([Isaías 53:3](owb:ISA.53.3-5)). Jesús nació en la pobreza, fue refugiado, Su familia no Le entendió, un amigo Le traicionó, y fue torturado y ejecutado.
+Siete siglos antes de Jesús, Isaías describió a un siervo de Dios que sufriría: «Fue despreciado y rehuido por todos, un hombre de dolores, nada ajeno a la enfermedad» ([Isaías 53:3](owb:ISA.53.3-5)). Jesús nació en la pobreza, fue refugiado, Su familia no Lo entendió, un amigo Lo traicionó, y fue torturado y ejecutado.
 
 Ninguna otra fe dice que Dios mismo haya sufrido así. El cristianismo no explica el sufrimiento desde lejos. Dice que Dios se acercó lo suficiente como para ser herido por él.
 
@@ -190,7 +190,7 @@ discussion = [
 body = """
 ## La historia de José
 
-Los hermanos de José le vendieron como esclavo. Fue acusado falsamente y pasó años en la cárcel. Pero Dios le levantó para gobernar en Egipto, donde salvó muchas vidas del hambre, incluidas las de sus hermanos. Cuando por fin estuvieron frente a él, José dijo: «El mal fue lo que ustedes planearon contra mí; el bien fue lo que Dios planeó por medio de ello, para lograr lo que hoy ven: que se salvara la vida de muchísima gente» ([Génesis 50:20](owb:GEN.50.20)).
+Los hermanos de José lo vendieron como esclavo. Fue acusado falsamente y pasó años en la cárcel. Pero Dios lo levantó para gobernar en Egipto, donde salvó muchas vidas del hambre, incluidas las de sus hermanos. Cuando por fin estuvieron frente a él, José dijo: «El mal fue lo que ustedes planearon contra mí; el bien fue lo que Dios planeó por medio de ello, para lograr lo que hoy ven: que se salvara la vida de muchísima gente» ([Génesis 50:20](owb:GEN.50.20)).
 
 Fíjate en lo que José *no* dice. No llama bueno al mal. Era malo. Pero Dios estaba obrando en ello, tejiéndolo en un propósito más grande de lo que nadie podía ver en ese momento.
 
@@ -206,7 +206,7 @@ Pablo, que sufrió azotes, naufragios y cárcel, escribió que, para quienes ama
 
 ## Palabras con cuidado
 
-Esta verdad es para apoyarse en ella, no para lanzársela a alguien que sufre. Cuando un amigo está de duelo, primero acompáñale. José dijo estas palabras años después.
+Esta verdad es para apoyarse en ella, no para lanzársela a alguien que sufre. Cuando un amigo está de duelo, primero acompáñalo. José dijo estas palabras años después.
 
 **Esta semana:** piensa en una etapa difícil de tu vida. ¿Puedes ver algo que Dios hizo en ti a través de ella?
 
@@ -227,7 +227,7 @@ explanation = "La cruz fue la mayor injusticia de la historia y el medio de nues
 
 [[lessons.questions]]
 prompt = "¿Cómo debemos usar esta verdad con un amigo que sufre?"
-choices = ["Citarla enseguida para que deje de estar triste", "Acompañarle primero y compartirla con delicadeza a su tiempo", "Decirle que su sufrimiento es bueno"]
+choices = ["Citarla enseguida para que deje de estar triste", "Acompañarlo primero y compartirla con delicadeza a su tiempo", "Decirle que su sufrimiento es bueno"]
 answer = 1
 explanation = "Es una verdad para apoyarse, no una respuesta rápida para acallar el dolor."
 
@@ -281,6 +281,6 @@ explanation = "En la nueva creación no hay muerte, ni llanto, ni gritos de dolo
 
 [[lessons.questions]]
 prompt = "¿Cómo afecta la esperanza de la nueva creación a la manera de vivir de los cristianos hoy?"
-choices = ["Les hace ignorar el sufrimiento", "Les mueve a cuidar de los que sufren", "Significa que nada importa ahora"]
+choices = ["Los hace ignorar el sufrimiento", "Los mueve a cuidar de los que sufren", "Significa que nada importa ahora"]
 answer = 1
 explanation = "Como Dios terminará con el sufrimiento, los cristianos trabajan para aliviarlo ahora."

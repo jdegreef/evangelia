@@ -26,7 +26,7 @@ refs: PRO.25.20
 
 ## Cuando preguntan "¿Por qué?"
 refs: JHN.11.33-35, HEB.13.5
-No intentes explicar su sufrimiento; no sabes por qué, y los amigos de Job tampoco lo sabían. Puedes decir: "No sé por qué. Ojalá lo supiera. Pero sé que Dios no te ha dejado". Señala con suavidad a Jesús, que lloró ante la tumba de su amigo, sufrió y murió él mismo, y promete no abandonar nunca a los suyos. Más adelante pueden ayudar: [¿Dónde está Dios cuando sufro?](/es/questions/where-is-god-in-suffering/) y [¿Cómo puedo confiar en Dios después de perder a alguien que amo?](/es/questions/grief/)
+No intentes explicar su sufrimiento; no sabes por qué, y los amigos de Job tampoco lo sabían. Puedes decir: "No sé por qué. Ojalá lo supiera. Pero sé que Dios no te ha dejado". Señala con suavidad a Jesús, que lloró ante la tumba de su amigo, sufrió y murió él mismo, y promete no abandonar nunca a los suyos. Más adelante pueden ayudar: [¿Dónde está Dios cuando sufro?](/es/questions/where-is-god-in-suffering/) y [¿Cómo puedo confiar en Dios después de perder a un ser querido?](/es/questions/grief/)
 
 ## Ofrece orar
 refs: JAS.5.13-16

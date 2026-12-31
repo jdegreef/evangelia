@@ -6,7 +6,7 @@ share_text: Versículos de la Biblia sobre la sanidad, para ti o para alguien a 
 card_ref: PSA.147.3
 order: 3
 ---
-Dios sana. La Biblia lo dice con claridad, y Jesús lo mostró en cada página de los Evangelios. La Biblia también es sincera: no todos son sanados en esta vida, y la sanidad completa del cuerpo y del alma todavía está por venir. Estos versículos sostienen las dos cosas. Órales por ti o por alguien a quien amas.
+Dios sana. La Biblia lo dice con claridad, y Jesús lo mostró en cada página de los Evangelios. La Biblia también es sincera: no todos son sanados en esta vida, y la sanidad completa del cuerpo y del alma todavía está por venir. Estos versículos sostienen las dos cosas. Conviértelos en oración por ti o por alguien a quien amas.
 
 ## El Dios que sana
 refs: EXO.15.26, PSA.103.2-4, PSA.147.3

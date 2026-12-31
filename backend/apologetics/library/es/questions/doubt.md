@@ -21,7 +21,7 @@ Muchos cristianos se sienten culpables por dudar, como si tener preguntas signif
 
 ## La duda en la Biblia
 
-La Biblia no oculta la duda. Abraham se rió de la promesa de Dios. Moisés discutió. Job cuestionó la justicia de Dios durante capítulos. Muchos salmos se quejan de que Dios parece ausente. Juan el Bautista, que había señalado a Jesús como el Cordero de Dios, mandó preguntar desde la cárcel: «¿Eres Tú el que iba a venir, o debemos esperar a otro?» ([Mateo 11:3](owb:MAT.11.3)).
+La Biblia no oculta la duda. Abraham se rio de la promesa de Dios. Moisés discutió. Job cuestionó la justicia de Dios durante capítulos. Muchos salmos se quejan de que Dios parece ausente. Juan el Bautista, que había señalado a Jesús como el Cordero de Dios, mandó preguntar desde la cárcel: «¿Eres Tú el que iba a venir, o debemos esperar a otro?» ([Mateo 11:3](owb:MAT.11.3)).
 
 Cuando un padre desesperado trajo a su hijo a Jesús, gritó: «¡Creo! ¡Ayúdame en mi incredulidad!» ([Marcos 9:24](owb:MRK.9.24)). Es una de las oraciones más honestas de la Biblia. Jesús no lo despidió por tener una fe mezclada; sanó al muchacho.
 

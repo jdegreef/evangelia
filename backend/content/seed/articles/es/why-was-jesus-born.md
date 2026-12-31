@@ -5,7 +5,7 @@ passages: LUK.2.10-11, MAT.1.21, JHN.1.14, PHP.2.6-8, 1TI.1.15
 ---
 La Navidad es la celebración del nacimiento de Jesús en Belén, hace unos dos mil años. Los cristianos creemos que el bebé del pesebre era Dios Hijo, que se hizo ser humano. Nació para salvar a las personas de sus pecados, para mostrarnos cómo es Dios y para llevarnos de vuelta a Dios. El ángel que anunció su nacimiento lo llamó «una buena noticia, una gran alegría para todo el pueblo» (LUK.2.10).
 
-> Pero el ángel les dijo: «No tengan miedo. Les traigo una buena noticia, una gran alegría para todo el pueblo. Hoy ha nacido para ustedes un Salvador en el pueblo de David: Cristo, el Señor. (LUK.2.10-11)
+> Pero el ángel les dijo: «No tengan miedo. Les traigo una buena noticia, una gran alegría para todo el pueblo. Hoy ha nacido para ustedes un Salvador en el pueblo de David: Cristo, el Señor». (LUK.2.10-11)
 
 ## ¿Qué pasó en la primera Navidad?
 Dos de los Evangelios, Mateo y Lucas, cuentan la historia. A una joven llamada María, comprometida con un carpintero llamado José, un ángel le anunció que tendría un hijo por el poder del Espíritu Santo (ver [¿Por qué creer en el nacimiento virginal?](/es/questions/virgin-birth/)). Un censo romano llevó a la pareja a Belén, el pueblo del rey David, y allí nació Jesús y fue acostado en un pesebre porque no había lugar para ellos. Unos pastores, gente de lo más bajo de la sociedad, fueron los primeros en oír la noticia. Más tarde llegaron unos sabios de oriente para adorarlo.

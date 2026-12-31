@@ -18,7 +18,7 @@ Si le hicieron daño, dilo: "Lo siento mucho. Eso estuvo mal. Jesús no es así"
 
 ## Si hubo abuso
 refs: PSA.10.17-18
-Tómalo muy en serio. Dile que no fue su culpa. Anímale a buscar ayuda profesional y, cuando corresponda, a denunciarlo ante las autoridades. No le presiones a perdonar rápido ni a volver. No investigues por tu cuenta, y nunca guardes en secreto un delito si algún niño podría seguir en riesgo.
+Tómalo muy en serio. Dile que no fue su culpa. Anímalo a buscar ayuda profesional y, cuando corresponda, a denunciarlo ante las autoridades. No lo presiones a perdonar rápido ni a volver. No investigues por tu cuenta, y nunca guardes en secreto un delito si algún niño podría seguir en riesgo.
 
 ## Ayúdale a ver a Jesús mismo
 refs: LUK.15.1-2, JHN.8.1-11, MAT.12.20
@@ -32,7 +32,7 @@ refs: 1TI.1.15
 
 ## Ten paciencia
 refs: GAL.6.2
-No le presiones a volver a la iglesia. Empieza con la amistad, una comida o leyendo juntos un Evangelio ([Conoce a Jesús: 7 días en Juan](/es/plans/meet-jesus/)). Preséntale a cristianos sanos en grupos pequeños. Cuando esté listo, ayúdale a encontrar una iglesia segura, honesta y humilde.
+No lo presiones a volver a la iglesia. Empieza con la amistad, una comida o leyendo juntos un Evangelio ([Conoce a Jesús: 7 días en Juan](/es/plans/meet-jesus/)). Preséntale a cristianos sanos en grupos pequeños. Cuando esté listo, ayúdale a encontrar una iglesia segura, honesta y humilde.
 
 ## Closing
 **Ora por él:** "Señor Jesús, tú conoces cada herida que carga mi amigo. Sana lo que se rompió. Ayúdale a verte como realmente eres, tierno y digno de confianza. Hazme alguien seguro y paciente". Amén.
