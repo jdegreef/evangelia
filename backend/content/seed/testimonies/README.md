@@ -3,8 +3,9 @@
 Published and historical testimonies, each summarised in Evangelia's own
 words from the source it cites, one file per language: `<slug>.<language>.toml`.
 `manage.py load_testimony_drafts` (run on every deploy) creates any that are
-missing as **drafts**. It never publishes and never changes a row that exists,
-so edits in the admin are safe.
+missing as **drafts**. It publishes only the slugs in `approved.toml`, once, with
+the file's text; a row already published or marked reviewed in the admin is
+never changed. Until then, correct a draft here, not in the admin.
 
 Before publishing one (docs/testimonies.md, docs/testimony-outreach.md):
 
@@ -13,7 +14,8 @@ Before publishing one (docs/testimonies.md, docs/testimony-outreach.md):
    short summaries with a link and no quotation. Decide whether to ask the
    publisher or the person first; for living people, asking is better, and
    they may add a current line.
-3. Set `reviewed_by` and `reviewed_at`, then publish.
+3. Add the slug to `approved.toml` with who approved it and when (or set
+   `reviewed_by` and `reviewed_at` in the admin and publish there).
 
 Never add a testimony here that is not documented in a source you can cite
 (CLAUDE.md).

@@ -1,10 +1,13 @@
 from datetime import timedelta
+from unittest.mock import patch
 
 from django.core.cache import cache
 from django.core.exceptions import ValidationError
 from django.test import TestCase
 from django.utils import timezone
 from rest_framework.test import APIClient
+
+from content.management.commands.load_testimony_drafts import approvals
 
 from .models import (
     Article,
@@ -251,7 +254,19 @@ class TestimonyApiTests(TestCase):
 
 
 class TestimonyDraftTests(TestCase):
-    def test_loads_every_bundled_draft_once_and_never_publishes(self):
+    def setUp(self):
+        # Independent of what approved.toml lists today.
+        patcher = patch(
+            "content.management.commands.load_testimony_drafts.approvals",
+            return_value={},
+        )
+        patcher.start()
+        self.addCleanup(patcher.stop)
+
+    def test_approved_file_names_bundled_testimonies_and_reviewers(self):
+        approvals()  # raises CommandError on a bad entry
+
+    def test_loads_every_bundled_draft_once_as_a_draft(self):
         from io import StringIO
 
         from django.core.management import call_command
@@ -272,6 +287,35 @@ class TestimonyDraftTests(TestCase):
         self.assertEqual(Story.objects.count(), 20)
         row.refresh_from_db()
         self.assertEqual(row.title, "Edited")
+
+    def test_publishes_only_approved_slugs_and_only_once(self):
+        from datetime import date
+        from io import StringIO
+
+        from django.core.management import call_command
+
+        module = "content.management.commands.load_testimony_drafts.approvals"
+
+        def load(approved):
+            with patch(module, return_value=approved):
+                call_command("load_testimony_drafts", stdout=StringIO())
+
+        slug = "spurgeon-look-and-live"
+        review = {"reviewed_by": "Ana", "reviewed_at": date(2027, 1, 1)}
+        load({})
+        Story.objects.filter(slug=slug).update(title="Old text")
+        load({slug: review})
+        published = Story.objects.filter(status="published")
+        self.assertEqual({s.slug for s in published}, {slug})
+        self.assertEqual(published.count(), 2)
+        for story in published:
+            self.assertEqual(story.reviewed_by, "Ana")
+            self.assertIsNotNone(story.published_at)
+            self.assertNotEqual(story.title, "Old text")
+
+        published.update(status="draft")  # an editor takes it down
+        load({slug: review})
+        self.assertFalse(Story.objects.filter(status="published").exists())
 
     def test_drafts_can_be_published_as_published_records(self):
         from io import StringIO
