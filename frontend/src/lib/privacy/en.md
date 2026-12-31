@@ -11,6 +11,7 @@ Your saved pages, recent searches, the questions you've read, your prayer list, 
 - **The weekly email.** We keep your email address, your language and the dates you signed up and confirmed. Every email has an unsubscribe link. After you unsubscribe, we keep the address marked as unsubscribed, unless you ask us to delete it.
 - **Your story.** We keep what you write in the form: your name, your story and, if you give them, your email, phone, country and church. We publish a story only with your permission. We never publish your email or phone, and you can ask us not to use your name.
 - **A question for us.** We keep your question, and your name and email if you give them. If you allow it, we may publish the question with an answer, but never your name.
+- **A message to a person.** If you write to us from the “I want to follow Jesus” page, we keep your name, email, message and, if you give it, where you live. It is emailed to the people who reply, and they may add private notes. We never publish it.
 - **A note about a page.** We keep your message, the page it was about, and your email if you want a reply.
 
 Some of this can show what you believe, or tell us about your health or family. Please share only what you are comfortable with. If sharing your story could put you or someone else in danger, tell us on the form.

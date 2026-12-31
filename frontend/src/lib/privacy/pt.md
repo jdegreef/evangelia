@@ -11,6 +11,7 @@ Suas páginas salvas, buscas recentes, as perguntas que você leu, sua lista de 
 - **O e-mail semanal.** Guardamos seu e-mail, seu idioma e as datas em que você se inscreveu e confirmou. Todo e-mail traz um link para cancelar a inscrição. Depois do cancelamento, guardamos o endereço marcado como cancelado, a menos que você peça para apagá-lo.
 - **Sua história.** Guardamos o que você escreve no formulário: seu nome, sua história e, se você informar, seu e-mail, telefone, país e igreja. Só publicamos uma história com a sua permissão. Nunca publicamos seu e-mail nem seu telefone, e você pode pedir que não usemos seu nome.
 - **Uma pergunta para nós.** Guardamos sua pergunta, e seu nome e e-mail se você informar. Se você permitir, podemos publicar a pergunta com uma resposta, mas nunca o seu nome.
+- **Uma mensagem para uma pessoa.** Se você nos escrever pela página “Quero seguir Jesus”, guardamos seu nome, seu e-mail, sua mensagem e, se você informar, onde você mora. Ela é enviada por e-mail às pessoas que respondem, e elas podem acrescentar notas particulares. Nunca a publicamos.
 - **Um comentário sobre uma página.** Guardamos sua mensagem, a página de que ela trata e seu e-mail, se você quiser uma resposta.
 
 Parte disso pode mostrar no que você crê, ou nos contar algo sobre sua saúde ou sua família. Compartilhe só o que for confortável para você. Se contar sua história puder colocar você ou outra pessoa em perigo, avise no formulário.
