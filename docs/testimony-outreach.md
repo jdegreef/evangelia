@@ -136,7 +136,8 @@ them. Link `https://evangelia.life/testimonies/share/church/` (or `/es/...`).
 
 Ten well-documented published or historical testimonies are loaded as
 **drafts** (`backend/content/seed/testimonies/`, loaded by
-`load_testimony_drafts` on deploy; it never publishes or overwrites). Each is
+`load_testimony_drafts` on deploy; it publishes only those
+listed in `approved.toml`). Each is
 a short summary in Evangelia's words, citing the book and linking to it.
 Before publishing one: read it against the source, check the facts and dates,
 and, for books still in copyright, decide whether to ask the publisher (the

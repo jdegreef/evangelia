@@ -29,7 +29,8 @@ class Command(BaseCommand):
         call_command("load_content_seed")
         # Topics, and tags on pieces that have none yet; keeps admin edits.
         call_command("load_topics")
-        # Testimony drafts for editors to check and publish; never publishes.
+        # Testimony drafts for editors to check; publishes only those a named
+        # person approved in content/seed/testimonies/approved.toml.
         call_command("load_testimony_drafts")
         ensure_groups()
         self.rebuild_site()

@@ -3,21 +3,21 @@ summary = "A blasphemous sailor in the slave trade cried out to God in a storm i
 category = "conversion"
 person_name = "John Newton"
 country = "GB"
-place = "At sea, off the coast of Ireland"
+place = "At sea, in the North Atlantic"
 year = 1748
 key_verse = "1TI.1.15"
 verification = "published"
 verification_note = "Newton's own account, An Authentic Narrative (1764), and his Thoughts upon the African Slave Trade (1788)."
 source = "John Newton, An Authentic Narrative (1764) and Thoughts upon the African Slave Trade (1788), both public domain. Summarised in Evangelia's words."
 source_url = "https://onlinebooks.library.upenn.edu/webbin/who/Newton%2c%20John%2c%201725%2d1807"
-editor_notes = "Claude's summary; dates follow Newton's account (the storm was 10 March 1748 in the old calendar, 21 March in ours). Check against An Authentic Narrative before publishing."
+editor_notes = "Claude's summary; dates follow Newton's account (the storm was 10 March 1748 in the old calendar, 21 March in ours). Checked 31 December 2026 against An Authentic Narrative, letters 7 and 8: the ship left the Newfoundland banks on 1 March, the storm struck on the 10th, and she reached Lough Swilly, Ireland, on 8 April, so the storm was in the Atlantic, not off Ireland."
 before = '''
 John Newton was born in London in 1725. His mother, a Christian, taught him Scripture as a small boy, but she died when he was six. He went to sea with his father, a ship's captain, at eleven. In 1743 he was forced into the Royal Navy, deserted, was caught and flogged.
 
 He later traded himself onto a ship bound for West Africa, and he worked there in the slave trade. For a time he was himself badly treated and half starved by the trader he worked for. By his own account he was a mocker of God who took pleasure in leading others away from faith.
 '''
 turning_point = '''
-In March 1748, sailing home on the merchant ship Greyhound, Newton woke to a violent storm off the coast of Ireland. The ship was badly damaged and began to fill with water, and a man was swept overboard. Newton worked the pumps for hours and then took the helm.
+In March 1748, sailing home on the merchant ship Greyhound, Newton woke to a violent storm in the Atlantic. The ship was badly damaged and began to fill with water, and a man was swept overboard. Newton worked the pumps for hours and then took the helm.
 
 In the middle of it he found himself praying for mercy. He did not expect to be heard. But the ship survived, and in the days that followed, as they drifted with almost no food, he began to read the New Testament seriously. He came to believe that God had spared him and that Christ had died for sinners like him. He later kept the anniversary of that day for the rest of his life.
 '''
