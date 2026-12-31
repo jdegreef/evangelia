@@ -3,6 +3,7 @@
 	import PageHead from '$lib/components/PageHead.svelte';
 	import Icon, { type IconName } from '$lib/components/Icon.svelte';
 	import { LOGIA_URL, OCHORUS_URL, OWB_SITE_URL } from '$lib/config';
+	import { PUBLISHER } from '$lib/publisher';
 	import { m } from '$lib/paraglide/messages';
 	import { getLocale, localizeHref } from '$lib/paraglide/runtime';
 
@@ -13,11 +14,41 @@
 		['prayer', m.about_free, m.about_free_text],
 		['guides', m.about_ai, m.about_ai_text]
 	];
+	// The languages whose Questions hub has the page on the creed.
+	const creedExplained = ['en', 'es', 'pt', 'hi', 'zh'].includes(getLocale());
 	const ochorus = $derived(getLocale() === 'en' ? `${OCHORUS_URL}/` : `${OCHORUS_URL}/${getLocale()}/`);
 </script>
 
 <Seo title={m.about_title()} description={m.about_body()} />
 <PageHead title={m.about_title()} dek={m.about_body()} />
+
+{#if PUBLISHER}
+	<section class="card about-publisher" aria-labelledby="about-publisher">
+		<h2 id="about-publisher" class="card-title">{m.about_publisher()}</h2>
+		<p class="card-summary">{m.about_publisher_text({ name: PUBLISHER })}</p>
+	</section>
+{/if}
+
+<!-- The statement of faith. The creed and the paragraph on Scripture are Open
+     Word Bible's own (its i18n "beliefs"): change them there first. -->
+<section class="reading about-beliefs" id="beliefs" aria-labelledby="beliefs-title">
+	<h2 id="beliefs-title">{m.beliefs_title()}</h2>
+	<div class="creed">
+		<p>{m.beliefs_creed_1()}</p>
+		<p>{m.beliefs_creed_2()}</p>
+		<p>{m.beliefs_creed_3()} {m.beliefs_amen()}</p>
+	</div>
+	{#if m.beliefs_creed_note()}<p class="creed-note">{m.beliefs_creed_note()}</p>{/if}
+	<p>{m.beliefs_scripture()}</p>
+	<p>{m.beliefs_gospel()}</p>
+	<p>{m.beliefs_differ()}</p>
+	<div class="about-actions">
+		{#if creedExplained}
+			<a class="pill" href={localizeHref('/questions/what-do-christians-believe/')}>{m.beliefs_creed_link()}</a>
+		{/if}
+		<a class="pill" href={localizeHref('/questions/denominations/')}>{m.beliefs_differ_link()}</a>
+	</div>
+</section>
 
 <ul class="about-values">
 	{#each values as [icon, title, text] (icon)}
@@ -50,6 +81,34 @@
 </div>
 
 <style>
+	.about-publisher {
+		margin-bottom: 28px;
+	}
+	.about-publisher p {
+		margin: 0;
+	}
+	.about-beliefs {
+		margin: 0 0 32px;
+	}
+	.about-beliefs h2 {
+		margin-top: 0;
+	}
+	.creed {
+		margin-bottom: 1.1rem;
+		border-inline-start: 3px solid var(--gold);
+		padding-inline-start: 1rem;
+	}
+	.creed p:last-child {
+		margin-bottom: 0;
+	}
+	.about-beliefs .creed-note {
+		font-size: 0.85em;
+		color: var(--muted);
+	}
+	.about-beliefs .pill {
+		font-family: var(--font-sans);
+		text-decoration: none;
+	}
 	.about-values {
 		display: grid;
 		grid-template-columns: repeat(auto-fit, minmax(min(100%, 16rem), 1fr));
