@@ -1,7 +1,35 @@
 # Testimonies a person has read and approved for publishing, one table per slug.
 # On the next deploy load_testimony_drafts publishes every language of each.
 # Only add a slug once the named person has said yes to that testimony.
-#
-# [spurgeon-look-and-live]
-# reviewed_by = "Name of the reviewer"
-# reviewed_at = 2027-01-01
+
+[augustine-take-up-and-read]
+reviewed_by = "James"
+reviewed_at = 2027-01-01
+
+[john-newton-amazing-grace]
+reviewed_by = "James"
+reviewed_at = 2027-01-01
+
+[george-muller-orphans]
+reviewed_by = "James"
+reviewed_at = 2027-01-01
+
+[spurgeon-look-and-live]
+reviewed_by = "James"
+reviewed_at = 2027-01-01
+
+[sundar-singh-vision]
+reviewed_by = "James"
+reviewed_at = 2027-01-01
+
+[cs-lewis-reluctant-convert]
+reviewed_by = "James"
+reviewed_at = 2027-01-01
+
+[corrie-ten-boom-forgiveness]
+reviewed_by = "James"
+reviewed_at = 2027-01-01
+
+[nabeel-qureshi-seeking-allah]
+reviewed_by = "James"
+reviewed_at = 2027-01-01
